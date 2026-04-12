@@ -1,0 +1,686 @@
+[
+  {
+    "name": "Scrapyard Buggy",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "A makeshift dune buggy constructed from salvaged vehicle parts, designed for traversing rough terrain.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "1300 lbs",
+      "speed": "60 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "travel",
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Horse-Drawn Cart",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Traditional horse-drawn carriages remain a common mode of transportation, especially in rural areas.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "",
+      "speed": "8 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "animal-drawn",
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Rowboat",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Simple rowboats and canoes are still used for water transport in areas with accessible waterways.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "150 lbs",
+      "speed": "4 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "travel",
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Mechanical Horses",
+    "type": "mount",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Robotic/mechanical horse replicas used for both transportation and as pack animals.",
+      "category": "mount",
+      "size": "",
+      "weight": "2000 lbs",
+      "speed": "35 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "mount",
+      "selectionGroup": "mount",
+      "choiceTags": [
+        "companion",
+        "mount"
+      ],
+      "itemClass": "mount",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Wooden Sled",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Sleds pulled by humans or animals are used in snowy regions for efficient transportation.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "50 lbs",
+      "speed": "5 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Mag-Lev Express",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "A high-speed magnetic levitation train that connects major cities, capable of incredible speeds due to its lack of friction with the tracks.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "100000 lbs",
+      "speed": "260 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Thunderhorse",
+    "type": "mount",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "A sleek, motorcycle-like craft favored by daring adventurers for its speed and agility. It hovers just above the ground and can traverse various terrains.",
+      "category": "mount",
+      "size": "",
+      "weight": "400 lbs",
+      "speed": "100 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "mount",
+      "selectionGroup": "mount",
+      "choiceTags": [
+        "companion",
+        "mount",
+        "tech"
+      ],
+      "itemClass": "mount",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Warp Crawler",
+    "type": "mount",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "An enormous, spider-like mechanical vehicle designed for traversing difficult terrain, such as mountains and jungles. Each leg is equipped with powerful climbing and digging mechanisms.",
+      "category": "mount",
+      "size": "",
+      "weight": "40000 lbs",
+      "speed": "15 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "mount",
+      "selectionGroup": "mount",
+      "choiceTags": [
+        "companion",
+        "mount"
+      ],
+      "itemClass": "mount",
+      "tier": ""
+    }
+  },
+  {
+    "name": "AEther Glider",
+    "type": "mount",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "A small, one-person craft designed for gliding gracefully through the ether, allowing travelers to move between floating islands with ease.",
+      "category": "mount",
+      "size": "",
+      "weight": "200 lbs",
+      "speed": "60 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "mount",
+      "selectionGroup": "mount",
+      "choiceTags": [
+        "airborne",
+        "companion",
+        "mount"
+      ],
+      "itemClass": "mount",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Aetherial Caravel",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "An ethereal sailing ship that navigates the like an ether glider on a much larger scale. These acint relics are treasured by explorers to reach distant places and raiders alike.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "160000 lbs",
+      "speed": "15 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "airborne",
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Ark Beatle Caravan",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "In arid regions, caravans of massive elephant sized ark beatles are used for transporting goods and people across the desert.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "10000 lbs",
+      "speed": "5-25 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Junkers Motorbike",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Custom-built motorcycles crafted from salvaged parts, favored by lone travelers and scavengers.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "200 lbs",
+      "speed": "50 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "travel",
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Skystriders",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Large, bird-like creatures mutated and bred with powerful wings, capable of carrying riders through the skies.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "450 lbs",
+      "speed": "80 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Lavaspitters",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Resilient, reptilian (geco like?) mounts that can traverse molten terrain, making them ideal for volcanic and mountian regions.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "2200 lbs",
+      "speed": "15 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Galehorns",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Massive, horned beasts (highland cow like) that can charge through rocky terrain, favored by knights and cavalry.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "1500 lbs",
+      "speed": "35 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Earthshakers",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Gigantic, tortoise like creatures with the strength to carry heavy loads and the patiece to bare simple structures on their shells.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "8000 lbs",
+      "speed": "5 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Froststalkers",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Icy, wolf dog-like mounts adapted to cold, snowy regions, favored by nomadic tribes.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "350 lbs",
+      "speed": "35 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Striders",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Mantis like Insectoid mounts with long legs, ideal for crossing jungle and forested landscapes.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "400 lbs",
+      "speed": "15 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Crystal Beasts",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Rare and unique animals born in star metal infused enviorments which can if captured in infancy be trained into specialized mounts treasured for their unique interactions with crystals. See example below of one possible mutation.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "300-800 lbs",
+      "speed": "5-60 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Ex: Emberhorns",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Crystal creatures exposed to fire magic crystals in infancy the often deleop into violent large horned creatures, often used by pyromancers.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "350 lbs",
+      "speed": "50 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Bing-Bong Birds",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Large Emu like birds suitible for mounts. What these troublesome idot creatures lack in intellegence they make up for with speed. Since they honk loudly no one remembers why they were named bing-bongs.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "350 lbs",
+      "speed": "45 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Mech Suit v (see notes)",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "(higher=more mounting brackets for gear) Listed with version numbers and a letter desitgnation (c= construction, m=military, p=police, r=recon etc)",
+      "category": "vehicle",
+      "size": "",
+      "weight": "150 lbs",
+      "speed": "30 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Loader Frame",
+    "type": "mount",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Very limited early form of mech suited to the movement of heavy objects",
+      "category": "mount",
+      "size": "",
+      "weight": "300 lbs",
+      "speed": "15 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "mount",
+      "selectionGroup": "mount",
+      "choiceTags": [
+        "companion",
+        "mount"
+      ],
+      "itemClass": "mount",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Merchant's Cart",
+    "type": "vehicle",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "A sturdy cart equipped with storage compartments for transporting goods.",
+      "category": "vehicle",
+      "size": "",
+      "weight": "250 lbs",
+      "speed": "5 - 10 mph",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "vehicle",
+      "selectionGroup": "vehicle",
+      "choiceTags": [
+        "vehicle"
+      ],
+      "itemClass": "vehicle",
+      "tier": ""
+    }
+  }
+]

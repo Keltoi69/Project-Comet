@@ -1,0 +1,117 @@
+[
+  {
+    "name": "(Standard) TC",
+    "pages": [
+      {
+        "name": "(Standard) TC",
+        "type": "text",
+        "text": {
+          "content": "<p><strong>Society:</strong> Survivalists communities and those with close contact</p><p><strong>Convertible:</strong> Varies</p><p>A Star Metal-infused plate the size of a trading card. The very minor but detectable trace of Star Metal provides its value, and most societies will exchange these plates for a set volume of water or goods.</p>",
+          "format": 1
+        },
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "sort": 0
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "folder": "economy"
+      }
+    }
+  },
+  {
+    "name": "Purified Water",
+    "pages": [
+      {
+        "name": "Purified Water",
+        "type": "text",
+        "text": {
+          "content": "<p><strong>Society:</strong> any</p><p><strong>Convertible:</strong> Varies</p><p>Resource-backed barter currency in the New World.</p>",
+          "format": 1
+        },
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "sort": 0
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "folder": "economy"
+      }
+    }
+  },
+  {
+    "name": "Clean Rations",
+    "pages": [
+      {
+        "name": "Clean Rations",
+        "type": "text",
+        "text": {
+          "content": "<p><strong>Society:</strong> any</p><p><strong>Convertible:</strong> Varies</p><p>Resource-backed barter currency in the New World.</p>",
+          "format": 1
+        },
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "sort": 0
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "folder": "economy"
+      }
+    }
+  },
+  {
+    "name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+    "pages": [
+      {
+        "name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+        "type": "text",
+        "text": {
+          "content": "<p><strong>Society:</strong> Degenerates, Prime Ones</p><p><strong>Convertible:</strong> No</p><p>Standardized coins of valuable metals issued before the age of darkness by the Laurience Ascendancy which are still exchanged by tech societies where TC is hoarded/Unwanted.</p>",
+          "format": 1
+        },
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "sort": 0
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "folder": "economy"
+      }
+    }
+  },
+  {
+    "name": "Plumes",
+    "pages": [
+      {
+        "name": "Plumes",
+        "type": "text",
+        "text": {
+          "content": "<p><strong>Society:</strong> The Lost</p><p><strong>Convertible:</strong> No</p><p>Quills made of valuable metals by the Council of the Lectonia were used as currency before the age of darkness.</p>",
+          "format": 1
+        },
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "sort": 0
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "folder": "economy"
+      }
+    }
+  }
+]

@@ -1,0 +1,396 @@
+<form class="cric-sheet {{cssClass}} cric-paper-sheet" style="{{backgroundStyle}}" autocomplete="off">
+  <header class="cric-paper-header">
+    <div class="cric-paper-identity cric-paper-identity-large">
+      <div class="cric-portrait-wrap">
+        <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
+      </div>
+      <div class="cric-identity-fields">
+        <div class="cric-name-line"><label class="cric-label-emphasis">Character Name</label><input name="name" type="text" value="{{actor.name}}" placeholder="Character Name" /></div>
+        <div class="cric-name-line"><label class="cric-label-emphasis">Player</label><input type="text" name="system.player" value="{{system.player}}" placeholder="Player" /></div>
+        <div class="cric-grid cric-grid-2">
+          <label class="cric-label-box">Species
+            <select name="system.species">
+              <option value=""></option>
+              {{#each cricData.origins.species as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.species entry.name)}}selected{{/if}}>{{entry.name}}</option>{{/each}}
+            </select>
+          </label>
+          <label class="cric-label-box">Background
+            <select name="system.background">
+              <option value=""></option>
+              {{#each cricData.origins.backgrounds as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.background entry.name)}}selected{{/if}}>{{entry.name}}</option>{{/each}}
+            </select>
+          </label>
+          <label class="cric-label-box">Society
+            <select name="system.society">
+              <option value=""></option>
+              {{#each cricData.origins.societies as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.society entry.name)}}selected{{/if}}>{{entry.name}}</option>{{/each}}
+            </select>
+          </label>
+          <label class="cric-label-box">Occupation
+            <select name="system.occupation">
+              <option value=""></option>
+              {{#each cricData.origins.occupations as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.occupation entry.name)}}selected{{/if}}>{{entry.variant}} - {{entry.name}}</option>{{/each}}
+            </select>
+          </label>
+        </div>
+        <div class="cric-grid cric-grid-3">
+          <label class="cric-label-box">Faction <input type="text" name="system.faction" value="{{system.faction}}" /></label>
+          <label class="cric-label-box">Community Work <input type="text" name="system.communityWork" value="{{system.communityWork}}" /></label>
+          <label class="cric-label-box">Speed <input type="number" name="system.movement.speed" value="{{system.movement.speed}}" /></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="cric-power-corruption-panel cric-power-corruption-panel-compact">
+      <div class="cric-power-corruption-title">Power / Corruption</div>
+      <div class="cric-ring-track cric-ring-track-compact">
+        {{#each powerTrack as |pip|}}
+          <span class="cric-ring-pip cric-ring-pip-power {{#if pip.filled}}is-filled{{/if}}" style="--pip-index: {{pip.index}}"></span>
+        {{/each}}
+        <div class="cric-ring-center">
+          <div><strong>{{powerValue}}</strong> / <strong>{{system.resources.corruption}}</strong></div>
+        </div>
+      </div>
+      <label class="cric-label-box">Power / Corruption Level
+        <select name="cric-power-corruption-select">
+          <option value="0" {{#if (eq powerValue 0)}}selected{{/if}}>0</option>
+          <option value="1" {{#if (eq powerValue 1)}}selected{{/if}}>1</option>
+          <option value="2" {{#if (eq powerValue 2)}}selected{{/if}}>2</option>
+          <option value="3" {{#if (eq powerValue 3)}}selected{{/if}}>3</option>
+          <option value="4" {{#if (eq powerValue 4)}}selected{{/if}}>4</option>
+          <option value="5" {{#if (eq powerValue 5)}}selected{{/if}}>5</option>
+          <option value="6" {{#if (eq powerValue 6)}}selected{{/if}}>6</option>
+          <option value="7" {{#if (eq powerValue 7)}}selected{{/if}}>7</option>
+          <option value="8" {{#if (eq powerValue 8)}}selected{{/if}}>8</option>
+          <option value="9" {{#if (eq powerValue 9)}}selected{{/if}}>9</option>
+          <option value="10" {{#if (eq powerValue 10)}}selected{{/if}}>10</option>
+          <option value="11" {{#if (eq powerValue 11)}}selected{{/if}}>11</option>
+          <option value="12" {{#if (eq powerValue 12)}}selected{{/if}}>12</option>
+        </select>
+      </label>
+      <button type="button" class="cric-set-power-corruption">Set Power / Corruption</button>
+      <div class="cric-power-corruption-note">Selecting a power level fills matching dots for power and equal corruption exposure.</div>
+    </div></div>
+  </header>
+
+  <nav class="sheet-tabs tabs cric-paper-tabs" data-group="primary">
+    {{#unless creationFinalized}}<a class="item" data-tab="creation">Creation</a>{{/unless}}
+    <a class="item" data-tab="core">Core</a>
+    <a class="item" data-tab="character-sheet">Character Sheet</a>
+    <a class="item" data-tab="gear-body">Gear & Body</a>
+    <a class="item" data-tab="inventory">Inventory</a>
+    <a class="item" data-tab="combat">Combat</a>
+    <a class="item" data-tab="notes">Notes</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="creation" {{#unless (eq activeTab "creation")}}hidden{{/unless}}>
+      <section class="cric-panel">
+        <div class="cric-row-between">
+          <h2>Creation</h2>
+          <div>
+            <button type="button" class="cric-init-character">Initialize New Actor</button>
+            <button type="button" class="cric-apply-creation">Apply Selected Kits</button>
+            <button type="button" class="cric-clear-kits">Clear Kit Items</button>
+            <button type="button" class="cric-finalize-creation">Finalize Character</button>
+          </div>
+        </div>
+        <p>Use this tab only during initial creation. Choose Species, Background, Society, and Occupation, apply packages, spend free stat points, and resolve pending choices before finalizing.</p>
+        {{#if buildWarnings.length}}
+          <div class="cric-warning-box">
+            <h3>Build Review</h3>
+            <ul>{{#each buildWarnings as |warning|}}<li>{{warning}}</li>{{/each}}</ul>
+          </div>
+        {{/if}}
+      </section>
+
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Free Stat Points</h2><div><strong>{{system.creation.freeStatPoints}}</strong> remaining</div></div>
+        <div class="cric-attribute-strip">
+          {{#each attributeEntries as |entry|}}
+            <div class="cric-attribute-card">
+              <div class="cric-attribute-name">{{entry.label}}</div>
+              <div class="cric-attribute-value">{{entry.value}}</div>
+              <button type="button" class="cric-spend-free-stat" data-attribute="{{entry.key}}">+1</button>
+              <small>
+                {{#if (eq (lookup ../system.creation.attributeLocks entry.key) -1)}}
+                  {{#if (eq (lookup ../system.creation.attributeCaps entry.key) -1)}}No cap{{else}}Cap {{lookup ../system.creation.attributeCaps entry.key}}{{/if}}
+                {{else}}Locked at {{lookup ../system.creation.attributeLocks entry.key}}{{/if}}
+              </small>
+            </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="cric-panel">
+        <h2>Pending Kit Choices</h2>
+        {{#if system.creation.pendingChoices.length}}
+          {{#each system.creation.pendingChoices as |choice index|}}
+            <div class="cric-item-row">
+              <span><strong>{{choice.category}}</strong>: {{choice.text}} {{#if choice.source}}<em>({{choice.source}})</em>{{/if}} {{#unless (eq choice.quantity 1)}}x{{choice.quantity}}{{/unless}}</span>
+              <button type="button" class="cric-resolve-choice" data-choice-index="{{index}}">Resolve</button>
+            </div>
+          {{/each}}
+        {{else}}
+          <p>No unresolved choices are currently tracked.</p>
+        {{/if}}
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="core" {{#unless (eq activeTab "core")}}hidden{{/unless}}>
+      <section class="cric-panel">
+        <div class="cric-row-between">
+          <h2>Core</h2>
+          <div>
+            {{#if creationFinalized}}<button type="button" class="cric-reopen-creation">Reopen Creation</button>{{/if}}
+          </div>
+        </div>
+        <p>Primary Crichtonis character overview and the fields from the top box, expanded for regular play reference.</p>
+        <div class="cric-grid cric-grid-2">
+          <label class="cric-label-box">Character Name<input name="name" type="text" value="{{actor.name}}" placeholder="Character Name" /></label>
+          <label class="cric-label-box">Player<input type="text" name="system.player" value="{{system.player}}" placeholder="Player" /></label>
+          <label class="cric-label-box">Species<input type="text" name="system.species" value="{{system.species}}" /></label>
+          <label class="cric-label-box">Background<input type="text" name="system.background" value="{{system.background}}" /></label>
+          <label class="cric-label-box">Society<input type="text" name="system.society" value="{{system.society}}" /></label>
+          <label class="cric-label-box">Occupation<input type="text" name="system.occupation" value="{{system.occupation}}" /></label>
+          <label class="cric-label-box">Faction<input type="text" name="system.faction" value="{{system.faction}}" /></label>
+          <label class="cric-label-box">Community Work<input type="text" name="system.communityWork" value="{{system.communityWork}}" /></label>
+        </div>
+      </section>
+      <section class="cric-panel">
+        <div class="cric-grid cric-grid-4">
+          <label class="cric-label-box">Mind <input type="number" name="system.attributes.mind" value="{{system.attributes.mind}}" /></label>
+          <label class="cric-label-box">Power <input type="number" name="system.attributes.power" value="{{system.attributes.power}}" /></label>
+          <label class="cric-label-box">Resistance <input type="number" name="system.attributes.resistance" value="{{system.attributes.resistance}}" /></label>
+          <label class="cric-label-box">Precision <input type="number" name="system.attributes.precision" value="{{system.attributes.precision}}" /></label>
+          <label class="cric-label-box">Tact <input type="number" name="system.attributes.tact" value="{{system.attributes.tact}}" /></label>
+          <label class="cric-label-box">Speed <input type="number" name="system.movement.speed" value="{{system.movement.speed}}" /></label>
+          <label class="cric-label-box">TC <input type="number" name="system.resources.tc" value="{{system.resources.tc}}" /></label>
+          <label class="cric-label-box">Corruption <input type="number" step="0.5" name="system.resources.corruption" value="{{system.resources.corruption}}" /></label>
+          <label class="cric-label-box">Rations <input type="number" name="system.resources.rations" value="{{system.resources.rations}}" /></label>
+          <label class="cric-label-box">Water <input type="number" name="system.resources.water" value="{{system.resources.water}}" /></label>
+          <label class="cric-label-box">Days Without Food <input type="number" name="system.survival.daysWithoutFood" value="{{system.survival.daysWithoutFood}}" /></label>
+          <label class="cric-label-box">Days Without Water <input type="number" name="system.survival.daysWithoutWater" value="{{system.survival.daysWithoutWater}}" /></label>
+        </div>
+        {{#if buildWarnings.length}}
+          <div class="cric-warning-box">
+            <h3>Build Review</h3>
+            <ul>{{#each buildWarnings as |warning|}}<li>{{warning}}</li>{{/each}}</ul>
+          </div>
+        {{/if}}
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="character-sheet" {{#unless (eq activeTab "character-sheet")}}hidden{{/unless}}>
+      <section class="cric-panel cric-paper-attributes-panel">
+        <div class="cric-attribute-strip cric-attribute-strip-paper">
+          {{#each attributeEntries as |entry|}}
+            <div class="cric-paper-attribute">
+              <div class="cric-label-emphasis">{{entry.label}}</div>
+              <div class="cric-attribute-pentagon"><input type="number" name="system.attributes.{{entry.key}}" value="{{entry.value}}" /></div>
+              <button type="button" class="cric-roll-attribute" data-attribute="{{entry.key}}">Flip</button>
+            </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="cric-panel cric-two-column-ledger">
+        <div class="cric-ledger-column cric-dropzone" data-drop-zone="skills">
+          <div class="cric-row-between"><h2>Skills</h2><div><button type="button" class="cric-seed-skill-list">Seed Core Skill List</button><button type="button" class="cric-add-skill">Add Skill</button></div></div>
+          <p class="cric-drop-hint">Write skills in directly. Applicable compendium drops still add records to the actor.</p>
+          {{#each system.skills as |skill index|}}
+            <div class="cric-ledger-line cric-skill-line">
+              <input type="text" name="system.skills.{{index}}.name" value="{{skill.name}}" placeholder="Skill" />
+              <select name="system.skills.{{index}}.attribute">
+                <option value="mind" {{#if (eq skill.attribute "mind")}}selected{{/if}}>Mind</option>
+                <option value="precision" {{#if (eq skill.attribute "precision")}}selected{{/if}}>Precision</option>
+                <option value="tact" {{#if (eq skill.attribute "tact")}}selected{{/if}}>Tact</option>
+                <option value="power" {{#if (eq skill.attribute "power")}}selected{{/if}}>Power</option>
+                <option value="resistance" {{#if (eq skill.attribute "resistance")}}selected{{/if}}>Resistance</option>
+              </select>
+              <input type="number" name="system.skills.{{index}}.rank" value="{{skill.rank}}" min="0" max="3" />
+              <button type="button" class="cric-roll-skill" data-skill-index="{{index}}">Flip</button>
+              <button type="button" class="cric-delete-skill" data-skill-index="{{index}}">Remove</button>
+            </div>
+          {{/each}}
+        </div>
+
+        <div class="cric-ledger-column cric-dropzone" data-drop-zone="features">
+          <div class="cric-row-between"><h2>Features</h2><div><button type="button" class="cric-add-freeform-feature">Add Line</button></div></div>
+          <p class="cric-drop-hint">Write freeform features here or drag feats, psy powers, origins, and conditions from compendiums.</p>
+          {{#each freeformFeatures as |feature index|}}
+            <div class="cric-ledger-line">
+              <input type="text" name="system.freeformFeatures.{{index}}" value="{{feature}}" placeholder="Feature" />
+              <button type="button" class="cric-delete-freeform-feature" data-feature-index="{{index}}">Remove</button>
+            </div>
+          {{/each}}
+          {{#each featureItems as |item|}}
+            <div class="cric-item-row cric-ledger-item">
+              <a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a>
+              <span>{{item.type}}</span>
+              <button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button>
+            </div>
+          {{/each}}
+        </div>
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="gear-body" {{#unless (eq activeTab "gear-body")}}hidden{{/unless}}>
+      <section class="cric-gear-body-grid">
+        <div class="cric-panel cric-dropzone"><div class="cric-row-between"><h2>Cybernetics</h2><button type="button" class="cric-item-create" data-type="augmentation">New</button></div>
+          {{#each cyberneticItems as |item|}}
+            <div class="cric-item-row"><a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a><button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button></div>
+          {{/each}}
+        </div>
+
+        <div class="cric-panel cric-dropzone"><div class="cric-row-between"><h2>Additional Features</h2><button type="button" class="cric-add-freeform-feature">Add Line</button></div>
+          {{#each freeformFeatures as |feature index|}}
+            <div class="cric-ledger-line"><input type="text" name="system.freeformFeatures.{{index}}" value="{{feature}}" placeholder="Additional feature" /><button type="button" class="cric-delete-freeform-feature" data-feature-index="{{index}}">Remove</button></div>
+          {{/each}}
+        </div>
+
+        <div class="cric-panel cric-dropzone"><div class="cric-row-between"><h2>Mutations</h2><button type="button" class="cric-item-create" data-type="mutation">New</button></div>
+          {{#each mutationItems as |item|}}
+            <div class="cric-item-row"><a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a><button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button></div>
+          {{/each}}
+        </div>
+
+        <div class="cric-panel cric-dropzone"><div class="cric-row-between"><h2>Augmentations</h2><button type="button" class="cric-item-create" data-type="augmentation">New</button></div>
+          {{#each augmentationItems as |item|}}
+            <div class="cric-item-row"><a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a><button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button></div>
+          {{/each}}
+        </div>
+
+        <div class="cric-panel cric-health-panel">
+          <h2>Health</h2>
+          <div class="cric-health-figure cric-health-figure-silhouette">
+            <div class="cric-health-silhouette" aria-hidden="true"></div>
+            <div class="cric-health-node node-head">
+              <div class="cric-health-label">Head</div>
+              <input type="number" name="system.limbs.head.hp" value="{{system.limbs.head.hp}}" />
+              <small>/ {{system.limbs.head.max}}</small>
+            </div>
+            <div class="cric-health-node node-left-arm"><div class="cric-health-label">L Arm</div><input type="number" name="system.limbs.leftArm.hp" value="{{system.limbs.leftArm.hp}}" /><small>/ {{system.limbs.leftArm.max}}</small></div>
+            <div class="cric-health-node node-right-arm"><div class="cric-health-label">R Arm</div><input type="number" name="system.limbs.rightArm.hp" value="{{system.limbs.rightArm.hp}}" /><small>/ {{system.limbs.rightArm.max}}</small></div>
+            <div class="cric-health-node node-torso"><div class="cric-health-label">Torso</div><input type="number" name="system.limbs.torso.hp" value="{{system.limbs.torso.hp}}" /><small>/ {{system.limbs.torso.max}}</small></div>
+            <div class="cric-health-node node-left-leg"><div class="cric-health-label">L Leg</div><input type="number" name="system.limbs.leftLeg.hp" value="{{system.limbs.leftLeg.hp}}" /><small>/ {{system.limbs.leftLeg.max}}</small></div>
+            <div class="cric-health-node node-right-leg"><div class="cric-health-label">R Leg</div><input type="number" name="system.limbs.rightLeg.hp" value="{{system.limbs.rightLeg.hp}}" /><small>/ {{system.limbs.rightLeg.max}}</small></div>
+            <div class="cric-health-node node-hands-feet"><div class="cric-health-label">Hands/Feet</div><input type="number" name="system.limbs.handsFeet.hp" value="{{system.limbs.handsFeet.hp}}" /><small>/ {{system.limbs.handsFeet.max}}</small></div>
+          </div>
+        </div>
+
+        <div class="cric-panel cric-dropzone"><div class="cric-row-between"><h2>Gear</h2><div><button type="button" class="cric-item-create" data-type="gear">New Gear</button><button type="button" class="cric-item-create" data-type="weapon">Weapon</button><button type="button" class="cric-item-create" data-type="armor">Armor</button><button type="button" class="cric-item-create" data-type="ammo">Ammo</button></div></div>
+          <p class="cric-drop-hint">Drag weapons, armor, trinkets, gems, mounts, vehicles, and gear here from compendiums.</p>
+          {{#each gearItems as |item|}}
+            <div class="cric-item-row"><a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a><span>{{item.type}}</span><button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button></div>
+          {{/each}}
+        </div>
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="inventory" {{#unless (eq activeTab "inventory")}}hidden{{/unless}}>
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Inventory</h2><div><strong>Total Weight:</strong> {{totalWeight}}</div></div>
+        <div class="cric-grid cric-grid-4">
+          <label class="cric-label-box">Rations <input type="number" name="system.resources.rations" value="{{system.resources.rations}}" /></label>
+          <label class="cric-label-box">Water <input type="number" name="system.resources.water" value="{{system.resources.water}}" /></label>
+          <label class="cric-label-box">Days Without Food <input type="number" name="system.survival.daysWithoutFood" value="{{system.survival.daysWithoutFood}}" /></label>
+          <label class="cric-label-box">Days Without Water <input type="number" name="system.survival.daysWithoutWater" value="{{system.survival.daysWithoutWater}}" /></label>
+        </div>
+      </section>
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Collected Items by Container</h2><div><button type="button" class="cric-item-create" data-type="gear">New Item</button></div></div>
+        {{#each inventoryByContainer as |container|}}
+          <div class="cric-inventory-container">
+            <h3>{{container.name}} <small>({{container.totalWeight}} wt)</small></h3>
+            {{#each container.rows as |row|}}
+              <div class="cric-inventory-row">
+                <a class="item-edit" data-item-id="{{row.id}}">{{row.name}}</a>
+                <span>{{row.type}}</span>
+                <span>{{row.quantity}}</span>
+                <span>{{row.weight}}</span>
+                <span>{{row.totalWeight}}</span>
+                <input type="text" class="cric-container-field" data-item-id="{{row.id}}" value="{{row.container}}" placeholder="Container" />
+                <button type="button" class="cric-item-delete" data-item-id="{{row.id}}">Delete</button>
+              </div>
+            {{/each}}
+          </div>
+        {{/each}}
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Combat, Survival, and Travel</h2><div><button type="button" class="cric-consume-ration">Consume Ration</button><button type="button" class="cric-consume-water">Drink Water</button><button type="button" class="cric-advance-day">Advance Day</button><button type="button" class="cric-reset-combat-state">Clear Dodge/Cover</button><button type="button" class="cric-recover-ammo">Recover All Ammo</button></div></div>
+        <div class="cric-grid cric-grid-4">
+          <label class="cric-label-box">Corruption <input type="number" step="0.5" name="system.resources.corruption" value="{{system.resources.corruption}}" /></label>
+          <label class="cric-label-box">TC <input type="number" name="system.resources.tc" value="{{system.resources.tc}}" /></label>
+          <label class="cric-label-box">Rations <input type="number" name="system.resources.rations" value="{{system.resources.rations}}" /></label>
+          <label class="cric-label-box">Water <input type="number" name="system.resources.water" value="{{system.resources.water}}" /></label>
+          <label class="cric-label-box">Days Without Food <input type="number" name="system.survival.daysWithoutFood" value="{{system.survival.daysWithoutFood}}" /></label>
+          <label class="cric-label-box">Days Without Water <input type="number" name="system.survival.daysWithoutWater" value="{{system.survival.daysWithoutWater}}" /></label>
+          <label class="cric-label-box">Cover <input type="number" name="system.combat.cover" value="{{system.combat.cover}}" /></label>
+          <label class="cric-label-box"><span>Skip Next Turn</span> <input type="checkbox" name="system.combat.skipNextTurn" {{checked system.combat.skipNextTurn}} /></label>
+        </div>
+        <div class="cric-row-between"><h2>Tracked Status Effects</h2><div><select name="cric-status-select">{{#each statusOptions as |status|}}<option value="{{status.id}}">{{status.name}}</option>{{/each}}</select><button type="button" class="cric-assign-status">Assign Status</button></div></div>
+        {{#if activeStatuses.length}}
+          <div class="cric-status-list">{{#each activeStatuses as |status|}}<button type="button" class="cric-status-chip cric-toggle-status" data-status-id="{{status.id}}"><img src="{{status.img}}" alt="{{status.name}}" /> <span>{{status.name}}</span></button>{{/each}}</div>
+        {{else}}<p>No active tracked status effects.</p>{{/if}}
+      </section>
+
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Weapons, Armor, Mounts, Vehicles</h2><div><button type="button" class="cric-item-create" data-type="mount">New Mount</button><button type="button" class="cric-item-create" data-type="vehicle">New Vehicle</button></div></div>
+        {{#each combatItems as |item|}}
+          <div class="cric-combat-row">
+            <a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a>
+            <span>{{item.type}}</span>
+            {{#if (eq item.type "weapon")}}<button type="button" class="cric-roll-weapon" data-item-id="{{item.id}}">Attack</button>{{else}}{{#if (eq item.type "ammo")}}<button type="button" class="cric-recover-ammo" data-item-id="{{item.id}}">Recover</button>{{else}}<button type="button" class="cric-set-travel-asset" data-item-id="{{item.id}}">Set Active</button>{{/if}}{{/if}}
+            {{#if (or (eq item.type "mount") (eq item.type "vehicle"))}}<button type="button" class="cric-travel-action" data-item-id="{{item.id}}" data-mode="maneuver">Travel Check</button>{{else}}{{#if (eq item.type "ammo")}}<span>Qty {{item.system.quantity}} / Spent {{item.system.spent}}</span>{{else}}<span></span>{{/if}}{{/if}}
+            <button type="button" class="cric-item-delete" data-item-id="{{item.id}}">Delete</button>
+          </div>
+        {{/each}}
+      </section>
+    </div>
+
+    <div class="tab cric-tab-scroll" data-group="primary" data-tab="notes" {{#unless (eq activeTab "notes")}}hidden{{/unless}}>
+      <section class="cric-panel">
+        <h2>Biography</h2>
+        {{editor system.biography target="system.biography" button=true owner=owner editable=editable}}
+      </section>
+      <section class="cric-panel cric-grid cric-grid-2">
+        <div>
+          <h2>Image</h2>
+          <div class="cric-image-panel"><img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" /></div>
+        </div>
+        <div>
+          <h2>Notes</h2>
+          {{editor system.notes target="system.notes" button=true owner=owner editable=editable}}
+        </div>
+      </section>
+      {{#if isGM}}<section class="cric-panel"><h2>Wastemaster Notes</h2>{{editor system.wastemasterNotes target="system.wastemasterNotes" button=true owner=owner editable=editable}}</section>{{/if}}
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Token Identities & Status Art</h2><div><input type="text" name="cric-new-identity-name" placeholder="New identity name" /><button type="button" class="cric-capture-identity">Capture Controlled Token</button><button type="button" class="cric-revert-identity">Revert Token</button></div></div>
+        {{#if appearance.identities.length}}
+          {{#each appearance.identities as |identity|}}
+            <div class="cric-item-row">
+              <span><img src="{{identity.img}}" alt="{{identity.name}}" style="width:24px;height:24px;object-fit:cover;vertical-align:middle;margin-right:6px;" /> <strong>{{identity.name}}</strong>{{#if (eq ../appearance.activeIdentityId identity.id)}} <em>(active)</em>{{/if}}</span>
+              <span>{{identity.tokenName}}</span>
+              <button type="button" class="cric-apply-identity" data-identity-id="{{identity.id}}">Apply</button>
+              <button type="button" class="cric-delete-identity" data-identity-id="{{identity.id}}">Delete</button>
+            </div>
+          {{/each}}
+        {{else}}<p>No saved token identities yet.</p>{{/if}}
+        <div class="cric-grid cric-grid-2" style="margin-top:10px;">
+          {{#each statusOptions as |status|}}
+            <label class="cric-label-box">{{status.name}}<input type="text" data-status-art-id="{{status.id}}" value="{{lookup ../appearance.statusArt status.id}}" placeholder="Image path for this status" /></label>
+          {{/each}}
+        </div>
+        <div class="cric-row-between" style="margin-top:8px;"><span>When a mapped status is active, token art will switch automatically.</span><button type="button" class="cric-save-status-art">Save Status Art Mappings</button></div>
+      </section>
+      <section class="cric-panel">
+        <div class="cric-row-between"><h2>Sheet Background</h2><div><button type="button" class="cric-set-background">Background</button><button type="button" class="cric-clear-background">Clear</button></div></div>
+      </section>
+      {{#if customFields}}<section class="cric-panel"><h2>Custom Fields Module Data</h2><pre class="cric-json-preview">{{json customFields}}</pre></section>{{/if}}
+    </div>
+  </section>
+</form>
