@@ -1,0 +1,223 @@
+{
+  "id": "crichtonis",
+  "title": "Crichtonis",
+  "description": "A Foundry Virtual Tabletop game system for the world of Crichtonis. Verified for Foundry VTT Version 14.360.",
+  "version": "0.9.2",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.360",
+    "maximum": "14.360"
+  },
+  "authors": [
+    {
+      "name": "OpenAI for Brandon Talley",
+      "email": "btallshs@buusd.org"
+    },
+    {
+      "name": "Third-party feature inspiration credited in THIRD_PARTY_CREDITS.md"
+    }
+  ],
+  "esmodules": [
+    "crichtonis.mjs"
+  ],
+  "styles": [
+    "styles/crichtonis.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      }
+    },
+    "Item": {
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "ammo": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "feat": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "psypower": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mutation": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "augmentation": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mount": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "trinket": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gem": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "condition": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "society": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "background": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "species": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "occupation": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "crichtonis-origins",
+      "label": "Crichtonis Origins",
+      "path": "packs/crichtonis-origins.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-feats",
+      "label": "Crichtonis Feats",
+      "path": "packs/crichtonis-feats.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-psy-powers",
+      "label": "Crichtonis Psy Powers",
+      "path": "packs/crichtonis-psy-powers.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-mounts-vehicles",
+      "label": "Crichtonis Mounts and Vehicles",
+      "path": "packs/crichtonis-mounts-vehicles.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-core-equipment",
+      "label": "Crichtonis Core Equipment",
+      "path": "packs/crichtonis-core-equipment.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-conditions",
+      "label": "Crichtonis Conditions and Illnesses",
+      "path": "packs/crichtonis-conditions.db",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-adversaries",
+      "label": "Crichtonis Adversaries",
+      "path": "packs/crichtonis-adversaries.db",
+      "type": "Actor",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-pantheons",
+      "label": "Crichtonis Pantheons",
+      "path": "packs/crichtonis-pantheons.db",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-gazetteer",
+      "label": "Crichtonis Gazetteer",
+      "path": "packs/crichtonis-gazetteer.db",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-rules-reference",
+      "label": "Crichtonis Rules Reference",
+      "path": "packs/crichtonis-rules-reference.db",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-languages-reference",
+      "label": "Crichtonis Languages of the Wastelands",
+      "path": "packs/crichtonis-languages-reference.db",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-economy-reference",
+      "label": "Crichtonis Wealth and Currency",
+      "path": "packs/crichtonis-economy-reference.db",
+      "type": "JournalEntry"
+    }
+  ],
+  "url": "",
+  "manifest": "system.json",
+  "download": "",
+  "author": "OpenAI for Brandon Talley"
+}

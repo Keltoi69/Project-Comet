@@ -1,0 +1,703 @@
+[
+  {
+    "name": "Master of Disguise",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Given a costume and some time, you could easily slip past guards in a large settlement or infiltrate a group.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Alchemy Adept",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are particularly adept at alchemical concepts and creating potions and salves.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Aerial Acrobat",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are an expert in aerial combat, granting you the ability to hover in the air and perform devastating aerial attacks.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "airborne",
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Sorcerer's Bloodline",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You can trace your lineage to a famous Wizard Lord of old. In the right communities, you instantly receive respect and, on the same page, possible notoriety.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Mystical Warder",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are able to amplify the magical effects of gems to create warding spells rather than damaging ones.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Linguist",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your mastery of languages is unparalleled, granting fluency in a vast array of dialects and scripts.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Master Tactician",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your mastery of tactics allows you to prepare and organize your team ahead of battle, allowing them to position themselves in combat better.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Unarmed Combatant",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are adept in quarters combat and improve your chances of landing unarmed blows.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Naturalist",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You have spent a large portion of your life on the fringes of modern civilization and are more adept at identifying flora and fauna in an environment similar to the one in which you were raised.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Eagle Eye",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Threw training and skill you find yourself able to better spot ambushes and sniper posts.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Medic's Touch",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You have an innate talent for healing, adapting your skills to non-humans easier than others.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Lorekeeper",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You have a knack for memorizing the stories and figures of past cultures, which can ease your interactions with those of other societies.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Aegis of the Ancients",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You can channel the energy of ancient relics, granting you resistance to corrupttion from ancient technology and magical relics.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Mystic Artisan",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You can create magical items with incredible precision, reducing the time and resources needed for crafting.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Dungeoneer",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your expertise in navigating underground environments allows you to sense hidden passages",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Hypnotic Gaze",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your gaze can mesmerize and influence others, granting advantage on Tact-based checks.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Swordmaster",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are a master of bladed weapons, gaining proficiency with a wide variety of swords and melee weapons.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Arcane Nexus",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You have become a focal point for magical energy, enhancing your spellcasting abilities and magical resonance at the expense of a perm dot of corruption.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Tech Savvy",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your expertise in technology is unmatched, granting bonuses with advanced tech devices.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Beast at Heart",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You have empathy and understanding of the habits and traits of many creatures of the wastes.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Creative Eyes",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are a creative at heart and are able to build and create more asteticly pleasing and vaulble items.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Wasteland Terror",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are terrifying, either due to modification, mutation, or some other means trying to intimidate normal survivors is second nature to get what you want.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Sentence",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are a robot that has somehow developed limited sentience. most societies will shun or fear you risking your destruction without careful planning and false backstory to explain your presence and abilities.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "One of a Kind",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "You are of the hive, but not. A glimmer of self has manifested and devloped you into a unique being destinct from your hive.",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  },
+  {
+    "name": "Gene Lock",
+    "type": "feat",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Your genome has become totally fixed rejecting further mutation .",
+      "category": "feat",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftable": false,
+      "craftDifficulty": "",
+      "itemHealth": 0,
+      "subtype": "feat",
+      "selectionGroup": "feat",
+      "choiceTags": [
+        "feat"
+      ],
+      "itemClass": "feat",
+      "tier": ""
+    }
+  }
+]

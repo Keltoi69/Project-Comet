@@ -1,0 +1,740 @@
+{
+  "skillsTable": [
+    [
+      "Skill",
+      "Level 1: 1 Success",
+      "Level 2: 2 Successes",
+      "Level 3 : 3 Successes"
+    ],
+    [
+      "Archaeology",
+      "I understand the basics of mapping out grids for scientific study so as to not lose important context or data from my dig.",
+      "I understand methods to codify data gathered from digs and provide better insight into the artifacts and information gathered.",
+      "I\u2019m able to guide others to benefit from my skills when working in a group."
+    ],
+    [
+      "Marksmanship",
+      "I have a basic understanding of firearm safety and handling. I can hit a stationary target at close range with moderate accuracy, and I know how to load and unload a firearm safely.",
+      "I possess a good grasp of various firearm types and their specific characteristics. I can consistently hit moving targets at medium distances with accuracy. I understand the principles of ballistics and can adjust for wind and elevation. Additionally, I can maintain and clean firearms effectively to ensure their proper function.",
+      "I am a highly skilled marksman, capable of expertly handling a wide range of firearms. I can accurately hit targets at long distances under various conditions. My knowledge extends to advanced marksmanship techniques, such as shooting from unconventional positions or engaging multiple targets. I excel in precision shooting and can consistently achieve tight groupings on targets. Moreover, I can train and mentor others to improve their marksmanship skills."
+    ],
+    [
+      "Sanitation Expert",
+      "I possess a fundamental understanding of sanitation principles and practices. I can perform basic cleaning and disinfection tasks effectively. I am aware of the importance of maintaining hygiene and cleanliness in various environments.",
+      "I have a comprehensive knowledge of sanitation procedures and can apply them in diverse settings. I am skilled at identifying potential sources of contamination and taking appropriate measures to address them. I can lead sanitation efforts in a team and ensure that spaces are thoroughly cleaned and disinfected.",
+      "I am a highly experienced sanitation expert with a deep understanding of sanitation protocols, regulations, and best practices. I can design and implement comprehensive sanitation plans for large facilities or complex environments. I excel in problem-solving, handling sanitation emergencies, and preventing outbreaks of diseases. Additionally, I can train and supervise sanitation personnel to maintain the highest standards of cleanliness and safety."
+    ],
+    [
+      "Machinist",
+      "I possess basic machining knowledge and skills. I can operate common machine tools like lathes, drills, and milling machines with guidance. I understand the fundamentals of reading blueprints and making simple mechanical parts.",
+      "I have a proficient understanding of machining techniques and equipment. I can independently set up and operate a variety of precision machines, producing accurate components based on technical drawings. I am skilled in measuring and inspecting parts to ensure quality and precision.",
+      "I am a highly skilled machinist with expertise in advanced machining processes. I can work with complex, high-precision machinery, including CNC (Computer Numerical Control) machines. I can create intricate, custom parts with exceptional precision and efficiency. I am proficient in programming CNC machines and optimizing production processes. Additionally, I can mentor and train others in the art of precision machining."
+    ],
+    [
+      "Swimming",
+      "I have a basic understanding of swimming and water safety. I can stay afloat and move in the water using elementary strokes such as doggy paddle or basic freestyle. I am aware of basic water safety rules and can tread water for a short period.",
+      "I have intermediate swimming skills and can swim proficiently using standard strokes like freestyle, breaststroke, and backstroke. I am comfortable in deep water and can swim longer distances with confidence. I have a good understanding of water safety and can assist others in distress in the water.",
+      "I am an advanced swimmer with exceptional proficiency in various swimming styles, including butterfly and advanced open water techniques. I am comfortable in challenging aquatic environments and can handle adverse conditions such as strong currents. I have extensive knowledge of water safety and rescue techniques and can provide lifesaving assistance to those in need. Moreover, I can teach and coach others to improve their swimming skills and water safety awareness."
+    ],
+    [
+      "Culinary Arts",
+      "I possess basic culinary knowledge and can follow simple recipes. I can prepare basic meals and understand food safety principles. I know how to use common kitchen utensils and equipment.",
+      "I am a competent home cook and can prepare a wide variety of dishes. I have expertise in various cooking techniques and can improvise with ingredients. I understand flavor profiles and can create well-balanced, flavorful meals.",
+      "I am a highly skilled chef with a mastery of culinary arts. I can design and execute intricate and gourmet dishes with precision. I have expertise in menu planning, kitchen management, and culinary innovation. Additionally, I can mentor aspiring chefs and culinary enthusiasts."
+    ],
+    [
+      "Musicianship",
+      "I have a basic understanding of music theory and notation. I can play a musical instrument at a beginner level and can sing with basic pitch accuracy.",
+      "I am proficient in playing one or more musical instruments and can read sheet music. I can perform more complex musical pieces with fluency and expression. I have a good ear for music and can harmonize or improvise.",
+      "I am a highly skilled musician with mastery in multiple musical instruments and genres. I can compose original music and arrange complex pieces. I excel in live performance, improvisation, and music production. Additionally, I can teach and mentor others to develop their musical talent, technique, and creativity."
+    ],
+    [
+      "Animal Husbandry",
+      "I have a basic understanding of animal care and welfare. I can provide essential care for animals, including feeding and basic health monitoring. I know how to maintain clean and safe living conditions for animals.",
+      "I am proficient in animal husbandry techniques and can manage the health and well-being of a variety of animals. I can identify common health issues and provide appropriate treatments. I understand breeding and reproduction concepts for the animals in my care.",
+      "I am an expert in animal husbandry, with advanced knowledge of animal behavior, nutrition, and genetics. I can develop and implement comprehensive animal care plans, ensuring optimal health and productivity. I excel in animal breeding programs, managing herds or flocks, and optimizing animal-related businesses. Moreover, I can train and mentor others in the field of animal husbandry, sharing my expertise to promote animal welfare and sustainable practices."
+    ]
+  ],
+  "corruptionTable": [
+    [
+      "Level",
+      "Physical Manifestations",
+      "Mental Manifestations"
+    ],
+    [
+      "1",
+      "None",
+      "None"
+    ],
+    [
+      "2",
+      "Minor ticks",
+      "Difficulty focusing on tasks"
+    ],
+    [
+      "3",
+      "Fatigue, Susceptibility to illness disease.",
+      "Intrusive thoughts, not your own\u2026or are they?"
+    ],
+    [
+      "4",
+      "Minor Deformities (hair loss, pigmentation issues, muscle atrophy, etc., as appropriate)",
+      "Begin forgetting minor details like names, Intrusive thoughts common and significant personality changes."
+    ],
+    [
+      "5",
+      "Severe physical deformities and minor losses of motor control at inopportune times.",
+      "Paranoia and mistrust of others, Loss of Two points of Tact."
+    ],
+    [
+      "6",
+      "Fugue states where you find days and sometimes weeks have passed where you don\u2019t remember your actions or events.",
+      "Hallucinations and delusions; loss of self-identity."
+    ],
+    [
+      "7.",
+      "You are now something else, losing your character to corruption.",
+      "You are now something else, losing your character to corruption."
+    ]
+  ],
+  "gemSizeTable": [
+    [
+      "Gem Size",
+      "Description / Corruption Level"
+    ],
+    [
+      "Tiny",
+      "Jewelry // .5 (when not encapsulated in TC, etc.) 0"
+    ],
+    [
+      "Small",
+      "handheld // 1"
+    ],
+    [
+      "Reg",
+      "2 ft rod (vehicle) // 2"
+    ],
+    [
+      "Big",
+      "Large car battery // 3"
+    ]
+  ],
+  "itemSizeTable": [
+    [
+      "Item Sizes",
+      ""
+    ],
+    [
+      "Tiny",
+      "a hand tool or less than a foot"
+    ],
+    [
+      "Small",
+      "2-3 feet"
+    ],
+    [
+      "Reg",
+      "4-6 feet"
+    ],
+    [
+      "Big",
+      "7-10 feet"
+    ],
+    [
+      "Massive",
+      "11-20 feet"
+    ],
+    [
+      "Gargantuian",
+      "21-40 feet"
+    ],
+    [
+      "Run Away",
+      "could build a village inside"
+    ]
+  ],
+  "qualityTable": [
+    [
+      "Item Quality"
+    ],
+    [
+      "common"
+    ],
+    [
+      "well built"
+    ],
+    [
+      "rare"
+    ],
+    [
+      "masterful"
+    ]
+  ],
+  "currencyTable": [
+    [
+      "Descriptions",
+      "Currencies Name",
+      "Society Type",
+      "Is it Convertable?"
+    ],
+    [
+      "A Star Metal-infused plate the size of a trading card. The very minor but detectable trace of Star Metal provides its value, and most societies will exchange these plates for a set volume of water or goods.",
+      "(Standard) TC",
+      "Survivalists communities and those with close contact",
+      "Varies"
+    ],
+    [
+      "",
+      "Purified Water",
+      "any",
+      "Varies"
+    ],
+    [
+      "",
+      "Clean Rations",
+      "any",
+      "Varies"
+    ],
+    [
+      "Standardized coins of valuable metals issued before the age of darkness by the Laurience Ascendancy which are still exchanged by tech societies where TC is hoarded/Unwanted.",
+      "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+      "Degenerates, Prime Ones",
+      "No"
+    ],
+    [
+      "Quills made of valuable metals by the Council of the Lectonia were used as currency before the age of darkness.",
+      "Plumes",
+      "The Lost",
+      "No"
+    ]
+  ],
+  "languageTable": [
+    [
+      "Name",
+      "Region",
+      "Racial Y/N",
+      "Race",
+      "Written Y/N",
+      "Description"
+    ],
+    [
+      "Trade Talk",
+      "Survivalists",
+      "N",
+      "None",
+      "Y",
+      "A degraded form of a lost ancient language similar to a slang-filled Kings, which is used as a standard for trade and documenting the transport of goods."
+    ],
+    [
+      "Kings",
+      "None",
+      "Y",
+      "Prime Ones",
+      "Y",
+      "Language of the LA (\"Kings English\")"
+    ],
+    [
+      "Mystongue",
+      "The Lost",
+      "Y",
+      "Oath Sworn",
+      "Y",
+      "A complex and descriptive language prone toward metaphor and poetic expressions."
+    ],
+    [
+      "Crystallin",
+      "The Lost",
+      "Y",
+      "Toilers",
+      "Y",
+      "A language made of gestures and limited psychic expressions of intent (short, simple images often in the form of a metaphor such as a flame growing to express anger or an empty basket to show hunger). Its alphabet consists of a series of pictorial glyphs for common phrases and concepts."
+    ],
+    [
+      "Buzz",
+      "The Wild Ones",
+      "Y",
+      "Insectoids",
+      "N",
+      "A language of clicks, gestures, and smells that are used by insectoids to communicate between hives."
+    ],
+    [
+      "Squamch",
+      "The Wild Ones",
+      "Y",
+      "Squamch",
+      "N",
+      "A language made of smells mirroring the world's wide range of plants and fruits only truly understood by the Squamch."
+    ]
+  ],
+  "healthTable": [
+    [
+      "Health Chart",
+      "HP"
+    ],
+    [
+      "Head (Mind, Perception, Tact)",
+      "5"
+    ],
+    [
+      "Arm (Power)",
+      "6"
+    ],
+    [
+      "Torso (Resistance)",
+      "10"
+    ],
+    [
+      "L Leg (Power)",
+      "6"
+    ],
+    [
+      "hands/feet (Tact)",
+      "3"
+    ]
+  ],
+  "conditionTable": [
+    [
+      "Name",
+      "Description",
+      "Curable y/n"
+    ],
+    [
+      "On Fire / Burning",
+      "Actively burning and taking ongoing fire exposure.",
+      "y"
+    ],
+    [
+      "Starving",
+      "Insufficient food intake is damaging the torso over time.",
+      "y"
+    ],
+    [
+      "Dehydrated",
+      "Insufficient water intake is damaging the torso over time.",
+      "y"
+    ],
+    [
+      "Irradiated / Glowing Plague",
+      "Radiation sickness from the Glowing Plague or similar exposure.",
+      "y"
+    ],
+    [
+      "Dysentery",
+      "Contaminated water or filth is causing severe intestinal illness.",
+      "y"
+    ],
+    [
+      "Gangrene",
+      "Untreated open wounds have become infected and necrotic.",
+      "y"
+    ],
+    [
+      "Frostbite",
+      "Extreme cold exposure has damaged organic tissue.",
+      "n"
+    ],
+    [
+      "Burned",
+      "Burn injury from heat, flame, or superheated contact.",
+      "y, scarring"
+    ],
+    [
+      "Concussed",
+      "Recent concussion is impairing cognition and awareness.",
+      "n, cured over time"
+    ],
+    [
+      "Head Trauma",
+      "Severe or repeated head injury is causing major impairment.",
+      "n"
+    ],
+    [
+      "Blinded",
+      "Sight is impaired or fully denied.",
+      "y"
+    ],
+    [
+      "Invisible",
+      "Normal sight cannot readily detect the target.",
+      "y"
+    ],
+    [
+      "Obscured by Smoke",
+      "Smoke is limiting vision and targeting.",
+      "y"
+    ],
+    [
+      "In Darkness",
+      "Darkness is limiting vision and targeting.",
+      "y"
+    ],
+    [
+      "Electrocuted",
+      "Unsafe voltage has shocked the body or systems.",
+      "y"
+    ],
+    [
+      "Acid-Burned",
+      "Caustic material is actively damaging surfaces or tissue.",
+      "y, scarring"
+    ],
+    [
+      "Mounted",
+      "Currently riding or otherwise mounted.",
+      "y"
+    ],
+    [
+      "Airborne",
+      "Currently flying, gliding, or otherwise airborne.",
+      "y"
+    ]
+  ],
+  "validation": {
+    "speciesSocieties": {
+      "Humans": [
+        "The Survivalists",
+        "The Degenerates",
+        "The Wild Ones"
+      ],
+      "Human Purists": [
+        "The Prime Ones"
+      ],
+      "Augmented Humans": [
+        "The Survivalists",
+        "The Degenerates"
+      ],
+      "Mutants": [
+        "The Survivalists",
+        "The Wild Ones"
+      ],
+      "Robots": [
+        "Robots are typically found in various Prime or Degenerate societies",
+        "serving essential roles in different industries",
+        "such as agriculture",
+        "manufacturing",
+        "security. Those who have developed true sentience often hide it for fear of erasure or flee into the wastelands."
+      ],
+      "Insectoids": [
+        "The Wild Ones"
+      ],
+      "Chasers": [
+        "The Wild Ones"
+      ],
+      "The Foo": [
+        "The Survivalists"
+      ],
+      "Squamch": [
+        "The Wild Ones"
+      ],
+      "High Born": [
+        "The Lost"
+      ],
+      "Wiseacres": [
+        "The Lost"
+      ],
+      "Commoners": [
+        "The Lost"
+      ],
+      "Toilers": [
+        "The Lost"
+      ]
+    },
+    "occupationVariants": {
+      "The Liaison": "The Lost",
+      "Statesmen": "The Degenerates",
+      "Negotiators": "The Middleway",
+      "Lairds": "The Lost",
+      "Psychshows": "The Degenerates",
+      "Gnodes": "The Middleway",
+      "Golem Crafter": "The Lost",
+      "Mechanic": "The Degenerates",
+      "Clockheads": "The Middleway",
+      "The Spirited": "The Lost",
+      "Lifters": "The Degenerates",
+      "Mantled": "The Middleway",
+      "Sacred Alchemist": "The Lost",
+      "Field Medic": "The Degenerates",
+      "Cyber Shaman": "The Middleway",
+      "Spellbrand Illuminator": "The Lost",
+      "Specialists": "The Degenerates",
+      "Blender": "The Middleway",
+      "Oracles": "The Lost",
+      "Jacks": "The Degenerates",
+      "Mech Therapists": "The Middleway",
+      "Aetheric Pilots": "The Lost",
+      "Tamers": "The Degenerates",
+      "Symbiants": "The Middleway",
+      "Starlight Delver": "The Lost",
+      "Stellar Scraper": "The Degenerates",
+      "Star Wranglers": "The Middleway"
+    }
+  },
+  "conditions": [
+    {
+      "name": "On Fire / Burning",
+      "type": "condition",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "description": "Actively burning and taking ongoing fire exposure.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Starving",
+      "type": "condition",
+      "img": "icons/svg/chest.svg",
+      "system": {
+        "description": "Insufficient food intake is damaging the torso over time.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Dehydrated",
+      "type": "condition",
+      "img": "icons/svg/droplet.svg",
+      "system": {
+        "description": "Insufficient water intake is damaging the torso over time.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Irradiated / Glowing Plague",
+      "type": "condition",
+      "img": "icons/svg/biohazard.svg",
+      "system": {
+        "description": "Radiation sickness from the Glowing Plague or similar exposure.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Dysentery",
+      "type": "condition",
+      "img": "icons/svg/blood.svg",
+      "system": {
+        "description": "Contaminated water or filth is causing severe intestinal illness.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Gangrene",
+      "type": "condition",
+      "img": "icons/svg/acid.svg",
+      "system": {
+        "description": "Untreated open wounds have become infected and necrotic.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Frostbite",
+      "type": "condition",
+      "img": "icons/svg/ice-aura.svg",
+      "system": {
+        "description": "Extreme cold exposure has damaged organic tissue.",
+        "category": "condition",
+        "curable": "n",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Burned",
+      "type": "condition",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "description": "Burn injury from heat, flame, or superheated contact.",
+        "category": "condition",
+        "curable": "y, scarring",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Concussed",
+      "type": "condition",
+      "img": "icons/svg/daze.svg",
+      "system": {
+        "description": "Recent concussion is impairing cognition and awareness.",
+        "category": "condition",
+        "curable": "n, cured over time",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Head Trauma",
+      "type": "condition",
+      "img": "icons/svg/daze.svg",
+      "system": {
+        "description": "Severe or repeated head injury is causing major impairment.",
+        "category": "condition",
+        "curable": "n",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Blinded",
+      "type": "condition",
+      "img": "icons/svg/blind.svg",
+      "system": {
+        "description": "Sight is impaired or fully denied.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Invisible",
+      "type": "condition",
+      "img": "icons/svg/invisible.svg",
+      "system": {
+        "description": "Normal sight cannot readily detect the target.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Obscured by Smoke",
+      "type": "condition",
+      "img": "icons/svg/smoke.svg",
+      "system": {
+        "description": "Smoke is limiting vision and targeting.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "In Darkness",
+      "type": "condition",
+      "img": "icons/svg/daze.svg",
+      "system": {
+        "description": "Darkness is limiting vision and targeting.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Electrocuted",
+      "type": "condition",
+      "img": "icons/svg/lightning.svg",
+      "system": {
+        "description": "Unsafe voltage has shocked the body or systems.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Acid-Burned",
+      "type": "condition",
+      "img": "icons/svg/acid.svg",
+      "system": {
+        "description": "Caustic material is actively damaging surfaces or tissue.",
+        "category": "condition",
+        "curable": "y, scarring",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Mounted",
+      "type": "condition",
+      "img": "icons/svg/wing.svg",
+      "system": {
+        "description": "Currently riding or otherwise mounted.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    },
+    {
+      "name": "Airborne",
+      "type": "condition",
+      "img": "icons/svg/wing.svg",
+      "system": {
+        "description": "Currently flying, gliding, or otherwise airborne.",
+        "category": "condition",
+        "curable": "y",
+        "quality": "reference",
+        "notes": "Tracked Crichtonis core status effect."
+      }
+    }
+  ],
+  "languages": [
+    {
+      "name": "Trade Talk",
+      "region": "Survivalists",
+      "racial": "N",
+      "race": "None",
+      "written": "Y",
+      "description": "A degraded form of a lost ancient language similar to a slang-filled Kings, which is used as a standard for trade and documenting the transport of goods."
+    },
+    {
+      "name": "Kings",
+      "region": "None",
+      "racial": "Y",
+      "race": "Prime Ones",
+      "written": "Y",
+      "description": "Language of the LA (\"Kings English\")"
+    },
+    {
+      "name": "Mystongue",
+      "region": "The Lost",
+      "racial": "Y",
+      "race": "Oath Sworn",
+      "written": "Y",
+      "description": "A complex and descriptive language prone toward metaphor and poetic expressions."
+    },
+    {
+      "name": "Crystallin",
+      "region": "The Lost",
+      "racial": "Y",
+      "race": "Toilers",
+      "written": "Y",
+      "description": "A language made of gestures and limited psychic expressions of intent (short, simple images often in the form of a metaphor such as a flame growing to express anger or an empty basket to show hunger). Its alphabet consists of a series of pictorial glyphs for common phrases and concepts."
+    },
+    {
+      "name": "Buzz",
+      "region": "The Wild Ones",
+      "racial": "Y",
+      "race": "Insectoids",
+      "written": "N",
+      "description": "A language of clicks, gestures, and smells that are used by insectoids to communicate between hives."
+    },
+    {
+      "name": "Squamch",
+      "region": "The Wild Ones",
+      "racial": "Y",
+      "race": "Squamch",
+      "written": "N",
+      "description": "A language made of smells mirroring the world's wide range of plants and fruits only truly understood by the Squamch."
+    }
+  ]
+}

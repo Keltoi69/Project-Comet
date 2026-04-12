@@ -1,0 +1,674 @@
+[
+  {
+    "name": "Mind Shielding (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Basic mental defense against intrusion and psychic attacks. Ability to shield thoughts and emotions from casual telepaths. Vulnerability to skilled psychic manipulation and regular nose bleeds.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Mind Shielding (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Enhanced mental resilience and protection against telepathic intrusion. Ability to create mental barriers to block out unwanted influences. Increased risk of mental isolation and emotional detachment.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Mind Shielding (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Profound mastery of mind shielding, making the user nearly immune to psychic attacks. Potential for isolation and difficulty forming emotional connections with others.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Pyrokinesis (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Ability to ignite small fires and control small existing flames. Mental strain and potential burns from overexertion.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Pyrokinesis (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Mastery of fire manipulation, including increasing the intensity and heat of existing fires. Can create fire-based barriers and defenses from existing fires. Increased susceptibility to overheating and heat-related illnesses.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Pyrokinesis (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Proficient control over pyrokinesis can now create fire from their mind. Ability to project mental flames and ignite targets. There is a severe risk of losing control, causing catastrophic fires and self-immolation.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Clairvoyance (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Limited and random glimpses of distant or hidden locations or events. Vague and fragmented visions. Headaches and disorientation after use.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Clairvoyance (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Improved clarity and duration of clairvoyant visions. Ability to see into the past or future (limited). Increased susceptibility to sensory overload and hallucinations.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Clairvoyance (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Precise limited time control over clairvoyance, including real-time surveillance of a familiar figure. Visions of the past (e.g., viewing different historical eras and events through contact with items). Risk of experiencing existential crises or becoming trapped in your vissions.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathy (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Limited ability to read surface emotions. Difficulty focusing thoughts in a crowded area.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathy (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Enhanced telepathic communication, allowing for simple two-way conversations using images. Deeper insight into others' emotions. Increased vulnerability to psychic feedback and emotional overload.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathy (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Profound telepathic abilities, including mind manipulation (implanting simple tasks or memories). Access to hidden memories and suppressed thoughts with time and effort. Risk of severe mental instability and loss of self-identity.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telekinesis (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Ability to move small objects (e.g., books, cups) with the mind. Limited range (a few inches). Mild mental fatigue and headaches with prolonged use.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telekinesis (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Increased range and precision (e.g., fine manipulation of objects). Ability to levitate oneself a few inches for short periods. Greater mental fatigue and potential nosebleeds with extended use.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telekinesis (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Mastery over telekinesis, allowing control of large objects (e.g., furniture, pushing people). Ability to create protective barriers or force fields for short periods. Severe mental and physical exhaustion, including possible temporary paralysis after intense use.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Vampirism (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Ability to drain minimal psychic energy from others, temporarily weakening them. Limited range and duration of energy absorption. Risk of psychic backlash and fatigue.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Vampirism (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Enhanced psychic vampirism, allowing for more significant energy extraction. Can use absorbed energy to boost one's psychic abilities. Increased risk of psychic addiction and dependency on energy sources.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Vampirism (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Profound mastery of psychic vampirism, draining large amounts of energy from multiple targets. Ability to control and manipulate psychic energy for various purposes. Severe risk of losing empathy and morality, becoming a psychic predator.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathic Illusion (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Ability to create simple, static illusions in the minds of others. Illusions are limited in size and complexity. Mental strain and difficulty maintaining concentration.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathic Illusion (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Advanced illusion manipulation, including dynamic and interactive illusions. Can create illusions that affect multiple targets. Increased risk of psychic backlash and confusion.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Telepathic Illusion (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Mastery of telepathic illusions, creating highly convincing and immersive experiences. Ability to manipulate emotions and perceptions through illusions. Severe risk of losing touch with reality and becoming trapped in one's illusions.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Healing (Tier 1)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Basic ability to accelerate natural healing processes in oneself or others. Limited effectiveness in treating minor injuries and ailments. Mental and physical fatigue after using this ability extensively.",
+      "category": "psypower",
+      "tier": "1",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Healing (Tier 2)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Advanced psychic healing allows for the regeneration of tissues and rapid recovery from minor wounds. It can mend a broken bone, cure an illness, and alleviate pain. Increased risk of energy depletion and psychosomatic disorders.",
+      "category": "psypower",
+      "tier": "2",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  },
+  {
+    "name": "Psychic Healing (Tier 3)",
+    "type": "psypower",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Profound mastery of psychic healing, enabling the restoration of life-threatening injuries and diseases. Ability to extend one's lifespan by several years. There is a severe risk of absorbing the pain and suffering of others, leading to emotional distress.",
+      "category": "psypower",
+      "tier": "3",
+      "subtype": "psychic",
+      "selectionGroup": "psypower",
+      "choiceTags": [
+        "psychic",
+        "psypower"
+      ],
+      "itemClass": "psypower",
+      "size": "",
+      "weight": "",
+      "speed": "",
+      "bonuses": "",
+      "drawbacks": "",
+      "gemSlots": 0,
+      "notes": "",
+      "value": "",
+      "rarity": "",
+      "craftDifficulty": "",
+      "itemHealth": 0
+    }
+  }
+]

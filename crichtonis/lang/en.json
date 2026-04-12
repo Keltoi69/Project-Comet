@@ -1,0 +1,11 @@
+{
+  "CRIC": {
+    "Attribute": {
+      "mind": "Mind",
+      "precision": "Precision",
+      "tact": "Tact",
+      "power": "Power",
+      "resistance": "Resistance"
+    }
+  }
+}
