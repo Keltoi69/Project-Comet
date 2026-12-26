@@ -1,0 +1,30 @@
+[
+  {
+    "file": "crichtonis-0.12.0-fvtt14.371-private.zip",
+    "bytes": 2610439,
+    "sha256": "18fd5c3fac9a36434cf2991faa6265551bd3c7f05752598eebba23d3b75ed001",
+    "entries": 298,
+    "packs": 27
+  },
+  {
+    "file": "crichtonis-gear-box-0.12.0-fvtt14.371-private.zip",
+    "bytes": 379909,
+    "sha256": "6a89f2c12425db62af464ea4b05d0c7f2cc8ad4d5bd83bdf610bbd1ddc8dc02c",
+    "entries": 15,
+    "packs": 3
+  },
+  {
+    "file": "crichtonis-lights-in-the-deep-0.12.0-fvtt14.371-private.zip",
+    "bytes": 138340,
+    "sha256": "c0dabe3c508cbfe3e70d9230cb19d26c3f6b0305c99d5806573e0fb4159110e2",
+    "entries": 26,
+    "packs": 6
+  },
+  {
+    "file": "crichtonis-pit-of-perdition-0.12.0-fvtt14.371-private.zip",
+    "bytes": 660469,
+    "sha256": "e497dc8651af66da1614ca625fa9125c50626f0ac8190b1e72331dca0e388c79",
+    "entries": 23,
+    "packs": 5
+  }
+]
