@@ -1,0 +1,1865 @@
+[
+  {
+    "_id": "f9691e0f8c5e22af",
+    "name": "Trade Towne Neutral Appraiser",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "Trade Towne",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-trade-towne-neutral-appraiser"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "relic-broker",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "trade-towne"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Police-state neutral exchange; weapons checked, relics inspected.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to Trade Towne local politics and settlement reputation.",
+        "tradeRestrictions": "Police-state neutral exchange; weapons checked, relics inspected.",
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "canonicalVendor": true,
+        "notes": "Police-state neutral exchange; weapons checked, relics inspected.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.99146410b08af822",
+        "stockSummary": {
+          "goods": [
+            "Trade Ledger Copy",
+            "Neutral Trade License",
+            "Standard TC Plate",
+            "Clean Water Flask",
+            "Ration Bar",
+            "Currency Weights Kit",
+            "Seal Wax and Quills"
+          ],
+          "services": [
+            "Appraisal Chit"
+          ],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "4adbe9ad08cff9df",
+        "name": "Appraisal Chit",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 2,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ],
+            "service": true,
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "container": "",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "appraisalchit0"
+          }
+        }
+      },
+      {
+        "_id": "926e4ca2cb2a95e3",
+        "name": "Trade Ledger Copy",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 3,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "tradeledgercop1"
+          }
+        }
+      },
+      {
+        "_id": "0dcc2279818ef345",
+        "name": "Neutral Trade License",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 10,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "neutraltradeli2"
+          }
+        }
+      },
+      {
+        "_id": "5c66a2b1657a124e",
+        "name": "Standard TC Plate",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 1,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "standardtcplat3"
+          }
+        }
+      },
+      {
+        "_id": "5e06d2ccbc196922",
+        "name": "Clean Water Flask",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 2,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "cleanwaterflas4"
+          }
+        }
+      },
+      {
+        "_id": "74718519b57e1efd",
+        "name": "Ration Bar",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 1,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "rationbar5"
+          }
+        }
+      },
+      {
+        "_id": "b40ddf037f6679e5",
+        "name": "Currency Weights Kit",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 12,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "currencyweight6"
+          }
+        }
+      },
+      {
+        "_id": "575ea92b0e00ed50",
+        "name": "Seal Wax and Quills",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Trade Towne Neutral Appraiser.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 4,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "sealwaxandquil7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d7f720763a2a5ac3",
+    "name": "Dustwilds Water Broker",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "Dustwilds",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-dustwilds-water-broker"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "food-water",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "dustwilds"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Water exceeds TC; ration and filter trades common.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to Dustwilds local politics and settlement reputation.",
+        "tradeRestrictions": "Water exceeds TC; ration and filter trades common.",
+        "currenciesAccepted": [
+          "water",
+          "TC",
+          "rations",
+          "barter"
+        ],
+        "canonicalVendor": true,
+        "notes": "Water exceeds TC; ration and filter trades common.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.019076e6ad1da3bf",
+        "stockSummary": {
+          "goods": [
+            "Clean Water Skin",
+            "Ceramic Water Jug",
+            "Filter Resin Cake",
+            "Rain Collector Tarp",
+            "Sealed Nutrient Paste Tube",
+            "Distillers Pack"
+          ],
+          "services": [
+            "Water Purification Tablets",
+            "Guarded Water Delivery"
+          ],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "15cf180ad03d70af",
+        "name": "Clean Water Skin",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 5,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "cleanwaterskin0"
+          }
+        }
+      },
+      {
+        "_id": "2c869e98fa6cda69",
+        "name": "Ceramic Water Jug",
+        "type": "container",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 8,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "ceramicwaterju1"
+          }
+        }
+      },
+      {
+        "_id": "2ac3575393322aa0",
+        "name": "Filter Resin Cake",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 6,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "filterresincak2"
+          }
+        }
+      },
+      {
+        "_id": "78cecebfc105a12f",
+        "name": "Rain Collector Tarp",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 12,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "raincollectort3"
+          }
+        }
+      },
+      {
+        "_id": "10a7a80abdcae24b",
+        "name": "Water Purification Tablets",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 4,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ],
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "waterpurificat4"
+          }
+        }
+      },
+      {
+        "_id": "f9b1905ce069e159",
+        "name": "Sealed Nutrient Paste Tube",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 3,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "sealednutrient5"
+          }
+        }
+      },
+      {
+        "_id": "adf6d5d66a7f0f21",
+        "name": "Distillers Pack",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 25,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "distillerspack6"
+          }
+        }
+      },
+      {
+        "_id": "51d9749c89cf5d1c",
+        "name": "Guarded Water Delivery",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Dustwilds Water Broker.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 20,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "water",
+              "TC",
+              "rations",
+              "barter"
+            ],
+            "service": true,
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "container": "",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "guardedwaterde7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "_id": "354842a761b85340",
+    "name": "Greenbelt Bio-Market Grower",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "Greenbelt",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-greenbelt-bio-market-grower"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "food-water",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "greenbelt"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Agricultural goods, seed stock, poultices, and naturalist services.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to Greenbelt local politics and settlement reputation.",
+        "tradeRestrictions": "Agricultural goods, seed stock, poultices, and naturalist services.",
+        "currenciesAccepted": [
+          "rations",
+          "water",
+          "barter",
+          "TC"
+        ],
+        "canonicalVendor": true,
+        "notes": "Agricultural goods, seed stock, poultices, and naturalist services.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.fd72e68f716cd2c2",
+        "stockSummary": {
+          "goods": [
+            "Fresh Produce Bundle",
+            "Seed Pouch",
+            "Herbal Poultice Bundle",
+            "Growers Journal Copy",
+            "Filter Resin Cake",
+            "Planting Tools",
+            "Clean Rations",
+            "Soil Sample Kit"
+          ],
+          "services": [],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "d9b99c147771a50d",
+        "name": "Fresh Produce Bundle",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 4,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "freshproducebu0"
+          }
+        }
+      },
+      {
+        "_id": "dcdf03e7063fa347",
+        "name": "Seed Pouch",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 5,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "seedpouch1"
+          }
+        }
+      },
+      {
+        "_id": "206a0366c6416be1",
+        "name": "Herbal Poultice Bundle",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 7,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "herbalpoultice2"
+          }
+        }
+      },
+      {
+        "_id": "137b92a39825578c",
+        "name": "Growers Journal Copy",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 8,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "growersjournal3"
+          }
+        }
+      },
+      {
+        "_id": "9565c22d37bda787",
+        "name": "Filter Resin Cake",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 6,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "filterresincak4"
+          }
+        }
+      },
+      {
+        "_id": "9b08b820a615a819",
+        "name": "Planting Tools",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 10,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "plantingtools5"
+          }
+        }
+      },
+      {
+        "_id": "dd7fc42d00b3757d",
+        "name": "Clean Rations",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 2,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "cleanrations6"
+          }
+        }
+      },
+      {
+        "_id": "423035fa3e860ce9",
+        "name": "Soil Sample Kit",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Greenbelt Bio-Market Grower.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 9,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "rations",
+              "water",
+              "barter",
+              "TC"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "soilsamplekit7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0b7935d865615d5d",
+    "name": "Cutburg Black Market Surgeon",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "Cutburg",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-cutburg-black-market-surgeon"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "black-market",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "cutburg"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Cruel service market with gladiator medicine and forbidden augment work.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to Cutburg local politics and settlement reputation.",
+        "tradeRestrictions": "Cruel service market with gladiator medicine and forbidden augment work.",
+        "currenciesAccepted": [
+          "TC",
+          "nibs",
+          "barter"
+        ],
+        "canonicalVendor": true,
+        "notes": "Cruel service market with gladiator medicine and forbidden augment work.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.088eef8353a4bf0f",
+        "stockSummary": {
+          "goods": [
+            "Dubious Prepared Chem Dose",
+            "Purge Charcoal Pack",
+            "Crichtonium Bracket",
+            "Bone Saw",
+            "Recovered Augment Part",
+            "Sedative Dose",
+            "Questionable Limb Graft"
+          ],
+          "services": [
+            "Black Market Surgery"
+          ],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "6f964ef3a1ef050b",
+        "name": "Dubious Prepared Chem Dose",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 12,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "dubiousprepare0"
+          }
+        }
+      },
+      {
+        "_id": "eba97495e8a9e9d3",
+        "name": "Purge Charcoal Pack",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 5,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "purgecharcoalp1"
+          }
+        }
+      },
+      {
+        "_id": "375e3c364fb98674",
+        "name": "Crichtonium Bracket",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 35,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "crichtoniumbra2"
+          }
+        }
+      },
+      {
+        "_id": "8c6e546ca85ef657",
+        "name": "Bone Saw",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 15,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "bonesaw3"
+          }
+        }
+      },
+      {
+        "_id": "dbfc2ed0683abd9a",
+        "name": "Black Market Surgery",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 75,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ],
+            "service": true,
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "container": "",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "blackmarketsur4"
+          }
+        }
+      },
+      {
+        "_id": "222c0ca806cf59d8",
+        "name": "Recovered Augment Part",
+        "type": "augmentation",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 60,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "recoveredaugme5"
+          }
+        }
+      },
+      {
+        "_id": "de5ce915657c107c",
+        "name": "Sedative Dose",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 8,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "sedativedose6"
+          }
+        }
+      },
+      {
+        "_id": "f1a7a781bd9bb978",
+        "name": "Questionable Limb Graft",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Cutburg Black Market Surgeon.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 90,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "questionableli7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fe07f17a775654f4",
+    "name": "Bounties Peril Dockside Quartermaster",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "Bounties Peril",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-bounties-peril-dockside-quartermaster"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "caravan",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "bounties-peril"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Pirate/privateer supply, repair contracts, and shipboard stores.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to Bounties Peril local politics and settlement reputation.",
+        "tradeRestrictions": "Pirate/privateer supply, repair contracts, and shipboard stores.",
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "nibs",
+          "barter"
+        ],
+        "canonicalVendor": true,
+        "notes": "Pirate/privateer supply, repair contracts, and shipboard stores.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.d3565c833f8ffb05",
+        "stockSummary": {
+          "goods": [
+            "Dockside Ammo Bundle",
+            "Boarding Axe",
+            "Rope Coil",
+            "Patchwork Armor Panel",
+            "Sailcloth Pack",
+            "Signal Flare",
+            "Privateer Map Scrap"
+          ],
+          "services": [
+            "Repair Supplies"
+          ],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "6d443a2900dd6c75",
+        "name": "Dockside Ammo Bundle",
+        "type": "ammo",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 18,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "docksideammobu0"
+          }
+        }
+      },
+      {
+        "_id": "aad40651f63cb466",
+        "name": "Boarding Axe",
+        "type": "weapon",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 28,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "boardingaxe1"
+          }
+        }
+      },
+      {
+        "_id": "a64c3a3c0281a64d",
+        "name": "Rope Coil",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 4,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "ropecoil2"
+          }
+        }
+      },
+      {
+        "_id": "c06e40a0cb737ec8",
+        "name": "Patchwork Armor Panel",
+        "type": "armor",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 22,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "patchworkarmor3"
+          }
+        }
+      },
+      {
+        "_id": "0e401dab8b76d18f",
+        "name": "Repair Supplies",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 12,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ],
+            "service": true,
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "container": "",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "repairsupplies4"
+          }
+        }
+      },
+      {
+        "_id": "73021cdeddbf899c",
+        "name": "Sailcloth Pack",
+        "type": "container",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 9,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "sailclothpack5"
+          }
+        }
+      },
+      {
+        "_id": "30954fbf58c187af",
+        "name": "Signal Flare",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 6,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "signalflare6"
+          }
+        }
+      },
+      {
+        "_id": "975059fa2e4f2852",
+        "name": "Privateer Map Scrap",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for Bounties Peril Dockside Quartermaster.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 15,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "nibs",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "privateermapsc7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "_id": "93345186a2075a0e",
+    "name": "MacPhersons Sink Salvage Factor",
+    "type": "npc",
+    "img": "systems/crichtonis/assets/icons/defaults/vendors/vendors.svg",
+    "flags": {
+      "crichtonis": {
+        "folderName": "Example Vendors",
+        "exampleVendor": true,
+        "settlement": "MacPhersons Refuge",
+        "sourcePack": "crichtonis-example-vendors",
+        "legacyCompendiumId": "vendor-macphersons-sink-salvage-factor"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisVendorSheet"
+      }
+    },
+    "system": {
+      "recordRole": "Example Vendors",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "attributes": {
+        "mind": 4,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 5
+      },
+      "resources": {},
+      "vendor": {
+        "enabled": true,
+        "sheetMode": "vendor",
+        "vendorType": "scavenger",
+        "buyModifier": 1.1,
+        "sellModifier": 0.5,
+        "scarcityTags": [
+          "macphersons-refuge"
+        ],
+        "stockRefresh": "WM-defined settlement refresh",
+        "servicesText": "Sink salvage broker with farm and submerged ruin trade contacts.",
+        "repairServicesText": "As appropriate to vendor type and local resources.",
+        "craftingServicesText": "WM-adjudicated; remove consumed materials before final goods are added.",
+        "factionReputationNotes": "Tied to MacPhersons Refuge local politics and settlement reputation.",
+        "tradeRestrictions": "Sink salvage broker with farm and submerged ruin trade contacts.",
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "canonicalVendor": true,
+        "notes": "Sink salvage broker with farm and submerged ruin trade contacts.",
+        "settlementJournalUuid": "Compendium.crichtonis.crichtonis-settlements.e050ebeb0bef5502",
+        "stockSummary": {
+          "goods": [
+            "Salvage Diver Kit",
+            "Rebreather Filter",
+            "Rustproof Tool Wrap",
+            "Recovered Circuit Board",
+            "Waterproof Satchel",
+            "Sink Relic Fragment",
+            "Diving Line"
+          ],
+          "services": [
+            "Pump Repair Service"
+          ],
+          "restricted": []
+        }
+      }
+    },
+    "items": [
+      {
+        "_id": "89031d6029fbb632",
+        "name": "Salvage Diver Kit",
+        "type": "tool",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 35,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "salvagediverki0"
+          }
+        }
+      },
+      {
+        "_id": "e94ff92aa70593ec",
+        "name": "Rebreather Filter",
+        "type": "consumable",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 14,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "rebreatherfilt1"
+          }
+        }
+      },
+      {
+        "_id": "b93066c3ef8e9426",
+        "name": "Rustproof Tool Wrap",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 9,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "rustprooftoolw2"
+          }
+        }
+      },
+      {
+        "_id": "c269d8dc98397526",
+        "name": "Recovered Circuit Board",
+        "type": "material",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 18,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "recoveredcircu3"
+          }
+        }
+      },
+      {
+        "_id": "46d83b5a808caa7a",
+        "name": "Waterproof Satchel",
+        "type": "container",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 12,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "waterproofsatc4"
+          }
+        }
+      },
+      {
+        "_id": "dae1791ab9c2a3e0",
+        "name": "Sink Relic Fragment",
+        "type": "trinket",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 30,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "sinkrelicfragm5"
+          }
+        }
+      },
+      {
+        "_id": "501fec43a4ed3f9e",
+        "name": "Diving Line",
+        "type": "gear",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 6,
+            "stockRole": "stock",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ]
+          },
+          "referenceOnly": false
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "divingline6"
+          }
+        }
+      },
+      {
+        "_id": "e7c2f90235697b38",
+        "name": "Pump Repair Service",
+        "type": "service",
+        "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+        "system": {
+          "quantity": 1,
+          "description": "Example vendor stock for MacPhersons Sink Salvage Factor.",
+          "economy": {
+            "saleable": true,
+            "valueTC": 40,
+            "stockRole": "service",
+            "currenciesAccepted": [
+              "TC",
+              "water",
+              "rations",
+              "barter"
+            ],
+            "service": true,
+            "serviceCategory": "service"
+          },
+          "referenceOnly": false,
+          "weight": "0",
+          "container": "",
+          "service": true,
+          "noPhysicalWeight": true
+        },
+        "effects": [],
+        "flags": {
+          "crichtonis": {
+            "exampleVendorStock": true,
+            "legacyCompendiumId": "pumprepairserv7"
+          }
+        }
+      }
+    ]
+  }
+]

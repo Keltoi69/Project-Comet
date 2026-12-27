@@ -1,0 +1,313 @@
+[
+  {
+    "id": "R01 required success curve D1-10",
+    "expected": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "actual": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "pass": true
+  },
+  {
+    "id": "R02 fixed check auto-success",
+    "expected": "automatic true/pass true",
+    "actual": {
+      "automatic": true,
+      "attribute": 5,
+      "originalAttribute": 5,
+      "contextualCap": null,
+      "difficulty": 4,
+      "target": 2,
+      "successes": 5,
+      "skillRank": 0,
+      "modifierAutoSuccesses": 0,
+      "modifierNotes": [],
+      "flips": [],
+      "pass": true,
+      "forceFlip": false
+    },
+    "pass": true
+  },
+  {
+    "id": "R03 relevant skill with all tails",
+    "expected": "2 successes, pass",
+    "actual": {
+      "automatic": false,
+      "attribute": 3,
+      "originalAttribute": 3,
+      "contextualCap": null,
+      "difficulty": 4,
+      "target": 2,
+      "successes": 2,
+      "skillRank": 2,
+      "modifierAutoSuccesses": 0,
+      "modifierNotes": [],
+      "flips": [
+        0,
+        0,
+        0
+      ],
+      "pass": true,
+      "forceFlip": false
+    },
+    "pass": true
+  },
+  {
+    "id": "R04 equal difficulty must flip",
+    "expected": "3 tails; fail",
+    "actual": {
+      "automatic": false,
+      "attribute": 3,
+      "originalAttribute": 3,
+      "contextualCap": null,
+      "difficulty": 3,
+      "target": 1,
+      "successes": 0,
+      "skillRank": 0,
+      "modifierAutoSuccesses": 0,
+      "modifierNotes": [],
+      "flips": [
+        0,
+        0,
+        0
+      ],
+      "pass": false,
+      "forceFlip": false
+    },
+    "pass": true
+  },
+  {
+    "id": "R05 opposed check with forceFlip",
+    "expected": "3 tails; 0 successes",
+    "actual": {
+      "automatic": false,
+      "attribute": 3,
+      "originalAttribute": 3,
+      "contextualCap": null,
+      "difficulty": 1,
+      "target": 1,
+      "successes": 0,
+      "skillRank": 0,
+      "modifierAutoSuccesses": 0,
+      "modifierNotes": [],
+      "flips": [
+        0,
+        0,
+        0
+      ],
+      "pass": false,
+      "forceFlip": true
+    },
+    "pass": true
+  },
+  {
+    "id": "R06 initiative all tails",
+    "expected": "Precision 3 + 0 = 3",
+    "actual": {
+      "roll": {
+        "automatic": false,
+        "attribute": 3,
+        "originalAttribute": 3,
+        "contextualCap": null,
+        "difficulty": 1,
+        "target": 1,
+        "successes": 0,
+        "skillRank": 0,
+        "modifierAutoSuccesses": 0,
+        "modifierNotes": [],
+        "flips": [
+          0,
+          0,
+          0
+        ],
+        "pass": false,
+        "forceFlip": true
+      },
+      "precision": 3,
+      "subtotal": 3,
+      "initiative": 3,
+      "enemyTieBump": 0
+    },
+    "pass": true
+  },
+  {
+    "id": "R07 mitigation all tails",
+    "expected": "5 damage remains (0 coin successes)",
+    "actual": {
+      "finalDamage": 5,
+      "summary": "Target blocks 0 damage and mitigates 0 with Resistance."
+    },
+    "pass": true
+  },
+  {
+    "id": "R08 dodge all tails",
+    "expected": "Attack hits; 0 defender successes",
+    "actual": {
+      "finalDamage": 5,
+      "summary": "Dodge failed to dodge (0 vs 3)."
+    },
+    "pass": true
+  },
+  {
+    "id": "R09 weapon attack auto-flips and skill",
+    "expected": "Relevant skill must contribute; contested attack should roll actual coins",
+    "actual": {
+      "successes": 3,
+      "skillRank": 3,
+      "automatic": false,
+      "baseDamage": 2
+    },
+    "pass": true
+  },
+  {
+    "id": "R10 half-HP wound boundary",
+    "expected": "Exactly 5 damage on 10 HP does not exceed half",
+    "actual": {
+      "hp": 5,
+      "max": 10,
+      "wounded": false
+    },
+    "pass": true
+  },
+  {
+    "id": "R11 movement idempotency",
+    "expected": "Repeated evaluation unchanged",
+    "actual": {
+      "before": 55,
+      "after": 55,
+      "conditionPenalty": 5
+    },
+    "pass": true
+  },
+  {
+    "id": "R12 disabled speed effect",
+    "expected": "60 ft",
+    "actual": 60,
+    "pass": true
+  },
+  {
+    "id": "R13 vehicle carried weight",
+    "expected": "Vehicle should not count as carried personal inventory",
+    "actual": {
+      "weight": 0,
+      "capacity": 30,
+      "penalty": 0,
+      "effectiveSpeed": 60
+    },
+    "pass": true
+  },
+  {
+    "id": "R14 corruption tier 5",
+    "expected": "Tact penalty -2",
+    "actual": -2,
+    "pass": true
+  },
+  {
+    "id": "R15 zero-damage self utility",
+    "expected": "0 HP loss",
+    "actual": {
+      "baseDamage": 0,
+      "damageReceived": 0
+    },
+    "pass": true
+  },
+  {
+    "id": "P2-03/06 sequential layer math and duplicate guard",
+    "expected": "4 absorbed, 2 absorbed, 2 remaining",
+    "actual": {
+      "remaining": 2,
+      "changes": [
+        {
+          "id": "a",
+          "absorbed": 4,
+          "hp": 16,
+          "block": 4
+        },
+        {
+          "id": "b",
+          "absorbed": 2,
+          "hp": 8,
+          "block": 2
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "id": "P2-04 depleted cover",
+    "expected": "2 absorbed; 6 remaining",
+    "actual": {
+      "remaining": 6,
+      "changes": [
+        {
+          "id": "a",
+          "absorbed": 2,
+          "hp": 0,
+          "block": 4
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "id": "P2-08 wounded 5 rounds to 2",
+    "expected": 2,
+    "actual": 2,
+    "pass": true
+  },
+  {
+    "id": "P2-09 wounded 1 rounds to 0",
+    "expected": 0,
+    "actual": 0,
+    "pass": true
+  },
+  {
+    "id": "P2-39 head threshold retains successes and normal damage",
+    "expected": "3 total, 2 HP",
+    "actual": {
+      "automatic": false,
+      "attribute": 3,
+      "originalAttribute": 3,
+      "contextualCap": null,
+      "difficulty": 1,
+      "target": 3,
+      "successes": 3,
+      "skillRank": 3,
+      "modifierAutoSuccesses": 0,
+      "modifierNotes": [],
+      "flips": [
+        0,
+        0,
+        0
+      ],
+      "pass": true,
+      "forceFlip": true
+    },
+    "pass": true
+  },
+  {
+    "id": "Coin-only guard rejects legacy formula",
+    "expected": null,
+    "actual": null,
+    "pass": true
+  }
+]

@@ -1,0 +1,18 @@
+PASS D137 2 Stinger small
+PASS D137 3 Bite small
+PASS D137 9 Body Slam massive
+PASS D137 9 Claws large
+PASS D137 6 Claws ordinary
+PASS D137 5 Stinger ordinary
+PASS D137 7 Horns/Tusks large
+PASS D137 0 Bite small
+PASS Unapproved size rejected
+PASS D187 explicit clock history
+PASS D187 undo restores recorded value
+PASS D188 Heat cannot exceed five
+PASS D188 rejects missing reason
+PASS actual attack damage hook carries odd remainder
+PASS D163 next-turn lifecycle
+PASS All 21 creature approvals marked
+PASS Natural profile illustrated base HP matches formula
+17 checkpoint 03 tests passed.

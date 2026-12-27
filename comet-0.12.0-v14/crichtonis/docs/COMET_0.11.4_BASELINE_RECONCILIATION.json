@@ -1,0 +1,2848 @@
+{
+  "version": "0.11.4",
+  "full_source": "0.11.3 complete ZIP",
+  "hotfix_disposition": "preexisting runtime hotfix matches; full source preferred; no wholesale overlay",
+  "packs": [
+    {
+      "pack": "crichtonis-origins",
+      "source_count": 77,
+      "old_leveldb_primary": 77,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 77,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-feats",
+      "source_count": 25,
+      "old_leveldb_primary": 25,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-psy-powers",
+      "source_count": 54,
+      "old_leveldb_primary": 0,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 53,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-mounts-vehicles",
+      "source_count": 63,
+      "old_leveldb_primary": 63,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 61,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-core-equipment",
+      "source_count": 332,
+      "old_leveldb_primary": 332,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 58,
+      "legacy_source_differences": 5
+    },
+    {
+      "pack": "crichtonis-gems",
+      "source_count": 80,
+      "old_leveldb_primary": 80,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 4
+    },
+    {
+      "pack": "crichtonis-kit-reference",
+      "source_count": 80,
+      "old_leveldb_primary": 80,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 80,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-conditions",
+      "source_count": 25,
+      "old_leveldb_primary": 25,
+      "old_leveldb_null_id_duplicates": [
+        "Stunned"
+      ],
+      "source_overlay_differences": 25,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-actions",
+      "source_count": 177,
+      "old_leveldb_primary": 0,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 51,
+      "legacy_source_differences": 83
+    },
+    {
+      "pack": "crichtonis-adversaries",
+      "source_count": 40,
+      "old_leveldb_primary": 40,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 40,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "source_count": 29,
+      "old_leveldb_primary": 29,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 29
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "source_count": 26,
+      "old_leveldb_primary": 26,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 26
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "source_count": 25,
+      "old_leveldb_primary": 25,
+      "old_leveldb_null_id_duplicates": [
+        "Psy Attribute Alias and Copyedit Note"
+      ],
+      "source_overlay_differences": 2,
+      "legacy_source_differences": 23
+    },
+    {
+      "pack": "crichtonis-languages-reference",
+      "source_count": 12,
+      "old_leveldb_primary": 12,
+      "old_leveldb_null_id_duplicates": [
+        "Local Language (WM Generated)"
+      ],
+      "source_overlay_differences": 12,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-skills-reference",
+      "source_count": 163,
+      "old_leveldb_primary": 163,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 163,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "source_count": 6,
+      "old_leveldb_primary": 6,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 6
+    },
+    {
+      "pack": "crichtonis-consumables-materials",
+      "source_count": 60,
+      "old_leveldb_primary": 60,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 60,
+      "legacy_source_differences": 2
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "source_count": 43,
+      "old_leveldb_primary": 43,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 42
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "source_count": 47,
+      "old_leveldb_primary": 47,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 47
+    },
+    {
+      "pack": "crichtonis-toiler-affinities",
+      "source_count": 222,
+      "old_leveldb_primary": 0,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 202,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-mount-modules",
+      "source_count": 12,
+      "old_leveldb_primary": 12,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 12,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-species-society-reference",
+      "source_count": 18,
+      "old_leveldb_primary": 18,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 18,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-species-society-relationships",
+      "source_count": 18,
+      "old_leveldb_primary": 18,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 18,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-companion-creatures",
+      "source_count": 6,
+      "old_leveldb_primary": 6,
+      "old_leveldb_null_id_duplicates": [
+        "Scrapper Drone"
+      ],
+      "source_overlay_differences": 6,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-vehicles-mechs",
+      "source_count": 6,
+      "old_leveldb_primary": 6,
+      "old_leveldb_null_id_duplicates": [
+        "Thunderhorse"
+      ],
+      "source_overlay_differences": 6,
+      "legacy_source_differences": 0
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "source_count": 13,
+      "old_leveldb_primary": 13,
+      "old_leveldb_null_id_duplicates": [],
+      "source_overlay_differences": 0,
+      "legacy_source_differences": 13
+    },
+    {
+      "pack": "crichtonis-example-vendors",
+      "source_count": 6,
+      "old_leveldb_primary": 6,
+      "old_leveldb_null_id_duplicates": [
+        "Trade Towne Neutral Appraiser"
+      ],
+      "source_overlay_differences": 6,
+      "legacy_source_differences": 0
+    }
+  ],
+  "embedded_ids_reused": 355,
+  "embedded_ids_generated": 2,
+  "embedded_ids_already_present": 51,
+  "invalid_render_images_replaced": 172,
+  "top_level_ids_preserved": 1665,
+  "legacy_source_differences": [
+    {
+      "pack": "crichtonis-core-equipment",
+      "id": "hvotwl647ojnuku2",
+      "source_name": "Big Gem",
+      "legacy_name": "Big Gem",
+      "different_fields": [
+        ".system.applyOnDrop",
+        ".system.referenceOnly"
+      ]
+    },
+    {
+      "pack": "crichtonis-core-equipment",
+      "id": "q3so3dabc3ib4vyd",
+      "source_name": "Reg Gem",
+      "legacy_name": "Reg Gem",
+      "different_fields": [
+        ".system.applyOnDrop",
+        ".system.referenceOnly"
+      ]
+    },
+    {
+      "pack": "crichtonis-core-equipment",
+      "id": "vhovr3wwotfnucrx",
+      "source_name": "Small Gem",
+      "legacy_name": "Small Gem",
+      "different_fields": [
+        ".system.applyOnDrop",
+        ".system.referenceOnly"
+      ]
+    },
+    {
+      "pack": "crichtonis-core-equipment",
+      "id": "iaytmcdld2eo4u7u",
+      "source_name": "Tiny Gem",
+      "legacy_name": "Tiny Gem",
+      "different_fields": [
+        ".system.applyOnDrop",
+        ".system.referenceOnly"
+      ]
+    },
+    {
+      "pack": "crichtonis-core-equipment",
+      "id": "d2vh4mshwp57a6bq",
+      "source_name": "Toiler Shard",
+      "legacy_name": "Toiler Shard",
+      "different_fields": [
+        ".system.applyOnDrop",
+        ".system.referenceOnly"
+      ]
+    },
+    {
+      "pack": "crichtonis-gems",
+      "id": "rjzycygsdktywvf3",
+      "source_name": "Big Oxygen Gem",
+      "legacy_name": "Big Oxygen Gem",
+      "different_fields": [
+        ".system.contextualGemEffects.animalHarness.offensiveEffect",
+        ".system.contextualGemEffects.arcaneFocusSocket.offensiveEffect",
+        ".system.contextualGemEffects.armorSocket.offensiveEffect",
+        ".system.contextualGemEffects.augmentationSocket.offensiveEffect",
+        ".system.contextualGemEffects.bondBands.offensiveEffect",
+        ".system.contextualGemEffects.clothingSocket.offensiveEffect",
+        ".system.contextualGemEffects.companionHarness.offensiveEffect",
+        ".system.contextualGemEffects.gemWandSocket.offensiveEffect",
+        ".system.contextualGemEffects.loaderFrameUpgrade.offensiveEffect",
+        ".system.contextualGemEffects.meleeWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.rangedWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.robotGolem.offensiveEffect",
+        ".system.contextualGemEffects.synapsearmGemSocket.offensiveEffect",
+        ".system.contextualGemEffects.toilerAffinityUse.offensiveEffect",
+        ".system.contextualGemEffects.toolUse.offensiveEffect",
+        ".system.contextualGemEffects.vehicleMechSocket.offensiveEffect",
+        ".system.contextualGemEffects.weaponArmorSocket.offensiveEffect",
+        ".system.description"
+      ]
+    },
+    {
+      "pack": "crichtonis-gems",
+      "id": "xb6wrnpppa2grae3",
+      "source_name": "Reg Oxygen Gem",
+      "legacy_name": "Reg Oxygen Gem",
+      "different_fields": [
+        ".system.contextualGemEffects.animalHarness.offensiveEffect",
+        ".system.contextualGemEffects.arcaneFocusSocket.offensiveEffect",
+        ".system.contextualGemEffects.armorSocket.offensiveEffect",
+        ".system.contextualGemEffects.augmentationSocket.offensiveEffect",
+        ".system.contextualGemEffects.bondBands.offensiveEffect",
+        ".system.contextualGemEffects.clothingSocket.offensiveEffect",
+        ".system.contextualGemEffects.companionHarness.offensiveEffect",
+        ".system.contextualGemEffects.gemWandSocket.offensiveEffect",
+        ".system.contextualGemEffects.loaderFrameUpgrade.offensiveEffect",
+        ".system.contextualGemEffects.meleeWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.rangedWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.robotGolem.offensiveEffect",
+        ".system.contextualGemEffects.synapsearmGemSocket.offensiveEffect",
+        ".system.contextualGemEffects.toilerAffinityUse.offensiveEffect",
+        ".system.contextualGemEffects.toolUse.offensiveEffect",
+        ".system.contextualGemEffects.vehicleMechSocket.offensiveEffect",
+        ".system.contextualGemEffects.weaponArmorSocket.offensiveEffect",
+        ".system.description"
+      ]
+    },
+    {
+      "pack": "crichtonis-gems",
+      "id": "axqoiftaycjurf2i",
+      "source_name": "Small Oxygen Gem",
+      "legacy_name": "Small Oxygen Gem",
+      "different_fields": [
+        ".system.contextualGemEffects.animalHarness.offensiveEffect",
+        ".system.contextualGemEffects.arcaneFocusSocket.offensiveEffect",
+        ".system.contextualGemEffects.armorSocket.offensiveEffect",
+        ".system.contextualGemEffects.augmentationSocket.offensiveEffect",
+        ".system.contextualGemEffects.bondBands.offensiveEffect",
+        ".system.contextualGemEffects.clothingSocket.offensiveEffect",
+        ".system.contextualGemEffects.companionHarness.offensiveEffect",
+        ".system.contextualGemEffects.gemWandSocket.offensiveEffect",
+        ".system.contextualGemEffects.loaderFrameUpgrade.offensiveEffect",
+        ".system.contextualGemEffects.meleeWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.rangedWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.robotGolem.offensiveEffect",
+        ".system.contextualGemEffects.synapsearmGemSocket.offensiveEffect",
+        ".system.contextualGemEffects.toilerAffinityUse.offensiveEffect",
+        ".system.contextualGemEffects.toolUse.offensiveEffect",
+        ".system.contextualGemEffects.vehicleMechSocket.offensiveEffect",
+        ".system.contextualGemEffects.weaponArmorSocket.offensiveEffect",
+        ".system.description"
+      ]
+    },
+    {
+      "pack": "crichtonis-gems",
+      "id": "kcekyrchouvpyyl6",
+      "source_name": "Tiny Oxygen Gem",
+      "legacy_name": "Tiny Oxygen Gem",
+      "different_fields": [
+        ".system.contextualGemEffects.animalHarness.offensiveEffect",
+        ".system.contextualGemEffects.arcaneFocusSocket.offensiveEffect",
+        ".system.contextualGemEffects.armorSocket.offensiveEffect",
+        ".system.contextualGemEffects.augmentationSocket.offensiveEffect",
+        ".system.contextualGemEffects.bondBands.offensiveEffect",
+        ".system.contextualGemEffects.clothingSocket.offensiveEffect",
+        ".system.contextualGemEffects.companionHarness.offensiveEffect",
+        ".system.contextualGemEffects.gemWandSocket.offensiveEffect",
+        ".system.contextualGemEffects.loaderFrameUpgrade.offensiveEffect",
+        ".system.contextualGemEffects.meleeWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.rangedWeaponSocket.offensiveEffect",
+        ".system.contextualGemEffects.robotGolem.offensiveEffect",
+        ".system.contextualGemEffects.synapsearmGemSocket.offensiveEffect",
+        ".system.contextualGemEffects.toilerAffinityUse.offensiveEffect",
+        ".system.contextualGemEffects.toolUse.offensiveEffect",
+        ".system.contextualGemEffects.vehicleMechSocket.offensiveEffect",
+        ".system.contextualGemEffects.weaponArmorSocket.offensiveEffect",
+        ".system.description"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "mf64e56pa2subnq2",
+      "source_name": "Armored Skin Overlay",
+      "legacy_name": "Armored Skin Overlay",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ty6nz6qha7i6y5xf",
+      "source_name": "Augmented Companion Animal",
+      "legacy_name": "Augmented Companion Animal",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "af6irm6febj6ye5t",
+      "source_name": "Augmented Reality Overlay",
+      "legacy_name": "Augmented Reality Overlay",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "hvxp5k2ape5t43hc",
+      "source_name": "Bio-monitor Scan",
+      "legacy_name": "Bio-monitor Scan",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "tcvc4mp24nzo47ag",
+      "source_name": "Biometric Weapon Pair",
+      "legacy_name": "Biometric Weapon Pair",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ve7jk7ppxgrmmecu",
+      "source_name": "Bionic Ear",
+      "legacy_name": "Bionic Ear",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "gso55l22knmxvdk7",
+      "source_name": "Blood Filter Purge",
+      "legacy_name": "Blood Filter Purge",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "dvcj4ph25w2vufi5",
+      "source_name": "Brain Implant",
+      "legacy_name": "Brain Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "axuxdwwprrrb2mwn",
+      "source_name": "Cerebral Implant",
+      "legacy_name": "Cerebral Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "bkcyplghgoillr5e",
+      "source_name": "Chemoreceptors",
+      "legacy_name": "Chemoreceptors",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "afwwc6wc6rmtsca3",
+      "source_name": "Cybernetic Eye",
+      "legacy_name": "Cybernetic Eye",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "yk42ccvaqohqqrhb",
+      "source_name": "Holographic Projector Disguise",
+      "legacy_name": "Holographic Projector Disguise",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "s2ummh4o7sc3qhdw",
+      "source_name": "Liquid Metal Reshape",
+      "legacy_name": "Liquid Metal Reshape",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "wog5vlrtvtdsoptt",
+      "source_name": "Magnetic Grip",
+      "legacy_name": "Magnetic Grip",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ol7yrgqjve5mubf5",
+      "source_name": "Memory Enhancement Chip",
+      "legacy_name": "Memory Enhancement Chip",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "wmogxm347mr2mfdm",
+      "source_name": "Nanite Healing Pulse",
+      "legacy_name": "Nanite Healing Pulse",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "pdtnjwwvpb2crei7",
+      "source_name": "Neural Lie Detector",
+      "legacy_name": "Neural Lie Detector",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "jxu52ivcaoi7hmro",
+      "source_name": "Neural Link",
+      "legacy_name": "Neural Link",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "frm6sa7jk2gohbta",
+      "source_name": "Neural Translator",
+      "legacy_name": "Neural Translator",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "woc4x2pwciyx2cgc",
+      "source_name": "Neurojammer Pulse",
+      "legacy_name": "Neurojammer Pulse",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "pyrl2i4cttjniou3",
+      "source_name": "Power Core Feed",
+      "legacy_name": "Power Core Feed",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "uw3hnyrrc45f2ku5",
+      "source_name": "Reactive Joints",
+      "legacy_name": "Reactive Joints",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "zum374gkwhep4b57",
+      "source_name": "Retractable Blade Arm Strike",
+      "legacy_name": "Retractable Blade Arm Strike",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "x27lbb2t2eja3tx7",
+      "source_name": "Retractable Grappling Hook Launch",
+      "legacy_name": "Retractable Grappling Hook Launch",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "a7ueaj4ucsorz5ze",
+      "source_name": "Social Network Enhancer",
+      "legacy_name": "Social Network Enhancer",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "m46itoqfyeke7k3k",
+      "source_name": "Subdermal Camouflage",
+      "legacy_name": "Subdermal Camouflage",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "rzz7fpndcnjn5fcy",
+      "source_name": "Subdermal Grenade Launch",
+      "legacy_name": "Subdermal Grenade Launch",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "j6nfncilhxsvpeqe",
+      "source_name": "Subdermal ID Chip",
+      "legacy_name": "Subdermal ID Chip",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "b4eg24r6nfdjkii2",
+      "source_name": "Subvocal Microphone",
+      "legacy_name": "Subvocal Microphone",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "xkb42p7honv32dyf",
+      "source_name": "Swiss-arm Tool Deploy",
+      "legacy_name": "Swiss-arm Tool Deploy",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "xjffjze33ts25twh",
+      "source_name": "Synapsearm Weapon Link",
+      "legacy_name": "Synapsearm Weapon Link",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "sbge4xuu3qro5rir",
+      "source_name": "Synth-music Composer",
+      "legacy_name": "Synth-music Composer",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "bi2zshqgashgx3xs",
+      "source_name": "Synthetic Organ Replacement",
+      "legacy_name": "Synthetic Organ Replacement",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "siyiqgdzbq5vzbxr",
+      "source_name": "Tactile Feedback Implant",
+      "legacy_name": "Tactile Feedback Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "aon2ck7zcsvbdnzn",
+      "source_name": "Telepathic Communicator",
+      "legacy_name": "Telepathic Communicator",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "rk45i2vgthljvybd",
+      "source_name": "Thermal Regulation",
+      "legacy_name": "Thermal Regulation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "jr4qh5d4d3p4zicg",
+      "source_name": "Voice Mimicry",
+      "legacy_name": "Voice Mimicry",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "sazhem54qqe5rsu6",
+      "source_name": "360-Degree Vision",
+      "legacy_name": "360-Degree Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ae77fhjgzl46pxrz",
+      "source_name": "Adaptation",
+      "legacy_name": "Adaptation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "tmhovyjx4huu6vtd",
+      "source_name": "Amphibious Respiration",
+      "legacy_name": "Amphibious Respiration",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "n6jq4egikuyohtdo",
+      "source_name": "Amphibious Wrist Sting",
+      "legacy_name": "Amphibious Wrist Sting",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "kqruoptnibbsxjp2",
+      "source_name": "Appendage",
+      "legacy_name": "Appendage",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "alo2trynptnk3hde",
+      "source_name": "Bioluminescent Glow",
+      "legacy_name": "Bioluminescent Glow",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "fgl5kdkpcsigdc5h",
+      "source_name": "Bug Eyed",
+      "legacy_name": "Bug Eyed",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "uucuzxjtqmtistuh",
+      "source_name": "Bulky",
+      "legacy_name": "Bulky",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "cg5tvp3ki4gjva5v",
+      "source_name": "Callus",
+      "legacy_name": "Callus",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "akiedcifkxu2fabr",
+      "source_name": "Cancerous Growths",
+      "legacy_name": "Cancerous Growths",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "qt75tn35wl7y4hz7",
+      "source_name": "Delicious",
+      "legacy_name": "Delicious",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "n44dyqu646cp2d7i",
+      "source_name": "Dermal Plates",
+      "legacy_name": "Dermal Plates",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "asrkcebphs3jq5tt",
+      "source_name": "Echolocation",
+      "legacy_name": "Echolocation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "lhacbklg5ewygidi",
+      "source_name": "Elastic Skin",
+      "legacy_name": "Elastic Skin",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "dbyla3iazp3qbsng",
+      "source_name": "Energy Absorption",
+      "legacy_name": "Energy Absorption",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "jw32vfqjyx5cxgav",
+      "source_name": "Enhanced Musculature",
+      "legacy_name": "Enhanced Musculature",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "aayh5igpx2czzx66",
+      "source_name": "Extra Limb",
+      "legacy_name": "Extra Limb",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "end7uryrayrlfn4q",
+      "source_name": "Extreme Adaptation",
+      "legacy_name": "Extreme Adaptation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "xcstedvigai67fah",
+      "source_name": "Farsight Vision",
+      "legacy_name": "Farsight Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "cy5dkv3etcuja3mf",
+      "source_name": "Gaping Maw Bite",
+      "legacy_name": "Gaping Maw Bite",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "x33mpbib6whkxru4",
+      "source_name": "Glowing Radiation Discharge",
+      "legacy_name": "Glowing Radiation Discharge",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "lr2p3f7mlkooswux",
+      "source_name": "Hardened Carapace",
+      "legacy_name": "Hardened Carapace",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "adcpnyxkzgx6ku2y",
+      "source_name": "Host Protective Fly Swarm",
+      "legacy_name": "Host Protective Fly Swarm",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "n7kptkdyd2rb6rnr",
+      "source_name": "Hulking",
+      "legacy_name": "Hulking",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "pbwkjktif4cn6wpy",
+      "source_name": "Infrared Vision",
+      "legacy_name": "Infrared Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ngbsgryj3pi6ejg7",
+      "source_name": "Lizard Man",
+      "legacy_name": "Lizard Man",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "u55whfmhl2dfedyu",
+      "source_name": "Malleable Body",
+      "legacy_name": "Malleable Body",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ffjgj3mgsju7v7ee",
+      "source_name": "Multiple Limbs",
+      "legacy_name": "Multiple Limbs",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ylcbblmsmyi6zofr",
+      "source_name": "Myiasis",
+      "legacy_name": "Myiasis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ovuyvzuqreyhhtbo",
+      "source_name": "Parasitic Drain",
+      "legacy_name": "Parasitic Drain",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "uarp3ummfrydynsg",
+      "source_name": "Pheromone Emission",
+      "legacy_name": "Pheromone Emission",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "u2rcjacjwh324wah",
+      "source_name": "Photosynthesis",
+      "legacy_name": "Photosynthesis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "zwdmbydpvsnqmqho",
+      "source_name": "Precognition",
+      "legacy_name": "Precognition",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "a4rnzqql5covqnz3",
+      "source_name": "Psychic Illusion",
+      "legacy_name": "Psychic Illusion",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "yed3mmhf2and6gwi",
+      "source_name": "Radiation Emission",
+      "legacy_name": "Radiation Emission",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "n6qo54zlx7su2zuu",
+      "source_name": "Regenerative Tissue",
+      "legacy_name": "Regenerative Tissue",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "xyllh7jr7ddjyfge",
+      "source_name": "Rigid Skin Glide",
+      "legacy_name": "Rigid Skin Glide",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "qd54el3ytxpq3esv",
+      "source_name": "Sashimi Devouring Bite",
+      "legacy_name": "Sashimi Devouring Bite",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "ga7d2phmwdjtr7ue",
+      "source_name": "Secretions Toxic Burst",
+      "legacy_name": "Secretions Toxic Burst",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "pobk4j2qlemnmsnh",
+      "source_name": "Sensitive Ears",
+      "legacy_name": "Sensitive Ears",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "f7z4pdsi4ulucttl",
+      "source_name": "Skin Flap Glide",
+      "legacy_name": "Skin Flap Glide",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "acfzigtefynmdim7",
+      "source_name": "Slimed",
+      "legacy_name": "Slimed",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "bmlj55xuwbrkj3bz",
+      "source_name": "Sonic Hearing",
+      "legacy_name": "Sonic Hearing",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "zii6xp4hmtxwoya4",
+      "source_name": "Stretchable Limb Reach",
+      "legacy_name": "Stretchable Limb Reach",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "a7lijukj7f3bg7bk",
+      "source_name": "Telepathic Contact",
+      "legacy_name": "Telepathic Contact",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-actions",
+      "id": "sydyjflmwtcfsx4z",
+      "source_name": "Thermal Reception",
+      "legacy_name": "Thermal Reception",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "eg3knidghqekhppc",
+      "source_name": "The Great Truth",
+      "legacy_name": "The Great Truth",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "go6xn33m6ofvqglo",
+      "source_name": "Anuriel",
+      "legacy_name": "Anuriel",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "a66nxvkboxzpzqss",
+      "source_name": "Caelum",
+      "legacy_name": "Caelum",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "cgmzrp4qtutb57oy",
+      "source_name": "Iridessa",
+      "legacy_name": "Iridessa",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "g7rug3tw5zo24q6x",
+      "source_name": "Kael",
+      "legacy_name": "Kael",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "asd6logq7utjndjn",
+      "source_name": "Lumina",
+      "legacy_name": "Lumina",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "xvxolbwyjl23vmk4",
+      "source_name": "Malus",
+      "legacy_name": "Malus",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "jdqhalxjsbcxm54x",
+      "source_name": "Nariel",
+      "legacy_name": "Nariel",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "apvaqxkap7cybd2o",
+      "source_name": "Sylphrena",
+      "legacy_name": "Sylphrena",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "amyrq2q74gs67tx2",
+      "source_name": "Tenebris",
+      "legacy_name": "Tenebris",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "p3ckvmq2qwvyjfmv",
+      "source_name": "Valeria",
+      "legacy_name": "Valeria",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "ln2nik32ixnzuo4j",
+      "source_name": "Xenon",
+      "legacy_name": "Xenon",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "gbv7igwgeozaxeg7",
+      "source_name": "Ysadora",
+      "legacy_name": "Ysadora",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "yfwneecoqfueac3z",
+      "source_name": "Zephyrus",
+      "legacy_name": "Zephyrus",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "ei7ryt7bkczpwwaf",
+      "source_name": "Mokshika",
+      "legacy_name": "Mokshika",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "abcaieplr5tpkshc",
+      "source_name": "The Cooperative",
+      "legacy_name": "The Cooperative",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "k2qdg47o7njpukpk",
+      "source_name": "B.R.A.I.N.",
+      "legacy_name": "B.R.A.I.N.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "zyvo5ebywz3h55ps",
+      "source_name": "L.A.M.A.",
+      "legacy_name": "L.A.M.A.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "sm6yaxfdr6ofxcww",
+      "source_name": "A.N.T.S.",
+      "legacy_name": "A.N.T.S.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "azq57majzyc3fs7u",
+      "source_name": "Z.O.N.E.",
+      "legacy_name": "Z.O.N.E.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "hvtyv6lcv2wrm4td",
+      "source_name": "N.A.U.T.I.",
+      "legacy_name": "N.A.U.T.I.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "cr6wvfhvf4vh4ulg",
+      "source_name": "N.O.S.",
+      "legacy_name": "N.O.S.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "vgpz2aqg3hbdgj6y",
+      "source_name": "G.O.L.D.",
+      "legacy_name": "G.O.L.D.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "acm2w7jis6pa2fap",
+      "source_name": "P.R.E.P.",
+      "legacy_name": "P.R.E.P.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "umcmsis7vfsm7xer",
+      "source_name": "M.I.N.E.",
+      "legacy_name": "M.I.N.E.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "axpifz5hwzettoo6",
+      "source_name": "S.T.O.C.K.",
+      "legacy_name": "S.T.O.C.K.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "tyzx4sket2ssuroj",
+      "source_name": "N.U.R.S.E.",
+      "legacy_name": "N.U.R.S.E.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "at5punwfesi6nvdi",
+      "source_name": "O.T.T.O.",
+      "legacy_name": "O.T.T.O.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-pantheons",
+      "id": "u7ifexxiav7lbgtm",
+      "source_name": "S.E.L.L.",
+      "legacy_name": "S.E.L.L.",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "tbq6iavl3dtk2mbv",
+      "source_name": "MegaCity of Elysium Prime",
+      "legacy_name": "MegaCity of Elysium Prime",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "ztaayq6opxl3uyhg",
+      "source_name": "MegaCity of Zenithopolis",
+      "legacy_name": "MegaCity of Zenithopolis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "aml4yphdfkpyzy6o",
+      "source_name": "MegaCity of Aetheria Prime",
+      "legacy_name": "MegaCity of Aetheria Prime",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "a5ld5psmmbphj4vf",
+      "source_name": "MegaCity of Serenopolis",
+      "legacy_name": "MegaCity of Serenopolis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "swp4sxhqbjcz5ncq",
+      "source_name": "MegaCity of Lumina",
+      "legacy_name": "MegaCity of Lumina",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "tb4mrio7plyq6rmw",
+      "source_name": "MegaCity of Zenovia",
+      "legacy_name": "MegaCity of Zenovia",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "wudre32fmxdpeq57",
+      "source_name": "Mega /Domed City, Horizonopolis",
+      "legacy_name": "Mega /Domed City, Horizonopolis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "hn7zxrhbsxcslos3",
+      "source_name": "MegaCity, The Sink",
+      "legacy_name": "MegaCity, The Sink",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "yelq2nmaokdht7cd",
+      "source_name": "Mega /Domed City, NeoVista",
+      "legacy_name": "Mega /Domed City, NeoVista",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "j4lu7oyent3kaypp",
+      "source_name": "The Dustwilds",
+      "legacy_name": "The Dustwilds",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "d4kag2urvl4q4eyd",
+      "source_name": "Kingdom of Johan",
+      "legacy_name": "Kingdom of Johan",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "y45mw5l5dfemgk6n",
+      "source_name": "Ferldar",
+      "legacy_name": "Ferldar",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "vcneprv5vg6wqc4r",
+      "source_name": "Toralden",
+      "legacy_name": "Toralden",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "amiogk2ct7nyqrft",
+      "source_name": "New Hope Landing",
+      "legacy_name": "New Hope Landing",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "h3xj67m5l2oa6q7m",
+      "source_name": "Deepski",
+      "legacy_name": "Deepski",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "aym5bi5chhqu7ueh",
+      "source_name": "The Greenbelt",
+      "legacy_name": "The Greenbelt",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "afdddqsc6ghdqrvw",
+      "source_name": "MacPhersons Refuge",
+      "legacy_name": "MacPhersons Refuge",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "xwcwacbveegfi46e",
+      "source_name": "The Scar",
+      "legacy_name": "The Scar",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "szfatqeleibmdlwu",
+      "source_name": "DarkLands",
+      "legacy_name": "DarkLands",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "wflgal6d5xtezswo",
+      "source_name": "Cutburg",
+      "legacy_name": "Cutburg",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "ei3wc46scf3dqg4h",
+      "source_name": "Bounties Peril",
+      "legacy_name": "Bounties Peril",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "l5b5a3i5puxosigy",
+      "source_name": "The Whispering Roots",
+      "legacy_name": "The Whispering Roots",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "pklb74yjw2ik4yfk",
+      "source_name": "Oath Sworn of the Great Truth",
+      "legacy_name": "Oath Sworn of the Great Truth",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "ezq2vc3b3afeisw6",
+      "source_name": "The Kingdom of Johan",
+      "legacy_name": "The Kingdom of Johan",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "ag2nrqllyojcu2bs",
+      "source_name": "The Trade Tribes",
+      "legacy_name": "The Trade Tribes",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-gazetteer",
+      "id": "ubybaxlklyjyreep",
+      "source_name": "Example settlement Details ",
+      "legacy_name": "Example settlement Details ",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "vfhyiibj7k64haub",
+      "source_name": "Attribute Meanings",
+      "legacy_name": "Attribute Meanings",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "a6uthrifrywgvrb3",
+      "source_name": "Skill Reference",
+      "legacy_name": "Skill Reference",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "olh7tub3lsjzqf5g",
+      "source_name": "Corruption and Gem Reference",
+      "legacy_name": "Corruption and Gem Reference",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "avt56l6eljmaspc6",
+      "source_name": "Sizes, Quality, and Currency",
+      "legacy_name": "Sizes, Quality, and Currency",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "t7u2zp735phrnzum",
+      "source_name": "Languages of the Wastelands",
+      "legacy_name": "Languages of the Wastelands",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "abqb5nznnqrjaemm",
+      "source_name": "Health, Damage, and Illnesses",
+      "legacy_name": "Health, Damage, and Illnesses",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "by7xl6tabw3rqx4k",
+      "source_name": "Contested Actions",
+      "legacy_name": "Contested Actions",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "zkpwwbqqovglqvck",
+      "source_name": "Combat Reference",
+      "legacy_name": "Combat Reference",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "lfzn5chmqthmynpb",
+      "source_name": "Occupational Mechanics",
+      "legacy_name": "Occupational Mechanics",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "puyq5pgdny4oyusx",
+      "source_name": "Crafting Items and Gear",
+      "legacy_name": "Crafting Items and Gear",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "ixsntc2n6u6irguo",
+      "source_name": "Area Templates and Multi-Target Effects",
+      "legacy_name": "Area Templates and Multi-Target Effects",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "nelmt77lp3pa6wcm",
+      "source_name": "Condition Clocks",
+      "legacy_name": "Condition Clocks",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "pv5xt4ivlyuzvtqx",
+      "source_name": "Crafting Projects - Future Release / WM Controlled",
+      "legacy_name": "Crafting Projects - Future Release / WM Controlled",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "kk6pnj3anpjx4o7j",
+      "source_name": "Gem Workbench",
+      "legacy_name": "Gem Workbench",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "z5pyr4vc2dfi34qs",
+      "source_name": "Spellbrand Engraving and Printmaking",
+      "legacy_name": "Spellbrand Engraving and Printmaking",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "lujnt2ef73us2j2b",
+      "source_name": "Synapsearms and Bonded Intelligent Weapons",
+      "legacy_name": "Synapsearms and Bonded Intelligent Weapons",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "lsivenkamiucfx7d",
+      "source_name": "Mount and Vehicle Module Installation",
+      "legacy_name": "Mount and Vehicle Module Installation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "qshqx3qnjcoygk4b",
+      "source_name": "Item Size, Quality, and Economy Defaults",
+      "legacy_name": "Item Size, Quality, and Economy Defaults",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "xsynpkwoxdbt6ahp",
+      "source_name": "How to Play and Coin Flip Checks",
+      "legacy_name": "How to Play and Coin Flip Checks",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "slg4m5xbyxrhojns",
+      "source_name": "Character Creation Process",
+      "legacy_name": "Character Creation Process",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "tebpg5nqrefw56al",
+      "source_name": "Daily Survival and Rest Upkeep",
+      "legacy_name": "Daily Survival and Rest Upkeep",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "mekqudqvld74v7n7",
+      "source_name": "WasteMaster Quick Reference",
+      "legacy_name": "WasteMaster Quick Reference",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-rules-reference",
+      "id": "t6scm6bqsjxuqwem",
+      "source_name": "Core Rules Page Index for Foundry Review",
+      "legacy_name": "Core Rules Page Index for Foundry Review",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "yexvuqw672qyfh5w",
+      "source_name": "(Standard) TC",
+      "legacy_name": "(Standard) TC",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "l6pbeakms55af3ho",
+      "source_name": "Purified Water",
+      "legacy_name": "Purified Water",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "a3ypnuwzsxab23yw",
+      "source_name": "Clean Rations",
+      "legacy_name": "Clean Rations",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "ms6hz2qhrgzaedml",
+      "source_name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+      "legacy_name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "vp6pb4elao4g44xp",
+      "source_name": "Plumes",
+      "legacy_name": "Plumes",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-economy-reference",
+      "id": "d97fedf330a07291",
+      "source_name": "Vendor Stock Generation Tables",
+      "legacy_name": "Vendor Stock Generation Tables",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-consumables-materials",
+      "id": "au46atgl56m6oavl",
+      "source_name": "Horizon Plank Tonic",
+      "legacy_name": "Planktonix Tonic",
+      "different_fields": [
+        ".flags.crichtonis.workbookSlug",
+        ".name",
+        ".system.automation.attackProfileName",
+        ".system.combatProfile.attackProfileName",
+        ".system.notes",
+        ".system.workbookFields.Name",
+        ".system.workbookFields.Notes"
+      ]
+    },
+    {
+      "pack": "crichtonis-consumables-materials",
+      "id": "wv5s3pqw2khuw4xi",
+      "source_name": "Horizon Crisp Sheets",
+      "legacy_name": "Brinecrisp Plank Sheets",
+      "different_fields": [
+        ".flags.crichtonis.workbookSlug",
+        ".name",
+        ".system.automation.attackProfileName",
+        ".system.combatProfile.attackProfileName",
+        ".system.notes",
+        ".system.workbookFields.Name",
+        ".system.workbookFields.Notes"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "mqpy6msdeibtvnwu",
+      "source_name": "Augmentations Reference",
+      "legacy_name": "Augmentations Reference",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "p33ie2auqn6h6xtc",
+      "source_name": "Liquid Metal Augment",
+      "legacy_name": "Liquid Metal Augment",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "rkt4s5p6qeeonake",
+      "source_name": "Augmented Companion Animal",
+      "legacy_name": "Augmented Companion Animal",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "afjmodqs7lcwhin7",
+      "source_name": "Brain Implant Choice",
+      "legacy_name": "Brain Implant Choice",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "asl6ohdr7fmsgeew",
+      "source_name": "Liquid Metal Augment (Kit Reference)",
+      "legacy_name": "Liquid Metal Augment (Kit Reference)",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "y3a7k37eo6xlnrw2",
+      "source_name": "Augmented Human Starting Augmentation Choice",
+      "legacy_name": "Augmented Human Starting Augmentation Choice",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ohir3dpqf6nvak45",
+      "source_name": "Damaged Implant or Augmentation Choice",
+      "legacy_name": "Damaged Implant or Augmentation Choice",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "upiveztghnuqurul",
+      "source_name": "Brain Implant",
+      "legacy_name": "Brain Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "akibc5n3xastfh3j",
+      "source_name": "Cerebral Implant",
+      "legacy_name": "Cerebral Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "lsefq3nqltmet5wk",
+      "source_name": "Synapsearm",
+      "legacy_name": "Synapsearm",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "om3w36ercitex4gk",
+      "source_name": "Power Core",
+      "legacy_name": "Power Core",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ckjubzq63hyex2lr",
+      "source_name": "Neural Link",
+      "legacy_name": "Neural Link",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "gfkigh57vtfccvqa",
+      "source_name": "Reactive Joints",
+      "legacy_name": "Reactive Joints",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "hli3wflfteoxwc4p",
+      "source_name": "Cybernetic Eye",
+      "legacy_name": "Cybernetic Eye",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "eucevncczurertsh",
+      "source_name": "Bionic Ear",
+      "legacy_name": "Bionic Ear",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "qy5d6bdbqft7wzk7",
+      "source_name": "Tactile Feedback Implant",
+      "legacy_name": "Tactile Feedback Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "aas7ty6oufgqlcwl",
+      "source_name": "Chemoreceptors",
+      "legacy_name": "Chemoreceptors",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "jz3fztyi25un4xnm",
+      "source_name": "Neural Translator",
+      "legacy_name": "Neural Translator",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "itfiahf4nszph5iz",
+      "source_name": "Memory Enhancement Chip",
+      "legacy_name": "Memory Enhancement Chip",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ydomstuppmn56wuf",
+      "source_name": "Armored Skin Overlay",
+      "legacy_name": "Armored Skin Overlay",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "adnatk7pf7kvethi",
+      "source_name": "Retractable Blade Arm",
+      "legacy_name": "Retractable Blade Arm",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "nbs7j5ot2zn4dnzt",
+      "source_name": "Biometric Weapon Link",
+      "legacy_name": "Biometric Weapon Link",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "xzrz6qgd4f5bc6pi",
+      "source_name": "Subdermal Grenade",
+      "legacy_name": "Subdermal Grenade",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "t7va6hkwgsm5u7th",
+      "source_name": "Nanite Healing Array",
+      "legacy_name": "Nanite Healing Array",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "fyaa45uqhxu6gjy3",
+      "source_name": "Synthetic Organ Replacement",
+      "legacy_name": "Synthetic Organ Replacement",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "g2cx7ugo76fxupj6",
+      "source_name": "Blood Filter Implant",
+      "legacy_name": "Blood Filter Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "hw3yz3zrh5rvrpvw",
+      "source_name": "Bio-monitor Implant",
+      "legacy_name": "Bio-monitor Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "bnoix6cwqms2ytym",
+      "source_name": "Subdermal Camouflage",
+      "legacy_name": "Subdermal Camouflage",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "a7wlioqdkcp2szwf",
+      "source_name": "Voice Mimicry Module",
+      "legacy_name": "Voice Mimicry Module",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "xdna3rwolpq6akvi",
+      "source_name": "Holographic Projector",
+      "legacy_name": "Holographic Projector",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ryhyqa35vddc6oql",
+      "source_name": "Neurojammer Implant",
+      "legacy_name": "Neurojammer Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "wnldlrzrmffia4cb",
+      "source_name": "Thermal Regulator",
+      "legacy_name": "Thermal Regulator",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "u3cvfty63vkua7ix",
+      "source_name": "Magnetic Grip Hands",
+      "legacy_name": "Magnetic Grip Hands",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "h447fzr2pq4zg7oz",
+      "source_name": "Telepathic Communicator",
+      "legacy_name": "Telepathic Communicator",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "cvxcfeuaedhszvbw",
+      "source_name": "Subvocal Microphone",
+      "legacy_name": "Subvocal Microphone",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "abmsvywxzxfeg7nf",
+      "source_name": "Swiss-arm Implant",
+      "legacy_name": "Swiss-arm Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "xs4dowkueqks65mo",
+      "source_name": "Retractable Grappling Hook",
+      "legacy_name": "Retractable Grappling Hook",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ayj2rsjdaifveh2g",
+      "source_name": "Augmented Reality Implant",
+      "legacy_name": "Augmented Reality Implant",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "lha2aexd6tnbc4oq",
+      "source_name": "Synth-music Composer",
+      "legacy_name": "Synth-music Composer",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "dbkdy2rrbycdivg3",
+      "source_name": "Subdermal ID Chip",
+      "legacy_name": "Subdermal ID Chip",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "ujdh7e22vlna2yv2",
+      "source_name": "Social Network Enhancer",
+      "legacy_name": "Social Network Enhancer",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-augmentations",
+      "id": "zyss4vn557gcqt4o",
+      "source_name": "Neural Lie Detector",
+      "legacy_name": "Neural Lie Detector",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "sozvzujwavixne5c",
+      "source_name": "Tier 1 Mutation Reference Template",
+      "legacy_name": "Tier 1 Mutation Reference Template",
+      "different_fields": [
+        ".img",
+        ".system.applyOnDrop"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "oaaqrk4nbsws24gg",
+      "source_name": "Bulky",
+      "legacy_name": "Bulky",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "z5vrky6mu3hjeg33",
+      "source_name": "Enhanced Musculature",
+      "legacy_name": "Enhanced Musculature",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "adcp3hnnub46byaz",
+      "source_name": "Hulking",
+      "legacy_name": "Hulking",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "afyzaj43brl3bhl2",
+      "source_name": "Appendage",
+      "legacy_name": "Appendage",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "cupidr5p3gtth3oa",
+      "source_name": "Extra Limb",
+      "legacy_name": "Extra Limb",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "jby7cvlpux7ysxco",
+      "source_name": "Multiple Limbs",
+      "legacy_name": "Multiple Limbs",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "knypsafqiitvlxfy",
+      "source_name": "Cancerous Growths",
+      "legacy_name": "Cancerous Growths",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "acodas6uxm4widoz",
+      "source_name": "Regenerative Tissue",
+      "legacy_name": "Regenerative Tissue",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "dewnwh2ag3a7jtl7",
+      "source_name": "Lizard Man",
+      "legacy_name": "Lizard Man",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "aubwlnadv32x6nph",
+      "source_name": "Bioluminescent Organs",
+      "legacy_name": "Bioluminescent Organs",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "tatzmdfzpu45uzt7",
+      "source_name": "Gaping Maw",
+      "legacy_name": "Gaping Maw",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "nlrhtrilvupyagda",
+      "source_name": "Sashimi",
+      "legacy_name": "Sashimi",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "p75rcu3uypvj777r",
+      "source_name": "Sensitive Ears",
+      "legacy_name": "Sensitive Ears",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "ahwiweefzkofrewp",
+      "source_name": "Sonic Hearing",
+      "legacy_name": "Sonic Hearing",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "awzbsrqgakcfqxnc",
+      "source_name": "Echolocation",
+      "legacy_name": "Echolocation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "nnl354jc7j5xyfea",
+      "source_name": "Thermal Reception",
+      "legacy_name": "Thermal Reception",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "x2tint5onytd55oh",
+      "source_name": "Infrared Vision",
+      "legacy_name": "Infrared Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "gjz72nlbhe4dnkjj",
+      "source_name": "Elastic Skin",
+      "legacy_name": "Elastic Skin",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "ri26pbw3uyixctci",
+      "source_name": "Malleable Body",
+      "legacy_name": "Malleable Body",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "a3gulgaankqfrk3d",
+      "source_name": "Stretchable Limbs",
+      "legacy_name": "Stretchable Limbs",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "jr5ro7iuhklc5xdl",
+      "source_name": "Radiation Emission",
+      "legacy_name": "Radiation Emission",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "iqkkmdwbhuevnhlp",
+      "source_name": "Energy Absorption",
+      "legacy_name": "Energy Absorption",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "rw6tuanjazelxzwk",
+      "source_name": "Glowing",
+      "legacy_name": "Glowing",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "ases325nwharsryn",
+      "source_name": "Photosynthesis",
+      "legacy_name": "Photosynthesis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "ah2ueysav2jhxajy",
+      "source_name": "Pheromone Control",
+      "legacy_name": "Pheromone Control",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "mbiq3igxort7hbmm",
+      "source_name": "Parasitic Regeneration",
+      "legacy_name": "Parasitic Regeneration",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "sn4xkyraxw2s3wtw",
+      "source_name": "Precognition",
+      "legacy_name": "Precognition",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "lq2jvfwu4t5cm3ar",
+      "source_name": "Telepathy",
+      "legacy_name": "Telepathy",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "azo6ggzxt3e4jve4",
+      "source_name": "Psychic Illusions",
+      "legacy_name": "Psychic Illusions",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "cj55p37qujxpn6b6",
+      "source_name": "Adaptation",
+      "legacy_name": "Adaptation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "amyrmd6t4gkngtdp",
+      "source_name": "Extreme Adaptation",
+      "legacy_name": "Extreme Adaptation",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "evy5c6gvttarcetl",
+      "source_name": "Secretions",
+      "legacy_name": "Secretions",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "rf6fssuezeyuuxkj",
+      "source_name": "Slimed",
+      "legacy_name": "Slimed",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "dpugepxmb32pohnm",
+      "source_name": "Amphibious Respiration",
+      "legacy_name": "Amphibious Respiration",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "s5dwu3uuo3ukalk2",
+      "source_name": "Amphibious Form",
+      "legacy_name": "Amphibious Form",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "qxltcqouwp3evauq",
+      "source_name": "Callus",
+      "legacy_name": "Callus",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "ny6llzlyqjgxldu2",
+      "source_name": "Dermal Plates",
+      "legacy_name": "Dermal Plates",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "wedglhrmjjaxg5s2",
+      "source_name": "Hardened Carapace",
+      "legacy_name": "Hardened Carapace",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "lvndvx2d4mjtjmp3",
+      "source_name": "Skin Flaps",
+      "legacy_name": "Skin Flaps",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "cdicgyzybpqf2ldg",
+      "source_name": "Rigid Skin",
+      "legacy_name": "Rigid Skin",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "tzhlm6ruxifvxkra",
+      "source_name": "Bug Eyed",
+      "legacy_name": "Bug Eyed",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "z54fe6pbzn5pnhqt",
+      "source_name": "Farsight Vision",
+      "legacy_name": "Farsight Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "jkjnc33h2cafm37w",
+      "source_name": "360-Degree Vision",
+      "legacy_name": "360-Degree Vision",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "nyoszx7gr43d4z7d",
+      "source_name": "Myiasis",
+      "legacy_name": "Myiasis",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "wg2quu6zsx6525xt",
+      "source_name": "Delicious",
+      "legacy_name": "Delicious",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-mutations",
+      "id": "wioiotajoszw2ogu",
+      "source_name": "Host",
+      "legacy_name": "Host",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "019076e6ad1da3bf",
+      "source_name": "The Dustwilds",
+      "legacy_name": "The Dustwilds",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "d6fe70bc927b4b9f",
+      "source_name": "Kingdom of Johan",
+      "legacy_name": "Kingdom of Johan",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "0cb39a1dfc3c500d",
+      "source_name": "Ferldar",
+      "legacy_name": "Ferldar",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "ccdcb1b1a2ac6276",
+      "source_name": "Toralden",
+      "legacy_name": "Toralden",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "0d393906e0957cfc",
+      "source_name": "New Hope Landing",
+      "legacy_name": "New Hope Landing",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "112c31c27d1201e3",
+      "source_name": "Deepski",
+      "legacy_name": "Deepski",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "fd72e68f716cd2c2",
+      "source_name": "The Greenbelt",
+      "legacy_name": "The Greenbelt",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "e050ebeb0bef5502",
+      "source_name": "MacPhersons Refuge",
+      "legacy_name": "MacPhersons Refuge",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "8268eb49e524604c",
+      "source_name": "The Scar",
+      "legacy_name": "The Scar",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "088eef8353a4bf0f",
+      "source_name": "Cutburg",
+      "legacy_name": "Cutburg",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "d3565c833f8ffb05",
+      "source_name": "Bounties Peril",
+      "legacy_name": "Bounties Peril",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "c945febf9ccaeeb1",
+      "source_name": "The Whispering Roots",
+      "legacy_name": "The Whispering Roots",
+      "different_fields": [
+        ".img"
+      ]
+    },
+    {
+      "pack": "crichtonis-settlements",
+      "id": "99146410b08af822",
+      "source_name": "The Trade Tribes",
+      "legacy_name": "The Trade Tribes",
+      "different_fields": [
+        ".img"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<section class="cric-guide">
+  <header class="cric-guide__header">
+    <h2>Creation Instructions</h2>
+    <p>Use this window as the Crichtonis-specific checklist while building a new survivor on Foundry VTT 14.360.</p>
+  </header>
+  <div class="cric-guide__scroll">
+    {{#each sections as |section|}}
+      <section class="cric-panel cric-guide__panel">
+        <h3>{{section.title}}</h3>
+        <ul class="cric-guide__list">
+          {{#each section.bullets as |bullet|}}<li>{{bullet}}</li>{{/each}}
+        </ul>
+      </section>
+    {{/each}}
+
+    <section class="cric-panel cric-guide__panel">
+      <h3>Current Selection Summary</h3>
+      <ul class="cric-guide__list">
+        {{#each summary as |pair|}}<li><strong>{{pair.[0]}}:</strong> {{pair.[1]}}</li>{{/each}}
+      </ul>
+    </section>
+
+    <section class="cric-panel cric-guide__panel">
+      <h3>Build Warnings</h3>
+      {{#if warnings.length}}
+        <ul class="cric-guide__list">{{#each warnings as |warning|}}<li>{{warning}}</li>{{/each}}</ul>
+      {{else}}
+        <p>No build warnings are currently present.</p>
+      {{/if}}
+    </section>
+  </div>
+</section>

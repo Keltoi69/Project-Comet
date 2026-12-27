@@ -1,0 +1,447 @@
+[
+  {
+    "_id": "5fb4232f41b2dfa4",
+    "name": "Thunderhorse",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "system": {
+      "vehicle": {
+        "vehicleType": "Thunderhorse",
+        "crew": "1 rider",
+        "capacity": "40 lb light cargo",
+        "handling": "fast / risky",
+        "terrain": "road, wasteland flats",
+        "fuel": "Gem-powered engine",
+        "cargoNotes": "Small panniers only",
+        "moduleNotes": "AI balance and combat assist",
+        "conditionNotes": "Track propulsion and controls."
+      },
+      "asset": {
+        "kind": "vehicle",
+        "role": "AI-assisted wasteland motorbike",
+        "subtype": "mechanical mount",
+        "controlMode": "player-and-wm"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 4,
+        "resistance": 5,
+        "precision": 4,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 100,
+        "effectiveSpeed": 100,
+        "travelSpeed": 100,
+        "dodgeDistance": 50
+      },
+      "encumbrance": {
+        "capacity": 40,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 40,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [
+          "Modern Kings"
+        ],
+        "commandLanguage": "voice/AI link",
+        "understandsSpeech": true,
+        "speaks": true,
+        "reads": false,
+        "telepathicLink": false,
+        "personality": "Thrill-seeking AI companion."
+      },
+      "assetSystems": {
+        "componentProfile": "vehicle",
+        "components": [
+          "controls",
+          "hullFrame",
+          "propulsionLeft",
+          "propulsionRight",
+          "cargoCouplings"
+        ],
+        "fuelGemContext": "vehicle",
+        "combatActions": [
+          "movement",
+          "chase",
+          "ramming",
+          "gemExhaust",
+          "breakdown"
+        ]
+      },
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "legacyCompendiumId": "thunderhorse001"
+      }
+    }
+  },
+  {
+    "_id": "c7e612dfd05c0b0c",
+    "name": "Aether Glider",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "system": {
+      "vehicle": {
+        "vehicleType": "Aether Glider",
+        "crew": "1 pilot",
+        "capacity": "light satchel cargo",
+        "handling": "aerial maneuvers",
+        "terrain": "air",
+        "fuel": "Aetheric lift / gem support",
+        "cargoNotes": "Minimal cargo; pilot-focused craft",
+        "moduleNotes": "Wings, rigging, control vanes",
+        "conditionNotes": "Track controls and lift surfaces."
+      },
+      "asset": {
+        "kind": "vehicle",
+        "role": "Aetheric pilot craft",
+        "subtype": "aerial craft",
+        "controlMode": "player-and-wm"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 3,
+        "resistance": 4,
+        "precision": 5,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 60,
+        "effectiveSpeed": 60,
+        "travelSpeed": 60,
+        "dodgeDistance": 30
+      },
+      "encumbrance": {
+        "capacity": 25,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 25,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [],
+        "commandLanguage": "pilot controls",
+        "understandsSpeech": false,
+        "speaks": false,
+        "reads": false,
+        "telepathicLink": false,
+        "personality": "Craft bond notes are held by the pilot."
+      },
+      "assetSystems": {
+        "componentProfile": "vehicle",
+        "components": [
+          "controls",
+          "frame",
+          "liftSurfaceLeft",
+          "liftSurfaceRight",
+          "cargoCouplings"
+        ],
+        "fuelGemContext": "vehicle",
+        "combatActions": [
+          "movement",
+          "chase",
+          "breakdown"
+        ]
+      },
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "legacyCompendiumId": "aetherglider001"
+      }
+    }
+  },
+  {
+    "_id": "8473f7a3c7c7d864",
+    "name": "Loader Frame",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "system": {
+      "vehicle": {
+        "vehicleType": "Loader Frame",
+        "crew": "1 operator",
+        "capacity": "600 lb lift/cargo support",
+        "handling": "slow / powerful",
+        "terrain": "ground, ruins",
+        "fuel": "installed upgrades / tools / gems",
+        "cargoNotes": "Heavy lift rigging and attached scrap pack",
+        "moduleNotes": "2 upgrade capacity; installed components",
+        "conditionNotes": "Track frame, controls, and propulsion/actuators."
+      },
+      "asset": {
+        "kind": "vehicle",
+        "role": "Lifter suit / mech frame",
+        "subtype": "loader-frame",
+        "controlMode": "player-and-wm"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 8,
+        "resistance": 6,
+        "precision": 2,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 15,
+        "effectiveSpeed": 15,
+        "travelSpeed": 15,
+        "dodgeDistance": 7
+      },
+      "encumbrance": {
+        "capacity": 600,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 600,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [
+          "Modern Kings"
+        ],
+        "commandLanguage": "operator interface",
+        "understandsSpeech": true,
+        "speaks": false,
+        "reads": true,
+        "telepathicLink": false,
+        "personality": "On-board assistant if equipped."
+      },
+      "assetSystems": {
+        "componentProfile": "vehicle",
+        "components": [
+          "controls",
+          "frame",
+          "leftActuator",
+          "rightActuator",
+          "cargoRigging"
+        ],
+        "fuelGemContext": "loaderFrameUpgrade",
+        "combatActions": [
+          "movement",
+          "ramming",
+          "cargoHazard",
+          "breakdown"
+        ]
+      },
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "legacyCompendiumId": "loaderframe001"
+      }
+    }
+  },
+  {
+    "_id": "39a90c204ef2debc",
+    "name": "Merchant Cart",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "items": [],
+    "system": {
+      "vehicle": {
+        "vehicleType": "cart",
+        "crew": 1,
+        "passengers": 2,
+        "capacity": 600,
+        "handling": 1,
+        "terrain": "road/wasteland",
+        "fuel": "beast-drawn"
+      },
+      "asset": {
+        "kind": "vehicle",
+        "subtype": "cart",
+        "componentProfile": "vehicle",
+        "gemContext": "vehicle"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 3,
+        "resistance": 4,
+        "precision": 1,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 15
+      },
+      "encumbrance": {
+        "capacity": 600
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true
+      }
+    }
+  },
+  {
+    "_id": "82870296e590fa05",
+    "name": "Scrapyard Buggy",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "items": [],
+    "system": {
+      "vehicle": {
+        "vehicleType": "ground-vehicle",
+        "crew": 1,
+        "passengers": 3,
+        "capacity": 400,
+        "handling": 3,
+        "terrain": "wasteland",
+        "fuel": "salvaged fuel or gem conversion"
+      },
+      "asset": {
+        "kind": "vehicle",
+        "subtype": "ground-vehicle",
+        "componentProfile": "vehicle",
+        "gemContext": "vehicle"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 5,
+        "resistance": 4,
+        "precision": 3,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 45
+      },
+      "encumbrance": {
+        "capacity": 400
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true
+      }
+    }
+  },
+  {
+    "_id": "cdc595085c2f1cf8",
+    "name": "Aetherial Caravel",
+    "type": "vehicle",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "items": [],
+    "system": {
+      "vehicle": {
+        "vehicleType": "air-vehicle",
+        "crew": 3,
+        "passengers": 8,
+        "capacity": 1200,
+        "handling": 2,
+        "terrain": "sky",
+        "fuel": "aetheric/gem systems"
+      },
+      "asset": {
+        "kind": "vehicle",
+        "subtype": "air-vehicle",
+        "componentProfile": "vehicle",
+        "gemContext": "vehicle"
+      },
+      "attributes": {
+        "mind": 0,
+        "power": 6,
+        "resistance": 7,
+        "precision": 2,
+        "tact": 0
+      },
+      "movement": {
+        "speed": 60
+      },
+      "encumbrance": {
+        "capacity": 1200
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "economy": {
+        "valueTC": 0,
+        "wmAdjudicated": true,
+        "currenciesAccepted": [
+          "TC",
+          "water",
+          "rations",
+          "barter"
+        ],
+        "saleable": false
+      }
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true
+      }
+    }
+  }
+]

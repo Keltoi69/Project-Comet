@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+globalThis.CONST={ACTIVE_EFFECT_CHANGE_TYPES:{ADD:2}};
+const {naturalDamage}=await import('../module/services/comet-natural-service.mjs');
+const {changeTracker}=await import('../module/services/comet-campaign-service.mjs');
+const {CometMutationService}=await import('../module/services/comet-mutation-service.mjs');
+const {CometCreatureService}=await import('../module/services/comet-creature-service.mjs');
+let n=0;const test=(name,fn)=>{fn();console.log('PASS '+name);n++}
+for(const [p,f,s,expected] of [[2,'Stinger','small',1],[3,'Bite','small',1],[9,'Body Slam','massive',6],[9,'Claws','large',5],[6,'Claws','ordinary',3],[5,'Stinger','ordinary',2],[7,'Horns/Tusks','large',4],[0,'Bite','small',1]])test('D137 '+p+' '+f+' '+s,()=>assert.equal(naturalDamage(p,f,s),expected));
+test('Unapproved size rejected',()=>assert.throws(()=>naturalDamage(8,'Claws','gargantuan')));
+test('D187 explicit clock history',()=>{const s=changeTracker({}, {kind:'clock',key:'Ruins',max:4,value:2,reason:'Confirmed trigger'});assert.equal(s['clock:Ruins'].value,2);assert.equal(s['clock:Ruins'].history[0].before,0)});
+test('D187 undo restores recorded value',()=>{let s=changeTracker({}, {kind:'clock',key:'Ruins',max:4,value:2,reason:'Confirmed trigger'});s=changeTracker(s,{kind:'clock',key:'Ruins',max:4,value:2,reason:'Correction',undo:true});assert.equal(s['clock:Ruins'].value,0);assert.equal(s['clock:Ruins'].history.length,2)});
+test('D188 Heat cannot exceed five',()=>assert.throws(()=>changeTracker({}, {kind:'heat',key:'Refuge',max:10,value:6,reason:'confirmed'})));
+test('D188 rejects missing reason',()=>assert.throws(()=>changeTracker({}, {kind:'heat',key:'Refuge',max:5,value:2,reason:''})));
+let flags={};
+globalThis.game={user:{isGM:true},time:{worldTime:100}};
+const actor={items:[{type:'mutation',name:'Energy Absorption'}],getFlag:(_,k)=>flags[k],setFlag:async(_,k,v)=>{flags[k]=v},unsetFlag:async(_,k)=>{delete flags[k]}};
+await CometMutationService.onAttackDamage(actor,1);await CometMutationService.onAttackDamage(actor,1);
+assert.equal(flags.radiologicalCharge.points,1);console.log('PASS actual attack damage hook carries odd remainder');n++;
+flags.cometTemporalMovement={encounter:'c',pending:true,source:'s'};
+await CometCreatureService.startTurn(actor,{id:'c',round:2});assert.equal(flags.cometTemporalMovement.active,true);
+await CometCreatureService.endTurn(actor,{id:'c',round:2});assert.equal(flags.cometTemporalMovement,undefined);console.log('PASS D163 next-turn lifecycle');n++;
+const actors=['adversaries','companion-creatures'].flatMap(f=>JSON.parse(fs.readFileSync(new URL('../compendium-source/'+f+'.json',import.meta.url))));
+test('All 21 creature approvals marked',()=>assert.equal(actors.filter(a=>a.flags?.crichtonis?.cometNaturalDecision).length,21));
+test('Natural profile illustrated base HP matches formula',()=>{for(const a of actors)for(const i of a.items??[])if(i.flags?.crichtonis?.cometNatural){const p=i.flags.crichtonis.cometNatural;assert.equal(i.system.damage,naturalDamage(a.system.attributes.power,p.form,p.size))}});
+console.log(n+' checkpoint 03 tests passed.');

@@ -1,0 +1,266 @@
+[
+  {
+    "_id": "4f5159b99e40e697",
+    "name": "Handout A: Road Warning Scrap",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "074ed24576624da4",
+        "name": "Handout A: Road Warning Scrap",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>The lower road saves two days if the mountain lets you keep them. Do not camp under the broken pillars. Do not answer voices after dark. If you see bone on the rail, turn around unless you are paid enough to die thirsty.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 554–555",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "f47d1784696de79a",
+    "name": "Handout B: Captive Tally",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "607de2826ac98268",
+        "name": "Handout B: Captive Tally",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Five cups for the cage. Two for fighters. One for the sick if Halda sees. None for the man who bit Krag. Mara says the water lock has a pipe under it. Alix says the pipe goes somewhere old. I say pipes go where people drown.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 556–557",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "4aebbf16b07738fe",
+    "name": "Handout C: Old Intake Sign",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "cfa86d947a99af8d",
+        "name": "Handout C: Old Intake Sign",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>PERD-I-TION INDUSTRIAL DETENTION AND RECLAMATION ANNEX. PRESENT AUTHORIZATION. REMAIN IN ASSIGNED POSTURE. FAILURE TO COMPLY DELAYS RATION REVIEW.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 558–559",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "8fe19dca12a9f863",
+    "name": "Handout D: Halda Warning Marks",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "ec701433a15a19e6",
+        "name": "Handout D: Halda Warning Marks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Three ash lines under a rust spiral means the machine has spoken recently. A circle with no bottom means do not sleep near that door. A handprint with the thumb scraped away means somebody went below and came back wrong.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 560–561",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "488145b47dbda506",
+    "name": "Handout E: Dr. Alix Partial Translation",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "76c47eed99e3f7eb",
+        "name": "Handout E: Dr. Alix Partial Translation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>It is not a temple. It is intake, labor assignment, chemical restraint, ration control, and emergency containment. I do not know how much of it still works. I know enough to say that if it calls you compliant, run anyway.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 562–563",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "9cb7036a44f6d036",
+    "name": "Handout F: PERD-I-TION Emergency Output",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "debbe971de8a6127",
+        "name": "Handout F: PERD-I-TION Emergency Output",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>CHAIN OF COMMAND CONFLICT. UNAUTHORIZED CONGREGATION DETECTED. PRODUCTIVE BODY COUNT BELOW MINIMUM. RATION LOCK HELD PENDING COMPLIANCE. CONTAINMENT GAS AVAILABLE.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 564–565",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "0f9d1d37470e125a",
+    "name": "Handout G: Water Lock Tally Sheet",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "28c420acbd6266fc",
+        "name": "Handout G: Water Lock Tally Sheet",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Fighters first when the crowd is watching. Sick only by Halda mark. Children after guard cups unless Grev is present. Do not record overflow. Do not discuss the lower pipe.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 566–567",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "2da883f56f8b3e85",
+    "name": "Handout H: Rael’s Sermon Fragment",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "b380cfe9e802db2f",
+        "name": "Handout H: Rael’s Sermon Fragment",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>The Voice counts what Brutok hides. The pit is not hunger. It is sorting. The buried sun warms the worthy. The unprocessed will become citizens when the old doors open.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 568–569",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "f6b980de40a87d90",
+    "name": "Handout I: Processing Facility Label",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "1742a079c7f347c9",
+        "name": "Handout I: Processing Facility Label",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>RECOVERABLE MATERIAL STREAM. WATER RECLAMATION PRIORITY. ORGANIC MASS TO NUTRITIONAL PRODUCT LINE AFTER CONTAMINATION SCREENING. PRODUCTIVE LOSS BELOW ACCEPTABLE THRESHOLD.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 570–571",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "971d0b3f850e7baa",
+    "name": "Handout J: Public Truth Transcript",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "3ea4b478032d4b17",
+        "name": "Handout J: Public Truth Transcript",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>PERD-I-TION INDUSTRIAL DETENTION AND RECLAMATION ANNEX. PURPOSE: INTAKE, LABOR ASSIGNMENT, CHEMICAL RESTRAINT, RATION CONTROL, EMERGENCY CONTAINMENT, AND RECLAMATION OF NONPRODUCTIVE MATERIAL.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 572–573",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "888a8d193ca557e3",
+    "name": "Handout K: Continuity Cache Fragment",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "648d23807d6ae20e",
+        "name": "Handout K: Continuity Cache Fragment",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>CONTINUITY QUEUE: local authority unreachable. Archive integrity damaged. Command absent. Command inferred. One package remains pending transfer. Do not interrupt evacuation.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx paragraph 575–576",
+        "cometPlayerHandout": true
+      }
+    }
+  }
+]

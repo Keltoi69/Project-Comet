@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "7f5941996e718ada",
+    "name": "The Kelp and Kettle (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R2",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "a0350f1e28eee3e0",
+    "name": "The Bilge Lantern (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R3",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "82738fd4d093b87d",
+    "name": "Mara’s Sink Office (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R4",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "f9c86d4204bcae99",
+    "name": "Tide Market (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R5",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "f8c70bdc06bfac8c",
+    "name": "Dockside Medic (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R6",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "1f468f90860f2b41",
+    "name": "South Reed Path (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T8 R7",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  }
+]

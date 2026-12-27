@@ -1,0 +1,718 @@
+{
+  "record_count": 100,
+  "unique_legacy_ids": 100,
+  "records": [
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Static Communion Tier 1",
+      "old": "psy-static-communion-tier-1",
+      "new": "d61c9e676f4007d8"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Static Communion Tier 2",
+      "old": "psy-static-communion-tier-2",
+      "new": "8c85292e2d82b03f"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Static Communion Tier 3",
+      "old": "psy-static-communion-tier-3",
+      "new": "c1a701794e6835f8"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Memory Graft Tier 1",
+      "old": "psy-memory-graft-tier-1",
+      "new": "e0de8aed84722789"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Memory Graft Tier 2",
+      "old": "psy-memory-graft-tier-2",
+      "new": "f356a614d8ba7318"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Memory Graft Tier 3",
+      "old": "psy-memory-graft-tier-3",
+      "new": "d963eded03a95868"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Radiation Sense Tier 1",
+      "old": "psy-radiation-sense-tier-1",
+      "new": "c2fdcd4cc6fad0c0"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Radiation Sense Tier 2",
+      "old": "psy-radiation-sense-tier-2",
+      "new": "c4cf0b8733bbfdd7"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Radiation Sense Tier 3",
+      "old": "psy-radiation-sense-tier-3",
+      "new": "40ffbaa00e616374"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Bioelectric Command Tier 1",
+      "old": "psy-bioelectric-command-tier-1",
+      "new": "17b4fa8c74bc1027"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Bioelectric Command Tier 2",
+      "old": "psy-bioelectric-command-tier-2",
+      "new": "8a84acb6991b530a"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Bioelectric Command Tier 3",
+      "old": "psy-bioelectric-command-tier-3",
+      "new": "cb93dd42b4835d38"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Dreamwalking Tier 1",
+      "old": "psy-dreamwalking-tier-1",
+      "new": "90bbcfc8533828ac"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Dreamwalking Tier 2",
+      "old": "psy-dreamwalking-tier-2",
+      "new": "930b76e53af27e72"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Dreamwalking Tier 3",
+      "old": "psy-dreamwalking-tier-3",
+      "new": "fcdcd36582226175"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Probability Flicker Tier 1",
+      "old": "psy-probability-flicker-tier-1",
+      "new": "6915c1196e913ef3"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Probability Flicker Tier 2",
+      "old": "psy-probability-flicker-tier-2",
+      "new": "38e5259f9bd95557"
+    },
+    {
+      "source": "crichtonis/compendium-source/psy-powers.json",
+      "parent": "",
+      "name": "Probability Flicker Tier 3",
+      "old": "psy-probability-flicker-tier-3",
+      "new": "e02c219a6927ca7e"
+    },
+    {
+      "source": "crichtonis/compendium-source/languages-reference.json",
+      "parent": "",
+      "name": "Broken Trade Talk",
+      "old": "broken-trade-tal",
+      "new": "86409c54d629b68a"
+    },
+    {
+      "source": "crichtonis/compendium-source/languages-reference.json",
+      "parent": "",
+      "name": "Local Language (WM Generated)",
+      "old": "local-language-w",
+      "new": "5bfd633f1be4eee8"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "Trade Towne Neutral Appraiser",
+      "old": "vendor-trade-towne-neutral-appraiser",
+      "new": "f9691e0f8c5e22af"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Appraisal Chit",
+      "old": "appraisalchit0",
+      "new": "4adbe9ad08cff9df"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Trade Ledger Copy",
+      "old": "tradeledgercop1",
+      "new": "926e4ca2cb2a95e3"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Neutral Trade License",
+      "old": "neutraltradeli2",
+      "new": "0dcc2279818ef345"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Standard TC Plate",
+      "old": "standardtcplat3",
+      "new": "5c66a2b1657a124e"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Clean Water Flask",
+      "old": "cleanwaterflas4",
+      "new": "5e06d2ccbc196922"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Ration Bar",
+      "old": "rationbar5",
+      "new": "74718519b57e1efd"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Currency Weights Kit",
+      "old": "currencyweight6",
+      "new": "b40ddf037f6679e5"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-trade-towne-neutral-appraiser",
+      "name": "Seal Wax and Quills",
+      "old": "sealwaxandquil7",
+      "new": "575ea92b0e00ed50"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "Dustwilds Water Broker",
+      "old": "vendor-dustwilds-water-broker",
+      "new": "d7f720763a2a5ac3"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Clean Water Skin",
+      "old": "cleanwaterskin0",
+      "new": "15cf180ad03d70af"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Ceramic Water Jug",
+      "old": "ceramicwaterju1",
+      "new": "2c869e98fa6cda69"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Filter Resin Cake",
+      "old": "filterresincak2",
+      "new": "2ac3575393322aa0"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Rain Collector Tarp",
+      "old": "raincollectort3",
+      "new": "78cecebfc105a12f"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Water Purification Tablets",
+      "old": "waterpurificat4",
+      "new": "10a7a80abdcae24b"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Sealed Nutrient Paste Tube",
+      "old": "sealednutrient5",
+      "new": "f9b1905ce069e159"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Distillers Pack",
+      "old": "distillerspack6",
+      "new": "adf6d5d66a7f0f21"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-dustwilds-water-broker",
+      "name": "Guarded Water Delivery",
+      "old": "guardedwaterde7",
+      "new": "51d9749c89cf5d1c"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "Greenbelt Bio-Market Grower",
+      "old": "vendor-greenbelt-bio-market-grower",
+      "new": "354842a761b85340"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Fresh Produce Bundle",
+      "old": "freshproducebu0",
+      "new": "d9b99c147771a50d"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Seed Pouch",
+      "old": "seedpouch1",
+      "new": "dcdf03e7063fa347"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Herbal Poultice Bundle",
+      "old": "herbalpoultice2",
+      "new": "206a0366c6416be1"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Growers Journal Copy",
+      "old": "growersjournal3",
+      "new": "137b92a39825578c"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Filter Resin Cake",
+      "old": "filterresincak4",
+      "new": "9565c22d37bda787"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Planting Tools",
+      "old": "plantingtools5",
+      "new": "9b08b820a615a819"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Clean Rations",
+      "old": "cleanrations6",
+      "new": "dd7fc42d00b3757d"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-greenbelt-bio-market-grower",
+      "name": "Soil Sample Kit",
+      "old": "soilsamplekit7",
+      "new": "423035fa3e860ce9"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "Cutburg Black Market Surgeon",
+      "old": "vendor-cutburg-black-market-surgeon",
+      "new": "0b7935d865615d5d"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Dubious Prepared Chem Dose",
+      "old": "dubiousprepare0",
+      "new": "6f964ef3a1ef050b"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Purge Charcoal Pack",
+      "old": "purgecharcoalp1",
+      "new": "eba97495e8a9e9d3"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Crichtonium Bracket",
+      "old": "crichtoniumbra2",
+      "new": "375e3c364fb98674"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Bone Saw",
+      "old": "bonesaw3",
+      "new": "8c6e546ca85ef657"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Black Market Surgery",
+      "old": "blackmarketsur4",
+      "new": "dbfc2ed0683abd9a"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Recovered Augment Part",
+      "old": "recoveredaugme5",
+      "new": "222c0ca806cf59d8"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Sedative Dose",
+      "old": "sedativedose6",
+      "new": "de5ce915657c107c"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-cutburg-black-market-surgeon",
+      "name": "Questionable Limb Graft",
+      "old": "questionableli7",
+      "new": "f1a7a781bd9bb978"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "Bounties Peril Dockside Quartermaster",
+      "old": "vendor-bounties-peril-dockside-quartermaster",
+      "new": "fe07f17a775654f4"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Dockside Ammo Bundle",
+      "old": "docksideammobu0",
+      "new": "6d443a2900dd6c75"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Boarding Axe",
+      "old": "boardingaxe1",
+      "new": "aad40651f63cb466"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Rope Coil",
+      "old": "ropecoil2",
+      "new": "a64c3a3c0281a64d"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Patchwork Armor Panel",
+      "old": "patchworkarmor3",
+      "new": "c06e40a0cb737ec8"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Repair Supplies",
+      "old": "repairsupplies4",
+      "new": "0e401dab8b76d18f"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Sailcloth Pack",
+      "old": "sailclothpack5",
+      "new": "73021cdeddbf899c"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Signal Flare",
+      "old": "signalflare6",
+      "new": "30954fbf58c187af"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-bounties-peril-dockside-quartermaster",
+      "name": "Privateer Map Scrap",
+      "old": "privateermapsc7",
+      "new": "975059fa2e4f2852"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "",
+      "name": "MacPhersons Sink Salvage Factor",
+      "old": "vendor-macphersons-sink-salvage-factor",
+      "new": "93345186a2075a0e"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Salvage Diver Kit",
+      "old": "salvagediverki0",
+      "new": "89031d6029fbb632"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Rebreather Filter",
+      "old": "rebreatherfilt1",
+      "new": "e94ff92aa70593ec"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Rustproof Tool Wrap",
+      "old": "rustprooftoolw2",
+      "new": "b93066c3ef8e9426"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Recovered Circuit Board",
+      "old": "recoveredcircu3",
+      "new": "c269d8dc98397526"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Waterproof Satchel",
+      "old": "waterproofsatc4",
+      "new": "46d83b5a808caa7a"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Sink Relic Fragment",
+      "old": "sinkrelicfragm5",
+      "new": "dae1791ab9c2a3e0"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Diving Line",
+      "old": "divingline6",
+      "new": "501fec43a4ed3f9e"
+    },
+    {
+      "source": "crichtonis/compendium-source/example-vendors.json",
+      "parent": "/vendor-macphersons-sink-salvage-factor",
+      "name": "Pump Repair Service",
+      "old": "pumprepairserv7",
+      "new": "e7c2f90235697b38"
+    },
+    {
+      "source": "crichtonis/compendium-source/vehicles-mechs.json",
+      "parent": "",
+      "name": "Thunderhorse",
+      "old": "thunderhorse001",
+      "new": "5fb4232f41b2dfa4"
+    },
+    {
+      "source": "crichtonis/compendium-source/vehicles-mechs.json",
+      "parent": "",
+      "name": "Aether Glider",
+      "old": "aetherglider001",
+      "new": "c7e612dfd05c0b0c"
+    },
+    {
+      "source": "crichtonis/compendium-source/vehicles-mechs.json",
+      "parent": "",
+      "name": "Loader Frame",
+      "old": "loaderframe001",
+      "new": "8473f7a3c7c7d864"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "On Fire / Burning",
+      "old": "onfire0000",
+      "new": "5736277c757575ab"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Starving",
+      "old": "starving0001",
+      "new": "ac2905d0d0ffbd82"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Dehydrated",
+      "old": "dehydrated0002",
+      "new": "2cae7fb23501577b"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Irradiated / Glowing Plague",
+      "old": "irradiated0003",
+      "new": "f80db666185a959d"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Dysentery",
+      "old": "dysentery0004",
+      "new": "669b59abc10aa91f"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Gangrene",
+      "old": "gangrene0005",
+      "new": "2fb32d9ac97da316"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Frostbite",
+      "old": "frostbite0006",
+      "new": "05a93d838c13177a"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Burned",
+      "old": "burned0007",
+      "new": "16d1cd4e60ff5d69"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Concussed",
+      "old": "concussed0008",
+      "new": "a0d8e82dc72b4ed6"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Head Trauma",
+      "old": "headtrauma0009",
+      "new": "7c561c733c7393ae"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Blinded",
+      "old": "blinded0010",
+      "new": "8699d84bd87e2c1c"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Invisible",
+      "old": "invisible0011",
+      "new": "2c567d5b05cfc013"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "In Darkness",
+      "old": "indarkness0013",
+      "new": "95e8a01fd02124cf"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Stunned",
+      "old": "stunned0015",
+      "new": "a5bcd47b4b355c7b"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Paralyzed",
+      "old": "paralyzed0016",
+      "new": "64a541c97616d545"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Poisoned",
+      "old": "poisoned0017",
+      "new": "05b6e4345cff8aa0"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Bleeding",
+      "old": "bleeding0018",
+      "new": "ad03fa3aec44588c"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Acid-Burned",
+      "old": "acidburned0019",
+      "new": "7cc69ebbfda069f8"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Mounted",
+      "old": "mounted0020",
+      "new": "375d1269d09d4a1e"
+    },
+    {
+      "source": "crichtonis/compendium-source/conditions.json",
+      "parent": "",
+      "name": "Airborne",
+      "old": "airborne0021",
+      "new": "c87b72d490fc19bd"
+    },
+    {
+      "source": "crichtonis/compendium-source/rules-reference.json",
+      "parent": "",
+      "name": "Psy Attribute Alias and Copyedit Note",
+      "old": "psyAttrAlias01091",
+      "new": "d310243e32355847"
+    },
+    {
+      "source": "crichtonis/compendium-source/companion-creatures.json",
+      "parent": "",
+      "name": "Delver Hound Companion",
+      "old": "delverhound000001",
+      "new": "807da679ed98cf16"
+    },
+    {
+      "source": "crichtonis/compendium-source/companion-creatures.json",
+      "parent": "",
+      "name": "Scrapper Drone",
+      "old": "scrapperdrone01",
+      "new": "ac3d5c3b1280f13d"
+    }
+  ],
+  "reference_files_updated": [
+    "crichtonis/data/equipment.json",
+    "crichtonis/compendium-source/psy-powers.json",
+    "crichtonis/compendium-source/languages-reference.json",
+    "crichtonis/compendium-source/settlements.json",
+    "crichtonis/compendium-source/example-vendors.json",
+    "crichtonis/compendium-source/vehicles-mechs.json",
+    "crichtonis/compendium-source/conditions.json",
+    "crichtonis/compendium-source/rules-reference.json",
+    "crichtonis/compendium-source/companion-creatures.json",
+    "modules/crichtonis-gear-box/compendium-source/catalog.json"
+  ]
+}

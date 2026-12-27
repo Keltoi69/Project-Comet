@@ -1,0 +1,35 @@
+{
+  "canonicalContexts": [
+    "toolUse",
+    "meleeWeaponSocket",
+    "rangedWeaponSocket",
+    "armorSocket",
+    "clothingSocket",
+    "vehicleMechSocket",
+    "robotGolem",
+    "vehicle",
+    "augmentationSocket",
+    "toilerAffinityUse",
+    "synapsearmGemSocket",
+    "weaponArmorSocket",
+    "arcaneFocusSocket",
+    "gemWandSocket",
+    "loaderFrameUpgrade",
+    "companionHarness",
+    "animalHarness",
+    "bondBands"
+  ],
+  "aliases": {
+    "vehicle": "vehicleMechSocket",
+    "vehicleMech": "vehicleMechSocket",
+    "robot": "robotGolem",
+    "golem": "robotGolem",
+    "companion": "companionHarness",
+    "harness": "companionHarness",
+    "animalHarness": "companionHarness",
+    "bondBands": "bondBands"
+  },
+  "vehicle": "vehicleMechSocket",
+  "robotGolem": "robotGolem",
+  "companionHarness": "companionHarness"
+}

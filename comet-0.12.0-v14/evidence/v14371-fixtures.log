@@ -1,0 +1,14 @@
+PASS Manifest and source IDs: crichtonis
+PASS Manifest and source IDs: crichtonis-gear-box
+PASS Manifest and source IDs: crichtonis-lights-in-the-deep
+PASS Manifest and source IDs: crichtonis-pit-of-perdition
+PASS Compendium UUID and package asset paths resolve
+PASS V14 effect change type and phase
+PASS V14 Region geometry for all five area shapes
+PASS Area writes Region, not removed document type; scopes to token level
+PASS DialogV2 captures live form and strips nested form
+PASS DialogV2 cancellation resolves promptly without accepted callback
+PASS 14.371 safe copy does not replace existing records or reuse primary IDs
+PASS Native tracker routes to coin check; does not reroll existing initiative
+PASS Turn automation declines non-designated WM
+PASS: 13 V14.371 static/fixture checks (not actual Foundry runtime).

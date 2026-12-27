@@ -1,0 +1,392 @@
+[
+  {
+    "_id": "1679c5cca756c689",
+    "name": "Silt Eel Pack",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "1aace538c1cdac8d",
+        "name": "Silt Eel Pack",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Silt Eel Pack</td></tr><tr><th>Role</th><td>Animal pack in flooded rooms</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 2, Precision 4, Tact 1, Speed 55 in water</td></tr><tr><th>Actions</th><td>Bite, tangle line, vanish into silt</td></tr><tr><th>Special Pressure</th><td>Attracted by blood, light, or panic in water.</td></tr><tr><th>Morale</th><td>Flees if two are badly hurt or bright light fills the water.</td></tr><tr><th>Aftermath</th><td>Eel meat, teeth, warning that something larger may feed nearby.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "67d07a70835aa472",
+    "name": "Security Spider Swarm",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "a65e008308fae625",
+        "name": "Security Spider Swarm",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Security Spider Swarm</td></tr><tr><th>Role</th><td>Old machine swarm</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 2, Precision 4, Tact 1, Speed 45 climbing</td></tr><tr><th>Actions</th><td>Cut line, swarm exposed limb, block narrow passage</td></tr><tr><th>Special Pressure</th><td>Acts on intrusion logic. Can be distracted by correct maintenance signal.</td></tr><tr><th>Morale</th><td>Scatters if command node or Host link is broken.</td></tr><tr><th>Aftermath</th><td>Sensor eyes, little blades, access clue, damaged power cells.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "afb0832eb9a47bc9",
+    "name": "Damaged Victory Hall Host",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "c6ca17a8ccec8d2b",
+        "name": "Damaged Victory Hall Host",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Damaged Victory Hall Host</td></tr><tr><th>Role</th><td>Robot host and social machine encounter</td></tr><tr><th>Attributes</th><td>Mind 3, Power 2, Resistance 4, Precision 3, Tact 2, Speed 20</td></tr><tr><th>Actions</th><td>Call security, slam counter gate, dispense dangerous prize, misclassify visitors</td></tr><tr><th>Special Pressure</th><td>Treats characters as child-citizens, staff, traitors, or emergency responders.</td></tr><tr><th>Morale</th><td>Stops if authority category is satisfied, power is cut, or face unit is destroyed.</td></tr><tr><th>Aftermath</th><td>Host cap, voice box, ticket logic core, proof recording.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "4410466d87961a8d",
+    "name": "Hall Maintenance Drone",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "dcef479a7520747a",
+        "name": "Hall Maintenance Drone",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Hall Maintenance Drone</td></tr><tr><th>Role</th><td>Small old service machine</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 3, Precision 3, Tact 1, Speed 35</td></tr><tr><th>Actions</th><td>Weld, shock, clamp, seal door</td></tr><tr><th>Special Pressure</th><td>Tries to repair damage by sealing rooms with people still inside.</td></tr><tr><th>Morale</th><td>Withdraws to maintenance slit when damaged.</td></tr><tr><th>Aftermath</th><td>Tool arm, little battery, repair tags.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "5c2aa9c8e8d28cd7",
+    "name": "Rival Salvage Crew",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "f94a7a190b23f7bc",
+        "name": "Rival Salvage Crew",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Rival Salvage Crew</td></tr><tr><th>Role</th><td>Humanoid opposition</td></tr><tr><th>Attributes</th><td>Mind 3, Power 3, Resistance 3, Precision 3, Tact 2, Speed 40</td></tr><tr><th>Actions</th><td>Threaten, cut line, grab proof, use crossbow or knife if desperate</td></tr><tr><th>Special Pressure</th><td>Wants proof and profit, not a fair fight.</td></tr><tr><th>Morale</th><td>Breaks if leader falls, air runs low, or they are offered a better story.</td></tr><tr><th>Aftermath</th><td>Gear, route notes, stolen contract, wounded survivor.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "a04a6e181926e537",
+    "name": "Kellon Marek",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "a786f5f15322e086",
+        "name": "Kellon Marek",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Kellon Marek</td></tr><tr><th>Role</th><td>Named old-hand captain</td></tr><tr><th>Attributes</th><td>Mind 3, Power 3, Resistance 4, Precision 4, Tact 3, Speed 45</td></tr><tr><th>Actions</th><td>Ambush, knife, sabotage, command crew</td></tr><tr><th>Special Pressure</th><td>Use only if you want the Maurice story’s old predator alive in the present.</td></tr><tr><th>Morale</th><td>Retreats when proof or witnesses threaten him more than combat helps.</td></tr><tr><th>Aftermath</th><td>Private map, cut line, old tokens, names of buyers.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 7. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 7,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "7f7b87ac29707c0c",
+    "name": "Henrick Saul",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "b5f62579bf11e507",
+        "name": "Henrick Saul",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Henrick Saul</td></tr><tr><th>Role</th><td>Named salvage bruiser</td></tr><tr><th>Attributes</th><td>Mind 2, Power 4, Resistance 4, Precision 3, Tact 2, Speed 40</td></tr><tr><th>Actions</th><td>Pry bar, grapple, shove, body block</td></tr><tr><th>Special Pressure</th><td>Works best as Kellon’s force or as a survivor who can be turned.</td></tr><tr><th>Morale</th><td>Breaks if isolated and offered a way to blame Kellon.</td></tr><tr><th>Aftermath</th><td>Pry bar, heavy hook, diving scars, useful cowardice.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 8. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 8,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "075c4c785c30b781",
+    "name": "Swamp Mire-Leaper",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "3fc3f9c8a30273f5",
+        "name": "Swamp Mire-Leaper",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Swamp Mire-Leaper</td></tr><tr><th>Role</th><td>Optional shore predator</td></tr><tr><th>Attributes</th><td>Mind 2, Power 3, Resistance 3, Precision 4, Tact 1, Speed 50</td></tr><tr><th>Actions</th><td>Leap, bite, drag into reeds</td></tr><tr><th>Special Pressure</th><td>Use on the water road only if the session needs teeth before the Hall.</td></tr><tr><th>Morale</th><td>Flees fire, deep injury, or bad odds.</td></tr><tr><th>Aftermath</th><td>Hide, meat, parasite risk, warning Root-Hush was right about disturbed water.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 46, row 9. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 46,
+        "row": 9,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "7f273d05801fa159",
+    "name": "Harl is vindicated publicly",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "240b07b1ebc12aba",
+        "name": "Harl is vindicated publicly",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Outcome</th><td>Harl is vindicated publicly</td></tr><tr><th>Reward</th><td>Harl pays with his tokens, rings, sealed box, and public gratitude. Party gains honest reputation.</td></tr><tr><th>Cost</th><td>Mara and Orven may treat them as dangerous. Old-hand crews dislike them.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 50, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 50,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "0375b7d34b5819ab",
+    "name": "Mara controls the proof",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "939dd305c156d897",
+        "name": "Mara controls the proof",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Outcome</th><td>Mara controls the proof</td></tr><tr><th>Reward</th><td>Better gear credit, TC, and future salvage offers.</td></tr><tr><th>Cost</th><td>The party is tied to her contracts and Root-Hush distrusts them.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 50, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 50,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "8ca29ed3e5de752f",
+    "name": "Root-Hush receives the warning first",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "b323c65b7f2bb7b0",
+        "name": "Root-Hush receives the warning first",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Outcome</th><td>Root-Hush receives the warning first</td></tr><tr><th>Reward</th><td>Guidance, ecological knowledge, safer water route, possible healing aid.</td></tr><tr><th>Cost</th><td>MacPhersons accuses party of hiding profitable proof.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 50, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 50,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "62a997264ff178b2",
+    "name": "The party keeps the proof",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "79733b626e568c21",
+        "name": "The party keeps the proof",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Outcome</th><td>The party keeps the proof</td></tr><tr><th>Reward</th><td>Leverage, future adventure hooks, and bargaining power.</td></tr><tr><th>Cost</th><td>Everyone suspects them, and the proof may wake old interest.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 50, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 50,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "5446e69747d9bc15",
+    "name": "The Hall is sealed or destroyed",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "6829bc0393074a41",
+        "name": "The Hall is sealed or destroyed",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Outcome</th><td>The Hall is sealed or destroyed</td></tr><tr><th>Reward</th><td>Immediate danger lowers and Root-Hush approval rises.</td></tr><tr><th>Cost</th><td>Lost salvage, angry crews, and unanswered questions remain below.</td></tr></tbody></table><p>Source: crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx, table 50, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx",
+        "table": 50,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  }
+]

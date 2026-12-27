@@ -1,0 +1,26 @@
+@layer crichtonis.exceptions {
+  .cric-sheet--finalized .sheet-tabs,
+  .cric-sheet--finalized .sheet-tabs.tabs,
+  .cric-sheet--finalized .tabs {
+    border: 0;
+    box-shadow: none;
+  }
+
+  .cric-sheet--finalized .sheet-body > .tab,
+  .cric-sheet--creation .sheet-body > .tab {
+    margin: 0;
+  }
+
+  .cric-sheet .editor,
+  .cric-sheet prose-mirror,
+  .cric-sheet .tox,
+  .cric-sheet .journal-entry-page {
+    min-height: 14rem;
+  }
+
+  .cric-sheet .window-content,
+  .creation-wizard-app .window-content,
+  .creation-guide-app .window-content {
+    overflow: hidden;
+  }
+}

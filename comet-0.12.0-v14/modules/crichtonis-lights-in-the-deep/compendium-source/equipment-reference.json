@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "c88e5c53e2668458",
+    "name": "Pry Bar",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "7f78890df6508b22",
+        "name": "Pry Bar",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R8 (optional WM equipment choice, not grant)</p><p>@UUID[Compendium.crichtonis.crichtonis-core-equipment.Item.lkhehhfty4lxyrsk]{Pry Bar}</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometBaseSourceUuid": "Compendium.crichtonis.crichtonis-core-equipment.Item.lkhehhfty4lxyrsk",
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R8 (optional WM equipment choice, not grant)"
+      }
+    }
+  }
+]

@@ -1,0 +1,710 @@
+@layer crichtonis.actor-layout {
+  .cric-sheet {
+    padding: var(--cric-space-4);
+    min-height: 100%;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    box-sizing: border-box;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .cric-sheet__body {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    gap: var(--cric-space-4);
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+  }
+
+  .cric-sheet__page {
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .cric-sheet__page.active,
+  .cric-sheet__page:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cric-space-4);
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: var(--cric-space-2);
+    scrollbar-gutter: stable;
+  }
+
+  .cric-sheet__page[hidden] { display: none !important; }
+
+  .cric-sheet__tabs {
+    display: flex;
+    gap: var(--cric-space-2);
+  }
+
+  .cric-paper-tabs .item {
+    gap: var(--cric-space-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 2.4rem;
+    padding: var(--cric-space-2) var(--cric-space-3);
+    border-radius: var(--cric-radius-md);
+    border: 1px solid var(--cric-border-strong);
+    background: linear-gradient(180deg, rgba(76, 56, 36, 0.92), rgba(44, 33, 22, 0.92));
+    color: #f0e3cf;
+    text-align: center;
+  }
+
+  .cric-paper-tabs .item.active {
+    background: linear-gradient(180deg, var(--cric-accent), var(--cric-accent-strong));
+    color: var(--cric-accent-contrast);
+  }
+
+  .cric-sheet--creation {
+    flex-direction: column;
+  }
+
+  .cric-sheet--creation .cric-sheet__tabs {
+    order: -1;
+    flex-direction: row;
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .cric-sheet--creation .cric-sheet__body { flex: 1 1 auto; }
+
+  .cric-sheet--finalized {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch;
+    justify-content: stretch;
+    gap: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .cric-sheet--finalized .cric-sheet__body,
+  .cric-sheet--finalized .sheet-body {
+    order: 1;
+    flex: 1 1 auto;
+    width: auto;
+    max-width: calc(100% - var(--cric-tab-width) - var(--cric-space-4));
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cric-sheet--finalized .cric-sheet__tabs,
+  .cric-sheet--finalized .sheet-tabs,
+  .cric-sheet--finalized nav.sheet-tabs {
+    order: 2;
+    flex: 0 0 var(--cric-tab-width) !important;
+    width: var(--cric-tab-width) !important;
+    min-width: var(--cric-tab-width) !important;
+    max-width: var(--cric-tab-width) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-self: stretch;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: var(--cric-space-2);
+    padding-left: var(--cric-space-2);
+    border-left: 1px solid var(--cric-border-soft);
+    border-bottom: 0 !important;
+    margin: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .cric-sheet--finalized .sheet-tabs > .item,
+  .cric-sheet--finalized .cric-sheet__tabs > .item {
+    width: 100%;
+    min-width: 0;
+    flex: 0 0 auto;
+  }
+
+  .cric-sheet--finalized .sheet-tabs.tabs,
+  .cric-sheet--finalized nav.sheet-tabs {
+    writing-mode: horizontal-tb;
+  }
+
+  .cric-sheet--finalized .cric-sheet__page {
+    height: 100%;
+  }
+
+  .cric-sheet--finalized .sheet-body,
+  .cric-sheet--finalized .cric-sheet__body,
+  .cric-sheet--finalized .cric-sheet__page,
+  .cric-sheet--finalized .tab.cric-tab-scroll.active,
+  .cric-sheet--finalized .tab.cric-tab-scroll:not([hidden]) {
+    min-height: 0;
+  }
+
+  .cric-sheet--finalized .cric-core-hero-panel {
+    padding: var(--cric-space-3);
+  }
+
+  .cric-sheet--finalized .cric-core-page-header .cric-paper-identity {
+    grid-template-columns: minmax(96px, var(--cric-overview-portrait)) minmax(0, 1fr);
+    gap: var(--cric-space-3);
+  }
+
+  .cric-sheet--finalized .cric-core-page-header .profile-img {
+    max-width: var(--cric-overview-portrait);
+  }
+
+  .cric-sheet--finalized .cric-core-page-header,
+  .cric-sheet--finalized .cric-core-page-header .cric-label-box,
+  .cric-sheet--finalized .cric-core-page-header .cric-name-line {
+    font-size: var(--cric-overview-font);
+  }
+
+  .cric-sheet--finalized .cric-core-page-header .cric-label-emphasis {
+    font-size: var(--cric-overview-label);
+  }
+
+  .cric-sheet--finalized .cric-core-page-header .cric-label-box,
+  .cric-sheet--finalized .cric-core-page-header .cric-name-line {
+    padding: 0;
+  }
+
+  .cric-sheet--finalized .cric-core-page-header input,
+  .cric-sheet--finalized .cric-core-page-header select {
+    min-height: 26px;
+    padding: var(--cric-overview-box-padding);
+    font-size: var(--cric-overview-font);
+  }
+
+  .cric-sheet--finalized .cric-tab-scroll::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .cric-sheet--finalized .cric-tab-scroll::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: rgba(120, 88, 52, 0.45);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+}
+
+
+@layer crichtonis.actor-layout {
+  .cric-ui-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    line-height: 1;
+    min-width: 1.1rem;
+  }
+
+  .cric-paper-tabs .item span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@layer crichtonis.actor-layout {
+  .cric-sheet--finalized > .sheet-body > .tab[data-group='primary'][hidden] { display: none !important; }
+  .cric-sheet--finalized > .sheet-body > .tab[data-group='primary'].active {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  .cric-sheet--finalized > .sheet-tabs {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(180deg, rgba(12, 9, 18, 0.94), rgba(18, 12, 22, 0.98));
+  }
+}
+
+
+/* 0.10.20 finalized shell */
+.cric-sheet {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.cric-sheet .cric-sheet-shell {
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+.cric-sheet--finalized .cric-sheet-shell {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: var(--cric-space-4, 1rem);
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+.cric-sheet--finalized .cric-sheet__body {
+  flex: 1 1 calc(100% - var(--cric-tab-width, 11rem) - var(--cric-space-4, 1rem));
+  min-width: 0;
+  min-height: 0;
+  width: calc(100% - var(--cric-tab-width, 11rem) - var(--cric-space-4, 1rem));
+  max-width: calc(100% - var(--cric-tab-width, 11rem) - var(--cric-space-4, 1rem));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.cric-sheet--finalized .cric-sheet__tabs {
+  flex: 0 0 var(--cric-tab-width, 11rem);
+  width: var(--cric-tab-width, 11rem);
+  min-width: var(--cric-tab-width, 11rem);
+  max-width: var(--cric-tab-width, 11rem);
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.cric-sheet--finalized .cric-sheet__tabs .item {
+  display: flex;
+  width: 100%;
+}
+.cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"] {
+  display: none;
+  min-height: 0;
+}
+.cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"].active {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@layer crichtonis.actor-layout {
+  .window-app.actor .window-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .window-app.actor .window-content > form.cric-sheet {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .cric-sheet,
+  .cric-sheet-shell,
+  .cric-sheet__body,
+  .cric-sheet__page,
+  .cric-sheet__content {
+    min-width: 0;
+    min-height: 0;
+    box-sizing: border-box;
+  }
+
+  .cric-sheet--creation {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .cric-sheet--creation .cric-sheet-shell,
+  .cric-sheet--creation .cric-sheet__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .cric-sheet--creation .cric-sheet__page[data-tab="creation"] {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: var(--cric-space-2);
+    scrollbar-gutter: stable;
+  }
+
+  .cric-sheet--finalized {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .cric-sheet--finalized .cric-sheet-shell {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) var(--cric-tab-width, 11rem);
+    gap: var(--cric-space-4, 1rem);
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    align-items: stretch;
+  }
+
+  .cric-sheet--finalized .cric-sheet__body {
+    display: flex;
+    flex-direction: column;
+    width: auto !important;
+    max-width: none !important;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .cric-sheet--finalized .cric-sheet__tabs,
+  .cric-sheet--finalized .sheet-tabs[data-group="primary"] {
+    order: 2;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: var(--cric-tab-width, 11rem) !important;
+    min-width: var(--cric-tab-width, 11rem) !important;
+    max-width: var(--cric-tab-width, 11rem) !important;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0 0 0 var(--cric-space-2);
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-left: 1px solid var(--cric-border-soft);
+    border-bottom: 0;
+    scrollbar-gutter: stable;
+  }
+
+  .cric-sheet--finalized .cric-sheet__tabs .item,
+  .cric-sheet--finalized .sheet-tabs[data-group="primary"] .item {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    flex: 0 0 auto;
+  }
+
+  .cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"] {
+    display: none;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"].active,
+  .cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"]:not([hidden]) {
+    display: flex !important;
+    flex-direction: column;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: var(--cric-space-2);
+    scrollbar-gutter: stable;
+  }
+
+  .cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"] > .cric-panel:last-child {
+    margin-bottom: var(--cric-space-2);
+  }
+}
+
+
+/* 0.10.21 health figure restore */
+.cric-health-panel {
+  min-height: 0;
+}
+
+.cric-health-panel .cric-row-between {
+  align-items: baseline;
+  gap: var(--cric-space-2, 0.5rem);
+}
+
+.cric-health-figure {
+  position: relative;
+  min-height: 560px;
+  padding: 0.75rem;
+  border-radius: var(--cric-radius-lg, 16px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.08));
+  border: 1px solid var(--cric-border-soft, rgba(255,255,255,0.22));
+}
+
+.cric-health-stage {
+  position: relative;
+  min-height: 520px;
+  height: 100%;
+}
+
+.cric-health-silhouette {
+  position: absolute;
+  inset: 2.75rem 18% 2rem 18%;
+}
+
+.cric-health-body {
+  position: absolute;
+  display: block;
+  background: rgba(245, 241, 233, 0.9);
+  border: 3px solid rgba(55, 39, 24, 0.72);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.cric-health-body.head {
+  width: 20%;
+  height: 16%;
+  left: 40%;
+  top: 0;
+  border-radius: 999px;
+}
+
+.cric-health-body.torso {
+  width: 24%;
+  height: 40%;
+  left: 38%;
+  top: 16%;
+  border-radius: 1.4rem;
+}
+
+.cric-health-body.arm {
+  width: 26%;
+  height: 9%;
+  top: 22%;
+  border-radius: 999px;
+}
+
+.cric-health-body.arm.left { left: 12%; }
+.cric-health-body.arm.right { right: 12%; }
+
+.cric-health-body.hand {
+  width: 10%;
+  height: 9%;
+  top: 21.5%;
+  border-radius: 999px;
+}
+
+.cric-health-body.hand.left { left: 3%; }
+.cric-health-body.hand.right { right: 3%; }
+
+.cric-health-body.leg {
+  width: 11%;
+  height: 28%;
+  top: 55%;
+  border-radius: 999px;
+}
+
+.cric-health-body.leg.left { left: 39%; }
+.cric-health-body.leg.right { right: 39%; }
+
+.cric-health-body.foot {
+  width: 13%;
+  height: 9%;
+  top: 83%;
+  border-radius: 999px;
+}
+
+.cric-health-body.foot.left { left: 37%; }
+.cric-health-body.foot.right { right: 37%; }
+
+.cric-health-connectors {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cric-health-line {
+  position: absolute;
+  display: block;
+  background: rgba(68, 46, 22, 0.72);
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.12);
+}
+
+.cric-health-line.line-head {
+  width: 2px;
+  height: 2.35rem;
+  left: 50%;
+  top: 2.45rem;
+  transform: translateX(-50%);
+}
+
+.cric-health-line.line-left-arm {
+  width: 3.15rem;
+  height: 2px;
+  left: 4.9rem;
+  top: 10.75rem;
+}
+
+.cric-health-line.line-right-arm {
+  width: 3.15rem;
+  height: 2px;
+  right: 4.9rem;
+  top: 10.75rem;
+}
+
+.cric-health-line.line-torso {
+  width: 2px;
+  height: 3.4rem;
+  left: 50%;
+  top: 9.6rem;
+  transform: translateX(-50%);
+}
+
+.cric-health-line.line-left-leg {
+  width: 2px;
+  height: 3.7rem;
+  left: 33.8%;
+  bottom: 7.95rem;
+}
+
+.cric-health-line.line-right-leg {
+  width: 2px;
+  height: 3.7rem;
+  right: 33.8%;
+  bottom: 7.95rem;
+}
+
+.cric-health-line.line-hands-feet {
+  width: 2px;
+  height: 2.45rem;
+  left: 50%;
+  bottom: 2.75rem;
+  transform: translateX(-50%);
+}
+
+.cric-health-node {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  width: 5rem;
+  min-height: 3.5rem;
+  padding: 0.35rem 0.4rem;
+  background: rgba(253, 250, 244, 0.97);
+  border: 1px solid rgba(85, 61, 34, 0.82);
+  border-radius: 0.8rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+  text-align: center;
+  color: #2b1c0e;
+}
+
+.cric-health-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #2b1c0e;
+}
+
+.cric-health-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #2b1c0e;
+}
+
+.cric-health-node input[type='number'] {
+  width: 2.6rem;
+  min-width: 0;
+  height: 2rem;
+  padding: 0.15rem 0.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #f4efe5;
+  background: #121221;
+  border: 1px solid rgba(55, 39, 24, 0.72);
+  pointer-events: auto;
+}
+
+.cric-health-node small {
+  font-size: 0.76rem;
+  white-space: nowrap;
+  color: #5d4327;
+}
+
+.cric-health-panel .node-head { left: 50%; top: 0.3rem; transform: translateX(-50%); }
+.cric-health-panel .node-left-arm { left: 0.75rem; top: 9.1rem; }
+.cric-health-panel .node-right-arm { right: 0.75rem; top: 9.1rem; }
+.cric-health-panel .node-torso { left: 50%; top: 13rem; transform: translateX(-50%); }
+.cric-health-panel .node-left-leg { left: 23%; bottom: 5.2rem; }
+.cric-health-panel .node-right-leg { right: 23%; bottom: 5.2rem; }
+.cric-health-panel .node-hands-feet { left: 50%; bottom: 0.4rem; transform: translateX(-50%); width: 6.4rem; }
+
+@media (max-width: 1200px) {
+  .cric-health-figure {
+    min-height: 500px;
+  }
+
+  .cric-health-stage {
+    min-height: 460px;
+  }
+}
+
+
+/* v6 notes editors and reliable per-tab scrolling */
+.cric-sheet--finalized .cric-tab-scroll,
+.cric-sheet--finalized .cric-sheet__page,
+.cric-sheet--finalized .cric-sheet__body > .tab[data-group="primary"] {
+  max-height: 100%;
+  min-height: 0;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  scrollbar-gutter: stable;
+}
+
+.cric-sheet--finalized .cric-tab-scroll > .cric-panel,
+.cric-sheet--finalized .cric-sheet__page > .cric-panel {
+  flex: 0 0 auto;
+}
+
+.cric-notes-textarea {
+  display: block;
+  width: 100%;
+  min-height: 14rem;
+  resize: vertical;
+  border-radius: 0.75rem;
+  border: 1px solid var(--cric-border-soft, rgba(255,255,255,0.18));
+  background: rgba(8, 10, 20, 0.88);
+  color: #f2ede4;
+  padding: 0.875rem 1rem;
+  line-height: 1.45;
+  box-sizing: border-box;
+}
+
+.cric-notes-textarea--biography {
+  min-height: 12rem;
+}
+
+.cric-notes-textarea--notes,
+.cric-notes-textarea--wm {
+  min-height: 18rem;
+}
+
+.cric-notes-textarea:focus {
+  outline: 2px solid rgba(232, 191, 120, 0.8);
+  outline-offset: 1px;
+}

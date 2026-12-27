@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+**/LOCK
+**/LOG
+**/LOG.old
+*.tmp
+.DS_Store

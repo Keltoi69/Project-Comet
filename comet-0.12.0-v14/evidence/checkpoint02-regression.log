@@ -1,0 +1,17 @@
+PASS D14 incoming 8, cover loses 4, defender takes 4
+PASS D15 retains block before destruction
+PASS D17 sequential layers
+PASS D23 attack which misses cover
+PASS D23 override
+PASS D22 preturn dodge uses same round
+PASS D29 next round reset and overspend rejection
+PASS D178 strongest no stacking
+PASS D178 expiration of tier 2 but not tier 3
+PASS D178 documented restoration capped
+PASS shared cover persists across two repeated hits
+11 checkpoint 02 tests passed.
+PASS D65-M10 highest power tier only
+PASS D65-M03 physical and location-specific highest reduction
+PASS D65-M14 carry odd HP, cap and 24 hour suspension
+PASS D178 shield gate and tier-one exclusive modes
+15 total checkpoint 02 tests passed.

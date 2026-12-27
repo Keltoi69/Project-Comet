@@ -1,0 +1,34 @@
+source-manuscript: 37 primary, 37 embedded; exact key/value parity verified
+catalog: 479 primary, 479 embedded; exact key/value parity verified
+equipment-items: 3 primary, 0 embedded; exact key/value parity verified
+PASS: 3 packs; 519 primary and 516 embedded records. No rule/world changes.
+source-manuscript: 37 primary, 37 embedded; exact key/value parity verified
+catalog: 479 primary, 479 embedded; exact key/value parity verified
+equipment-items: 3 primary, 0 embedded; exact key/value parity verified
+PASS: 3 packs; 519 primary and 516 embedded records. No rule/world changes.
+source-manuscript: 131 primary, 131 embedded; exact key/value parity verified
+encounter-reference: 13 primary, 13 embedded; exact key/value parity verified
+adventure-actors: 8 primary, 0 embedded; exact key/value parity verified
+player-handouts: 7 primary, 7 embedded; exact key/value parity verified
+location-scenes: 6 primary, 0 embedded; exact key/value parity verified
+equipment-reference: 1 primary, 1 embedded; exact key/value parity verified
+PASS: 6 packs; 166 primary and 152 embedded records. No rule/world changes.
+source-manuscript: 131 primary, 131 embedded; exact key/value parity verified
+encounter-reference: 13 primary, 13 embedded; exact key/value parity verified
+adventure-actors: 8 primary, 0 embedded; exact key/value parity verified
+player-handouts: 7 primary, 7 embedded; exact key/value parity verified
+location-scenes: 6 primary, 0 embedded; exact key/value parity verified
+equipment-reference: 1 primary, 1 embedded; exact key/value parity verified
+PASS: 6 packs; 166 primary and 152 embedded records. No rule/world changes.
+source-manuscript: 18 primary, 18 embedded; exact key/value parity verified
+encounter-reference: 41 primary, 41 embedded; exact key/value parity verified
+adventure-actors: 11 primary, 0 embedded; exact key/value parity verified
+player-handouts: 11 primary, 11 embedded; exact key/value parity verified
+location-scenes: 14 primary, 0 embedded; exact key/value parity verified
+PASS: 5 packs; 95 primary and 70 embedded records. No rule/world changes.
+source-manuscript: 18 primary, 18 embedded; exact key/value parity verified
+encounter-reference: 41 primary, 41 embedded; exact key/value parity verified
+adventure-actors: 11 primary, 0 embedded; exact key/value parity verified
+player-handouts: 11 primary, 11 embedded; exact key/value parity verified
+location-scenes: 14 primary, 0 embedded; exact key/value parity verified
+PASS: 5 packs; 95 primary and 70 embedded records. No rule/world changes.

@@ -1,0 +1,86 @@
+{
+  "id": "crichtonis-pit-of-perdition",
+  "title": "Pit of Perdition — Private Development Candidate",
+  "description": "Adventure source journals, actors, player handouts, and mapless scene staging. Private developmental content; live verification pending.",
+  "version": "0.12.0",
+  "compatibility": {
+    "minimum": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "crichtonis",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.12.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "source-manuscript",
+      "label": "Pit of Perdition (WM source draft)",
+      "path": "packs/source-manuscript",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    },
+    {
+      "name": "encounter-reference",
+      "label": "Pit of Perdition — encounter reference",
+      "path": "packs/encounter-reference",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    },
+    {
+      "name": "adventure-actors",
+      "label": "Pit of Perdition — sourced stat profiles",
+      "path": "packs/adventure-actors",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      },
+      "system": "crichtonis"
+    },
+    {
+      "name": "player-handouts",
+      "label": "Player handouts — WM preview; explicit reveal only",
+      "path": "packs/player-handouts",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    },
+    {
+      "name": "location-scenes",
+      "label": "Pit of Perdition — mapless location staging",
+      "path": "packs/location-scenes",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    }
+  ],
+  "authors": [
+    {
+      "name": "Project Comet / Crichtonis"
+    }
+  ],
+  "readme": "README.md",
+  "type": "module"
+}

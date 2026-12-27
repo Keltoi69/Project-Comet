@@ -1,0 +1,282 @@
+[
+  {
+    "_id": "67a8c5495d94aff0",
+    "name": "Silt Eel Pack",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 2,
+        "resistance": 2,
+        "precision": 4,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 55
+      },
+      "role": "Animal pack in flooded rooms",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R2",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Silt Eel Pack</td></tr><tr><th>Role</th><td>Animal pack in flooded rooms</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 2, Precision 4, Tact 1, Speed 55 in water</td></tr><tr><th>Actions</th><td>Bite, tangle line, vanish into silt</td></tr><tr><th>Special Pressure</th><td>Attracted by blood, light, or panic in water.</td></tr><tr><th>Morale</th><td>Flees if two are badly hurt or bright light fills the water.</td></tr><tr><th>Aftermath</th><td>Eel meat, teeth, warning that something larger may feed nearby.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "debb9bdec8c1ddc8",
+    "name": "Security Spider Swarm",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 2,
+        "resistance": 2,
+        "precision": 4,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 45
+      },
+      "role": "Old machine swarm",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R3",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Security Spider Swarm</td></tr><tr><th>Role</th><td>Old machine swarm</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 2, Precision 4, Tact 1, Speed 45 climbing</td></tr><tr><th>Actions</th><td>Cut line, swarm exposed limb, block narrow passage</td></tr><tr><th>Special Pressure</th><td>Acts on intrusion logic. Can be distracted by correct maintenance signal.</td></tr><tr><th>Morale</th><td>Scatters if command node or Host link is broken.</td></tr><tr><th>Aftermath</th><td>Sensor eyes, little blades, access clue, damaged power cells.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R3",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "d3e2d1e3c61f7e72",
+    "name": "Damaged Victory Hall Host",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 3,
+        "power": 2,
+        "resistance": 4,
+        "precision": 3,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 20
+      },
+      "role": "Robot host and social machine encounter",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R4",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Damaged Victory Hall Host</td></tr><tr><th>Role</th><td>Robot host and social machine encounter</td></tr><tr><th>Attributes</th><td>Mind 3, Power 2, Resistance 4, Precision 3, Tact 2, Speed 20</td></tr><tr><th>Actions</th><td>Call security, slam counter gate, dispense dangerous prize, misclassify visitors</td></tr><tr><th>Special Pressure</th><td>Treats characters as child-citizens, staff, traitors, or emergency responders.</td></tr><tr><th>Morale</th><td>Stops if authority category is satisfied, power is cut, or face unit is destroyed.</td></tr><tr><th>Aftermath</th><td>Host cap, voice box, ticket logic core, proof recording.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R4",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "d611fcd29d0d6b8e",
+    "name": "Hall Maintenance Drone",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 2,
+        "resistance": 3,
+        "precision": 3,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 35
+      },
+      "role": "Small old service machine",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R5",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Hall Maintenance Drone</td></tr><tr><th>Role</th><td>Small old service machine</td></tr><tr><th>Attributes</th><td>Mind 2, Power 2, Resistance 3, Precision 3, Tact 1, Speed 35</td></tr><tr><th>Actions</th><td>Weld, shock, clamp, seal door</td></tr><tr><th>Special Pressure</th><td>Tries to repair damage by sealing rooms with people still inside.</td></tr><tr><th>Morale</th><td>Withdraws to maintenance slit when damaged.</td></tr><tr><th>Aftermath</th><td>Tool arm, little battery, repair tags.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R5",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "965b39ac4b33359d",
+    "name": "Rival Salvage Crew",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 3,
+        "power": 3,
+        "resistance": 3,
+        "precision": 3,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 40
+      },
+      "role": "Humanoid opposition",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R6",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Rival Salvage Crew</td></tr><tr><th>Role</th><td>Humanoid opposition</td></tr><tr><th>Attributes</th><td>Mind 3, Power 3, Resistance 3, Precision 3, Tact 2, Speed 40</td></tr><tr><th>Actions</th><td>Threaten, cut line, grab proof, use crossbow or knife if desperate</td></tr><tr><th>Special Pressure</th><td>Wants proof and profit, not a fair fight.</td></tr><tr><th>Morale</th><td>Breaks if leader falls, air runs low, or they are offered a better story.</td></tr><tr><th>Aftermath</th><td>Gear, route notes, stolen contract, wounded survivor.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R6",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "953a37e997d675ee",
+    "name": "Kellon Marek",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 3,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 3
+      },
+      "movement": {
+        "speed": 45
+      },
+      "role": "Named old-hand captain",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R7",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Kellon Marek</td></tr><tr><th>Role</th><td>Named old-hand captain</td></tr><tr><th>Attributes</th><td>Mind 3, Power 3, Resistance 4, Precision 4, Tact 3, Speed 45</td></tr><tr><th>Actions</th><td>Ambush, knife, sabotage, command crew</td></tr><tr><th>Special Pressure</th><td>Use only if you want the Maurice story’s old predator alive in the present.</td></tr><tr><th>Morale</th><td>Retreats when proof or witnesses threaten him more than combat helps.</td></tr><tr><th>Aftermath</th><td>Private map, cut line, old tokens, names of buyers.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R7",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "5a3a4a2533691883",
+    "name": "Henrick Saul",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 4,
+        "resistance": 4,
+        "precision": 3,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 40
+      },
+      "role": "Named salvage bruiser",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R8",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Henrick Saul</td></tr><tr><th>Role</th><td>Named salvage bruiser</td></tr><tr><th>Attributes</th><td>Mind 2, Power 4, Resistance 4, Precision 3, Tact 2, Speed 40</td></tr><tr><th>Actions</th><td>Pry bar, grapple, shove, body block</td></tr><tr><th>Special Pressure</th><td>Works best as Kellon’s force or as a survivor who can be turned.</td></tr><tr><th>Morale</th><td>Breaks if isolated and offered a way to blame Kellon.</td></tr><tr><th>Aftermath</th><td>Pry bar, heavy hook, diving scars, useful cowardice.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R8",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  },
+  {
+    "_id": "ec1e92839d5c296e",
+    "name": "Swamp Mire-Leaper",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 3,
+        "resistance": 3,
+        "precision": 4,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 50
+      },
+      "role": "Optional shore predator",
+      "sourcePageRef": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R9",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Swamp Mire-Leaper</td></tr><tr><th>Role</th><td>Optional shore predator</td></tr><tr><th>Attributes</th><td>Mind 2, Power 3, Resistance 3, Precision 4, Tact 1, Speed 50</td></tr><tr><th>Actions</th><td>Leap, bite, drag into reeds</td></tr><tr><th>Special Pressure</th><td>Use on the water road only if the session needs teeth before the Hall.</td></tr><tr><th>Morale</th><td>Flees fire, deep injury, or bad odds.</td></tr><tr><th>Aftermath</th><td>Hide, meat, parasite risk, warning Root-Hush was right about disturbed water.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Source movement qualifier remains in notes."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx T46 R9",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": false
+      }
+    }
+  }
+]

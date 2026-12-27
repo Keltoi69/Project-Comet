@@ -1,0 +1,3264 @@
+[
+  {
+    "name": "Dust Mask",
+    "table": 45,
+    "row": 2,
+    "baseId": "allp2fhkrgnaknjq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "(Standard) TC",
+    "table": 45,
+    "row": 3,
+    "baseId": "yxubq5czhtcymybj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "AEther Workers Kit",
+    "table": 45,
+    "row": 4,
+    "baseId": "cb4dzneed4cwjdtp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "AR glasses for repair/analysis assistance",
+    "table": 45,
+    "row": 5,
+    "baseId": "azy6ufr75olr4khi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ablative Ceramic Plates",
+    "table": 45,
+    "row": 6,
+    "baseId": "iub5dbunlfsdhjgp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Aetheric Prayer Strip",
+    "table": 45,
+    "row": 7,
+    "baseId": "aess6dsx4f3fhwy4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ammo Bandolier",
+    "table": 45,
+    "row": 8,
+    "baseId": "pu5n7b5tm4umo5q6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ancient Knowledge Archives",
+    "table": 45,
+    "row": 9,
+    "baseId": "fhtyy23qm25uddbe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Arm Wraps",
+    "table": 45,
+    "row": 10,
+    "baseId": "bsl7vanxhhygxuzy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Arrow Quiver",
+    "table": 45,
+    "row": 11,
+    "baseId": "rdqmeuah4a7fa5ht",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Arrows",
+    "table": 45,
+    "row": 12,
+    "baseId": "slaqk534wea3kdzi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Art Supplies",
+    "table": 45,
+    "row": 13,
+    "baseId": "tfefnfzr5czcjvcs",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Artificing tools",
+    "table": 45,
+    "row": 14,
+    "baseId": "eahm4grs7xtokpv7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Artistic Token",
+    "table": 45,
+    "row": 15,
+    "baseId": "apkyjkke5a7vpx5e",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bandolier",
+    "table": 45,
+    "row": 16,
+    "baseId": "e2mkbdgmkah5xlln",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Basic Star Metal Alloy Suit",
+    "table": 45,
+    "row": 17,
+    "baseId": "ap3txg6rrvybne5p",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Battery Belt",
+    "table": 45,
+    "row": 18,
+    "baseId": "rjfo4pmqe3kikeux",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bayonet Sheath",
+    "table": 45,
+    "row": 19,
+    "baseId": "i2vgymvwno6buvzp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bedroll",
+    "table": 45,
+    "row": 20,
+    "baseId": "unxynj4ar5i5uczr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Big Gem",
+    "table": 45,
+    "row": 21,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Blade Wrap",
+    "table": 45,
+    "row": 22,
+    "baseId": "avqbdu7spyzlpbd7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Body Brand of Iron Breath",
+    "table": 45,
+    "row": 23,
+    "baseId": "k4tc4fr7x5gcwvqk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bolt Case",
+    "table": 45,
+    "row": 24,
+    "baseId": "jzlrqbjfpyjt4chq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bolts",
+    "table": 45,
+    "row": 25,
+    "baseId": "rgkyoiunhboufnts",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bone Saw",
+    "table": 45,
+    "row": 26,
+    "baseId": "g6ex6v7rxs5p3amj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Calligraphy Tools",
+    "table": 45,
+    "row": 27,
+    "baseId": "hhn2zjzgsno646yw",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Camp Cooking Kit",
+    "table": 45,
+    "row": 28,
+    "baseId": "a3tp5kdeugylbi53",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Canteen Sling",
+    "table": 45,
+    "row": 29,
+    "baseId": "awh4mb46orxpnflh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cartographers Tool Kit",
+    "table": 45,
+    "row": 30,
+    "baseId": "vveu5tvkhlotxiqi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ceramic Jugs",
+    "table": 45,
+    "row": 31,
+    "baseId": "s2e7fa5pmky4xde3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Chem Set",
+    "table": 45,
+    "row": 32,
+    "baseId": "iqawluan77dvvg5z",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Chest Harness",
+    "table": 45,
+    "row": 33,
+    "baseId": "qoh6syz3g4togur5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Climbing Boots",
+    "table": 45,
+    "row": 34,
+    "baseId": "rvnilqohgemm5rwc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Climbing Gear",
+    "table": 45,
+    "row": 35,
+    "baseId": "app3jbmgonopufdc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cloak",
+    "table": 45,
+    "row": 36,
+    "baseId": "kzpgqseowkq45xsq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Coin Pouch",
+    "table": 45,
+    "row": 37,
+    "baseId": "exxterfy4wgrhcps",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cold Weather Cloak",
+    "table": 45,
+    "row": 38,
+    "baseId": "enmznkhlodonyjbd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Compass",
+    "table": 45,
+    "row": 39,
+    "baseId": "avd6jjhbwstj6pka",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Contract Tube",
+    "table": 45,
+    "row": 40,
+    "baseId": "uzedizjnzokqh5am",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cooking Pot",
+    "table": 45,
+    "row": 41,
+    "baseId": "ezor67irl5np5nag",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cord",
+    "table": 45,
+    "row": 42,
+    "baseId": "j3vgagrotti45dkd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Costume Clothes",
+    "table": 45,
+    "row": 43,
+    "baseId": "bflwqj5aatlsexd7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Courtesan's Kit",
+    "table": 45,
+    "row": 44,
+    "baseId": "m3afaub7t2fcxnt7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Creature Compendium",
+    "table": 45,
+    "row": 45,
+    "baseId": "dh7qqhbqhvaf5ur4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Crichtonium brackets (2)",
+    "table": 45,
+    "row": 46,
+    "baseId": "m2ghsq3navs7dsvj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Data Slate",
+    "table": 45,
+    "row": 47,
+    "baseId": "abaltsr65tajp2lp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delver's Rod",
+    "table": 45,
+    "row": 48,
+    "baseId": "jnrk2axuibmxp5wh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Desert Wrap",
+    "table": 45,
+    "row": 49,
+    "baseId": "arn2mykoufwkfsxt",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Diagnostics Goggles",
+    "table": 45,
+    "row": 50,
+    "baseId": "oqgouvomyanyo7oh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Distillers pack",
+    "table": 45,
+    "row": 51,
+    "baseId": "jix6zheyenedb7yl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Drawing Stick (Communication Aid)",
+    "table": 45,
+    "row": 52,
+    "baseId": "aapginc3gfmzd4hl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Drop Leg Holster",
+    "table": 45,
+    "row": 53,
+    "baseId": "wxdxw5sfdtw3xejh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Dry Storage Wrap",
+    "table": 45,
+    "row": 54,
+    "baseId": "ujhv4tudtcatc7t7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Dust Hood",
+    "table": 45,
+    "row": 55,
+    "baseId": "id2ofs2ld3xzkcrl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Elbow Guards",
+    "table": 45,
+    "row": 56,
+    "baseId": "iiny7ieb5md73o3p",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Elegant clothes",
+    "table": 45,
+    "row": 57,
+    "baseId": "yc7ecacehikvfqbb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Emergency Rations",
+    "table": 45,
+    "row": 58,
+    "baseId": "adxpy5ypay2eivrv",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Energy Cell Rack",
+    "table": 45,
+    "row": 59,
+    "baseId": "p67m7odsdnjmhj4x",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Energy Cells",
+    "table": 45,
+    "row": 60,
+    "baseId": "wyho62nklxffcch7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Farming Robot",
+    "table": 45,
+    "row": 61,
+    "baseId": "aajt5iiic6vngx4h",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Feed Bag",
+    "table": 45,
+    "row": 62,
+    "baseId": "aghwhtqxki57shr7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Field Filter Kit",
+    "table": 45,
+    "row": 63,
+    "baseId": "d3dyas55u6cs6vkw",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Field Scope",
+    "table": 45,
+    "row": 64,
+    "baseId": "axeaeedowixp3hyu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Field Surgery Tools",
+    "table": 45,
+    "row": 65,
+    "baseId": "qs2cby5uxb5suzxp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Filter Mask Mk I",
+    "table": 45,
+    "row": 66,
+    "baseId": "a766havuafcj2qvd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Firearm Maintenance Tools",
+    "table": 45,
+    "row": 67,
+    "baseId": "gd2bpd7pgbcjt4l7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Firestarter Rod",
+    "table": 45,
+    "row": 68,
+    "baseId": "avysyw7q3bwfhzga",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "First Aid Kit",
+    "table": 45,
+    "row": 69,
+    "baseId": "tqfxfnuupnn4nyme",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Fishing Kit",
+    "table": 45,
+    "row": 70,
+    "baseId": "rdg7pusm5ffgeqvi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Flint and Tinder Kit",
+    "table": 45,
+    "row": 71,
+    "baseId": "akarac62mwdfaxri",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Folding Shovel",
+    "table": 45,
+    "row": 72,
+    "baseId": "ujoipnliik3l4ahn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Frame Pack",
+    "table": 45,
+    "row": 73,
+    "baseId": "dqrusbddsori2c6q",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Fused Medical Relic",
+    "table": 45,
+    "row": 74,
+    "baseId": "vza743m2iahak3rd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gas Mask",
+    "table": 45,
+    "row": 75,
+    "baseId": "a4ekxgnjcwgp5eje",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Socket Pendant",
+    "table": 45,
+    "row": 76,
+    "baseId": "a3o3ax4evn5ublvh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Workbench Tools",
+    "table": 45,
+    "row": 77,
+    "baseId": "sjk2tpqoaivdzwf5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Wrap Case",
+    "table": 45,
+    "row": 78,
+    "baseId": "agbbo755glzp7e4b",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem-Focus Gloves",
+    "table": 45,
+    "row": 79,
+    "baseId": "jf4m7unkb3j4hqmz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gloves",
+    "table": 45,
+    "row": 80,
+    "baseId": "jbhr44t4xiz52mr6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Glow Lantern",
+    "table": 45,
+    "row": 81,
+    "baseId": "yxhnlw2pbgii6zeu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Grapple Hook",
+    "table": 45,
+    "row": 82,
+    "baseId": "ah36fori2uyiwykr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Grappling Hook",
+    "table": 45,
+    "row": 83,
+    "baseId": "rn42h4x4ck4ym2fe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Graver",
+    "table": 45,
+    "row": 84,
+    "baseId": "n3sdka2ynnyy37tx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Graver Kit",
+    "table": 45,
+    "row": 85,
+    "baseId": "s6x5wnzpph6ig733",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Grip Brand of Returning Spark",
+    "table": 45,
+    "row": 86,
+    "baseId": "a2vkoio2pvyc7a4s",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ground Tarp",
+    "table": 45,
+    "row": 87,
+    "baseId": "ilminxg45ufjdfvk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Grower's Journal",
+    "table": 45,
+    "row": 88,
+    "baseId": "olxmqgka7xejk5ay",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Guard's Insignia",
+    "table": 45,
+    "row": 89,
+    "baseId": "k5ubzd7ij33i6ap5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hammer",
+    "table": 45,
+    "row": 90,
+    "baseId": "lh5l3i6qu67jd74q",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hand Hatchet",
+    "table": 45,
+    "row": 91,
+    "baseId": "q2jq7q67ub5tjxb7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hand Saw",
+    "table": 45,
+    "row": 92,
+    "baseId": "dhta2wjgr54wfiwb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hat",
+    "table": 45,
+    "row": 93,
+    "baseId": "zw6vn54fte52xzzd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hatchet",
+    "table": 45,
+    "row": 94,
+    "baseId": "a72kuoifz45v7ejv",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hazmat Cloak",
+    "table": 45,
+    "row": 95,
+    "baseId": "phavpp7uy7df2olx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Heraldic seal",
+    "table": 45,
+    "row": 96,
+    "baseId": "wnmebb32ivr27n5g",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Herbal Pouch",
+    "table": 45,
+    "row": 97,
+    "baseId": "w4a7lsm44t5if4qm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Herbalists Kit",
+    "table": 45,
+    "row": 98,
+    "baseId": "me7e33nzzxhlqvtz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Holographic Education Modules",
+    "table": 45,
+    "row": 99,
+    "baseId": "nebisvq75paegsy5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Hunting Bow",
+    "table": 45,
+    "row": 100,
+    "baseId": "tafmmkzs5dcpsl2s",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Identification Badge Clip",
+    "table": 45,
+    "row": 101,
+    "baseId": "rynfhhnoqblfvb5q",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Improvised Weapon",
+    "table": 45,
+    "row": 102,
+    "baseId": "z2r7flhecavt763c",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ink",
+    "table": 45,
+    "row": 103,
+    "baseId": "zqjxp5jxopzbi6x3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Insulated Lining",
+    "table": 45,
+    "row": 104,
+    "baseId": "mnjrhyog7olkqui4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Inventor's Blueprint",
+    "table": 45,
+    "row": 105,
+    "baseId": "dobx3jssyn53i6oq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Jewelers kit",
+    "table": 45,
+    "row": 106,
+    "baseId": "aaf7pyztmdhep7ij",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Kinetic Hammer",
+    "table": 45,
+    "row": 107,
+    "baseId": "amn5bucvamwsal5x",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Knee Wraps",
+    "table": 45,
+    "row": 108,
+    "baseId": "ax7ke53muuittsan",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Knowledge of 1 Written Language",
+    "table": 45,
+    "row": 109,
+    "baseId": "n4onkp6g3sfgqkt2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Lantern",
+    "table": 45,
+    "row": 110,
+    "baseId": "vrwbgthemv6424tp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Lead Plate Wallet",
+    "table": 45,
+    "row": 111,
+    "baseId": "awkcrbtlvop2kbsq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Leather harnesses",
+    "table": 45,
+    "row": 112,
+    "baseId": "ub52u4ssi3ljcxna",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Liquid Metal Augment",
+    "table": 45,
+    "row": 113,
+    "baseId": "ryftoav5b6qf45xl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Lock Pick Roll",
+    "table": 45,
+    "row": 114,
+    "baseId": "ag3cr23iibcxzvhd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Locking Star Metal Reliquary",
+    "table": 45,
+    "row": 115,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Long Range Scanner",
+    "table": 45,
+    "row": 116,
+    "baseId": "t2buqln6fqaojcrr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Longbow",
+    "table": 45,
+    "row": 117,
+    "baseId": "m6w7o76qkqpmpcef",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Luxurious Gem-Affixed Clothing with One Tiny Gem Effect Equal to a Trinket",
+    "table": 45,
+    "row": 118,
+    "baseId": "awectklgyvtf5yqy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Maintenance Harness",
+    "table": 45,
+    "row": 119,
+    "baseId": "aunfo7tnv6e2v5k7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Map of Local Settlements",
+    "table": 45,
+    "row": 120,
+    "baseId": "psmj7pzn6dpqwbov",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Measuring Cord",
+    "table": 45,
+    "row": 121,
+    "baseId": "jr4mecjscj4qh4x7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mechanic Kit",
+    "table": 45,
+    "row": 122,
+    "baseId": "apzfs7gfl47uladp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mechanic Work Apron",
+    "table": 45,
+    "row": 123,
+    "baseId": "mechf17e2f48af1a",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mechanic's Toolset",
+    "table": 45,
+    "row": 124,
+    "baseId": "saew64a3ptuelora",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mechanics Toolbag",
+    "table": 45,
+    "row": 125,
+    "baseId": "tay4qffgxntj2plp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Med-Patch",
+    "table": 45,
+    "row": 126,
+    "baseId": "ajn273hgstejeoig",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Media Relic (Rare)",
+    "table": 45,
+    "row": 127,
+    "baseId": "k2alk3matwthz6fe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Merchant Pack",
+    "table": 45,
+    "row": 128,
+    "baseId": "afus4dktvwunhh25",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Merchant Scale",
+    "table": 45,
+    "row": 129,
+    "baseId": "chqb7ca2mo2cwdzn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Merchant's Cart",
+    "table": 45,
+    "row": 130,
+    "baseId": "m377jzx3jlu3gbmj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mess Kit",
+    "table": 45,
+    "row": 131,
+    "baseId": "mbp3lvxmy4uyonxa",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Metallic Tender Nibs AKA Nibs (Kings Coin)",
+    "table": 45,
+    "row": 132,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Metalworkers Kit",
+    "table": 45,
+    "row": 133,
+    "baseId": "m67bfijbdbdzmwuk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Minor Arcane Relic",
+    "table": 45,
+    "row": 134,
+    "baseId": "a5snuslg4ph2lw74",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Minor Old-World Trinket",
+    "table": 45,
+    "row": 135,
+    "baseId": "l5vntx2atfw7ikgg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mortar and Pestle",
+    "table": 45,
+    "row": 136,
+    "baseId": "gl5hl5v3c26xclmz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Multi-tool",
+    "table": 45,
+    "row": 137,
+    "baseId": "o2cfbzjq3wbcinld",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Musical Instrument",
+    "table": 45,
+    "row": 138,
+    "baseId": "ppche4uljn7hmgt6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Bite",
+    "table": 45,
+    "row": 139,
+    "baseId": "nw931cc631c683c7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Body Slam",
+    "table": 45,
+    "row": 140,
+    "baseId": "nwccc62b9acf8efd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Claws",
+    "table": 45,
+    "row": 141,
+    "baseId": "nw0ae9827ec174fe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Horns or Tusks",
+    "table": 45,
+    "row": 142,
+    "baseId": "nw1f045ea61b0309",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Tail Swipe",
+    "table": 45,
+    "row": 143,
+    "baseId": "nwb31e370943b90a",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Natural Weapon: Thorn Spines",
+    "table": 45,
+    "row": 144,
+    "baseId": "nwc9ada82c220c5c",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Navigator's Instruments",
+    "table": 45,
+    "row": 145,
+    "baseId": "o5fr36eypsr5h2ad",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Notebooks",
+    "table": 45,
+    "row": 146,
+    "baseId": "iulcyhyf5qtbadvn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Oilcloth Sleeve Guards",
+    "table": 45,
+    "row": 147,
+    "baseId": "d1605915e8315907",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "One-Shot Flare Brand Plate",
+    "table": 45,
+    "row": 148,
+    "baseId": "a5tnctdculnhambj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Packs of Water Purification Tablets",
+    "table": 45,
+    "row": 149,
+    "baseId": "aayyz55hitu2ca6x",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Padded Vest",
+    "table": 45,
+    "row": 150,
+    "baseId": "m6hiifdwfgtcpwby",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pistol Rounds",
+    "table": 45,
+    "row": 151,
+    "baseId": "lmiupuscrejmcha4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Plate Tube",
+    "table": 45,
+    "row": 152,
+    "baseId": "aobeqhon2cjahbkm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pliers",
+    "table": 45,
+    "row": 153,
+    "baseId": "vq2rn3cfbk6nk2kf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Plumes",
+    "table": 45,
+    "row": 154,
+    "baseId": "lu736rencwgk6zhj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Politician's Kit",
+    "table": 45,
+    "row": 155,
+    "baseId": "axt5awuauq3276nc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Portable Bone Lathe",
+    "table": 45,
+    "row": 156,
+    "baseId": "kaaxc2unxmovjces",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Portable Filter Flask",
+    "table": 45,
+    "row": 157,
+    "baseId": "qwf3vrxcgqx7zynh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Portable Power Cell",
+    "table": 45,
+    "row": 158,
+    "baseId": "cswrgzzpopmtjjh6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Powder Horn",
+    "table": 45,
+    "row": 159,
+    "baseId": "jkz3zcbmyc4gwoug",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Priest's Kit",
+    "table": 45,
+    "row": 160,
+    "baseId": "p3pqgwebffkl6sf2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pry Bar",
+    "table": 45,
+    "row": 161,
+    "baseId": "lkhehhfty4lxyrsk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Quill",
+    "table": 45,
+    "row": 162,
+    "baseId": "cj2qhcngj5qaj2w2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Quill and Ink",
+    "table": 45,
+    "row": 163,
+    "baseId": "33c61db3d557dc32",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Radio",
+    "table": 45,
+    "row": 164,
+    "baseId": "uxkuyldpw2pupk55",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rain Cloak",
+    "table": 45,
+    "row": 165,
+    "baseId": "orxyhvhgjips5xr3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ration Pouch",
+    "table": 45,
+    "row": 166,
+    "baseId": "a7nrb6ufkylka6ta",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rebreather Unit",
+    "table": 45,
+    "row": 167,
+    "baseId": "b5n4edllkk4bofww",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reg Backpack",
+    "table": 45,
+    "row": 168,
+    "baseId": "clsv77rsi4bjtn4s",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reg Gem",
+    "table": 45,
+    "row": 169,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Reg Satchel",
+    "table": 45,
+    "row": 170,
+    "baseId": "mg4utjzem75ap3eb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Regular Backpack",
+    "table": 45,
+    "row": 171,
+    "baseId": "tuty74ctbmnsgv66",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Backpack",
+    "table": 45,
+    "row": 172,
+    "baseId": "fkleyehmgri7flhj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Boots",
+    "table": 45,
+    "row": 173,
+    "baseId": "ajqhksr2liqnuecl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Gloves",
+    "table": 45,
+    "row": 174,
+    "baseId": "acusarmqkb5djgzz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Work Boots",
+    "table": 45,
+    "row": 175,
+    "baseId": "e799e1e6bcd4cb77",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Relic Case",
+    "table": 45,
+    "row": 176,
+    "baseId": "jyovlunserf5bljq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Repair Thread and Needle Roll",
+    "table": 45,
+    "row": 177,
+    "baseId": "av3b2ygex4bae56p",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Revolver Rounds",
+    "table": 45,
+    "row": 178,
+    "baseId": "hklr2mxn7uao6jdy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rider clothes",
+    "table": 45,
+    "row": 179,
+    "baseId": "e5zlzvipajmjzijx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rider clothes (specialized for their craft)",
+    "table": 45,
+    "row": 180,
+    "baseId": "kjthu3n45ivx3muc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rifle Rounds",
+    "table": 45,
+    "row": 181,
+    "baseId": "jehyobceony3hl5z",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rifle Sling",
+    "table": 45,
+    "row": 182,
+    "baseId": "brum43bj2y2wij6a",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ritual Veil",
+    "table": 45,
+    "row": 183,
+    "baseId": "j5ptyab5l3q6pxo3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rope Coil",
+    "table": 45,
+    "row": 184,
+    "baseId": "apo4b3mvphrdwoec",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Saddle Bags",
+    "table": 45,
+    "row": 185,
+    "baseId": "wf3mm3obqs2a3xap",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Salvage Eye Goggles",
+    "table": 45,
+    "row": 186,
+    "baseId": "41a798eea65018db",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Salvage Sack",
+    "table": 45,
+    "row": 187,
+    "baseId": "ixsst5tztowo7sqe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sample Vials",
+    "table": 45,
+    "row": 188,
+    "baseId": "o5cb6onbwgdxuvfy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sand Goggles",
+    "table": 45,
+    "row": 189,
+    "baseId": "c7tucxfvhoysfbbc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scrap Bucket Harness",
+    "table": 45,
+    "row": 190,
+    "baseId": "mox5ijcrtt7tq2ab",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scrap Greaves",
+    "table": 45,
+    "row": 191,
+    "baseId": "ofamss2254jd7ahi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scrap Pack / Mechanically Attached Backpack",
+    "table": 45,
+    "row": 192,
+    "baseId": "aeizzuv4m35e2y3i",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scrapper Drones",
+    "table": 45,
+    "row": 193,
+    "baseId": "fiqdh435r4u46rgn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scribe's Kit",
+    "table": 45,
+    "row": 194,
+    "baseId": "aq7dm3qmsymml5f5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scroll Tube",
+    "table": 45,
+    "row": 195,
+    "baseId": "d35g5psrgiumsvxy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Seal Case",
+    "table": 45,
+    "row": 196,
+    "baseId": "ayb2dqr4m6qa5fzh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sealing Glyph Transfer Plate",
+    "table": 45,
+    "row": 197,
+    "baseId": "fgngnmhmsxptnvv4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Security Drones",
+    "table": 45,
+    "row": 198,
+    "baseId": "adbykyyrmw7wb5oc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Self-Sustaining Hydroponic Systems",
+    "table": 45,
+    "row": 199,
+    "baseId": "cwnuvd5rrqegzflj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Servo Bracer",
+    "table": 45,
+    "row": 200,
+    "baseId": "lfp4ruvzf3io6rk4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Settlement Trade Goods Bag",
+    "table": 45,
+    "row": 201,
+    "baseId": "decattuypxborqak",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Shadow Weave Suit",
+    "table": 45,
+    "row": 202,
+    "baseId": "mtesgwozwx5wb2yd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Shield Harness",
+    "table": 45,
+    "row": 203,
+    "baseId": "an4ylmohi5utshbd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Shin Guards",
+    "table": 45,
+    "row": 204,
+    "baseId": "ahg5qd3d5zcuq6ud",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Shock Insulated Gloves",
+    "table": 45,
+    "row": 205,
+    "baseId": "qrqg7vkmkpd6uoun",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Shotgun Shells",
+    "table": 45,
+    "row": 206,
+    "baseId": "tpstxjyw7ujfdamk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Signal Booster",
+    "table": 45,
+    "row": 207,
+    "baseId": "bjown2gxnighxxiz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Signal Flare",
+    "table": 45,
+    "row": 208,
+    "baseId": "culonrssompz6goq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Signal Mirror",
+    "table": 45,
+    "row": 209,
+    "baseId": "p6saward6e43zm6x",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Simple Tool-Weapon",
+    "table": 45,
+    "row": 210,
+    "baseId": "a3odeiasqcjn3paj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Single-Use Spellbrand Print Plate",
+    "table": 45,
+    "row": 211,
+    "baseId": "a3vihjjd627fnfii",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sling Stone Pouch",
+    "table": 45,
+    "row": 212,
+    "baseId": "flqtvmzwbuazus2b",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Small Belt Pouch",
+    "table": 45,
+    "row": 213,
+    "baseId": "iie7fnwwnlyitrob",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Small Gem",
+    "table": 45,
+    "row": 214,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Small Gem Bag",
+    "table": 45,
+    "row": 215,
+    "baseId": "yoerghixlnft2p7o",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Small Leather Pouch",
+    "table": 45,
+    "row": 216,
+    "baseId": "lmr2u2fg3sw4r75t",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Smiths Tools",
+    "table": 45,
+    "row": 217,
+    "baseId": "ap34xeqosrtrlzgy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Soft Boots",
+    "table": 45,
+    "row": 218,
+    "baseId": "n56aoijrtasnzs33",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sonic Disruptor Rifle",
+    "table": 45,
+    "row": 219,
+    "baseId": "webwekbqum345nhf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spare Waterskin",
+    "table": 45,
+    "row": 220,
+    "baseId": "ab5v5lkpbe3oc6vm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Specialized Tech Relic Gear",
+    "table": 45,
+    "row": 221,
+    "baseId": "fsn7hlmlfvvqgzch",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spellbrand Engraving - Body Slot",
+    "table": 45,
+    "row": 222,
+    "baseId": "aditqtuikpn5mxer",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spellbrand Engraving - Grip Slot",
+    "table": 45,
+    "row": 223,
+    "baseId": "u3eoblguekslbv5p",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spellbrand Ink Case",
+    "table": 45,
+    "row": 224,
+    "baseId": "aatwhebz2brekjmj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spirited Body (2 limbs)",
+    "table": 45,
+    "row": 225,
+    "baseId": "qangykqwaztvdeat",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spyglass",
+    "table": 45,
+    "row": 226,
+    "baseId": "ig365phcbg3m6skd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Squamch natural weapon",
+    "table": 45,
+    "row": 227,
+    "baseId": "ztjmvjfowtyj5oud",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Amplifier Crown or Diadem embedded with a small Gem",
+    "table": 45,
+    "row": 228,
+    "baseId": "t5gdrlff7ga5x66e",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Bracers",
+    "table": 45,
+    "row": 229,
+    "baseId": "ge4ttmeg4assvble",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Dagger",
+    "table": 45,
+    "row": 230,
+    "baseId": "asnemak3cb6oo6er",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Plating",
+    "table": 45,
+    "row": 231,
+    "baseId": "ch2rhnhksdkbk6rt",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Shield",
+    "table": 45,
+    "row": 232,
+    "baseId": "t2p5hdgoxhwman5m",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Staff",
+    "table": 45,
+    "row": 233,
+    "baseId": "dgm6diodngj7xd2t",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Metal Weave Gloves",
+    "table": 45,
+    "row": 234,
+    "baseId": "akx2dwhnqllwk5m5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Starmetal Satchel",
+    "table": 45,
+    "row": 235,
+    "baseId": "r3xz3j2usbjep7kl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sterile Augmentation Field Kit",
+    "table": 45,
+    "row": 236,
+    "baseId": "abgwmnzms35fvtwu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Stitching Kit",
+    "table": 45,
+    "row": 237,
+    "baseId": "jtbtgk6obrmrxji2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Surgical tools",
+    "table": 45,
+    "row": 238,
+    "baseId": "h2rmxmitooyvziod",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Surveillance Networks pack",
+    "table": 45,
+    "row": 239,
+    "baseId": "qaqe7qt5wgc3iqk6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Survey Stakes",
+    "table": 45,
+    "row": 240,
+    "baseId": "ljd5arxx7rkfdo3y",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Survival Gear Kit Choice",
+    "table": 45,
+    "row": 241,
+    "baseId": "iymqalsupdek3vew",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Symbiant Bands",
+    "table": 45,
+    "row": 242,
+    "baseId": "jy3fq5hd4aa3ja6h",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm",
+    "table": 45,
+    "row": 243,
+    "baseId": "nrw7d2ap2ke7qt2q",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1",
+    "table": 45,
+    "row": 244,
+    "baseId": "leyu6ixs4safd3ft",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Ashbrand Carbine",
+    "table": 45,
+    "row": 245,
+    "baseId": "syna1071a2bff9d0",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Bastion Bulwark",
+    "table": 45,
+    "row": 246,
+    "baseId": "synb7bb1cbddda88",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Glass Needle Pistol",
+    "table": 45,
+    "row": 247,
+    "baseId": "syn56319f9d9c266",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Riot Cannon",
+    "table": 45,
+    "row": 248,
+    "baseId": "2750468fc9adce1f",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Sentinel Rifle",
+    "table": 45,
+    "row": 249,
+    "baseId": "synsentinelrifle",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Surveyor Rail Build",
+    "table": 45,
+    "row": 250,
+    "baseId": "lr74ixouz4ib7hck",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Thunderhook Launcher",
+    "table": 45,
+    "row": 251,
+    "baseId": "synccfc73d42487d",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Vulture Longshot",
+    "table": 45,
+    "row": 252,
+    "baseId": "synae1694fe7eb8c",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK1 Warden Coilgun",
+    "table": 45,
+    "row": 253,
+    "baseId": "syne0cea3796e285",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2",
+    "table": 45,
+    "row": 254,
+    "baseId": "b525zc5x7dk5z56b",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Breacher Arm",
+    "table": 45,
+    "row": 255,
+    "baseId": "synbreacherarm01",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Crusher Build",
+    "table": 45,
+    "row": 256,
+    "baseId": "ybb5bo7wzcqin5bn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Ghost Palm",
+    "table": 45,
+    "row": 257,
+    "baseId": "syned8ee9739c8f2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Hidden Needle-Limb",
+    "table": 45,
+    "row": 258,
+    "baseId": "ca0f585f1b82f33f",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Martyr Engine",
+    "table": 45,
+    "row": 259,
+    "baseId": "synfd9d0b6f4fd50",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Mirror Shard",
+    "table": 45,
+    "row": 260,
+    "baseId": "synf0d37cd5fa93d",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm MK2 Serpent Spine",
+    "table": 45,
+    "row": 261,
+    "baseId": "syn210191abfd0a9",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Synapsearm Rail Component",
+    "table": 45,
+    "row": 262,
+    "baseId": "mp3me4gucugrlf33",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tagging Plates",
+    "table": 45,
+    "row": 263,
+    "baseId": "iwkiug3ipwquiw7m",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Taming Staff",
+    "table": 45,
+    "row": 264,
+    "baseId": "l5wdanjck4wjcwjr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tech Cache v1",
+    "table": 45,
+    "row": 265,
+    "baseId": "a2yctoy7torm6jri",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tent",
+    "table": 45,
+    "row": 266,
+    "baseId": "btm46pnn35edg4jh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tent Cloth Shelter",
+    "table": 45,
+    "row": 267,
+    "baseId": "a5hba4dfzdjbumfn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Thermal Goggles",
+    "table": 45,
+    "row": 268,
+    "baseId": "ydkejvnft5jqgtpa",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Thick Work Gloves",
+    "table": 45,
+    "row": 269,
+    "baseId": "f4152dbb108f97f1",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Throwing Knife Belt",
+    "table": 45,
+    "row": 270,
+    "baseId": "cbp76fkp6el6jevi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tiny Gem",
+    "table": 45,
+    "row": 271,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Toiler Shard",
+    "table": 45,
+    "row": 272,
+    "status": "not copied: duplicate, reference or ambiguous/missing exact match"
+  },
+  {
+    "name": "Tool Belt",
+    "table": 45,
+    "row": 273,
+    "baseId": "qlwrg2cfmnxbnwhm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tool Drone Cradle",
+    "table": 45,
+    "row": 274,
+    "baseId": "nnp3wnbshzx6hfx2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tool Satchel",
+    "table": 45,
+    "row": 275,
+    "baseId": "s4kxoxrgjlqqmzxi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Touch Stone",
+    "table": 45,
+    "row": 276,
+    "baseId": "u2zdtqioevnlff4j",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Trade Ledger",
+    "table": 45,
+    "row": 277,
+    "baseId": "acp62nurz76rmqbm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Trail Marking Chalk",
+    "table": 45,
+    "row": 278,
+    "baseId": "ke3mheszqibnxv7s",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Travel cloak",
+    "table": 45,
+    "row": 279,
+    "baseId": "mgvop37sqdndp2zu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Travelers clothes",
+    "table": 45,
+    "row": 280,
+    "baseId": "xxinu5kdeqvelshu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Traveling Clothes",
+    "table": 45,
+    "row": 281,
+    "baseId": "ats5knk6cs7nlwlu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Utility Harness",
+    "table": 45,
+    "row": 282,
+    "baseId": "gwg73tomoxlkn5dz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Utility Speed Suit",
+    "table": 45,
+    "row": 283,
+    "baseId": "wnbzhjui2sh3rwql",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "VR Helm",
+    "table": 45,
+    "row": 284,
+    "baseId": "ao3vu5owg5djy3m3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Vestments",
+    "table": 45,
+    "row": 285,
+    "baseId": "a6ozzrprvbm6zbtu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Vibro-Knife",
+    "table": 45,
+    "row": 286,
+    "baseId": "r4vtwvlmoyi6wdph",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wand Holster",
+    "table": 45,
+    "row": 287,
+    "baseId": "qjq5va3dczifrrm3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Water Carrier Rack",
+    "table": 45,
+    "row": 288,
+    "baseId": "fprr7wxzgc235gjl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Water Purifier",
+    "table": 45,
+    "row": 289,
+    "baseId": "ahd37ieerdf4vyhp",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Water Testing Strips",
+    "table": 45,
+    "row": 290,
+    "baseId": "jhbfmnom4ksql7r2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Waterproof Scavenger Satchel",
+    "table": 45,
+    "row": 291,
+    "baseId": "ghqljfcye2btxdgu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Waterskin",
+    "table": 45,
+    "row": 292,
+    "baseId": "nzfkjwzbasztgz5m",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Weapon Strap",
+    "table": 45,
+    "row": 293,
+    "baseId": "kvso2oh6bzqoa76q",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Well-Made Body Armor",
+    "table": 45,
+    "row": 294,
+    "baseId": "qoxhlr3xsyssd6ft",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Whistle",
+    "table": 45,
+    "row": 295,
+    "baseId": "q4qawsilzr2j4rlc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wire Cutters",
+    "table": 45,
+    "row": 296,
+    "baseId": "aizuve5fh3gznfbe",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wiseacres kit",
+    "table": 45,
+    "row": 297,
+    "baseId": "kbskdcqm2dqlu4xl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wooden Shield",
+    "table": 45,
+    "row": 298,
+    "baseId": "dbqjragvuzupyk4y",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Work Gloves",
+    "table": 45,
+    "row": 299,
+    "baseId": "z7mzhovlmimcgepl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wrench Set",
+    "table": 45,
+    "row": 300,
+    "baseId": "unickkopgulkheq7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wrist Scanner",
+    "table": 45,
+    "row": 301,
+    "baseId": "l2i7j52hytesoxjq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Writing Slate",
+    "table": 45,
+    "row": 302,
+    "baseId": "zvs62agodnb75twg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "alms bowl",
+    "table": 45,
+    "row": 303,
+    "baseId": "lbtpv4ocxuchtzf5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "amulet",
+    "table": 45,
+    "row": 304,
+    "baseId": "vriyb2kce7pmbi2a",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "backpack",
+    "table": 45,
+    "row": 305,
+    "baseId": "ip4exihscnphpwol",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "beast of burden",
+    "table": 45,
+    "row": 306,
+    "baseId": "iplqjwbdz64ubszi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "carrier pigeon",
+    "table": 45,
+    "row": 307,
+    "baseId": "dwacy63gvxzorb2m",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "handguns (dual)",
+    "table": 45,
+    "row": 308,
+    "baseId": "ck66zp2qmekxtevj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "hard-plated heads",
+    "table": 45,
+    "row": 309,
+    "baseId": "kh5owtdblby3s6n6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "holy symbol",
+    "table": 45,
+    "row": 310,
+    "baseId": "axmamfvrzq6trtcz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "light armor",
+    "table": 45,
+    "row": 311,
+    "baseId": "au22nga33nyavgdz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "light armor ( based on character origin)",
+    "table": 45,
+    "row": 312,
+    "baseId": "pqwkpxiobtd4m2ua",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "mortar",
+    "table": 45,
+    "row": 313,
+    "baseId": "nsgcywl7wepf7f4v",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "old maps",
+    "table": 45,
+    "row": 314,
+    "baseId": "dojbgvgqrptwuhue",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "pestle",
+    "table": 45,
+    "row": 315,
+    "baseId": "xwwzpttrl3o4ntpi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "relic ID Card",
+    "table": 45,
+    "row": 316,
+    "baseId": "til3dknptstxsst2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "scrap pack (backpack that mechanically attaches to the suit",
+    "table": 45,
+    "row": 317,
+    "baseId": "uvcn4fzwv5y3mn6z",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "set of fine clothes",
+    "table": 45,
+    "row": 318,
+    "baseId": "dvdhrp5s24jjc2tz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "set of well-made traveler clothing",
+    "table": 45,
+    "row": 319,
+    "baseId": "xakkrj4fy3cxzfqu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "simple handmade weapon",
+    "table": 45,
+    "row": 320,
+    "baseId": "c4zbt4qn5km53mtu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "simple long sword",
+    "table": 45,
+    "row": 321,
+    "baseId": "jp7vrcf5fw53gpdb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "small Gem Wand",
+    "table": 45,
+    "row": 322,
+    "baseId": "wwqpppjv6kzswdq2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "small magical trinket",
+    "table": 45,
+    "row": 323,
+    "baseId": "tjo7yolziwvogfuo",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "small ranged weapon",
+    "table": 45,
+    "row": 324,
+    "baseId": "bepihgxfabawczuv",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "small tech or magic relic",
+    "table": 45,
+    "row": 325,
+    "baseId": "ap52bze7tytu6ul4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "staff",
+    "table": 45,
+    "row": 326,
+    "baseId": "vak6lckgmx4dixsu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "tech trinket",
+    "table": 45,
+    "row": 327,
+    "baseId": "pccv5yrj6sk2hwyu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "thin lead plates",
+    "table": 45,
+    "row": 328,
+    "baseId": "qh2dez2mhxj3enmo",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "transmitter",
+    "table": 45,
+    "row": 329,
+    "baseId": "uumtl6qbcoyspixx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "travelers cloak",
+    "table": 45,
+    "row": 330,
+    "baseId": "a3yrpi2jrakvml6e",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "trinket symbolizing tribal membership",
+    "table": 45,
+    "row": 331,
+    "baseId": "uxcmd4i2u6pbvnm2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "wand",
+    "table": 45,
+    "row": 332,
+    "baseId": "bkj42k45jvsxaw7y",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "well-made Dagger",
+    "table": 45,
+    "row": 333,
+    "baseId": "ypu65hnlqoegifsq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Antiseptic Wash",
+    "table": 46,
+    "row": 2,
+    "baseId": "pqpsbunenmjlt5ve",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Breather Paste Capsules",
+    "table": 46,
+    "row": 3,
+    "baseId": "avdklaodozyjlevj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bug Spray",
+    "table": 46,
+    "row": 4,
+    "baseId": "vughyik565eq6cwm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Burn Salve",
+    "table": 46,
+    "row": 5,
+    "baseId": "grp6z5fxy5ajk7fi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Calligraphy Ink Base",
+    "table": 46,
+    "row": 6,
+    "baseId": "u627o5korpstyosr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Carbon Crystal Rod",
+    "table": 46,
+    "row": 7,
+    "baseId": "ofdfgr36vjgqqcde",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Chem Reagent Pack",
+    "table": 46,
+    "row": 8,
+    "baseId": "unjjzdalq7ag3uqc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Clean Cloth Roll",
+    "table": 46,
+    "row": 9,
+    "baseId": "jesash3wqbsgztud",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Clean Rations",
+    "table": 46,
+    "row": 10,
+    "baseId": "epq37gje2trxwhnc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Crichtonium Brackets",
+    "table": 46,
+    "row": 11,
+    "baseId": "qyc4s74xjo5rqvl2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Crichtonium Scrap",
+    "table": 46,
+    "row": 12,
+    "baseId": "cagxulv5ilr7j4gk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Dehydrated Fruits",
+    "table": 46,
+    "row": 13,
+    "baseId": "jo7fbsvgwjo6catd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delvers Cut Jewel Blank",
+    "table": 46,
+    "row": 14,
+    "baseId": "zb46suurrynrpxd4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Dust Lung Draught",
+    "table": 46,
+    "row": 15,
+    "baseId": "av276nr2mrgckcna",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Elixir of Vigor",
+    "table": 46,
+    "row": 16,
+    "baseId": "pute2okiqqnzdwue",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Field Bandages",
+    "table": 46,
+    "row": 17,
+    "baseId": "n3dapbyx32hv2r74",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Filter Resin Cakes",
+    "table": 46,
+    "row": 18,
+    "baseId": "tugy7gphb443umw7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Firestarter",
+    "table": 46,
+    "row": 19,
+    "baseId": "kiyxjzskfnm63nbm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "First Aid Kit",
+    "table": 46,
+    "row": 20,
+    "baseId": "bxabszuycfm734si",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Dust",
+    "table": 46,
+    "row": 21,
+    "baseId": "tlyn7mnkuf5tiek4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Ink Concentrate",
+    "table": 46,
+    "row": 22,
+    "baseId": "al6bnrzkx57tvftx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Shards",
+    "table": 46,
+    "row": 23,
+    "baseId": "ord25jwtdzvowoml",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Healing Poultice",
+    "table": 46,
+    "row": 24,
+    "baseId": "y3gx6m5z4zvk2tmq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Herbal Antidote",
+    "table": 46,
+    "row": 25,
+    "baseId": "vebwxsqcjxs4tpu7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Herbal Poultice Bundle",
+    "table": 46,
+    "row": 26,
+    "baseId": "causw3skl4etk6yk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Herbal Tonic",
+    "table": 46,
+    "row": 27,
+    "baseId": "p34qcapu226b6u5g",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Horizon Crisp Sheets",
+    "table": 46,
+    "row": 28,
+    "baseId": "wv5s3pqw2khuw4xi",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Horizon Plank Tonic",
+    "table": 46,
+    "row": 29,
+    "baseId": "au46atgl56m6oavl",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Jewelers Polishing Compound",
+    "table": 46,
+    "row": 30,
+    "baseId": "clvcdsg7czptpumg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Johan Pride Nutri-Bar",
+    "table": 46,
+    "row": 31,
+    "baseId": "jog7vrkvvcwjmska",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Liquid Star Metal Vial",
+    "table": 46,
+    "row": 32,
+    "baseId": "f7sao6fvnoj7u5g6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Med-E-Sheen Dose",
+    "table": 46,
+    "row": 33,
+    "baseId": "advnp5b5vbtajnrj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Painkiller Capsules",
+    "table": 46,
+    "row": 34,
+    "baseId": "f2dotied7kznjjv2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pemmican",
+    "table": 46,
+    "row": 35,
+    "baseId": "aj2isnvo4b6iq3uc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose Template",
+    "table": 46,
+    "row": 36,
+    "baseId": "ealblwthkr7rrv2c",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose: Antitoxin",
+    "table": 46,
+    "row": 37,
+    "baseId": "aeqjxajsj73zcevw",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose: Cleanser",
+    "table": 46,
+    "row": 38,
+    "baseId": "i5pxktf4pulhrgpy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose: Sedative",
+    "table": 46,
+    "row": 39,
+    "baseId": "axnlyf3cb6z5ec5g",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose: Stimulant",
+    "table": 46,
+    "row": 40,
+    "baseId": "dqs5xwtmqerk2st4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Prepared Chem Dose: Trauma Stabilizer",
+    "table": 46,
+    "row": 41,
+    "baseId": "ap5nxaopymlooz3s",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Protein Bits",
+    "table": 46,
+    "row": 42,
+    "baseId": "i6qg22egkua7orz6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Purge Charcoal Pack",
+    "table": 46,
+    "row": 43,
+    "baseId": "anomqh7ytu5fab3o",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Purified Water",
+    "table": 46,
+    "row": 44,
+    "baseId": "odd5npyoiv2memvx",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Radiation Treatment Dose",
+    "table": 46,
+    "row": 45,
+    "baseId": "urcqlb6xx3rqsthf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Raw Herb Bundle",
+    "table": 46,
+    "row": 46,
+    "baseId": "ehr6vqtlaa2y37fd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reclaim Salts",
+    "table": 46,
+    "row": 47,
+    "baseId": "vox2yhyzgcoydsj6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ruin Salt Blocks",
+    "table": 46,
+    "row": 48,
+    "baseId": "wsdi7zqqwwwi2lro",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Salv-Ration Gel",
+    "table": 46,
+    "row": 49,
+    "baseId": "f25jnopz46nxv4ap",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Salvaged Circuitry",
+    "table": 46,
+    "row": 50,
+    "baseId": "vybkyoonf6tjaqnu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scent-Masking Resin",
+    "table": 46,
+    "row": 51,
+    "baseId": "ngtyaohzfjkynkzh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Sealed Nutrient Paste Tube",
+    "table": 46,
+    "row": 52,
+    "baseId": "a5wx6jrxkcmy6d2t",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Single-Use Spell Plate",
+    "table": 46,
+    "row": 53,
+    "baseId": "mpu7opbrrkotxtzh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Soap",
+    "table": 46,
+    "row": 54,
+    "baseId": "u5hjlra5z6ohbbsc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spellbrand Filler Paste",
+    "table": 46,
+    "row": 55,
+    "baseId": "a2gsa2w5p5gvbwzk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spicy Trail Mix",
+    "table": 46,
+    "row": 56,
+    "baseId": "alsnpuzxbyisnxcn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Stimulating Brew",
+    "table": 46,
+    "row": 57,
+    "baseId": "oren4uepmuc3kdsk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Suture Kit",
+    "table": 46,
+    "row": 58,
+    "baseId": "l4sg7dzjk2o324gm",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Thin Lead Plates",
+    "table": 46,
+    "row": 59,
+    "baseId": "ai424qnbtyswtzuf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Tonic Resin Strips",
+    "table": 46,
+    "row": 60,
+    "baseId": "ubrgiwxaqlbxtxrd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Water Purification Tablets",
+    "table": 46,
+    "row": 61,
+    "baseId": "y6fkvc7ck5h2are4",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "AI Transmitter Module",
+    "table": 47,
+    "row": 2,
+    "baseId": "aphvqy4uxlb5xhvt",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Aether Glider",
+    "table": 47,
+    "row": 3,
+    "baseId": "yotwt2k3un2i35up",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Aetherial Caravel",
+    "table": 47,
+    "row": 4,
+    "baseId": "gdfyftkemdcep265",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Ark Beetle Caravan",
+    "table": 47,
+    "row": 5,
+    "baseId": "sqsv2rtpdphzvtvu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Augmented Companion Beast",
+    "table": 47,
+    "row": 6,
+    "baseId": "jlo4af7lxpb22gcs",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Beast Companion",
+    "table": 47,
+    "row": 7,
+    "baseId": "uboke6ij2rq36rtn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bing-Bong Bird",
+    "table": 47,
+    "row": 8,
+    "baseId": "d6fodbbo6ktovi3h",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Bonded Scout Bird",
+    "table": 47,
+    "row": 9,
+    "baseId": "aifbb5qpwt26uidn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Burden Beast",
+    "table": 47,
+    "row": 10,
+    "baseId": "smiw6y46gwyekyfb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Caravan Lizard",
+    "table": 47,
+    "row": 11,
+    "baseId": "wft42wzvfy5uxcnb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cargo Harness",
+    "table": 47,
+    "row": 12,
+    "baseId": "ec7z6wsaq464l2bt",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Carrier Pigeon",
+    "table": 47,
+    "row": 13,
+    "baseId": "oaxfonplsdbqhfdz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Carrier Pigeon Loft Bird",
+    "table": 47,
+    "row": 14,
+    "baseId": "kvm6bewxobjgjkzt",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Combat Mechsuit",
+    "table": 47,
+    "row": 15,
+    "baseId": "n7v3i26ljihu4edf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Companion Animal",
+    "table": 47,
+    "row": 16,
+    "baseId": "dmatb2aioxsdy24y",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Courier Aether Glider",
+    "table": 47,
+    "row": 17,
+    "baseId": "cq7vuuiz5jzegaiq",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Crystal Beast",
+    "table": 47,
+    "row": 18,
+    "baseId": "r237gfazm27qazqy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delver Climber Reptile",
+    "table": 47,
+    "row": 19,
+    "baseId": "ep77uueg5j6xeu2u",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delver Hound Companion",
+    "table": 47,
+    "row": 20,
+    "baseId": "d6x6gvrrud6v5xvg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delver Scout Bird",
+    "table": 47,
+    "row": 21,
+    "baseId": "aobt6gttj6nxhyjr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Delver Tool Primate",
+    "table": 47,
+    "row": 22,
+    "baseId": "a5kev4uvunafgwrn",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Draft Hound Team",
+    "table": 47,
+    "row": 23,
+    "baseId": "cbkpkwa5ftafbf4c",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Earthshaker",
+    "table": 47,
+    "row": 24,
+    "baseId": "tvrg7veajowfjeaa",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Emberhorn",
+    "table": 47,
+    "row": 25,
+    "baseId": "dn7ul5aldjjjcady",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Froststalker",
+    "table": 47,
+    "row": 26,
+    "baseId": "d7vc3gw7y6i2kk2z",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Galehorn",
+    "table": 47,
+    "row": 27,
+    "baseId": "lgy7eeg5mcmpmymz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Courier Thunderhorse",
+    "table": 47,
+    "row": 28,
+    "baseId": "achewy7fadbofcg7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Gem Engine Housing",
+    "table": 47,
+    "row": 29,
+    "baseId": "aamxyfntvaeaxyww",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Horse-Drawn Cart",
+    "table": 47,
+    "row": 30,
+    "baseId": "tgxzfmtwefn4krnu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Jungle Strider",
+    "table": 47,
+    "row": 31,
+    "baseId": "xp546uyqs7wxrlza",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Junkers Motorbike",
+    "table": 47,
+    "row": 32,
+    "baseId": "y2rtmqvcrqa36c2i",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Lavaspitter",
+    "table": 47,
+    "row": 33,
+    "baseId": "aoekopph346yxesa",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Light Utility Sled",
+    "table": 47,
+    "row": 34,
+    "baseId": "a72oux5dkua5cht7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Loader Frame",
+    "table": 47,
+    "row": 35,
+    "baseId": "aczmg5zmf2wzaxjg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mag-Lev Express",
+    "table": 47,
+    "row": 36,
+    "baseId": "ljybz7hfezux4scr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Marsh Skiff",
+    "table": 47,
+    "row": 37,
+    "baseId": "uqjp4g54mjq2ncug",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mechanical Horse",
+    "table": 47,
+    "row": 38,
+    "baseId": "bqgwkhfrazwuzl5d",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Merchant's Cart",
+    "table": 47,
+    "row": 39,
+    "baseId": "wkant7jyutx3rolk",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mount Armor",
+    "table": 47,
+    "row": 40,
+    "baseId": "aswq22lxsfpjgyxz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pack Beast",
+    "table": 47,
+    "row": 41,
+    "baseId": "kdkkvsktitxvmad3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reed Ferry",
+    "table": 47,
+    "row": 42,
+    "baseId": "aqsnsfcperxcymhf",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Saddle",
+    "table": 47,
+    "row": 43,
+    "baseId": "q4hwxoobzi5ncqm2",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Riding Hound",
+    "table": 47,
+    "row": 44,
+    "baseId": "f55s3idvrfh2q6d7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Riding Lizard",
+    "table": 47,
+    "row": 45,
+    "baseId": "twkzvb4cqynbrgvr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Rowboat",
+    "table": 47,
+    "row": 46,
+    "baseId": "c34ciphvcz74oji3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Saddle",
+    "table": 47,
+    "row": 47,
+    "baseId": "ami4sdmh3mrdgao6",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Saddlebags",
+    "table": 47,
+    "row": 48,
+    "baseId": "loqte3mcim7rwdtb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Salvage Wagon",
+    "table": 47,
+    "row": 49,
+    "baseId": "d3iin2mq3v3zuyjv",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scout Mechsuit",
+    "table": 47,
+    "row": 50,
+    "baseId": "gw6tlbop5xqfl7br",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scrapyard Buggy",
+    "table": 47,
+    "row": 51,
+    "baseId": "sym2gos63rehve7j",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Security Walker",
+    "table": 47,
+    "row": 52,
+    "baseId": "ag5v7z6443sojhz7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Settlement Cart",
+    "table": 47,
+    "row": 53,
+    "baseId": "c4445kf6q6gqvjjc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Skystrider",
+    "table": 47,
+    "row": 54,
+    "baseId": "am2gb6a2vqrgetxc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Wrangler Augmented Hound",
+    "table": 47,
+    "row": 55,
+    "baseId": "aqlxy52hmhfgirft",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Star Wrangler Augmented Pack Lizard",
+    "table": 47,
+    "row": 56,
+    "baseId": "p3rdftoww3ivemzg",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Symbiant Bonded Mount Beast",
+    "table": 47,
+    "row": 57,
+    "baseId": "ucyntze24xwspvvr",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Thunderhorse",
+    "table": 47,
+    "row": 58,
+    "baseId": "tefytssufxjhqel3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Trade Wagon",
+    "table": 47,
+    "row": 59,
+    "baseId": "z3mjdju6svxsrm4e",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Utility Mechsuit",
+    "table": 47,
+    "row": 60,
+    "baseId": "yroqxtne6nkelwqb",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Warp Crawler",
+    "table": 47,
+    "row": 61,
+    "baseId": "yowunzuybodzg4yh",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Weapon Mount",
+    "table": 47,
+    "row": 62,
+    "baseId": "i6c5rq6tug6thgk5",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Wooden Sled",
+    "table": 47,
+    "row": 63,
+    "baseId": "sdnkzp4d45fvadp7",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Work Loader Frame",
+    "table": 47,
+    "row": 64,
+    "baseId": "zeyt2nrm5bzehbem",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Aether Stabilizer Fins",
+    "table": 48,
+    "row": 2,
+    "baseId": "fkyqiuj55tv7cobz",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Cargo Rack",
+    "table": 48,
+    "row": 3,
+    "baseId": "cw32wxxlefu37zyd",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Emergency Brake Clamps",
+    "table": 48,
+    "row": 4,
+    "baseId": "altqgbipfodmd6ce",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Mounted Shield Screen",
+    "table": 48,
+    "row": 5,
+    "baseId": "z2gpfcz2gwiodkiy",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Pillion Seat",
+    "table": 48,
+    "row": 6,
+    "baseId": "litgh73juklagw5d",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Reinforced Barding Package",
+    "table": 48,
+    "row": 7,
+    "baseId": "yu5s4ttxec7cxbmj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "River Pole Kit",
+    "table": 48,
+    "row": 8,
+    "baseId": "jcqnfbsfwvdw6dhw",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Saddle Blanket",
+    "table": 48,
+    "row": 9,
+    "baseId": "jmbcyjunuzentrfj",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Scout Optics Mount",
+    "table": 48,
+    "row": 10,
+    "baseId": "alcwppvvsxrnqgu3",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Spare Gem Drive Housing",
+    "table": 48,
+    "row": 11,
+    "baseId": "xr5ct3xtkmw45ufu",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Thunderhorse AI Personality Core",
+    "table": 48,
+    "row": 12,
+    "baseId": "mtb23oodokiwhfhc",
+    "status": "linked existing base item; no duplicate or transfer"
+  },
+  {
+    "name": "Towing Rig",
+    "table": 48,
+    "row": 13,
+    "baseId": "ghz5tdms3fqqypbw",
+    "status": "linked existing base item; no duplicate or transfer"
+  }
+]

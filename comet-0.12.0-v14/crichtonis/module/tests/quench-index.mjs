@@ -1,0 +1,24 @@
+import './quench-smoke.mjs';
+import './quench-build-smoke.mjs';
+import './quench-content-smoke.mjs';
+import './quench-content-quality-smoke.mjs';
+import './quench-content-canon-smoke.mjs';
+import './quench-sheet-smoke.mjs';
+import './quench-creation-smoke.mjs';
+import './quench-creation-matrix-smoke.mjs';
+import './quench-mechanics-smoke.mjs';
+import './quench-effects-smoke.mjs';
+import './quench-encounter-smoke.mjs';
+import './quench-scene-smoke.mjs';
+import './quench-dragdrop-smoke.mjs';
+import './quench-permissions-smoke.mjs';
+import './quench-settings-smoke.mjs';
+import './quench-assets-smoke.mjs';
+import './quench-chat-smoke.mjs';
+import './quench-ui-layout-smoke.mjs';
+import './quench-cleanup-smoke.mjs';
+import './quench-deprecations-smoke.mjs';
+import './quench-migration-smoke.mjs';
+import './quench-regression-smoke.mjs';
+
+console.log('Crichtonis | Expanded Quench smoke test index loaded');

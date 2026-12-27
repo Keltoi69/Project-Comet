@@ -1,0 +1,69 @@
+@layer crichtonis.tokens {
+  :root {
+    --cric-font-size-xs: 0.6875rem;
+    --cric-font-size-sm: 0.8125rem;
+    --cric-font-size-md: 0.9375rem;
+    --cric-font-size-lg: 1.125rem;
+    --cric-space-1: 0.25rem;
+    --cric-space-2: 0.5rem;
+    --cric-space-3: 0.75rem;
+    --cric-space-4: 1rem;
+    --cric-space-5: 1.25rem;
+    --cric-space-6: 1.5rem;
+    --cric-radius-sm: 8px;
+    --cric-radius-md: 12px;
+    --cric-radius-lg: 16px;
+    --cric-shadow-soft: 0 8px 20px rgba(0, 0, 0, 0.14);
+    --cric-border-strong: rgba(80, 59, 34, 0.76);
+    --cric-border-soft: rgba(80, 59, 34, 0.26);
+    --cric-surface-0: rgba(248, 241, 230, 0.98);
+    --cric-surface-1: rgba(244, 235, 219, 0.96);
+    --cric-surface-2: rgba(231, 216, 192, 0.92);
+    --cric-surface-3: rgba(214, 191, 153, 0.88);
+    --cric-ink-strong: #24180e;
+    --cric-ink-muted: #5f4b34;
+    --cric-accent: #a7773d;
+    --cric-accent-strong: #7b572e;
+    --cric-accent-contrast: #fff7eb;
+    --cric-danger: #7a2418;
+    --cric-danger-contrast: #fff3f1;
+    --cric-tab-width: 11rem;
+    --cric-overview-portrait: 120px;
+    --cric-overview-font: 0.82rem;
+    --cric-overview-label: 0.68rem;
+    --cric-overview-box-padding: 0.45rem 0.55rem;
+  }
+
+  body.theme-dark,
+  :root.theme-dark {
+    --cric-surface-0: rgba(39, 30, 22, 0.96);
+    --cric-surface-1: rgba(51, 39, 28, 0.96);
+    --cric-surface-2: rgba(73, 56, 39, 0.95);
+    --cric-surface-3: rgba(98, 76, 53, 0.94);
+    --cric-ink-strong: #f8efdf;
+    --cric-ink-muted: #d7c4aa;
+    --cric-border-strong: rgba(217, 188, 145, 0.68);
+    --cric-border-soft: rgba(217, 188, 145, 0.22);
+    --cric-accent: #d2a86c;
+    --cric-accent-strong: #f0c283;
+    --cric-accent-contrast: #1a120c;
+  }
+
+  /* Theme-ready hooks for lib-themer or future settings-driven theme registration. */
+  :root,
+  body {
+    --crichtonis-sheet-bg: var(--cric-surface-0);
+    --crichtonis-sheet-panel: var(--cric-surface-1);
+    --crichtonis-sheet-panel-alt: var(--cric-surface-2);
+    --crichtonis-sheet-border: var(--cric-border-strong);
+    --crichtonis-sheet-accent: var(--cric-accent);
+    --crichtonis-sheet-accent-contrast: var(--cric-accent-contrast);
+    --crichtonis-sheet-text: var(--cric-ink-strong);
+    --crichtonis-sheet-text-muted: var(--cric-ink-muted);
+    --crichtonis-sheet-heading-font: "Cinzel", Georgia, serif;
+    --crichtonis-sheet-body-font: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --crichtonis-density-scale: 1;
+    --crichtonis-scroll-thumb: rgba(167, 119, 61, 0.85);
+    --crichtonis-scroll-track: rgba(80, 59, 34, 0.14);
+  }
+}

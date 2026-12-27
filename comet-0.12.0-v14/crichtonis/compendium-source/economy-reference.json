@@ -1,0 +1,454 @@
+[
+  {
+    "name": "(Standard) TC",
+    "pages": [
+      {
+        "name": "(Standard) TC",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "A Star Metal-infused plate the size of a trading card. Its detectable trace of Star Metal gives it value, and many societies exchange it for set volumes of water or goods.\n-\nCore book wealth and currency section reviewed.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> economy-reference</p>\n<p><strong>Name:</strong> (Standard) TC</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> economy</p>\n<p><strong>Society:</strong> Survivalists communities and those with close contact</p>\n<p><strong>Convertible:</strong> Varies</p>\n<p><strong>Page Count:</strong> 1.0</p>\n<p><strong>Book Mentioned:</strong> Y</p>\n<p><strong>Notes :</strong> -</p>\n<p><strong>Supplemental Source Notes:</strong> Core book wealth and currency section reviewed.</p>\n<p><strong>Source Page Ref:</strong> 143</p>"
+        },
+        "_id": "mwOO2EOubtxl7IBO"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Economy",
+        "workbookSlug": "standard-tc"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "(Standard) TC"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "(Standard) TC",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "yexvuqw672qyfh5w"
+  },
+  {
+    "name": "Purified Water",
+    "pages": [
+      {
+        "name": "Purified Water",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "A practical barter currency of clean drinking water, universally valuable because potable water is scarce across Crichtonis.\n-\nCore book wealth and currency section reviewed.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> economy-reference</p>\n<p><strong>Name:</strong> Purified Water</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> economy</p>\n<p><strong>Society:</strong> any</p>\n<p><strong>Convertible:</strong> Varies, standard exchange of 1 TC per days worth</p>\n<p><strong>Page Count:</strong> 1.0</p>\n<p><strong>Book Mentioned:</strong> Y</p>\n<p><strong>Notes :</strong> -</p>\n<p><strong>Supplemental Source Notes:</strong> Core book wealth and currency section reviewed.</p>\n<p><strong>Source Page Ref:</strong> 143</p>"
+        },
+        "_id": "qu6uLHdS604bQ1RA"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Economy",
+        "workbookSlug": "purified-water",
+        "referenceOnly": true
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Purified Water"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Purified Water",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "creationSearchableScope": "gmReferenceOnly"
+    },
+    "_id": "l6pbeakms55af3ho"
+  },
+  {
+    "name": "Clean Rations",
+    "pages": [
+      {
+        "name": "Clean Rations",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "A barter currency of preserved edible food, traded as a survival staple where dependable nutrition is scarce.\n-\nCore book wealth and currency section reviewed.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> economy-reference</p>\n<p><strong>Name:</strong> Clean Rations</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> economy</p>\n<p><strong>Society:</strong> any</p>\n<p><strong>Convertible:</strong> Varies, standard exchange of 1 TC per days worth</p>\n<p><strong>Page Count:</strong> 1.0</p>\n<p><strong>Book Mentioned:</strong> Y</p>\n<p><strong>Notes :</strong> -</p>\n<p><strong>Supplemental Source Notes:</strong> Core book wealth and currency section reviewed.</p>\n<p><strong>Source Page Ref:</strong> 143</p>"
+        },
+        "_id": "BWn96ALZwUlkZVdT"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Economy",
+        "workbookSlug": "clean-rations",
+        "referenceOnly": true
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Clean Rations"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Clean Rations",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "creationSearchableScope": "gmReferenceOnly"
+    },
+    "_id": "a3ypnuwzsxab23yw"
+  },
+  {
+    "name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+    "pages": [
+      {
+        "name": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Standardized valuable-metal coinage issued before the Age of Darkness by the Laurience Ascendancy, still used by tech-oriented societies where TC is hoarded or unwanted.\nThese items are rare in the modern world and only found in ruins, or within societies so isolated or removed from the world that they have remained in circulation. \nCore book wealth and currency section reviewed.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> economy-reference</p>\n<p><strong>Name:</strong> Metalic Tender Nibs AKA Nibs (Kings Coin)</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> economy</p>\n<p><strong>Society:</strong> Degenerates, Prime Ones</p>\n<p><strong>Convertible:</strong> Varies, standard exchange of 2 TC per 1 Nib</p>\n<p><strong>Page Count:</strong> 1.0</p>\n<p><strong>Book Mentioned:</strong> Y</p>\n<p><strong>Notes :</strong> These items are rare in the modern world and only found in ruins, or within societies so isolated or removed from the world that they have remained in circulation. </p>\n<p><strong>Supplemental Source Notes:</strong> Core book wealth and currency section reviewed.</p>\n<p><strong>Source Page Ref:</strong> 143</p>"
+        },
+        "_id": "QWh4B02DfaVFA6ad"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Economy",
+        "workbookSlug": "metalic-tender-nibs-aka-nibs-kings-coin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Metalic Tender Nibs AKA Nibs (Kings Coin)"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Metalic Tender Nibs AKA Nibs (Kings Coin)",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ms6hz2qhrgzaedml"
+  },
+  {
+    "name": "Plumes",
+    "pages": [
+      {
+        "name": "Plumes",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Valuable-metal quills once minted by the Council of the Lectonia and retained as a distinctive currency among the Lost.\nThese items are rare in the modern world and only found in ruins, or within societies so isolated or removed from the world that they have remained in circulation. \nCore book wealth and currency section reviewed.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> economy-reference</p>\n<p><strong>Name:</strong> Plumes</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> economy</p>\n<p><strong>Society:</strong> The Lost</p>\n<p><strong>Convertible:</strong> Varies, standard exchange of 3 TC per 1 Plumes</p>\n<p><strong>Page Count:</strong> 1.0</p>\n<p><strong>Book Mentioned:</strong> Y</p>\n<p><strong>Notes :</strong> These items are rare in the modern world and only found in ruins, or within societies so isolated or removed from the world that they have remained in circulation. </p>\n<p><strong>Supplemental Source Notes:</strong> Core book wealth and currency section reviewed.</p>\n<p><strong>Source Page Ref:</strong> 143</p>"
+        },
+        "_id": "EMFHGh9uoaVFTFF4"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Economy",
+        "workbookSlug": "plumes"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Plumes"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Plumes",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "vp6pb4elao4g44xp"
+  },
+  {
+    "_id": "d97fedf330a07291",
+    "name": "Vendor Stock Generation Tables",
+    "pages": [
+      {
+        "_id": "10547d149f71337c",
+        "name": "Vendor Stock Generation Tables",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendor Stock Generation Tables</h1><p>Use vendor type, local scarcity, and settlement economy to seed goods and services. Water, rations, TC, Plumes, Nibs, and barter can all be accepted depending on settlement culture and scarcity.</p>"
+        },
+        "image": {}
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "generated": "0.10.98",
+        "referenceOnly": true
+      }
+    },
+    "system": {
+      "category": "economy",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly"
+    }
+  }
+]

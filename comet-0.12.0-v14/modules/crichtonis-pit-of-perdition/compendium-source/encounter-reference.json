@@ -1,0 +1,1232 @@
+[
+  {
+    "_id": "55fc7efea6e60a5c",
+    "name": "Vetch Cup-Count",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "b91aeecac46b1536",
+        "name": "Vetch Cup-Count",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Vetch Cup-Count</td></tr><tr><th>Role</th><td>Water tally keeper</td></tr><tr><th>Use at the Table</th><td>Can reveal ration fraud if protected from both Brutok and Rael.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "f22f8c0d2a1983a7",
+    "name": "Sella Bone-Knot",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "32831a745a5b11b9",
+        "name": "Sella Bone-Knot",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Sella Bone-Knot</td></tr><tr><th>Role</th><td>Cage-yard stitcher</td></tr><tr><th>Use at the Table</th><td>Knows which captives were moved before dawn and who paid for it.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "e8df8227d016e7fd",
+    "name": "Rook Underpipe",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "fda666bb1e27467b",
+        "name": "Rook Underpipe",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Rook Underpipe</td></tr><tr><th>Role</th><td>Child runner</td></tr><tr><th>Use at the Table</th><td>Knows the hidden pipe route but wants food and a promise with a witness.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "8c7a418b8941ce92",
+    "name": "Harn Blue-Hand",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "dab7990b4a956323",
+        "name": "Harn Blue-Hand",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Harn Blue-Hand</td></tr><tr><th>Role</th><td>Reluctant guard</td></tr><tr><th>Use at the Table</th><td>Will not betray Brutok openly but may look away at the right moment.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "a17e99d5d16e3b23",
+    "name": "Mother Krail",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "f06eefd0b5d8d59f",
+        "name": "Mother Krail",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Mother Krail</td></tr><tr><th>Role</th><td>Cookfire elder</td></tr><tr><th>Use at the Table</th><td>Feeds children first and despises sermons that waste food.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "aa11e6a07e7285a0",
+    "name": "Torm Ash-Eye",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "7cd08fe9e7529521",
+        "name": "Torm Ash-Eye",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Torm Ash-Eye</td></tr><tr><th>Role</th><td>Rust Chosen convert</td></tr><tr><th>Use at the Table</th><td>Believes every speaker crackle is a command and every delay is sin.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 7. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 7,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "242dd62532a313af",
+    "name": "Yada of the Old Door",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "c0b72d042a98af4f",
+        "name": "Yada of the Old Door",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Yada of the Old Door</td></tr><tr><th>Role</th><td>Annex-descended scavenger</td></tr><tr><th>Use at the Table</th><td>Knows service words by rhythm, not meaning.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 8. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 8,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "943cedf11060513b",
+    "name": "Pella Goat-Rope",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "c2b65a3e6414cacd",
+        "name": "Pella Goat-Rope",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Pella Goat-Rope</td></tr><tr><th>Role</th><td>Animal keeper</td></tr><tr><th>Use at the Table</th><td>Can smuggle a small tool in, feed or guide a party through the pens.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 9. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 9,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "5215bfac7b5e7a41",
+    "name": "Gullik Dry-Mouth",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "1bb8972e2ff57aa1",
+        "name": "Gullik Dry-Mouth",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Gullik Dry-Mouth</td></tr><tr><th>Role</th><td>Old captive turned Pit-Born</td></tr><tr><th>Use at the Table</th><td>Hates the cages but fears freedom more than shame.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 10. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 10,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "7d57f9be50da1b06",
+    "name": "Mersh Wire-Prayer",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "4f6555bbdeace230",
+        "name": "Mersh Wire-Prayer",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Mersh Wire-Prayer</td></tr><tr><th>Role</th><td>Ash-Speaker helper</td></tr><tr><th>Use at the Table</th><td>Carries Halda warnings and knows which charms were placed in fear.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 11. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 11,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "249692e937eac69a",
+    "name": "Dovv Nail-Knee",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "19fc2d2874daea55",
+        "name": "Dovv Nail-Knee",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Dovv Nail-Knee</td></tr><tr><th>Role</th><td>Bone rail cleaner</td></tr><tr><th>Use at the Table</th><td>Finds tokens, teeth, and secrets after the crowd leaves.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 12. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 12,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "ac84ec8c0f842275",
+    "name": "Iri Not-Yet",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "a28f9bc6b9114200",
+        "name": "Iri Not-Yet",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Name</th><td>Iri Not-Yet</td></tr><tr><th>Role</th><td>Young Pit-Born skeptic</td></tr><tr><th>Use at the Table</th><td>Wants to know whether the world beyond the road is worse or only different.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 12, row 13. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 12,
+        "row": 13,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "a4ee4c73c7c81b51",
+    "name": "Halda",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "02917ffdd3b6602f",
+        "name": "Halda",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Halda</td></tr><tr><th>Scene Frame</th><td>Halda asks the characters to stand near the speakers during a ration announcement and tell her which words repeat exactly.</td></tr><tr><th>What They Want</th><td>Proof that the machine is not prophesying but replaying procedure with new mistakes.</td></tr><tr><th>How It Changes the Adventure</th><td>She can become a public witness for the truth or secretly move captives under ritual cover.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "5a408b057168793e",
+    "name": "Grev",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "d7768d761e475cc5",
+        "name": "Grev",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Grev</td></tr><tr><th>Scene Frame</th><td>Grev brings the characters to a hidden wall where old names are scratched beneath newer Pit-Born marks.</td></tr><tr><th>What They Want</th><td>Someone to understand that the Pit has swallowed more histories than it admits.</td></tr><tr><th>How It Changes the Adventure</th><td>He reveals family ties, hidden mercy routes, or why killing every local may destroy the only people who remember the first captives.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "2a2b3641873f9067",
+    "name": "Lara",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "eaeecd98ccbefbce",
+        "name": "Lara",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Lara</td></tr><tr><th>Scene Frame</th><td>Lara offers a route through a pipe crawl but demands the party carry a small water jar to someone she will not name.</td></tr><tr><th>What They Want</th><td>Proof that adults keep promises when it costs them time.</td></tr><tr><th>How It Changes the Adventure</th><td>She opens the route, tests the party’s priorities, and may later warn them before Sarg or Rael moves.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "2a23daecde867aa8",
+    "name": "Table Question",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "46656b7f1d6a6cf9",
+        "name": "Table Question",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Table Question</td></tr><tr><th>Scene Frame</th><td>How to Use It in Pit of Perdition</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "ef62373a3a101657",
+    "name": "What do they want right now?",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "74e90728c3f86b41",
+        "name": "What do they want right now?",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>What do they want right now?</td></tr><tr><th>Scene Frame</th><td>Tie the want to water, rule, proof, escape, status, revenge, survival, or control of the machine voice.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "fe2579f7fd2740ab",
+    "name": "What makes them useful?",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "2d6bb3ff82cee5ea",
+        "name": "What makes them useful?",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>What makes them useful?</td></tr><tr><th>Scene Frame</th><td>They know a route, guard habit, machine phrase, ration truth, captive name, hidden door, or faction fear.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 7. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 7,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "715e7b36afe717dc",
+    "name": "What makes them dangerous?",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "c3ac5bae03818b91",
+        "name": "What makes them dangerous?",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>What makes them dangerous?</td></tr><tr><th>Scene Frame</th><td>They can move a clock, control water, call witnesses, spend bodies, misread the AI, or sell the party to someone worse.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 8. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 8,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "8a78811925f27f44",
+    "name": "How do they change after the adventure?",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "8c70ab858c727814",
+        "name": "How do they change after the adventure?",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>How do they change after the adventure?</td></tr><tr><th>Scene Frame</th><td>Let the party’s choices decide whether they become ally, enemy, debt, corpse, refugee, rumor, or future faction pressure.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 75, row 9. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 75,
+        "row": 9,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "ab36465cccbb436f",
+    "name": "Chief Brutok",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "aead397f69864fb7",
+        "name": "Chief Brutok",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Chief Brutok</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks like water and fear are both tools. He bargains from control and hates looking like he needs anyone.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "d352ebc40079e2b7",
+    "name": "Seer Halda",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "d7e10b0fe8962ada",
+        "name": "Seer Halda",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Seer Halda</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks around danger until the danger has a name. She interprets the machine, but does not trust it.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "68c7324dd14b413b",
+    "name": "Rael",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "a20f09aa17d5523a",
+        "name": "Rael",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Rael</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks like every old prompt is scripture. He is persuasive because Brutok really is cruel and the machine really does answer sometimes.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "a6923403194eced7",
+    "name": "Mara Vell",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "eed8cc0f671c0887",
+        "name": "Mara Vell",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Mara Vell</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks like a guard who has counted exits while bleeding. Her loyalty grows from practical proof, not speeches.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "eda35dc1a6c04aae",
+    "name": "Dr. Alix Venn",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "647d62723f388967",
+        "name": "Dr. Alix Venn",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Dr. Alix Venn</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks with hungry certainty. They create openings, misreadings, bargains, and risks; they should not automatically solve the compound.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "1fe2855f3a075279",
+    "name": "Krag",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "1bbdddacc1c93d96",
+        "name": "Krag",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Krag</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks little and moves first. His fear of the lower door is a lever clever players can use.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 7. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 7,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "50aa77c977e301be",
+    "name": "Elda",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "44a5d79bfdcf955e",
+        "name": "Elda",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Elda</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks in half-true help. She is a social hazard and a survivor, not only a reveal.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 8. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 8,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "5af8d4ce66963e22",
+    "name": "Grev",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "9639bfed8b69477a",
+        "name": "Grev",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Grev</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks through memory and warnings. If harmed, the Pit loses one of its few brakes.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 9. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 9,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "28204fa34331789e",
+    "name": "Lara",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "9e93a35e7ac5a131",
+        "name": "Lara",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Lara</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks like someone who knows adults get children killed. She helps careful people and vanishes from foolish ones.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 10. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 10,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "b68cd20c81892d1f",
+    "name": "Sarg Red-Knuckle",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "fa33f5767870fcab",
+        "name": "Sarg Red-Knuckle",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>NPC</th><td>Sarg Red-Knuckle</td></tr><tr><th>Voice and Pressure Note</th><td>Speaks from outside the Pit’s faith. He wants route, water, and timing more than doctrine.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 76, row 11. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 76,
+        "row": 11,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "986389fdc8fcce0a",
+    "name": "NPC profile — table 77",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "f8660ab50557e304",
+        "name": "NPC profile — table 77",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Mind</th><td>5</td></tr><tr><th>Power</th><td>7</td></tr><tr><th>Resistance</th><td>7</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>5</td></tr><tr><th>Notes</th><td>Heavy melee, intimidation, command presence.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 77, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 77,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "c5d9c097c05a9e0c",
+    "name": "NPC profile — table 78",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "fe949e95ba0ca232",
+        "name": "NPC profile — table 78",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>3</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Ritual authority, old sign fragments, medicine.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 78, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 78,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "e8b14248fe11ffa3",
+    "name": "NPC profile — table 79",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "8cf68f81c8745fe3",
+        "name": "NPC profile — table 79",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Fanatic leadership, badge fragment access.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 79, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 79,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "c11f440a87d81b01",
+    "name": "NPC profile — table 80",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "8ff2eeb997aa8759",
+        "name": "NPC profile — table 80",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Mind</th><td>8</td></tr><tr><th>Power</th><td>2</td></tr><tr><th>Resistance</th><td>3</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>4</td></tr><tr><th>Notes</th><td>Ancient systems, terminals, reactor risk.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 80, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 80,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "fd6667fdeb0c8b71",
+    "name": "NPC profile — table 81",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "af4fd1bc12345b82",
+        "name": "NPC profile — table 81",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>3</td></tr><tr><th>Resistance</th><td>4</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Deception, stealth, social reading.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 81, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 81,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "40956d0f089b0a02",
+    "name": "Pit-Born Guard",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "07a602697d59ff0d",
+        "name": "Pit-Born Guard",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Pit-Born Guard</td></tr><tr><th>Mind</th><td>3</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>3</td></tr><tr><th>Use</th><td>Clubs, nets, intimidation, bad armor, fear of superiors.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 2. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 2,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "97c121e5efcab186",
+    "name": "Rust Chosen Zealot",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "5cdf3076e1d2dfc3",
+        "name": "Rust Chosen Zealot",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Rust Chosen Zealot</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>4</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>5</td></tr><tr><th>Use</th><td>Fanatic charges, machine phrases, improvised relic weapons.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 3. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 3,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "b76f41bcf694c085",
+    "name": "Cage Yard Tough",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "dc727c357c5ada80",
+        "name": "Cage Yard Tough",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Cage Yard Tough</td></tr><tr><th>Mind</th><td>3</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>6</td></tr><tr><th>Precision</th><td>3</td></tr><tr><th>Tact</th><td>2</td></tr><tr><th>Use</th><td>Grapples, public cruelty, water ration leverage.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 4. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 4,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "43764bb69883ccdb",
+    "name": "Tunnel Feeder",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "da5e9e8b4617a4f3",
+        "name": "Tunnel Feeder",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Tunnel Feeder</td></tr><tr><th>Mind</th><td>2</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>1</td></tr><tr><th>Use</th><td>Chem-waste creature, smell hunting, ambush from sludge.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 5. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 5,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "2ade94f6cae6798d",
+    "name": "Dormant Utility Unit",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "458a945196c059db",
+        "name": "Dormant Utility Unit",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Dormant Utility Unit</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>7</td></tr><tr><th>Precision</th><td>3</td></tr><tr><th>Tact</th><td>1</td></tr><tr><th>Use</th><td>Old machine body with one functioning tool arm and bad classification logic.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 6. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 6,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  },
+  {
+    "_id": "1b4c8f16fe547d1a",
+    "name": "Sarg Raider",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "8ef74bd477a694c7",
+        "name": "Sarg Raider",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<table><tbody><tr><th>Adversary</th><td>Sarg Raider</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>4</td></tr><tr><th>Use</th><td>Fast strikes, ridge ambush, theft over glory.</td></tr></tbody></table><p>Source: crichtonis_pit_of_perdition_v3-layout-working.docx, table 82, row 7. Reference only; WM adjudicates according to approved rules.</p>"
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "sourceWorkingManuscript": "crichtonis_pit_of_perdition_v3-layout-working.docx",
+        "table": 82,
+        "row": 7,
+        "privateDraft": true,
+        "referenceOnly": true
+      }
+    }
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "_id": "7689a71245859d7b",
+    "name": "The Wasteland Approach (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T61",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "bf384bf35c233feb",
+    "name": "Pit-Born Settlement Outer Ring (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T62",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "214d406de5d1b5cd",
+    "name": "Makeshift Market (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T63",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "f179950148092e91",
+    "name": "Water Lock (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T64",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "5288a2a76f77c5bf",
+    "name": "Chief Hut (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T65",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "18189720b44c8f83",
+    "name": "Cage Yard (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T66",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "bed3847ef652c623",
+    "name": "The Gladiator Pit (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T67",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "9ddad5828c4e51f0",
+    "name": "The Temple of Rust (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T68",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "6de73c049c90cf0f",
+    "name": "Ancient Compound Entrance (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T69",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "44d96d336252a879",
+    "name": "Chem-Waste Tunnels (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T70",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "f02fea1ce78a3f4d",
+    "name": "Ruined Laboratory (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T71",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "4615b63f49d418b5",
+    "name": "Supply Cache and Automated Factory (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T72",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "c9cd5b2a56c7c8a1",
+    "name": "Reactor Room (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T73",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  },
+  {
+    "_id": "36f4b0553b3199ce",
+    "name": "AI Chamber (WM staging)",
+    "navigation": false,
+    "ownership": {
+      "default": 0
+    },
+    "active": false,
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T74",
+        "cometMaplessStaging": true,
+        "cometNeedsWMScale": true
+      }
+    }
+  }
+]

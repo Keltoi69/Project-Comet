@@ -1,0 +1,21 @@
+{
+  "name": "crichtonis-foundry-system",
+  "private": true,
+  "version": "0.12.0",
+  "type": "module",
+  "scripts": {
+    "validate": "node tools/build-packs.mjs --verify && node tools/validate-build.mjs && node tools/validate-canon.mjs && node tools/simulate-creation.mjs && node tools/validate-ui.mjs && node tools/validate-combat.mjs && node tools/validate-items.mjs && node tools/validate-effects.mjs && node tools/validate-psy-gems.mjs",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "pnpm run validate && pnpm run cy:run",
+    "build:packs": "node tools/build-packs.mjs --build",
+    "verify:packs": "node tools/build-packs.mjs --verify",
+    "audit:mechanics": "node tools/audit-mechanics.mjs",
+    "validate:v14371": "node tools/validate-v14371.mjs"
+  },
+  "devDependencies": {
+    "cypress": "^15.15.0",
+    "wait-on": "^9.0.10",
+    "classic-level": "3.0.0"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "crichtonis-gear-box",
+  "title": "Gear Box — Private Development Candidate",
+  "description": "Optional equipment catalog and variant records. Private developmental content; live verification pending.",
+  "version": "0.12.0",
+  "compatibility": {
+    "minimum": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "crichtonis",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.12.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "source-manuscript",
+      "label": "Gear Box (WM source draft)",
+      "path": "packs/source-manuscript",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    },
+    {
+      "name": "catalog",
+      "label": "Gear Box — Appendix K catalog",
+      "path": "packs/catalog",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      }
+    },
+    {
+      "name": "equipment-items",
+      "label": "Gear Box — three approved optional variants",
+      "path": "packs/equipment-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER",
+        "TRUSTED": "NONE"
+      },
+      "system": "crichtonis"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Project Comet / Crichtonis"
+    }
+  ],
+  "readme": "README.md",
+  "type": "module"
+}

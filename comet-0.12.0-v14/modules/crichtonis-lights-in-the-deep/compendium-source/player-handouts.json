@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "f32db7dbc5adb6af",
+    "name": "Handout: Harl Venn’s Contract",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "913be53cebe170d4",
+        "name": "Handout: Harl Venn’s Contract",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>I pay what I have. Not what they say I have. What I have. Gear tokens. Two old rings. A map I drew sober. The sealed box under my bunk if I do not come back. Bring me proof of the lights, or proof I am dying stupid. Signed by Harl Venn, with a thumb mark and three corrections where his hand shook.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 835–836",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "abc4e8ff7b21a27a",
+    "name": "Handout: Dock Rumors",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "0d799e12db231ae0",
+        "name": "Handout: Dock Rumors",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>The old man saw lights. The old man saw his own lamp in a window. The old man drank bad reed liquor. The old man found a claim and wants witnesses before the factor steals it. The old man is already dead and too stubborn to notice. Someone else bought deep line last week and did not say why.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 840–841",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "9c5d6379cbd9cf14",
+    "name": "Handout: Drowned Map Fragment",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "5c7a27a505400c0a",
+        "name": "Handout: Drowned Map Fragment",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>A rough grid of drowned streets. One building is circled three times. One current line is drawn darker than the rest. A note beside the route says: light below, not lamp. Another note says: south wall bad, current bites.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 845–846",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "46af866a38ccb672",
+    "name": "Handout: Victory Hall Prize Ticket",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "60e9299b919e3cee",
+        "name": "Handout: Victory Hall Prize Ticket",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>BRIGHT CHILDREN MAKE CLEAN FUTURES. Present earned merit at the Prize Counter. Report disloyal play. Approved youth citizens may exchange tokens after activity completion.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 850–851",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "28ab85aae8f58601",
+    "name": "Handout: Damaged Slogan Placard",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "80afb9eb03410189",
+        "name": "Handout: Damaged Slogan Placard",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>YOUTH CITIZENS: AIM TRUE. CLEAN HISTORY BEGINS WITH CLEAN TARGETS. Below it, scratched by a different hand: Do not let them play this.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 855–856",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "b162cf45dbaa8d08",
+    "name": "Handout: Root-Hush Warning",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "7fc7ed54f9fb5e67",
+        "name": "Handout: Root-Hush Warning",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Three bent reeds, a bark strip tied with black fiber, and a fish spine laid across the path. Ivim translates only if asked with respect: Do not bring the deep-light water home.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 860–861",
+        "cometPlayerHandout": true
+      }
+    }
+  },
+  {
+    "_id": "e355e4b2c62fd3ee",
+    "name": "Handout: Recovered Proof Inventory",
+    "ownership": {
+      "default": 0
+    },
+    "pages": [
+      {
+        "_id": "a122daef4e076f27",
+        "name": "Handout: Recovered Proof Inventory",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>One prize token. One cracked projector. One wet child officer cap. One light core wrapped in oilcloth. One ration wrapper that smells sweet and metallic. One strip of staff notes too water-warped to read without care.</p>"
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_lights_in_the_deep_adventure_module_v3-layout-working.docx paragraph 865–866",
+        "cometPlayerHandout": true
+      }
+    }
+  }
+]

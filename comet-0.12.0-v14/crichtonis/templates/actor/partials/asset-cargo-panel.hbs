@@ -1,0 +1,34 @@
+<section class="cric-panel cric-cargo-panel cric-inventory-clear-drop">
+  <div class="cric-row-between">
+    <h2>Cargo & Containers</h2>
+    <div><strong>Load:</strong> {{cargoStats.used}} / {{cargoStats.capacity}}{{#if cargoStats.overburdened}} <span class="cric-overburdened-badge">Overburdened</span>{{/if}}</div>
+  </div>
+  <div class="cric-grid cric-grid-3">
+    <label class="cric-label-box">Cargo Capacity <input type="text" name="system.encumbrance.capacity" value="{{system.encumbrance.capacity}}" /></label>
+    <label class="cric-label-box">Crew / Passenger Capacity <input type="text" name="system.vehicle.capacity" value="{{system.vehicle.capacity}}" placeholder="crew/passengers or carried riders" /></label>
+    <label class="cric-label-box">Penalty <input type="number" name="system.encumbrance.penalty" value="{{system.encumbrance.penalty}}" /></label>
+    <label class="cric-label-box">Character / Asset Weight <input type="text" name="system.physical.weight" value="{{system.physical.weight}}" placeholder="counted for passenger/carry capacity" /></label>
+    <label class="cric-label-box">Height / Size <input type="text" name="system.physical.height" value="{{system.physical.height}}" placeholder="height, length, or frame size" /></label>
+    <label class="cric-label-box">Passenger Weight <input type="number" name="system.physical.carriedPassengerWeight" value="{{system.physical.carriedPassengerWeight}}" /></label>
+  </div>
+  <div class="cric-grid cric-grid-2">
+    <label class="cric-label-box">Strapped / External Load<textarea name="system.asset.carryingNotes" rows="3">{{system.asset.carryingNotes}}</textarea></label>
+    <label class="cric-label-box">Overburdened Effects / Penalty Notes<textarea name="system.vehicle.cargoNotes" rows="3">{{system.vehicle.cargoNotes}}</textarea></label>
+  </div>
+  {{#each inventoryByContainer as |container|}}
+    <div class="cric-inventory-container {{#if container.hasContainerItem}}cric-container-drop{{/if}} {{#if container.overburdened}}cric-overburdened{{/if}}" {{#if container.hasContainerItem}}data-container-name="{{container.name}}" data-container-id="{{container.containerItemId}}"{{/if}}>
+      <h3>{{container.name}} <small>(load {{container.contentsWeightDisplay}}{{#if container.maxWeight}} / {{container.maxWeightDisplay}}{{/if}})</small>{{#if container.overburdened}} <span class="cric-overburdened-badge">Overburdened</span>{{/if}}</h3>
+      {{#each container.rows as |row|}}
+        <div class="cric-inventory-row cric-inventory-draggable {{#if row.isContainerCandidate}}cric-container-drop{{/if}}" data-item-id="{{row.id}}">
+          <input type="text" class="cric-item-name-field" data-item-id="{{row.id}}" value="{{row.name}}" />
+          <span>{{row.type}}</span>
+          <input type="number" class="cric-item-qty-field" data-item-id="{{row.id}}" value="{{row.quantity}}" />
+          <input type="text" class="cric-item-weight-field" data-item-id="{{row.id}}" value="{{row.weight}}" />
+          <input type="text" class="cric-container-field" data-item-id="{{row.id}}" value="{{row.container}}" />
+          <div class="cric-row-actions"><button type="button" class="item-edit" data-item-id="{{row.id}}">Open</button><button type="button" class="cric-item-delete" data-item-id="{{row.id}}">Delete</button></div>
+        </div>
+      {{else}}<p>No items in this container.</p>{{/each}}
+    </div>
+  {{else}}<p>No cargo or carried gear.</p>{{/each}}
+  <div class="cric-row-actions"><button type="button" class="cric-item-create" data-type="container">Add Container</button><button type="button" class="cric-item-create" data-type="gear">Add Gear</button><button type="button" class="cric-sync-controlled-assets">Sync Controlled Asset Cargo</button></div>
+</section>

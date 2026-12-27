@@ -1,0 +1,39 @@
+{
+  "CRIC": {
+    "Attribute": {
+      "mind": "Mind",
+      "precision": "Precision",
+      "tact": "Tact",
+      "power": "Power",
+      "resistance": "Resistance"
+    },
+    "Theme": {
+      "Settings": "Crichtonis Theme Settings"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "character": "Character",
+      "npc": "NPC"
+    },
+    "Item": {
+      "feat": "Feat",
+      "gear": "Gear",
+      "weapon": "Weapon",
+      "armor": "Armor",
+      "gem": "Gem",
+      "mount": "Mount",
+      "vehicle": "Vehicle",
+      "condition": "Condition",
+      "psypower": "Psy Power",
+      "augmentation": "Augmentation",
+      "mutation": "Mutation",
+      "trinket": "Trinket",
+      "background": "Background",
+      "occupation": "Occupation",
+      "species": "Species",
+      "society": "Society",
+      "ammo": "Ammo"
+    }
+  }
+}

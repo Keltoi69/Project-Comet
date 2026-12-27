@@ -1,0 +1,1666 @@
+[
+  {
+    "name": "Attribute Meanings",
+    "pages": [
+      {
+        "name": "Attribute Meanings",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Mind Mind Score Description 0 Brain Dead: No cognitive functions, complete absence of mental activity. 1 Severely Impaired: Individuals with a mind score of 1 have severe cognitive impairment, which means they have minimal mental abilities. They might be unresponsive, unable to communicate, and lack awareness of their surroundings. They may not be able to perform even the most basic mental tasks. 2 Significant Limitations: Those with a mind score of 2 also have significant cognitive limitations. They might show sporadic or rudimentary responses to stimuli. They could have very basic awareness, but their mental abilities are still extremely limited. 3 Below Average: Individuals with a mind score of 3 possess below-average or child-like cognitive abilities. They may struggle with complex problem-solving critical thinking and may take longer to understand new concepts or adapt to changes. They might have average or slightly below-average memory and learning abilities. However, they can still perform most everyday tasks and maintain functional social relationships. They often need additional time and effort to excel academically or professionally. 4 Average: Those with a mind score of 4 have average cognitive abilities. They can understand and apply new information reasonably well and can easily solve everyday problems. While they may not excel in intellectual pursuits, they can manage most tasks efficiently and effectively. Their memory and learning capabilities are considered typical for their age and background. 5 Slightly Above Average: Individuals with a mind score of 5 possess slightly above average cognitive abilities. They keenly understand complex concepts and exhibit faster mental response times. They often demonstrate above-average memory and problem-solving skills, allowing them to perform well in various professional fields. 6 Above Average: Those with a mind score of 6 have notably above-average cognitive abilities. They excel in intellectual endeavors, grasping complex concepts rapidly and demonstrating exceptional problem-solving skills. Their memory is excellent, and they can recall information accurately. They are often seen as quick learners and are capable of mastering various skills and subjects with little effort, making them well-suited for challenging professions and academic pursuits. 7 Highly Intelligent: Individuals with a mind score of 7 are brilliant. They possess exceptional mental acuity, sharp critical thinking abilities, and an innate aptitude for learning and innovation. They excel in intellectual challenges and often contribute groundbreaking ideas to their fields. Their memory is exceptional, allowing them to retain and recall vast amounts of information. They are often leaders in their professions or academic disciplines due to their remarkable intelligence. 8 Genius: Those with a mind score of 8 are considered geniuses. They exhibit profound intelligence and creativity, often revolutionizing their areas of expertise. Their problem-solving abilities are extraordinary; they can understand and develop complex theories and concepts. Memory-wise, they have near-perfect recall. 9 Prodigy: Individuals with a mind score of 9 are prodigies. They are exceptionally gifted and stand out as experts in their chosen fields. Their cognitive abilities are beyond extraordinary to the point of seeming inhuman, and they can tackle the most intricate challenges as effortlessly as advanced AIs. They possess a photographic memory and are often known far beyond their local settlement. 10 Unprecedented: A mind score of 10 represents unprecedented genius. These individuals have gone to a level of superhuman potential. Their cognitive abilities are virtually unmatched, allowing them to comprehend and manipulate knowledge at a level that defies conventional understanding. They redefine entire fields of study, create groundbreaking innovations, and have become something beyond the understanding of normal people, causing fear of the unknown and anxiety with their very presence. Power Power Score Description 0 Feeble: This power level represents the complete absence of physical strength, akin to that of a newborn infant or an extremely frail individual. Lifting even the lightest objects is an insurmountable challenge. Individuals at this level struggle to lift any weight beyond a few ounces. Attempting to lift heavier objects could result in strain or injury. 1 Weak: Individuals at this level possess minimal physical strength, unable to lift anything beyond the lightest of items. Daily tasks often prove difficult, and they struggle with basic physical activities. Those with this level of power can lift objects weighing up to 10 pounds without risking harm. 2 Frail: Slightly stronger than level 1, those with this level of power can manage very light tasks with great effort. Lifting anything of moderate weight remains beyond their capabilities. Individuals at this level can handle weights up to 20 pounds without significant risk of injury. 3 Below Average: Individuals at this level are noticeably weaker than average. While they can handle basic physical tasks, they struggle with heavier objects and strenuous activities. People at this power level can safely lift objects weighing up to 30 pounds. 4 Average: This represents the strength of an ordinary, healthy adult. People at this level can manage most common physical tasks and easily handle objects of moderate weight. An average person can typically lift weights of up to 50 pounds without causing harm. 5 Slightly Above Average: Those with this power level possess a bit more strength than the average person. They excel in physical tasks that require moderate strength and endurance. Those with slightly above-average power can lift weights up to 75 pounds without significant risk. 6 Strong: Strong individuals can handle heavy objects and engage in physically demanding activities with ease. They are noticeably stronger than most people and excel in tasks requiring strength. Strong individuals can safely handle objects weighing up to 100 pounds. 7 Exceptional: This level represents considerable physical power. Individuals can perform feats of strength that leave others in awe, often excelling in physically demanding sports or activities. People with exceptional power can lift weights of up to 200 pounds without risking harm. 8 Superhuman: At this point, physical prowess reaches the level of superhuman capability. Those with this level of power can perform feats of strength that defy belief and are often regarded with awe and admiration. Superhuman strength allows individuals to safely lift weights of up to 400 pounds. 9 Extraordinary: Physical strength at this level is awe-inspiring. Individuals can lift and manipulate extremely heavy objects effortlessly, making them exceptional in any physical task or challenge. Extraordinary power enables individuals to handle weights up to 800 pounds without significant risk. 10 Frightening: This is the pinnacle of physical power, bordering on the supernatural. Individuals at this level possess almost godlike strength, capable of lifting massive weights and performing astonishing physical feats that inspire both awe and fear in those who witness them. At the frightening level of power, individuals can lift massive weights of up to 1,600 pounds without harming themselves. Resistance Resistance Score Description 0 Extremely Fragile: Individuals at this level are extremely fragile and can be easily incapacitated by minor physical or mental stress. They may fall ill frequently and are prone to injuries from even minor accidents. 1 Very Weak: People with very weak resistance can handle only mild physical exertion and stress. They are prone to exhaustion and may require frequent breaks during physical activities and constant assistance from others. Even common illnesses could become deadly if not treated quickly. 2 Weak: Those at this level have a below-average resistance and are still susceptible to common illnesses. They can endure moderate physical exertion and stress but may struggle with prolonged activities, but even minor toxins can be debilitating. 3 Below Average: Individuals with below-average resistance are generally healthy but are often affected by common ailments and fatigue. They can handle moderate physical activity and stress. 4 Average: An average person has good resistance and can endure typical physical and mental challenges without significant issues. They recover from illnesses reasonably quickly and can engage in moderate physical activities regularly. 5 Slightly Above Average: Those with slightly above average resistance are notably healthy and rarely fall ill. They can handle above-average physical exertion and stress without significant problems. 6 Strong: People at this level have strong resistance and are rarely affected by common illnesses. They can engage in physically demanding activities and endure high-stress situations effectively. 7 Exceptional: Individuals with exceptional resistance have an impressive ability to endure both physical and mental stress. They rarely become sick, recover quickly, and excel in physically challenging tasks. 8 Superhuman: Superhuman resistance allows individuals to endure extreme physical exertion and mental stress without breaking a sweat. They rarely get sick, recover rapidly, and can handle strenuous activities effortlessly. 9 Invulnerable: Those with invulnerable resistance are nearly impervious to exhaustion. They rarely get sick, can endure the most extreme physical challenges, and maintain their mental fortitude in the face of overwhelming stress. 10 Immortal: At the immortal level of resistance, individuals seem immune to typical causes of physical and mental harm. They don't experience illness, can perform incredible feats of endurance, and withstand unimaginable stress without breaking down. Precision Precision Score Description 0 Extremely Poor: Individuals with this level of precision have little to no control over their physical movements. They struggle with even the simplest of tasks requiring fine motor skills, such as picking up small objects or buttoning a shirt. Clumsiness is a constant companion, and they often inadvertently cause accidents. 1 Very Poor: Those at this level of precision face significant challenges when it comes to tasks that require coordination. They may frequently fumble objects or have difficulty performing precise actions. Simple activities like handwriting or using basic tools prove to be a struggle. 2 Poor: Individuals with poor precision find it challenging to excel in activities that demand accuracy and dexterity. They may need extra time and effort to accomplish tasks others find straightforward. Their hand-eye coordination is noticeably lacking. 3 Below Average: While they can manage everyday tasks reasonably well, those with below-average precision may still face difficulties when confronted with more intricate or delicate activities. Their accuracy and fine motor skills are somewhat limited. 4 Average: This represents the baseline level of precision for most people. They can perform routine tasks with ease and have no significant issues with hand-eye coordination or fine motor skills. 5 Slightly Above Average: Individuals in this category exhibit slightly better-than-average precision. They can handle tasks that require more finesse effectively and may excel in hobbies or professions that demand accuracy, such as marksmanship or crafting. 6 Above Average: Those with above-average precision possess a noticeable level of control over their movements. They excel in activities that require accuracy and dexterity, and they rarely make mistakes when performing intricate tasks. 7 Good: People in this range are considered quite adept regarding precision. They have excellent hand-eye coordination and fine motor skills and are often mastering activities like surgery, artistry, or musical performance. 8 Very Good: With very good precision, individuals can execute complex tasks requiring exceptional accuracy. They excel in professions such as watchmaking or jewelry crafting, where precision is paramount. 9 Excellent: Those with excellent precision are among the best regarding fine motor skills and coordination. They can perform intricate work flawlessly and are often sought after for their talents in various specialized fields. 10 Superlative: At this level, precision reaches an almost superhuman degree. Individuals with superlative precision can perform feats of accuracy and dexterity that seem almost impossible to others. Tact Tact Score Description 0 Severely Lacking: Individuals at this level have an almost complete absence of charm, social grace, or persuasive abilities. Their interactions are often off-putting or awkward, making it challenging to form connections or lead effectively. 1 Extremely Poor: Those with extremely poor tact struggle to navigate social situations. Their attempts at charisma often fall flat, and their leadership talents go unrecognized. They may inadvertently alienate others with their behavior or communication style. 2 Very Poor: Individuals in this category find it difficult to make a positive impression on others. They may come across as uncharismatic or uninspiring. Their social skills are noticeably lacking, and they have trouble assuming leadership roles. 3 Poor: While they can manage basic social interactions, those with poor tact may struggle in more complex or emotionally charged situations. Their charisma is limited, and they rarely stand out as natural leaders. 4 Average: This represents the baseline level of tact for most people. They can navigate social situations without major issues and possess a moderate degree of charisma and leadership potential. 5 Slightly Above Average: Individuals in this category display slightly better-than-average tact and appearance. They can make a positive impression on others and may excel in roles that require charisma or leadership in specific contexts. 6 Above Average: Those with above-average tact have a noticeable ability to influence and inspire. They are often seen as charismatic and can effectively lead and motivate others in various settings. 7 Very Good: With very good tact, individuals can effortlessly connect with others and are considered highly charismatic. They possess strong leadership talents and can excel in roles that require exceptional social skills. 8 Excellent: Those with excellent tact are among the best in social interactions. They radiate charisma, possess powerful leadership abilities, and can rally people effectively in various situations. 9 Outstanding: Individuals with outstanding tact are widely respected for their extraordinary charisma and leadership abilities. They have an exceptional capacity to inspire and unite people, often leaving a profound impact on communities. 10 Superlative: At this level, tact reaches a superhuman degree. Individuals with superlative tact are revered/notorious for their unparalleled charisma and leadership abilities. They can effortlessly win over crowds, inspire movements, and lead individuals to their deaths.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Attribute Meanings</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 149-173 (Mechanics section)</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "vLpTBUGEM1ZxFMfO"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "attribute-meanings",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Attribute Meanings"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Attribute Meanings",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "149-173 (Mechanics section)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "vfhyiibj7k64haub"
+  },
+  {
+    "name": "Skill Reference",
+    "pages": [
+      {
+        "name": "Skill Reference",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Skill Level 1: 1 Success Level 2: 2 Successes Level 3 : 3 Successes Archaeology I understand the basics of mapping out grids for scientific study so as to not lose important context or data from my dig. I understand methods to codify data gathered from digs and provide better insight into the artifacts and information gathered. I’m able to guide others to benefit from my skills when working in a group. Marksmanship I have a basic understanding of firearm safety and handling. I can hit a stationary target at close range with moderate accuracy, and I know how to load and unload a firearm safely. I possess a good grasp of various firearm types and their specific characteristics. I can consistently hit moving targets at medium distances with accuracy. I understand the principles of ballistics and can adjust for wind and elevation. Additionally, I can maintain and clean firearms effectively to ensure their proper function. I am a highly skilled marksman, capable of expertly handling a wide range of firearms. I can accurately hit targets at long distances under various conditions. My knowledge extends to advanced marksmanship techniques, such as shooting from unconventional positions or engaging multiple targets. I excel in precision shooting and can consistently achieve tight groupings on targets. Moreover, I can train and mentor others to improve their marksmanship skills. Sanitation Expert I possess a fundamental understanding of sanitation principles and practices. I can perform basic cleaning and disinfection tasks effectively. I am aware of the importance of maintaining hygiene and cleanliness in various environments. I have a comprehensive knowledge of sanitation procedures and can apply them in diverse settings. I am skilled at identifying potential sources of contamination and taking appropriate measures to address them. I can lead sanitation efforts in a team and ensure that spaces are thoroughly cleaned and disinfected. I am a highly experienced sanitation expert with a deep understanding of sanitation protocols, regulations, and best practices. I can design and implement comprehensive sanitation plans for large facilities or complex environments. I excel in problem-solving, handling sanitation emergencies, and preventing outbreaks of diseases. Additionally, I can train and supervise sanitation personnel to maintain the highest standards of cleanliness and safety. Machinist I possess basic machining knowledge and skills. I can operate common machine tools like lathes, drills, and milling machines with guidance. I understand the fundamentals of reading blueprints and making simple mechanical parts. I have a proficient understanding of machining techniques and equipment. I can independently set up and operate a variety of precision machines, producing accurate components based on technical drawings. I am skilled in measuring and inspecting parts to ensure quality and precision. I am a highly skilled machinist with expertise in advanced machining processes. I can work with complex, high-precision machinery, including CNC (Computer Numerical Control) machines. I can create intricate, custom parts with exceptional precision and efficiency. I am proficient in programming CNC machines and optimizing production processes. Additionally, I can mentor and train others in the art of precision machining. Swimming I have a basic understanding of swimming and water safety. I can stay afloat and move in the water using elementary strokes such as doggy paddle or basic freestyle. I am aware of basic water safety rules and can tread water for a short period. I have intermediate swimming skills and can swim proficiently using standard strokes like freestyle, breaststroke, and backstroke. I am comfortable in deep water and can swim longer distances with confidence. I have a good understanding of water safety and can assist others in distress in the water. I am an advanced swimmer with exceptional proficiency in various swimming styles, including butterfly and advanced open water techniques. I am comfortable in challenging aquatic environments and can handle adverse conditions such as strong currents. I have extensive knowledge of water safety and rescue techniques and can provide lifesaving assistance to those in need. Moreover, I can teach and coach others to improve their swimming skills and water safety awareness. Culinary Arts I possess basic culinary knowledge and can follow simple recipes. I can prepare basic meals and understand food safety principles. I know how to use common kitchen utensils and equipment. I am a competent home cook and can prepare a wide variety of dishes. I have expertise in various cooking techniques and can improvise with ingredients. I understand flavor profiles and can create well-balanced, flavorful meals. I am a highly skilled chef with a mastery of culinary arts. I can design and execute intricate and gourmet dishes with precision. I have expertise in menu planning, kitchen management, and culinary innovation. Additionally, I can mentor aspiring chefs and culinary enthusiasts. Musicianship I have a basic understanding of music theory and notation. I can play a musical instrument at a beginner level and can sing with basic pitch accuracy. I am proficient in playing one or more musical instruments and can read sheet music. I can perform more complex musical pieces with fluency and expression. I have a good ear for music and can harmonize or improvise. I am a highly skilled musician with mastery in multiple musical instruments and genres. I can compose original music and arrange complex pieces. I excel in live performance, improvisation, and music production. Additionally, I can teach and mentor others to develop their musical talent, technique, and creativity. Animal Husbandry I have a basic understanding of animal care and welfare. I can provide essential care for animals, including feeding and basic health monitoring. I know how to maintain clean and safe living conditions for animals. I am proficient in animal husbandry techniques and can manage the health and well-being of a variety of animals. I can identify common health issues and provide appropriate treatments. I understand breeding and reproduction concepts for the animals in my care. I am an expert in animal husbandry, with advanced knowledge of animal behavior, nutrition, and genetics. I can develop and implement comprehensive animal care plans, ensuring optimal health and productivity. I excel in animal breeding programs, managing herds or flocks, and optimizing animal-related businesses. Moreover, I can train and mentor others in the field of animal husbandry, sharing my expertise to promote animal welfare and sustainable practices.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Skill Reference</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 149-173 (Mechanics section)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Starting Skills</h2><p>Characters receive 10 points for specific skills. A skill should describe a focused area of training such as Marksmanship, Cartography, Animal Husbandry, Swimming, Archaeology, or a similarly narrow specialty.</p><h2>Using Skills</h2><p>When a skill applies, add its rating as automatic successes to the relevant attribute check. The WasteMaster should keep failure consequences playable and story-forward rather than defaulting to catastrophic results.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "ozcxO5IiUheNPmHT"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "skill-reference",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Skill Reference"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Skill Reference",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "149-173 (Mechanics section)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "a6uthrifrywgvrb3"
+  },
+  {
+    "name": "Corruption and Gem Reference",
+    "pages": [
+      {
+        "name": "Corruption and Gem Reference",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Level Physical Manifestations Mental Manifestations 1 None None 2 Minor ticks Difficulty focusing on tasks 3 Fatigue, Susceptibility to illness disease. Intrusive thoughts, not your own…or are they? 4 Minor Deformities (hair loss, pigmentation issues, muscle atrophy, etc., as appropriate) Begin forgetting minor details like names, Intrusive thoughts common and significant personality changes. 5 Severe physical deformities and minor losses of motor control at inopportune times. Paranoia and mistrust of others, Loss of Two points of Tact. 6 Fugue states where you find days and sometimes weeks have passed where you don’t remember your actions or events. Hallucinations and delusions; loss of self-identity. 7. You are now something else, losing your character to corruption. You are now something else, losing your character to corruption. Gem Size Description / Corruption Level Tiny Jewelry // .5 (when not encapsulated in TC, etc.) 0 Small handheld // 1 Reg 2 ft rod (vehicle) // 2 Big Large car battery // 3\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Corruption and Gem Reference</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 149-173 (Mechanics section)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Corruption Levels</h2><p>Corruption tracks exposure to Star Metal, Gems, and similar power sources. The reference table runs from level 1 with no obvious symptoms through escalating physical and mental manifestations, level 5 Tact loss, level 6 fugue/hallucination severity, and level 7 character loss/transformation.</p><h2>Gem Size and Power</h2><p>Gem and Star Metal power levels correspond to corruption exposure: tiny jewelry/fractional effects, small handheld gems, regular rod/vehicle-scale gems, and big battery-scale gems. The sheet tracks corruption tier, manifestation text, optional output bonus display, and WM notes.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "uPBlEf65cH2vDbMg"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "corruption-and-gem-reference",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Corruption and Gem Reference"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Corruption and Gem Reference",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "141 (Corruption vs. Power Levels; gem size corruption table)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "olh7tub3lsjzqf5g"
+  },
+  {
+    "name": "Sizes, Quality, and Currency",
+    "pages": [
+      {
+        "name": "Sizes, Quality, and Currency",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Item Sizes Tiny a hand tool or less than a foot Small 2-3 feet Reg 4-6 feet Big 7-10 feet Massive 11-20 feet Gargantuian 21-40 feet Run Away could build a village inside Item Quality common well built rare masterful Descriptions Currencies Name Society Type Is it Convertable? A Star Metal-infused plate the size of a trading card. The very minor but detectable trace of Star Metal provides its value, and most societies will exchange these plates for a set volume of water or goods. (Standard) TC Survivalists communities and those with close contact Varies Purified Water any Varies Clean Rations any Varies Standardized coins of valuable metals issued before the age of darkness by the Laurience Ascendancy which are still exchanged by tech societies where TC is hoarded/Unwanted. Metalic Tender Nibs AKA Nibs (Kings Coin) Degenerates, Prime Ones No Quills made of valuable metals by the Council of the Lectonia were used as currency before the age of darkness. Plumes The Lost No\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Sizes, Quality, and Currency</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 149-173 (Mechanics section)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Item Management</h2><p>Items include gear, tools, consumables, weapons, gems, armor and clothes, augmentations, mutations, psy powers, feats, mounts, vehicles, languages, and currency. Foundry item sheets carry size, quality, value, weight, item HP, crafting difficulty, damage, damage type, coverage, container capacity, and socket/installation data where relevant.</p><h2>Size and Quality</h2><p>Sizes range from tiny hand-tool scale to small, regular, big, massive, gargantuan, and run-away scale. Quality ranges from common through well-built, rare, and masterful. Size and quality should inform weight, value, durability, item HP, and crafting difficulty unless an item has explicit data.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "IgBSjcXRagpWcxu9"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "sizes-quality-and-currency",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Sizes, Quality, and Currency"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Sizes, Quality, and Currency",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "143, 173 (Wealth/Currency; Crafting Items and Gear)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "avt56l6eljmaspc6"
+  },
+  {
+    "name": "Languages of the Wastelands",
+    "pages": [
+      {
+        "name": "Languages of the Wastelands",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Name Region Racial Y/N Race Written Y/N Description Trade Talk Survivalists N None Y A degraded form of a lost ancient language similar to a slang-filled Kings, which is used as a standard for trade and documenting the transport of goods. Kings None Y Prime Ones Y Language of the LA (\"Kings English\") Mystongue The Lost Y Oath Sworn Y A complex and descriptive language prone toward metaphor and poetic expressions. Crystallin The Lost Y Toilers Y A language made of gestures and limited psychic expressions of intent (short, simple images often in the form of a metaphor such as a flame growing to express anger or an empty basket to show hunger). Its alphabet consists of a series of pictorial glyphs for common phrases and concepts. Buzz The Wild Ones Y Insectoids N A language of clicks, gestures, and smells that are used by insectoids to communicate between hives. Squamch The Wild Ones Y Squamch N A language made of smells mirroring the world's wide range of plants and fruits only truly understood by the Squamch.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Languages of the Wastelands</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 144 (Languages of the Wastelands)</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "3DFaJJfUS45u3KZy"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "languages-of-the-wastelands",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Languages of the Wastelands"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Languages of the Wastelands",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "144 (Languages of the Wastelands)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "t7u2zp735phrnzum"
+  },
+  {
+    "name": "Health, Damage, and Illnesses",
+    "pages": [
+      {
+        "name": "Health, Damage, and Illnesses",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Health Chart HP Head (Mind, Perception, Tact) 5 Arm (Power) 6 Torso (Resistance) 10 L Leg (Power) 6 hands/feet (Tact) 3 Name Description Curable y/n The Glowing Plague Radiation Sickness y Slashing Damage dealt by sharp weapons drawn across the target y Stabbing Damage dealt by weapons with a sharp point puncturing the target y Bashing Damage dealt by blunt weapons breaking the insides of the target y Dysentery Drinking contaminated water has a chance of applying this damage y Gangrene Untreated open wounds develop gangrene in 72 hours y Frostbite Organic material exposed to untenable cold becomes brittle n Burn 1st, 2nd and 3rd degree upon WM discretion. y, scarring Acid Caustic material contacting susceptible matter y, scarring Blast Explosives detonated near material y Concussion Severe head trauma leading to cognitive deficiencies n, cured over time Head Trauma severe, repeated concussive episodes lead to incurable loss of cognitive function n Electrocution Unsafe voltage contacting organic material y Poison Toxins inside the body causing damage to internal organs and functions y Non Lethal Damage meant to disable or restrain y Starvation If a ration is not consumed every day, starvation sets in and becomes more severe each day until the character consumes a ration. If a ration hasn't been consumed, flip a coin for each day since the previously consumed ration. Each failure is 1 point of damage to the torso. y Dehydration If a reasonable amount of water is not consumed every day, dehydration sets in and becomes more severe each day until the character consumes a reasonable amount of water (about 1 waterskin per day minimum). The character flips 2 coins per day since previously consuming water, and each failure is 1 point of damage to the torso. \n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Health, Damage, and Illnesses</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 170-171 (Health Points by Limb; Damage Types and Illnesses)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Defenses</h2><ul><li><strong>Dodge:</strong> roll Precision against attacker successes. Equal or greater successes avoids all damage and may move the defender to nearby cover within half speed.</li><li><strong>Block/Cover:</strong> sacrifice HP from carried gear, armor, shield, object, cover, or chosen body protection. Spillover goes to mitigation and then the limb.</li><li><strong>Mitigation:</strong> roll Resistance. Each success reduces incoming damage by 1.</li><li><strong>No defense:</strong> resolve armor and damage directly.</li></ul><h2>Limb HP and Wounds</h2><p>Default limb HP: head 5, arm 6, torso 10, leg 6, hands/feet 3. Damage in excess of half a limb's HP causes a Wounded condition for that limb. The wound reduces the tied attribute by half while it applies.</p><h2>Damage and Illness</h2><p>Common damage and illness references include glowing plague/radiation sickness, slashing, stabbing, bashing, dysentery, gangrene after untreated wounds, frostbite, burns, poison, concussion, head trauma, bleeding, acid, and non-lethal trauma. The WasteMaster may add other conditions as needed.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "ezVLaLno3Z3RGl57"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "health-damage-and-illnesses",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Health, Damage, and Illnesses"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Health, Damage, and Illnesses",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "170-171 (Health Points by Limb; Damage Types and Illnesses)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "abqb5nznnqrjaemm"
+  },
+  {
+    "name": "Contested Actions",
+    "pages": [
+      {
+        "name": "Contested Actions",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "A contested action refers to a situation where one character attempts to perform an action, and the success or outcome of that action is determined by comparing the results of two opposing checks, typically involving attribute checks or skill checks. Contested actions are used to resolve situations where there is direct opposition between characters or entities, such as grappling, resisting a spell or ability, or trying to steal an object from someone's possession. This functions like the scenario below: Kate attempts to have her character sneak into the mine overseer's office while her party chats him up, attempting to distract him. She must then make a skill check based on how she plans to cross the room. Each success past the first she needed to succeed is noted (in this case, we can presume she got four successes on her skill check). The overseer must do a skill check to determine whether he is being deceived or one to hear the goings on behind him. He makes his check at the difficulty set by the WasteMaster. He can see through the ruse and spot her sneaking around if he has more than four successes. If not, she succeeds.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Contested Actions</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 168 (Contested Actions)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>When To Use</h2><p>Use contested actions when characters or entities directly oppose each other: sneaking past a guard, deception, grappling, resisting a power, theft, intimidation, mental contests, or similar opposition.</p><h2>Procedure</h2><ol><li>Choose the actors involved.</li><li>Choose the attribute and any specific skill that applies to each participant.</li><li>Set difficulty and modifiers.</li><li>Each participant rolls a coin flip check.</li><li>Compare total successes. The highest success total wins.</li><li>Apply the configured tie rule or WasteMaster judgment.</li></ol><h2>Foundry Support</h2><p>The GM toolbar Contested Action tool lets the WasteMaster select two or more actors, choose traits and context, roll for all participants, and publish a comparison card.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "xWvaVVdXEfIE8v2q"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "contested-actions",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Contested Actions"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Contested Actions",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "168 (Contested Actions)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "by7xl6tabw3rqx4k"
+  },
+  {
+    "name": "Combat Reference",
+    "pages": [
+      {
+        "name": "Combat Reference",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Combat is a central element of the game, and it is typically resolved through a structured and turn-based system. Here's an overview of how combat works in the system: Turn Order: Before combat begins, the WasteMaster (WM) determines the turn order. It determines how characters and creatures take turns in combat, with higher numbers going first. This works by adding the success results of a Precision check to your total Precision Attribute Score. Those with the highest result go first, with enemies taking the high place in turn order in case of a tie. For PvP ties, the player who first began combat will go first. A Turn Sequence: Combat is broken down into rounds, and within each round, characters and creatures take turns in the turn order. A typical turn consists of the following: Movement: Characters can move a certain distance during their turn, as determined by their speed. This movement is considered used up upon taking an action. Triggers: Some abilities, effects, feats, feature mutations, or conditions may trigger at the start of a character's turn based on the circumstances of that turn. Actions: On a character's turn, they can usually take one action. Actions can include attacking with a weapon, using spells, using special abilities, or performing other actions, depending on the character's abilities and gear. End of Turn: Certain effects or conditions may trigger at the end of a character's turn. Attacking and Resolving Damage: When a character or creature attacks for their action, they make an attack, which is an attribute check. The attribute check is determined by the type of attack. If the attack is successful, the attack hits. The attacker then totals the number of successes beyond the first and adds damage, which varies based on the weapon or spell used. This damage can be amplified with a Called Shot and Reduced via Defensive Actions. Called Shots: When a character asks to make a Called Shot, they attempt to focus all damage into a specific limb. In this case, the standard check difficulty of a single successful flip is increased to 2 for the torso, 3 for arms and legs, and 4 for headshots/ hands/feet. If successful, any damage to that area is doubled before defensive actions. If a shot is not called and hits, it will hit the torso by default. Defense Actions: Defensive actions are split into Dodging, Blocking, and Mitigation. Any character can take any of these actions, but each functions differently and has its own positive and negative impacts. Dodging: The character opts to leap out of the way of the incoming attack. In so doing, they sacrifice their next turn and make a Precision check. If their successes equal or exceed the attackers, then they avoid all damage. Additionally, they can move to the closest cover within half their characters' speed, providing additional “armor” due to this cover against future attacks until they leave this protective location. Blocking/Cover: Blocking makes use of carried gear and armor/ objects to stop or deflect the damage of an incoming attack. You thus opt to sacrifice the health of that gear or armor to Mitigate the incoming damage, taking any of the spillover damage beyond this gear HP into that limb after a Mitigation check. An object's Health is determined by Wastemaster if not stated elsewhere. Mitigation: Your character opts to take the incoming damage in full, countering it with their Resistance check. Every success on said check reduces the amount of damage taken by 1. Health Points (HP): Each character and creature has health points representing their health and well-being. When a character takes damage, their HP decreases. If a character's HP drops to 0 or below, they begin dying. Hit points can be restored through healing spells, Medical intervention, or features. Conditions: Combat often involves conditions like being stunned, paralyzed, or poisoned. These conditions can affect a character's abilities and actions, making combat more dynamic and challenging due to these effects. The Stingler rides up toward an enemy mutant engaging in combat. Both make their precision check to determine turn order. The Stingler will go first, followed by the mutant. For his turn, Stinger moves in close, making a called shot with his revolver. The mutant moves to dodge. The Stinglers check fails, and the mutant is able to roll for cover. The Stinglers Thunder Horses feature triggers, allowing him to move 20 feet (based on speed) away at the end of his turn to prepare for another attack.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Combat Reference</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 168-170 (Example of systems in play; Example of Combat; Combat Step-by-Step)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Turn Order</h2><p>Combat initiative is the result of a Precision check plus the actor's Precision attribute. Higher totals act first. Enemies take the higher place on enemy/player ties; PvP ties favor the character who began combat.</p><h2>Attack Sequence</h2><ol><li>Choose the attacker, action or weapon, target, range, and any called-shot limb.</li><li>Roll the attack check using the action's attribute. Melee normally leans Power, ranged Precision, psy/gem/divine effects Mind, social/fear Tact, and body/internal effects Resistance unless overridden.</li><li>If the defender is player-owned, prompt that player. Otherwise the WM chooses the defense.</li><li>Resolve dodge, block, mitigation, or no defense.</li><li>Apply armor coverage, resistance, vulnerability, item HP, and limb damage.</li><li>Apply wounds, conditions, clocks, and chat results.</li></ol><h2>Called Shots and Area Effects</h2><p>Called shots select the limb or location affected before damage resolution. Area templates and multi-target effects use the same action profile but may collect multiple targets or measured-template occupants.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "45ImXrfWuSgc6I0L"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "combat-reference",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Combat Reference"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Combat Reference",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "168-170 (Example of systems in play; Example of Combat; Combat Step-by-Step)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "zkpwwbqqovglqvck"
+  },
+  {
+    "name": "Occupational Mechanics",
+    "pages": [
+      {
+        "name": "Occupational Mechanics",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "This section details some of the features unique to Occupations and backgrounds, which are solely for their use. In some ways, many of these abilities will mirror the standard crafting rules in the following section. Specialists and Blenders: Synapsearms: MK 1 Synapsearms are large production weapons designed for use by ancient augmented special forces units. These troops were issued a weapon that was designed to learn from both its combat experiences and from the personality of its user. This program was canceled due to the expanding conflict driving a need for larger-scale weapons rather than specialized ground troops. Due to Specialist's genetic links to these ancestors, they are able to pair with arms designed for those units. Artificial limits are in place to prevent the capture and use of these by non-linked users, but they also tend to reject outside AI as a possible attempt to break this link. Synapse Arms can not be crafted but can have additional components added via a rail mounting system so long as the AI is able to gather the needed data for the installation. Synapsearm Mk 2: These rare prototype units have somehow made it into circulation. Able to be completely concealed within the body, these armaments painfully replace bone and flesh, reforming limbs into rifles or cannons, etc, feeding combat data to its host, which is in effect now a Synapsearm themselves. Toilers: Affinity Gem: This stone is part of the Toiler. To remove it is to kill them. Its growth should be based on significant story arcs in which they experience character development and growth, with WasteMasters making the final call on when this occurs. It is recommended you save it for an important moment for the character in or out of combat where their new tier of affinity makes a major impact on their chances of survival or the survival of those close to them. Mechanic: Gem Enhancement: Experienced Mechanics possess the skill to add Gem capacity to different relics. This enhancement can empower relics with additional capabilities or increase their efficiency, making them even more valuable to the Degenerate society. Mechanics, when given time and the correct tools are able to repair damaged Gems via polishing and cutting thus restoring them for functional use. They are also able to craft items that can pool the resources of multiple small Gems to effectively create one of a larger size (so 4 small Gems to make a functional Gem rod) Sacred Alchemist: Chymist: These adapts spend their youths memorizing the texts and practices of the ancients, giving them an unparalleled knowledge of the properties of the herbs and chems of the wastes. With this, they are able to create salves and chems to treat most common illnesses and wounds. Chymist allows Sacred Alchemists to receive a bonus of 1 automatic success to identify components for use in medicines and herbalist potions. Additionally, when using the correct tools, they receive one automatic success when attempting to craft new medicines using those ingredients that they have personally gathered. Spellbrand Illuminators: Illumination: Knowledge is power, and power is the only hope of survival in the wastes. With this feature, Spellbrands ritually engrave their weapons and gear, sacrificing Star Metal or Gems to create specialized filler to empower their engravings with spells. This functions as installing tiny (.5 power, .5 corruption) Gems into the weapon with a corresponding tiny Gem effect. Weapons are still limited to their total Gem slots, or in the case of a weapon with no slots. They can hold a single engraving on the body of the weapon and one on its grip or handle. Printmaking: Using their knowledge of magic, the Spellbrand is able to use symbols to contain the essence of spells, enabling them to use their specialized inks to create single-use plates that can contain spells for allies who are unable to muster the will needed to master a Spellbrand weapon themselves. This functions as imbuing this single-use plate with the power of the Gem, which is destroyed in its creation. This plate can be broken by anyone to unleash its effect. Additionally, they can be scribed with simple conditions to trigger the plate via proximity (such as if touched), or a variable (once thrown).\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Occupational Mechanics</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 171-173 (Occupational Mechanics; Crafting Items and Gear)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Toilers</h2><p>Toiler affinities are progression-capable item/ability packages linked to a body-grown shard or gem. The WasteMaster can advance affinity and shard power together when fictionally appropriate.</p><h2>Mechanic</h2><p>Mechanics can add gem capacity to relics, repair damaged gems by polishing/cutting, and build devices that pool several small gems into a larger functional power source.</p><h2>Sacred Alchemist / Chymist</h2><p>Chymists gain automatic successes when identifying personally gathered medicinal components and when using proper tools to craft medicines from those ingredients.</p><h2>Spellbrand Illuminator</h2><p>Spellbrands engrave weapons and gear by sacrificing Star Metal or Gems. Their engravings act like tiny gem effects and can be installed into weapon body/grip slots or similar targets.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "6YV6y4ZLIuxM9L56"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "occupational-mechanics",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Occupational Mechanics"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Occupational Mechanics",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "171-173 (Occupational Mechanics; Crafting Items and Gear)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "lfzn5chmqthmynpb"
+  },
+  {
+    "name": "Crafting Items and Gear",
+    "pages": [
+      {
+        "name": "Crafting Items and Gear",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Crafting can be a fun and engaging way for players to craft gear and turn items such as Gems into new functional items for their use. When crafting, the WasteMaster should be consulted to determine the materials needed to make the item or gear requested by the Player. They should then set a number of successes needed over time in order to make this item, keeping in mind a few of the following things when doing so. Tools: Working in a shop with high-quality tools should lower the number of total successes needed by 1 Size and Quality: Higher Quality and Larger items should require more materials and a much higher degree of difficulty. Time: Crafting should take time relative to the complexity and decorative elements being asked for. Turning a wooden bat on a lathe might take hours, while complex gears and/or programming might take weeks or more. Materials: The quality of materials used should impact the items' final value as well as durability. Complexity: While scrappers and mechanics have rediscovered methods of making many things, some items can and should involve finding specialists like gunsmiths or those familiar with advanced technology in order to try and craft (this is a great adventure hook). Other things like advanced Cyborgs and Robotics still remain well beyond the average occupational skills.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> rules-reference</p>\n<p><strong>Name:</strong> Crafting Items and Gear</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> rules</p>\n<p><strong>Source Page Ref:</strong> 149-173 (Mechanics section)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>WM-Controlled Crafting</h2><p>Crafting remains in development for a future automated release and is currently WasteMaster-controlled. The WasteMaster sets the materials, tools, total successes required over time, difficulty, time interval, and specialist requirements.</p><h2>Factors</h2><ul><li>High-quality tools or a proper shop may lower total required successes by 1.</li><li>Larger or higher-quality items need more materials and greater difficulty.</li><li>Time should scale with complexity and finish.</li><li>Materials affect value and durability.</li><li>Complex projects may require specialists such as gunsmiths, advanced technologists, surgeons, or robotics experts.</li></ul>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "6szifIiZyCrtGdVH"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Rules Reference",
+        "workbookSlug": "crafting-items-and-gear",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Crafting Items and Gear"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Crafting Items and Gear",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "sourcePageRef": "173 (Crafting Items and Gear)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "puyq5pgdny4oyusx"
+  },
+  {
+    "name": "Area Templates and Multi-Target Effects",
+    "pages": [
+      {
+        "name": "Area Templates and Multi-Target Effects",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: cone, line, burst, aura, zone, and multi-target profiles are recorded on item combat profiles. A used item can create a measured template when templatePlaceable is enabled or an area shape is present, and selected tokens are resolved up to maxTargets for damage and conditions. Wastemasters still adjudicate exact placement and allies/enemies caught in the area.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 168-170 (Combat Step-by-Step; attack/action targeting workflow)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Area Types</h2><p>Supported action profiles include cone, line, burst, aura, zone, and multi-target effects. When possible, use selected tokens or measured templates to identify targets.</p><h2>Resolution</h2><p>Roll or resolve the action once if the effect is a shared blast/aura, or separately if the item says each target resists independently. Apply conditions, damage types, defense prompts, and mitigation per target where appropriate.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "nxKpSaeClZwB9ClR"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Area Templates and Multi-Target Effects"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Area Templates and Multi-Target Effects"
+      },
+      "sourcePageRef": "168-170 (Combat Step-by-Step; attack/action targeting workflow)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "ixsntc2n6u6irguo"
+  },
+  {
+    "name": "Condition Clocks",
+    "pages": [
+      {
+        "name": "Condition Clocks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: actor sheets expose condition clocks for gangrene risk from untreated wounds, poison, disease, burns, frostbite, concussion, head trauma, bleeding, acid burn, and non-lethal trauma. Advance clocks during daily upkeep or when the Wastemaster escalates a threat. Filled clocks apply their linked condition and can then be resolved manually.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 170-171 (Health Points by Limb; Damage Types and Illnesses)</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "dYbyVgBXiXLT8gbO"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Condition Clocks"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Condition Clocks"
+      },
+      "sourcePageRef": "170-171 (Health Points by Limb; Damage Types and Illnesses)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "nelmt77lp3pa6wcm"
+  },
+  {
+    "name": "Crafting Projects - Future Release / WM Controlled",
+    "pages": [
+      {
+        "name": "Crafting Projects - Future Release / WM Controlled",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Status: in development for a future release. For now, crafting is handled by the WasteMaster at the table. Track accumulated successes, required tools, materials, item size, quality, time, specialist requirements, risks, and final value/HP notes in journal entries or on the item. The actor sheet keeps a Crafting and Gear Work roll as a reference only.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 171-173 (Occupational Mechanics; Crafting Items and Gear)</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "JKrj8yWyLAmQYFts"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Crafting Projects - Future Release / WM Controlled"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Crafting Projects - Future Release / WM Controlled"
+      },
+      "sourcePageRef": "173 (Crafting Items and Gear)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "pv5xt4ivlyuzvtqx"
+  },
+  {
+    "name": "Gem Workbench",
+    "pages": [
+      {
+        "name": "Gem Workbench",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: owned actor sheets and item sheets expose gem workbench actions to add a gem slot, repair a gem, combine tiny gems into a larger or fractional power source, and refresh socketed gem effects. Material costs, danger, time, and failure consequences remain Wastemaster controlled.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 149-173 (Corruption and Gem Reference; Occupational Mechanics)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Functions</h2><p>The gem workbench supports adding gem slots, repairing gems, combining smaller gems into a larger functional power source, refreshing socketed effects, and tracking tiny/fractional gem effects.</p><h2>Table Use</h2><p>Mechanic and Spellbrand features should be considered when deciding whether the actor has access to the right tools, knowledge, and automatic-success modifiers. The WasteMaster determines whether a gem operation requires a roll, materials, time, corruption, or specialist help.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "l1FIG33msTuUcO81"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Gem Workbench"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Gem Workbench"
+      },
+      "sourcePageRef": "149-151, 172 (Tools and Gems; Mechanic gem enhancement/repair)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "kk6pnj3anpjx4o7j"
+  },
+  {
+    "name": "Spellbrand Engraving and Printmaking",
+    "pages": [
+      {
+        "name": "Spellbrand Engraving and Printmaking",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: spellbrand and printPlate item types are available. Spellbrands install into eligible body or grip engraving slots on owned items. Print plates are consumable single-use trigger items and can carry combat profiles for selected-target or area effects.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 171-173 (Occupational Mechanics; Spellbrand Illuminators)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Engraving</h2><p>Spellbrand engraving installs tiny-gem-equivalent effects into a weapon, gear item, or body/flesh target. Weapons without normal gem slots can still hold one body engraving and one grip/handle engraving if the WM allows it.</p><h2>Printmaking</h2><p>Print plates are single-use plates that contain a spell-like effect for allies or indirect triggers. They may be broken, touched, thrown, or triggered by a simple condition such as proximity depending on the item record.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "WekdguwAKh4ak1Ab"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Spellbrand Engraving and Printmaking"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Spellbrand Engraving and Printmaking"
+      },
+      "sourcePageRef": "172 (Spellbrand Illuminators)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "z5pyr4vc2dfi34qs"
+  },
+  {
+    "name": "Synapsearms and Bonded Intelligent Weapons",
+    "pages": [
+      {
+        "name": "Synapsearms and Bonded Intelligent Weapons",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: synapsearm items have MK version, bonded actor fields, personality/intelligence notes, rail slots, rail components, body-replacement fields, gem slots, engraving slots, and weapon-like combat profiles. They use the item sheet as their dedicated subsystem sheet rather than the normal NPC/adversary sheet.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 74-75; 157 (Synapsearm origin/augmentation reference; human page confirmation recommended)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Subsystem</h2><p>Synapsearms are bonded intelligent weapons or body-integrated tools. Foundry models them as dedicated items with MK version, personality, bonded actor, rail slots, installed rail components, gem slots, weapon profile, body-replacement behavior, and generated helper actions.</p><h2>When to Use as Actor</h2><p>If a synapsearm becomes autonomous like a companion or adversary, create a separate NPC/adversary actor. Otherwise, keep it as a bonded item on the wielder.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "ctvDN0ZPN3u5YZlx"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Synapsearms and Bonded Intelligent Weapons"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Synapsearms and Bonded Intelligent Weapons"
+      },
+      "sourcePageRef": "171-172 (Specialists and Blenders / Occupational Mechanics; Synapsearms MK1/MK2)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "lujnt2ef73us2j2b"
+  },
+  {
+    "name": "Mount and Vehicle Module Installation",
+    "pages": [
+      {
+        "name": "Mount and Vehicle Module Installation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: mountModule items install onto active mounts or vehicles when slots are available. Installed modules can add speed/capacity notes, component HP notes, and granted actions. Wastemasters adjudicate incompatibilities, repair, and physical mounting details.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 168-170 (Combat/Travel workflow; vehicle/mount module human page confirmation recommended)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Mounts and Vehicles</h2><p>Mounts, mechs, robots, vehicles, animal companions, and similar conveyances may use gear, modules, hardpoints, gem power, component HP, capacity, speed, and granted actions.</p><h2>Installation</h2><p>Installing a mount or vehicle module should check available module slots, hardpoints, speed/capacity changes, component HP, and granted actions. WM adjudication remains appropriate when the item implies narrative behavior not captured numerically.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "KGM29HqJWU4H4TSn"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Mount and Vehicle Module Installation"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Mount and Vehicle Module Installation"
+      },
+      "sourcePageRef": "151, 168-170 (Mounts/Mechs/Robots/Vehicles; combat/travel workflow)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "lsivenkamiucfx7d"
+  },
+  {
+    "name": "Item Size, Quality, and Economy Defaults",
+    "pages": [
+      {
+        "name": "Item Size, Quality, and Economy Defaults",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "System support: size and quality are now used as defaults for item weight, HP, value, and crafting difficulty when a row lacks explicit values. Workbook-provided explicit values remain authoritative and are not overwritten.\n\nSource page: Core rules reference; exact page pending in source workbook.\n\n<p><strong>Source Page Ref:</strong> 171-173 (Crafting Items and Gear; Sizes, Quality, and Currency)</p>\n<hr><h2>Foundry Play Procedure</h2><h2>Item Management</h2><p>Items include gear, tools, consumables, weapons, gems, armor and clothes, augmentations, mutations, psy powers, feats, mounts, vehicles, languages, and currency. Foundry item sheets carry size, quality, value, weight, item HP, crafting difficulty, damage, damage type, coverage, container capacity, and socket/installation data where relevant.</p><h2>Size and Quality</h2><p>Sizes range from tiny hand-tool scale to small, regular, big, massive, gargantuan, and run-away scale. Quality ranges from common through well-built, rare, and masterful. Size and quality should inform weight, value, durability, item HP, and crafting difficulty unless an item has explicit data.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "reviewStatus": "approved-for-playtest",
+            "humanReviewApproved": true,
+            "humanReviewNeeded": false,
+            "referenceType": "rules"
+          }
+        },
+        "_id": "UsuGIcjcfADjV4Ll"
+      }
+    ],
+    "system": {
+      "automation": {
+        "attackProfileName": "Item Size, Quality, and Economy Defaults"
+      },
+      "combatProfile": {
+        "enabled": false,
+        "attackProfileName": "Item Size, Quality, and Economy Defaults"
+      },
+      "sourcePageRef": "143, 173 (equipment/economy references; Crafting Items and Gear)",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "flags": {
+      "crichtonis": {
+        "generatedFor": "0.10.37 mechanics workflows",
+        "auditVersion": "0.10.40",
+        "reviewStatus": "approved-for-playtest",
+        "humanReviewApproved": true,
+        "humanReviewNeeded": false
+      }
+    },
+    "_id": "qshqx3qnjcoygk4b"
+  },
+  {
+    "name": "How to Play and Coin Flip Checks",
+    "pages": [
+      {
+        "name": "How to Play and Coin Flip Checks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h2>Core Table Loop</h2><ol><li>The WasteMaster sets the scene and describes what the characters perceive.</li><li>Players state what their characters attempt.</li><li>The WasteMaster calls for a check only when the outcome is uncertain or dramatically relevant.</li><li>The WasteMaster describes the outcome and any consequences.</li></ol><h2>Coin Flip Check</h2><p>When a check is needed, choose the relevant attribute and difficulty. If the actor attribute is above the difficulty, the action succeeds automatically. Otherwise flip coins equal to the attribute score. The default system setting follows the core rule: required successes equal half the difficulty rounded down, with nonzero checks requiring at least one success.</p><h2>Skills</h2><p>Skills are rated 1 to 3 and apply as guaranteed successes when the skill is specific and relevant. They are intended to make trained characters reliably competent without making broad skills replace attributes.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "sourcePageRef": "18-19; 132-135; 149",
+            "referenceType": "rules",
+            "reviewStatus": "approved-for-playtest"
+          }
+        },
+        "_id": "2l72EQzjPVH6o2v6"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "auditVersion": "0.10.40",
+        "sourcePageRef": "18-19; 132-135; 149",
+        "referenceType": "rules",
+        "reviewStatus": "approved-for-playtest"
+      }
+    },
+    "system": {
+      "sourcePageRef": "18-19; 132-135; 149",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "xsynpkwoxdbt6ahp"
+  },
+  {
+    "name": "Character Creation Process",
+    "pages": [
+      {
+        "name": "Character Creation Process",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h2>Creation Steps</h2><ol><li>Name the character and choose an image.</li><li>Start every attribute at 3.</li><li>Choose Species; apply attributes, limits, languages, feats, mutations, augmentations, and kit items.</li><li>Choose Society; apply attributes and kit items.</li><li>Choose Background; apply attributes and kit items.</li><li>Choose Occupation; apply attributes, occupational features, and kit items.</li><li>Assign 10 starting skill points.</li><li>Resolve all kit choices for feats, gear, languages, mutations, augmentations, cybernetics, and other choices.</li><li>Write a short backstory.</li><li>Apply any story-specific kit from the WasteMaster.</li></ol><h2>Foundry Wizard Behavior</h2><p>The creation wizard should apply each origin package to the actor, create embedded items from the correct compendium types, prompt for contextual choices, enforce unspent free stat points and attribute caps/locks, and block finalization only on real unresolved choices or illegal attribute states.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "sourcePageRef": "33-136",
+            "referenceType": "rules",
+            "reviewStatus": "approved-for-playtest"
+          }
+        },
+        "_id": "wbMS5q1t3uI02PfM"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "auditVersion": "0.10.40",
+        "sourcePageRef": "33-136",
+        "referenceType": "rules",
+        "reviewStatus": "approved-for-playtest"
+      }
+    },
+    "system": {
+      "sourcePageRef": "33-136",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "slg4m5xbyxrhojns"
+  },
+  {
+    "name": "Daily Survival and Rest Upkeep",
+    "pages": [
+      {
+        "name": "Daily Survival and Rest Upkeep",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h2>Rest or New Day</h2><p>When the WasteMaster declares a rest or new day, check food, water, condition clocks, and ongoing effects. The GM toolbar Daily Survival tool can consume resources, roll survival consequences, and report results.</p><h2>Starvation and Dehydration</h2><p>Starvation flips one coin per day since the last ration; each failed flip deals 1 torso damage. Dehydration flips two coins per day since the last water; each failed flip deals 1 torso damage. The WM may override damage for story reasons or table rulings.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "sourcePageRef": "168-173",
+            "referenceType": "rules",
+            "reviewStatus": "approved-for-playtest"
+          }
+        },
+        "_id": "tAnU1u6zot5WEs1F"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "auditVersion": "0.10.40",
+        "sourcePageRef": "168-173",
+        "referenceType": "rules",
+        "reviewStatus": "approved-for-playtest"
+      }
+    },
+    "system": {
+      "sourcePageRef": "168-173",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "tebpg5nqrefw56al"
+  },
+  {
+    "name": "WasteMaster Quick Reference",
+    "pages": [
+      {
+        "name": "WasteMaster Quick Reference",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h2>Running the Game</h2><p>The WasteMaster presents scenes, asks what characters do, calls for rolls when the outcome is uncertain, adjudicates consequences, and rewards creative problem solving. Violence should have consequences, and adversaries can support negotiation, information gathering, traps, environmental play, retreat, and alliances.</p><h2>Adversaries</h2><p>Adversaries should have motivations, flexible reactions, possible noncombat solutions, and clear threats. Foundry adversary/NPC actors can use the same item package, action, condition clock, defense, corruption, and combat workflows as player characters when the WM chooses to enable them.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "sourcePageRef": "177-186",
+            "referenceType": "rules",
+            "reviewStatus": "approved-for-playtest"
+          }
+        },
+        "_id": "r4Sr8on6Z9z2VDs6"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "auditVersion": "0.10.40",
+        "sourcePageRef": "177-186",
+        "referenceType": "rules",
+        "reviewStatus": "approved-for-playtest"
+      }
+    },
+    "system": {
+      "sourcePageRef": "177-186",
+      "referenceType": "rules",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "mekqudqvld74v7n7"
+  },
+  {
+    "name": "Core Rules Page Index for Foundry Review",
+    "pages": [
+      {
+        "name": "Core Rules Page Index for Foundry Review",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h2>Core Rules Page Index for Foundry Review</h2><p>This page maps major Foundry reference topics to the core book page ranges used during the v0.10.40 review pass.</p><ul><li>How to Play and coin flips: pages 18-19.</li><li>Societies and kits: pages 33-46.</li><li>Occupations and occupation kits: pages 46-100.</li><li>Species: pages 101-123.</li><li>Attributes: pages 124-130.</li><li>Skills and skills in play: pages 132-135.</li><li>Character creation process: page 136.</li><li>Equipment and systems: pages 140-144.</li><li>Mechanics, tools, gems, mounts, robots, augmentations, weapons, armor, and trinkets: pages 149-165.</li><li>Systems in play, contested actions, combat, limb HP, damage, illnesses, occupation mechanics, and crafting: pages 168-173.</li><li>WasteMaster guide and adversary guidance: pages 177-186.</li><li>Pantheons and Electronic Gods: pages 188-204.</li></ul><p>Use this index when cross-checking journal entries, item sheets, character creation, compendium data, and live Foundry tests.</p>"
+        },
+        "flags": {
+          "crichtonis": {
+            "sourcePageRef": "18-204",
+            "referenceType": "rules-index",
+            "reviewStatus": "approved-for-playtest"
+          }
+        },
+        "_id": "MBIeIVOdohVcbfjs"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "auditVersion": "0.10.40",
+        "sourcePageRef": "18-204",
+        "referenceType": "rules-index",
+        "reviewStatus": "approved-for-playtest"
+      }
+    },
+    "system": {
+      "sourcePageRef": "18-204",
+      "referenceType": "rules-index",
+      "reviewStatus": "approved-for-playtest",
+      "humanReviewApproved": true,
+      "humanReviewNeeded": false,
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "t6scm6bqsjxuqwem"
+  },
+  {
+    "_id": "42044bdd03268898",
+    "name": "Gem Contextual Effect Tables",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "system": {
+      "description": "<p>Reference table linking each gem to suggested active effects by host context: tool use, weapon/armor socket, vehicle/mech socket, augmentation socket, and Toiler Affinity use. Effects scale by gem size/power and should remain visible as generated socket actions when a host item is active.</p>",
+      "category": "rules",
+      "subtype": "gem-context-table",
+      "selectionGroup": "rules",
+      "choiceTags": [
+        "rules",
+        "gem",
+        "contextual-gem-effects",
+        "socketing",
+        "reference"
+      ],
+      "itemClass": "rules-reference",
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "sourcePageRef": "Equipment & Systems / Rules and Mechanics / Tools and Gems",
+      "contexts": {
+        "toolUse": "Tool effects originate from the tool or tip and convert gems into practical utility/action effects.",
+        "weaponArmorSocket": "Weapon and armor sockets convert gems into offensive strikes, defensive protections, hazards, or movement effects.",
+        "vehicleMechSocket": "Vehicle, mount, mech, robot, and golem sockets scale gem effects through powered systems and host chassis state.",
+        "augmentationSocket": "Augmentation sockets manifest gem effects through a body part, implant, or artificial limb.",
+        "toilerAffinityUse": "Toiler Affinities are body-grown gem powers using offensive or defensive expressions with daily uses by tier."
+      },
+      "automation": "Socketed gem effects are generated only when the host item is active/equipped/installed and has active socketed effects enabled.",
+      "humanReviewNotes": "Review-ready content normalized for playtest use."
+    },
+    "flags": {
+      "crichtonis": {
+        "source": "core Crichtonis.docx",
+        "generated": "0.10.87",
+        "convertedToJournalEntry": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "6c606c6ba63d3055",
+        "name": "Gem Contextual Effect Tables",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "<p>Reference table linking each gem to suggested active effects by host context: tool use, weapon/armor socket, vehicle/mech socket, augmentation socket, and Toiler Affinity use. Effects scale by gem size/power and should remain visible as generated socket actions when a host item is active.</p>"
+        },
+        "image": {}
+      }
+    ]
+  },
+  {
+    "_id": "d310243e32355847",
+    "name": "Psy Attribute Alias and Copyedit Note",
+    "img": "systems/crichtonis/assets/icons/defaults/item-generic.svg",
+    "system": {
+      "description": "Core rules and character sheets use Mind, Power, Resistance, Precision, and Tact as the actor attributes for coin-flip checks. Older psy content imported from draft language sometimes used Will, Awareness, Presence, Agility, or similar prose traits. For Foundry resolution, these are normalized to core attributes: Will and Awareness usually resolve as Mind, defensive Will/fortitude effects can resolve as Resistance, Presence/Charisma as Tact, Agility/Dexterity as Precision, and Strength/Might as Power. This is implemented as a compatibility alias layer while compendium data is normalized. Book audit note: decide whether Will/Awareness should remain as prose/skill terms, become formal skills, or be copyedited to core attributes in psy power text.",
+      "category": "rules-audit",
+      "selectionGroup": "rules-reference",
+      "itemClass": "reference",
+      "choiceTags": [
+        "rules",
+        "psy",
+        "attributes",
+        "audit",
+        "copyedit"
+      ],
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "sourcePageRef": "Core attributes and coin-flip mechanics; psy powers section"
+    },
+    "pages": [
+      {
+        "_id": "66a95de15fd909d5",
+        "name": "Psy Attribute Alias and Copyedit Note",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "<p>Core rules and character sheets use Mind, Power, Resistance, Precision, and Tact as the actor attributes for coin-flip checks. Older psy content imported from draft language sometimes used Will, Awareness, Presence, Agility, or similar prose traits. For Foundry resolution, these are normalized to core attributes: Will and Awareness usually resolve as Mind, defensive Will/fortitude effects can resolve as Resistance, Presence/Charisma as Tact, Agility/Dexterity as Precision, and Strength/Might as Power. This is implemented as a compatibility alias layer while compendium data is normalized. Book audit note: decide whether Will/Awareness should remain as prose/skill terms, become formal skills, or be copyedited to core attributes in psy power text.</p>"
+        },
+        "image": {}
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "convertedToJournalEntry": true,
+        "legacyCompendiumId": "psyAttrAlias01091"
+      }
+    }
+  }
+]

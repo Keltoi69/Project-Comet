@@ -1,0 +1,387 @@
+[
+  {
+    "_id": "e64d501a5893c6ad",
+    "name": "Chief Brutok",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 5,
+        "power": 7,
+        "resistance": 7,
+        "precision": 4,
+        "tact": 5
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T77 R2",
+      "biography": "<table><tbody><tr><th>Mind</th><td>5</td></tr><tr><th>Power</th><td>7</td></tr><tr><th>Resistance</th><td>7</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>5</td></tr><tr><th>Notes</th><td>Heavy melee, intimidation, command presence.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T77 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "0d765ced0692b04e",
+    "name": "Seer Halda",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 6,
+        "power": 3,
+        "resistance": 5,
+        "precision": 4,
+        "tact": 7
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T78 R2",
+      "biography": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>3</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Ritual authority, old sign fragments, medicine.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T78 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "ffe7be79e87b7e56",
+    "name": "Rael",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 6,
+        "power": 6,
+        "resistance": 5,
+        "precision": 6,
+        "tact": 7
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T79 R2",
+      "biography": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Fanatic leadership, badge fragment access.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T79 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "71658461942b683a",
+    "name": "Dr. Alix Venn",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 8,
+        "power": 2,
+        "resistance": 3,
+        "precision": 5,
+        "tact": 4
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T80 R2",
+      "biography": "<table><tbody><tr><th>Mind</th><td>8</td></tr><tr><th>Power</th><td>2</td></tr><tr><th>Resistance</th><td>3</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>4</td></tr><tr><th>Notes</th><td>Ancient systems, terminals, reactor risk.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T80 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "cb2d70aabc901e51",
+    "name": "Elda",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 6,
+        "power": 3,
+        "resistance": 4,
+        "precision": 6,
+        "tact": 7
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T81 R2",
+      "biography": "<table><tbody><tr><th>Mind</th><td>6</td></tr><tr><th>Power</th><td>3</td></tr><tr><th>Resistance</th><td>4</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>7</td></tr><tr><th>Notes</th><td>Deception, stealth, social reading.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T81 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "ddd534b41ed522be",
+    "name": "Pit-Born Guard",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 3,
+        "power": 5,
+        "resistance": 5,
+        "precision": 4,
+        "tact": 3
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R2",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Pit-Born Guard</td></tr><tr><th>Mind</th><td>3</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>4</td></tr><tr><th>Tact</th><td>3</td></tr><tr><th>Use</th><td>Clubs, nets, intimidation, bad armor, fear of superiors.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R2",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "e1b260ba03b960bb",
+    "name": "Rust Chosen Zealot",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 4,
+        "power": 5,
+        "resistance": 4,
+        "precision": 5,
+        "tact": 5
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R3",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Rust Chosen Zealot</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>4</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>5</td></tr><tr><th>Use</th><td>Fanatic charges, machine phrases, improvised relic weapons.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R3",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "413d71f4d0a1f5b0",
+    "name": "Cage Yard Tough",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 3,
+        "power": 6,
+        "resistance": 6,
+        "precision": 3,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R4",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Cage Yard Tough</td></tr><tr><th>Mind</th><td>3</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>6</td></tr><tr><th>Precision</th><td>3</td></tr><tr><th>Tact</th><td>2</td></tr><tr><th>Use</th><td>Grapples, public cruelty, water ration leverage.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R4",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "ef28dec5de5e9469",
+    "name": "Tunnel Feeder",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 2,
+        "power": 5,
+        "resistance": 5,
+        "precision": 6,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R5",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Tunnel Feeder</td></tr><tr><th>Mind</th><td>2</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>6</td></tr><tr><th>Tact</th><td>1</td></tr><tr><th>Use</th><td>Chem-waste creature, smell hunting, ambush from sludge.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R5",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "389d872c0a303f48",
+    "name": "Dormant Utility Unit",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 4,
+        "power": 6,
+        "resistance": 7,
+        "precision": 3,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R6",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Dormant Utility Unit</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Resistance</th><td>7</td></tr><tr><th>Precision</th><td>3</td></tr><tr><th>Tact</th><td>1</td></tr><tr><th>Use</th><td>Old machine body with one functioning tool arm and bad classification logic.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R6",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  },
+  {
+    "_id": "1a335a4e25cf228a",
+    "name": "Sarg Raider",
+    "type": "npc",
+    "img": "icons/svg/mystery-man.svg",
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "attributes": {
+        "mind": 4,
+        "power": 5,
+        "resistance": 5,
+        "precision": 5,
+        "tact": 4
+      },
+      "movement": {
+        "speed": 0
+      },
+      "role": "",
+      "sourcePageRef": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R7",
+      "biography": "<table><tbody><tr><th>Adversary</th><td>Sarg Raider</td></tr><tr><th>Mind</th><td>4</td></tr><tr><th>Power</th><td>5</td></tr><tr><th>Resistance</th><td>5</td></tr><tr><th>Precision</th><td>5</td></tr><tr><th>Tact</th><td>4</td></tr><tr><th>Use</th><td>Fast strikes, ridge ambush, theft over glory.</td></tr></tbody></table>",
+      "wastemasterNotes": "WM: confirm anatomy, HP, action profile, movement/terrain and equipment before use. No automatic reward. Speed absent from this stat row; 0 is a staging sentinel, not a canonical speed."
+    },
+    "items": [],
+    "effects": [],
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_pit_of_perdition_v3-layout-working.docx T82 R7",
+        "cometAdventureDraft": true,
+        "cometUnverifiedAnatomy": true,
+        "cometUnverifiedSpeed": true
+      }
+    }
+  }
+]

@@ -1,0 +1,28 @@
+<section class="cric-panel cric-vendor-actor-panel cric-vendor-focused-sheet">
+  <div class="cric-row-between"><h2>Vendor / Settlement Shop</h2><div class="cric-row-actions"><button type="button" class="cric-mark-vendor-actor">Convert to Vendor Actor Sheet</button><button type="button" class="cric-link-vendor-settlement">Sync Settlement Link</button></div></div>
+  <p class="cric-muted">Native Crichtonis vendor support: goods are this actor's saleable inventory; services and restrictions support settlement journals and shop scenes.</p>
+  <div class="cric-grid cric-grid-3">
+    <label class="cric-label-box"><span>Vendor Enabled</span> <input type="checkbox" name="system.vendor.enabled" {{checked system.vendor.enabled}} /></label>
+    <label class="cric-label-box">Vendor Type <select name="system.vendor.vendorType">{{#each vendorTypes as |type|}}<option value="{{type}}" {{#if (eq ../system.vendor.vendorType type)}}selected{{/if}}>{{type}}</option>{{/each}}</select></label>
+    <label class="cric-label-box">Currencies Accepted <input type="text" name="system.vendor.currenciesAccepted" value="{{join system.vendor.currenciesAccepted ', '}}" /></label>
+    <label class="cric-label-box">Buy Modifier <input type="number" step="0.05" name="system.vendor.buyModifier" value="{{system.vendor.buyModifier}}" /></label>
+    <label class="cric-label-box">Sell Modifier <input type="number" step="0.05" name="system.vendor.sellModifier" value="{{system.vendor.sellModifier}}" /></label>
+    <label class="cric-label-box">Stock Refresh <input type="text" name="system.vendor.stockRefresh" value="{{system.vendor.stockRefresh}}" /></label>
+    <label class="cric-label-box">Scarcity Tags <input type="text" name="system.vendor.scarcityTags" value="{{join system.vendor.scarcityTags ', '}}" /></label>
+    <label class="cric-label-box">Settlement Journal UUID <input type="text" name="system.vendor.settlementJournalUuid" value="{{system.vendor.settlementJournalUuid}}" /></label>
+    <label class="cric-label-box">Canonical Vendor <input type="checkbox" name="system.vendor.canonicalVendor" {{checked system.vendor.canonicalVendor}} /></label>
+  </div>
+  <div class="cric-grid cric-grid-3 cric-vendor-services-section">
+    <label class="cric-label-box">Services<textarea name="system.vendor.servicesText" rows="4">{{system.vendor.servicesText}}</textarea></label>
+    <label class="cric-label-box">Repair Services<textarea name="system.vendor.repairServicesText" rows="4">{{system.vendor.repairServicesText}}</textarea></label>
+    <label class="cric-label-box">Crafting Services<textarea name="system.vendor.craftingServicesText" rows="4">{{system.vendor.craftingServicesText}}</textarea></label>
+  </div>
+  <div class="cric-grid cric-grid-2">
+    <label class="cric-label-box">Trade Restrictions<textarea name="system.vendor.tradeRestrictions" rows="3">{{system.vendor.tradeRestrictions}}</textarea></label>
+    <label class="cric-label-box">Faction / Reputation Notes<textarea name="system.vendor.factionReputationNotes" rows="3">{{system.vendor.factionReputationNotes}}</textarea></label>
+  </div>
+  <h3>Goods Stock</h3>
+  {{#if vendorGoodsRows.length}}<table class="cric-vendor-table"><thead><tr><th>Item</th><th>Type</th><th>Qty</th><th>Value TC</th><th>Scarcity</th></tr></thead><tbody>{{#each vendorGoodsRows as |row|}}<tr><td>{{row.name}}</td><td>{{row.type}}</td><td>{{row.quantity}}</td><td>{{row.valueTC}}</td><td>{{join row.scarcityTags ', '}}</td></tr>{{/each}}</tbody></table>{{else}}<p>No saleable goods stock yet.</p>{{/if}}
+  <h3>Restricted / Black Market Stock</h3>
+  {{#if vendorRestrictedRows.length}}<table class="cric-vendor-table cric-vendor-restricted"><thead><tr><th>Item</th><th>Type</th><th>Qty</th><th>Value TC</th><th>Restrictions</th></tr></thead><tbody>{{#each vendorRestrictedRows as |row|}}<tr><td>{{row.name}}</td><td>{{row.type}}</td><td>{{row.quantity}}</td><td>{{row.valueTC}}</td><td>{{row.tradeRestrictions}}</td></tr>{{/each}}</tbody></table>{{else}}<p>No restricted or black-market stock.</p>{{/if}}
+</section>

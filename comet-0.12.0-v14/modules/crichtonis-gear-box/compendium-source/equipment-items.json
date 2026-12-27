@@ -1,0 +1,71 @@
+[
+  {
+    "_id": "2463463b3cc3e285",
+    "name": "Ceremonial Ritual Veil",
+    "type": "gear",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Individually decorated materials and devotional symbols. A face and head covering used in rites or focus work.",
+      "size": "small",
+      "weight": "0.5 lb",
+      "value": "WM priced",
+      "itemHealth": 3,
+      "gemSlots": 0,
+      "quantity": 1
+    },
+    "flags": {
+      "crichtonis": {
+        "cometVariantDecision": "D180",
+        "cometBaseSourceUuid": "Compendium.crichtonis.crichtonis-core-equipment.Item.j5ptyab5l3q6pxo3",
+        "cometBaselineHealthProvisional": true,
+        "cometNoEntitlementTransfer": true
+      }
+    }
+  },
+  {
+    "_id": "62c042b8a0e6b2db",
+    "name": "Fitted Wand Holster",
+    "type": "gear",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Fitted to a named wand or short focus; the WM confirms fit. No additional action or bonus.",
+      "size": "small",
+      "weight": "0.5 lb",
+      "value": "WM priced",
+      "itemHealth": 3,
+      "gemSlots": 0,
+      "quantity": 1
+    },
+    "flags": {
+      "crichtonis": {
+        "cometVariantDecision": "D181",
+        "cometBaseSourceUuid": "Compendium.crichtonis.crichtonis-core-equipment.Item.qjq5va3dczifrrm3",
+        "cometBaselineHealthProvisional": true,
+        "cometNoEntitlementTransfer": true
+      }
+    }
+  },
+  {
+    "_id": "ac33dd38f1539eea",
+    "name": "Field Maintenance Harness",
+    "type": "gear",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "Modular organizers for named tools used in machine maintenance. No repair, load or movement bonus.",
+      "size": "reg",
+      "weight": "3 lb",
+      "value": "WM priced",
+      "itemHealth": 6,
+      "gemSlots": 0,
+      "quantity": 1
+    },
+    "flags": {
+      "crichtonis": {
+        "cometVariantDecision": "D182",
+        "cometBaseSourceUuid": "Compendium.crichtonis.crichtonis-core-equipment.Item.aunfo7tnv6e2v5k7",
+        "cometBaselineHealthProvisional": true,
+        "cometNoEntitlementTransfer": true
+      }
+    }
+  }
+]
