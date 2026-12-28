@@ -1,0 +1,470 @@
+{
+  "id": "crichtonis",
+  "title": "Crichtonis",
+  "description": "Crichtonis \u2014 coin-flipping tabletop system. Public development build for Foundry VTT 14.371; native compatibility and playtest acceptance pending.",
+  "version": "0.12.6-dev.1",
+  "compatibility": {
+    "minimum": "14.371",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "OpenAI for Brandon Talley"
+    },
+    {
+      "name": "Third-party feature inspiration credited in THIRD_PARTY_CREDITS.md"
+    }
+  ],
+  "esmodules": [
+    "crichtonis.mjs"
+  ],
+  "styles": [
+    "styles/crichtonis.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      },
+      "companion": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "biography",
+          "notes",
+          "wastemasterNotes"
+        ]
+      }
+    },
+    "Item": {
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "ammo": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "feat": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "toilerAffinity": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "psypower": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mutation": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "augmentation": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mount": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "trinket": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gem": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "condition": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "society": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "background": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "species": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "occupation": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "consumable": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "material": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "tool": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "container": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mountModule": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "kit": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "language": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "action": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armorMod": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "reference": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "skill": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "spellbrand": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "printPlate": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "synapsearm": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "service": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    },
+    "JournalEntryPage": {
+      "settlement": {},
+      "partyRecord": {},
+      "containerRecord": {},
+      "factionDossier": {},
+      "campaignObjective": {},
+      "sessionRecord": {},
+      "handoutDossier": {},
+      "advancementHistory": {},
+      "workbenchRecord": {},
+      "vendorServiceRegister": {},
+      "locationRecord": {}
+    }
+  },
+  "packs": [
+    {
+      "name": "crichtonis-origins",
+      "label": "Crichtonis Origins",
+      "path": "packs/crichtonis-origins",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-feats",
+      "label": "Crichtonis Feats",
+      "path": "packs/crichtonis-feats",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-psy-powers",
+      "label": "Crichtonis Psy Powers",
+      "path": "packs/crichtonis-psy-powers",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-mounts-vehicles",
+      "label": "Crichtonis Mounts and Vehicles",
+      "path": "packs/crichtonis-mounts-vehicles",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-core-equipment",
+      "label": "Crichtonis Core Equipment",
+      "path": "packs/crichtonis-core-equipment",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-gems",
+      "label": "Crichtonis Gems",
+      "path": "packs/crichtonis-gems",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-kit-reference",
+      "label": "Crichtonis Kit Text Reference",
+      "path": "packs/crichtonis-kit-reference",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-conditions",
+      "label": "Crichtonis Conditions and Illnesses",
+      "path": "packs/crichtonis-conditions",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-actions",
+      "label": "Crichtonis Actions and Attack Profiles",
+      "path": "packs/crichtonis-actions",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-adversaries",
+      "label": "Crichtonis Adversaries",
+      "path": "packs/crichtonis-adversaries",
+      "type": "Actor",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-pantheons",
+      "label": "Crichtonis Pantheons",
+      "path": "packs/crichtonis-pantheons",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-gazetteer",
+      "label": "Crichtonis Gazetteer",
+      "path": "packs/crichtonis-gazetteer",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-rules-reference",
+      "label": "Crichtonis Rules Reference",
+      "path": "packs/crichtonis-rules-reference",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-languages-reference",
+      "label": "Crichtonis Languages of the Wastelands",
+      "path": "packs/crichtonis-languages-reference",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-skills-reference",
+      "label": "Crichtonis Skills Reference",
+      "path": "packs/crichtonis-skills-reference",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-economy-reference",
+      "label": "Crichtonis Wealth and Currency",
+      "path": "packs/crichtonis-economy-reference",
+      "type": "JournalEntry"
+    },
+    {
+      "name": "crichtonis-consumables-materials",
+      "label": "Crichtonis Consumables and Materials",
+      "path": "packs/crichtonis-consumables-materials",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-augmentations",
+      "label": "Crichtonis Augmentations",
+      "path": "packs/crichtonis-augmentations",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-mutations",
+      "label": "Crichtonis Mutations",
+      "path": "packs/crichtonis-mutations",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-toiler-affinities",
+      "label": "Crichtonis Toiler Affinities",
+      "path": "packs/crichtonis-toiler-affinities",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-mount-modules",
+      "label": "Crichtonis Mount Modules",
+      "path": "packs/crichtonis-mount-modules",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-species-society-reference",
+      "label": "Crichtonis Species and Society Reference",
+      "path": "packs/crichtonis-species-society-reference",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-species-society-relationships",
+      "label": "Crichtonis Species and Society Relationships",
+      "path": "packs/crichtonis-species-society-relationships",
+      "type": "Item",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-companion-creatures",
+      "label": "Crichtonis Companion Creatures",
+      "path": "packs/crichtonis-companion-creatures",
+      "type": "Actor",
+      "system": "crichtonis",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "crichtonis-vehicles-mechs",
+      "label": "Crichtonis Vehicles & Mechs",
+      "path": "packs/crichtonis-vehicles-mechs",
+      "type": "Actor",
+      "system": "crichtonis",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "crichtonis-settlements",
+      "label": "Crichtonis Settlements",
+      "path": "packs/crichtonis-settlements",
+      "type": "JournalEntry",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-example-vendors",
+      "label": "Crichtonis Example Vendors",
+      "path": "packs/crichtonis-example-vendors",
+      "type": "Actor",
+      "system": "crichtonis"
+    },
+    {
+      "name": "crichtonis-wm-foundry-tools",
+      "label": "WasteMaster \u2014 Foundry feature guides",
+      "path": "packs/crichtonis-wm-foundry-tools",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "crichtonis-settlement-management",
+      "label": "Crichtonis Settlement Management References (WM)",
+      "path": "packs/crichtonis-settlement-management",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER",
+        "GAMEMASTER": "OWNER"
+      }
+    }
+  ],
+  "relationships": {},
+  "readme": "README.md",
+  "type": "system",
+  "url": "https://github.com/Keltoi69/Project-Comet",
+  "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.6-dev.1/system.json",
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.6-dev.1/crichtonis-0.12.6-dev.1.zip"
+}
