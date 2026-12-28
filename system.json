@@ -2,7 +2,7 @@
   "id": "crichtonis",
   "title": "Crichtonis",
   "description": "Crichtonis \u2014 coin-flipping tabletop system. Development playtest distribution targeting Foundry VTT 14.371 Stable; native gameplay acceptance pending.",
-  "version": "0.12.8",
+  "version": "0.12.9",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371",
@@ -463,11 +463,11 @@
     }
   ],
   "relationships": {},
-  "readme": "https://github.com/Keltoi69/Project-Comet/blob/main/releases/0.12.8/README.md",
+  "readme": "https://github.com/Keltoi69/Project-Comet/blob/main/releases/0.12.9/README.md",
   "type": "system",
   "url": "https://github.com/Keltoi69/Project-Comet",
   "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json",
-  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.8/crichtonis-0.12.8.zip",
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.9/crichtonis-0.12.9.zip",
   "media": [],
-  "changelog": "https://github.com/Keltoi69/Project-Comet/blob/main/releases/0.12.8/README.md"
+  "changelog": "https://github.com/Keltoi69/Project-Comet/blob/main/releases/0.12.9/README.md"
 }
