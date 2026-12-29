@@ -1,10 +1,21 @@
-# Crichtonis 0.12.10 — development playtest
-Target Foundry VTT 14 Stable build 371 (14.371). Manifest compatibility declared; native gameplay acceptance pending.
+# Crichtonis 0.12.13 — development playtest
+
+Target: Foundry VTT 14 Stable build 371. Manifest compatibility declared; native gameplay acceptance remains pending.
 
 Permanent install manifest: https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json
 
-This release adds the independent GM-only WasteMaster sidebar (compass icon), removes custom tools from Settings while preserving normal configuration and scene shortcuts, and replaces the native pause graphic with the supplied transparent comet artwork. The inner comet rotates counterclockwise over 22 seconds; its outer frame remains stationary. Reduced-motion settings disable animation.
+## WasteMaster's first steps
 
-Quench now renders and checks its results window before starting a console or graphical run. Keep the results window open. Its upstream FilePicker deprecation warning may still appear. Use only a fresh disposable test world and explicitly authorize before running. See the [Quench runbook](docs/QUENCH_DEVELOPMENT_RUNBOOK.md). The new UI and native gameplay have not been executed here.
+New WasteMasters receive a welcome with direct links to the feature guides. Each significant development iteration has a separate notice with its own dismissal setting. Both notices can be reopened from the WasteMaster sidebar. The WasteMaster Tools compendium now contains a linked index of 97 guides. No bulk compendium import is required.
 
-The three optional supplements are unchanged at 0.12.5. Back up your worlds before updating. Previous releases remain available under releases/. Public packages omit unpublished manuscripts and private development evidence.
+## Skills and source profiles
+
+The published skills are examples, not a fixed list. Players can name and select attributes for custom skills. Optional example skills begin unranked; existing skills are not overwritten. Adversary skill entries are editable, and unspecified ranks require WasteMaster confirmation before granting coins. The attack dialog supports choosing applicable custom skills. Item profiles now identify unresolved source information instead of supplying invented values.
+
+The build also incorporates the intervening private development fixes to the character creation wizard, WasteMaster controls and container placement. The three independent supplemental modules remain separate and unchanged.
+
+## Testing
+
+31 Quench batches, 216 public cases. All 30 environment-independent checks passed; 186 native/read cases were not run here. All 29 public compendiums passed exact database/source verification. Use Quench only in a fresh disposable world. Back up campaign worlds before updating; do not install by merging LevelDB directories.
+
+Earlier releases are preserved. The public distribution excludes unpublished manuscripts, private development evidence and supplemental module archives.
