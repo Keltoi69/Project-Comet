@@ -1,0 +1,463 @@
+diff --git a/crichtonis.mjs b/crichtonis.mjs
+index 780acde..2afe383 100644
+--- a/crichtonis.mjs
++++ b/crichtonis.mjs
+@@ -1,3 +1,3 @@
+-import {registerCalendar,openCalendar,currentDate,advanceCalendar} from './module/services/comet-calendar-service.mjs';
++import {registerCalendar,openCalendar,currentDate,advanceCalendar,openCalendarPopup,moduleCompatibility} from './module/services/comet-calendar-service.mjs';
+ import {registerMountedPairs,openMountedPairs} from './module/services/comet-mounted-pair.mjs';
+ import {registerRangeSettings} from './module/services/comet-range-service.mjs';
+@@ -594,5 +594,5 @@ Hooks.once('init', () => {
+     approval: CrichtonisApprovalService,
+     languages: CrichtonisLanguageChatService,
+-    calendar:{open:openCalendar,current:currentDate,advance:advanceCalendar},
++    calendar:{open:openCalendar,popup:openCalendarPopup,current:currentDate,advance:advanceCalendar,compatibility:moduleCompatibility},
+     settlements: CrichtonisSettlementVendorService,
+     controlledAssets: CrichtonisControlledAssetService,
+diff --git a/module/services/comet-calendar-contract.mjs b/module/services/comet-calendar-contract.mjs
+index 306eea6..38e1be0 100644
+--- a/module/services/comet-calendar-contract.mjs
++++ b/module/services/comet-calendar-contract.mjs
+@@ -1,4 +1,6 @@
+ // Merchant dates are presentation over Foundry's single world-time counter.
+-export const DAY=86400;
++export const HOURS_PER_DAY=25;
++export const DAY=HOURS_PER_DAY*3600;
++export const LEGACY_DAY=24*3600;
+ export const MONTHS=Object.freeze([
+  {name:'Wun-Struk',days:7,glyph:'|',meaning:'One-Stroke / First-Mark',note:'Starfall Week; old debts are struck.'},
+@@ -17,5 +19,5 @@ export const MONTHS=Object.freeze([
+ export const YEAR_DAYS=MONTHS.reduce((n,m)=>n+m.days,0);
+ export const WEEKDAYS=['First Monday','Second Monday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+-export const DEFAULT_CALENDAR={anchorWorld:0,anchorDay:0,anchorSecond:0,weekdays:WEEKDAYS,showWeekdays:true,custom:'',season:''};
++export const DEFAULT_CALENDAR={hoursPerDay:HOURS_PER_DAY,anchorWorld:0,anchorDay:0,anchorSecond:0,weekdays:WEEKDAYS,showWeekdays:true,custom:'',season:''};
+ const integer=(x,min,max)=>Number.isSafeInteger(x)&&x>=min&&x<=max;
+ export function ordinal(year,month,day){
+@@ -23,13 +25,31 @@ export function ordinal(year,month,day){
+  return (year-1)*YEAR_DAYS+MONTHS.slice(0,month-1).reduce((n,m)=>n+m.days,0)+day-1;
+ }
++export const daySeconds=c=>(c.hoursPerDay??24)*3600;
++export function normalizeCalendar(c,{legacyReceipts=false}={}){
++ // Null is the unset setting sentinel; missing field is a stored 0.12.17 anchor.
++ return validateCalendar({...c,hoursPerDay:c.hoursPerDay===null?(legacyReceipts?24:25):(c.hoursPerDay??24)});
++}
++export function upgradeDayLength(c,world){
++ if(daySeconds(c)!==LEGACY_DAY)throw Error('Only a legacy 24-hour anchor can be upgraded.');
++ const d=calendarAt(world,c);
++ return validateCalendar({...c,hoursPerDay:25,anchorWorld:world,anchorDay:d.absoluteDay,anchorSecond:d.second,legacyAnchor:{cutoverWorld:world,anchorWorld:c.anchorWorld,anchorDay:c.anchorDay,anchorSecond:c.anchorSecond}});
++}
++export function elapsedSeconds(minutes,hours,days,c=DEFAULT_CALENDAR){
++ if([minutes,hours,days].some(n=>!integer(n,0,366*25*60)))throw Error('Use nonnegative whole time units.');
++ const seconds=minutes*60+hours*3600+days*daySeconds(c);
++ if(!integer(seconds,0,366*daySeconds(c)))throw Error('Process at most 366 days of elapsed time.');
++ return seconds;
++}
+ export function validateCalendar(c){
+- if(!integer(c.anchorWorld,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER)||!integer(c.anchorDay,0,ordinal(100000,12,28))||!integer(c.anchorSecond,0,DAY-1)||!Array.isArray(c.weekdays)||c.weekdays.length!==7||c.weekdays.some(w=>typeof w!=='string'||!w.trim()||w.length>40))throw Error('Invalid calendar anchor or week labels.');
++ if(![24,25].includes(c.hoursPerDay??24)||!integer(c.anchorWorld,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER)||!integer(c.anchorDay,0,ordinal(100000,12,28))||!integer(c.anchorSecond,0,daySeconds(c)-1)||!Array.isArray(c.weekdays)||c.weekdays.length!==7||c.weekdays.some(w=>typeof w!=='string'||!w.trim()||w.length>40))throw Error('Invalid calendar anchor or week labels.');
++ if(c.legacyAnchor){const l=c.legacyAnchor;if(c.hoursPerDay!==25||!integer(l.cutoverWorld,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER)||l.cutoverWorld!==c.anchorWorld||!integer(l.anchorWorld,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER)||!integer(l.anchorDay,0,ordinal(100000,12,28))||!integer(l.anchorSecond,0,LEGACY_DAY-1))throw Error('Invalid legacy calendar cutover.');}
+  return c;
+ }
+ export function calendarAt(world,c=DEFAULT_CALENDAR){
+  validateCalendar(c);if(!Number.isSafeInteger(world))throw Error('World time must be whole seconds.');
+- const elapsed=c.anchorDay*DAY+c.anchorSecond+world-c.anchorWorld;
++ const legacy=c.legacyAnchor&&world<c.legacyAnchor.cutoverWorld;
++ const anchor=legacy?c.legacyAnchor:c,length=legacy?LEGACY_DAY:daySeconds(c),elapsed=anchor.anchorDay*length+anchor.anchorSecond+world-anchor.anchorWorld;
+  if(!Number.isSafeInteger(elapsed)||elapsed<0)throw Error('Date precedes the AS epoch; adjust the calendar anchor.');
+- const absoluteDay=Math.floor(elapsed/DAY),second=elapsed%DAY,year=Math.floor(absoluteDay/YEAR_DAYS)+1,yearDay=absoluteDay%YEAR_DAYS;
++ const absoluteDay=Math.floor(elapsed/length),second=elapsed%length,year=Math.floor(absoluteDay/YEAR_DAYS)+1,yearDay=absoluteDay%YEAR_DAYS;
+  let index=0,day=yearDay;while(day>=MONTHS[index].days){day-=MONTHS[index++].days;}
+  const m=MONTHS[index],ledgerYear=index>=10?year+'/'+(year+1):String(year);
+@@ -39,5 +59,5 @@ export function calendarAt(world,c=DEFAULT_CALENDAR){
+ export function elapsedDayIds(before,after,c=DEFAULT_CALENDAR){
+  const a=calendarAt(before,c),b=calendarAt(after,c);
+- if(b.absoluteDay<a.absoluteDay)throw Error('Cannot process upkeep by rewinding time.');
++ if(after<before)throw Error('Cannot process upkeep by rewinding time.');
+  if(b.absoluteDay-a.absoluteDay>366)throw Error('Process at most 366 day boundaries at once.');
+  return Array.from({length:b.absoluteDay-a.absoluteDay},(_,i)=>'AS-day:'+String(a.absoluteDay+i+1));
+@@ -47,2 +67,11 @@ export function effectDue(rule,world,{rest=false}={}){
+ }
+ export function dueClock(t,world){return Number.isSafeInteger(t?.dueWorld)&&world>=t.dueWorld&&t.value<t.max;}
++
++// Rows of the merchant month, using the same year-reset weekday convention as calendarAt.
++export function monthGrid(date){
++ const first=ordinal(date.year,date.month,1)%YEAR_DAYS%7, count=MONTHS[date.month-1].days;
++ const cells=Array.from({length:Math.ceil((first+count)/7)*7},(_,i)=>{
++  const day=i-first+1;return day<1||day>count?{blank:true}:{day,today:day===date.day};
++ });
++ return cells;
++}
+diff --git a/module/services/comet-calendar-service.mjs b/module/services/comet-calendar-service.mjs
+index 47030f7..e07a34f 100644
+--- a/module/services/comet-calendar-service.mjs
++++ b/module/services/comet-calendar-service.mjs
+@@ -1,3 +1,4 @@
+-import {DAY,MONTHS,DEFAULT_CALENDAR,ordinal,calendarAt,validateCalendar,elapsedDayIds,effectDue,dueClock} from './comet-calendar-contract.mjs';
++import {compatibilityStatus,openExternalCalendar} from './comet-module-compatibility.mjs';
++import {MONTHS,DEFAULT_CALENDAR,ordinal,calendarAt,validateCalendar,normalizeCalendar,upgradeDayLength,daySeconds,elapsedSeconds,monthGrid,elapsedDayIds,effectDue,dueClock} from './comet-calendar-contract.mjs';
+ import {activeWM,serialFor} from './comet-integrity.mjs';
+ import {actorKey,resolveActor} from './comet-token-instances.mjs';
+@@ -9,5 +10,17 @@ const S='crichtonis',K='cometCalendar',F='cometCalendarExpiry';
+ const esc=s=>foundry.utils.escapeHTML(String(s??''));
+ const requireWM=()=>{if(!activeWM())throw Error('The active WasteMaster must confirm calendar changes.');};
+-export const calendarConfig=()=>game.settings.get(S,K)??DEFAULT_CALENDAR;
++function hasCalendarHistory(){
++ return actors().some(a=>Object.values(a.getFlag(S,'cometDayReceipts')??{}).some(r=>String(r.eventId).startsWith('AS-day:')))||game.journal.some(j=>(j.getFlag(S,'cometCalendarRecords')??[]).length);
++}
++export const calendarConfig=()=>{const raw=game.settings.get(S,K)??DEFAULT_CALENDAR;return normalizeCalendar(raw,{legacyReceipts:raw.hoursPerDay===null&&hasCalendarHistory()});};
++async function initializeCalendar(){
++ if(!activeWM())return;
++ await serialFor('calendar-advance',async()=>{
++  requireWM();
++  const raw=game.settings.get(S,K);
++  if(raw?.hoursPerDay===null||raw?.hoursPerDay===undefined)await game.settings.set(S,K,calendarConfig());
++ });
++}
++export const moduleCompatibility=()=>compatibilityStatus(currentDate(),calendarConfig());
+ export const currentDate=()=>calendarAt(game.time.worldTime,calendarConfig());
+ export function dayEventId(){return 'AS-day:'+currentDate().absoluteDay;}
+@@ -68,13 +81,16 @@ export async function expireWorldTime(){
+ }
+ export async function configureCalendar(){
+- requireWM();const old=calendarConfig();let d;try{d=currentDate();}catch{d={year:1,month:1,day:1,hour:0,minute:0};}
+- const v=await readForm('Set merchant ledger date','<form><p>Change the displayed date without moving elapsed world time. Existing timers and upkeep receipts are not reset. Set this before starting the campaign.</p><label>Year AS<input type="number" name="year" min="1" value="'+d.year+'"></label><label>Month<select name="month">'+MONTHS.map((m,i)=>'<option value="'+(i+1)+'" '+(d.month===i+1?'selected':'')+'>'+esc(m.name)+' ('+m.days+' days)</option>').join('')+'</select></label><label>Day<input type="number" name="day" min="1" max="31" value="'+d.day+'"></label><label>Hour<input name="hour" type="number" min="0" max="23" value="'+d.hour+'"></label><label>Minute<input name="minute" type="number" min="0" max="59" value="'+d.minute+'"></label><label>Seven weekday labels (one per line)<textarea name="week">'+esc(old.weekdays.join('\n'))+'</textarea></label><label><input name="show" type="checkbox" '+(old.showWeekdays?'checked':'')+'> Display merchant weekday</label><label>Local season / day-night note<input name="season" value="'+esc(old.season)+'"></label><label>Local trading custom<textarea name="custom">'+esc(old.custom)+'</textarea></label><label><input name="confirm" type="checkbox"> Confirm date anchor (not elapsed time)</label></form>',['year','month','day','hour','minute','week','show','season','custom','confirm']);
++ requireWM();const old=calendarConfig(),openedWorld=game.time.worldTime;let d;try{d=currentDate();}catch{d={year:1,month:1,day:1,hour:0,minute:0};}
++ const v=await readForm('Set merchant ledger date','<form><p>Change the displayed date without moving elapsed world time. Existing timers and upkeep receipts are not reset. Set this before starting the campaign.</p><label>Year AS<input type="number" name="year" min="1" value="'+d.year+'"></label><label>Month<select name="month">'+MONTHS.map((m,i)=>'<option value="'+(i+1)+'" '+(d.month===i+1?'selected':'')+'>'+esc(m.name)+' ('+m.days+' days)</option>').join('')+'</select></label><label>Day<input type="number" name="day" min="1" max="31" value="'+d.day+'"></label><label>Hour<input name="hour" type="number" min="0" max="'+(old.hoursPerDay-1)+'" value="'+d.hour+'"></label><label>Minute<input name="minute" type="number" min="0" max="59" value="'+d.minute+'"></label><p>Day length: '+old.hoursPerDay+' hours.</p>'+(old.hoursPerDay===24?'<label><input type="checkbox" name="upgrade"> Adopt 25-hour days from this instant, preserving the displayed date/time and old receipts. Do not change the date in the same operation.</label>':'')+'<label>Seven weekday labels (one per line)<textarea name="week">'+esc(old.weekdays.join('\n'))+'</textarea></label><label><input name="show" type="checkbox" '+(old.showWeekdays?'checked':'')+'> Display merchant weekday</label><label>Local season / day-night note<input name="season" value="'+esc(old.season)+'"></label><label>Local trading custom<textarea name="custom">'+esc(old.custom)+'</textarea></label><label><input name="confirm" type="checkbox"> Confirm date anchor (not elapsed time)</label></form>',['year','month','day','hour','minute','week','show','season','custom','confirm','upgrade']);
+  if(!v?.confirm)return;
+- const h=Number(v.hour),m=Number(v.minute);if(!Number.isInteger(h)||h<0||h>23||!Number.isInteger(m)||m<0||m>59)throw Error('Invalid hour/minute.');
++ const h=Number(v.hour),m=Number(v.minute);if(!Number.isInteger(h)||h<0||h>=old.hoursPerDay||!Number.isInteger(m)||m<0||m>59)throw Error('Invalid hour/minute.');
+  const proposedDay=ordinal(Number(v.year),Number(v.month),Number(v.day)),sameDate=proposedDay===d.absoluteDay&&h===d.hour&&m===d.minute;
+- const hasUpkeep=actors().some(a=>Object.values(a.getFlag(S,'cometDayReceipts')??{}).some(r=>String(r.eventId).startsWith('AS-day:')))||game.journal.some(j=>(j.getFlag(S,'cometCalendarRecords')??[]).length);
++ const hasUpkeep=hasCalendarHistory();
++ if(v.upgrade&&(!sameDate||old.hoursPerDay!==24))throw Error('Upgrade day length without changing the date or time.');
++ if(v.upgrade&&(calendarJournal()?.getFlag(S,'cometCalendarRecords')??[]).some(r=>['prepared','needs-reconciliation'].includes(r.state)))throw Error('Reconcile unfinished calendar receipts before adopting 25-hour days.');
+  if(hasUpkeep&&!sameDate)throw Error('Calendar date is already in use. Keep the date anchor and edit regional labels only; changing the anchor would invalidate prior day receipts.');
+- const next=validateCalendar({anchorWorld:sameDate?old.anchorWorld:game.time.worldTime,anchorDay:sameDate?old.anchorDay:proposedDay,anchorSecond:sameDate?old.anchorSecond:h*3600+m*60,weekdays:v.week.split(/\r?\n/).map(s=>s.trim()),showWeekdays:v.show,season:v.season.slice(0,120),custom:v.custom.slice(0,500)});
+- await serialFor('calendar-advance',async()=>{requireWM();if(JSON.stringify(old)!==JSON.stringify(calendarConfig()))throw Error('Calendar changed. Reopen date configuration.');await game.settings.set(S,K,next);});
++ const base=v.upgrade?upgradeDayLength(old,openedWorld):old;
++ const next=validateCalendar({...base,legacyAnchor:sameDate?base.legacyAnchor:undefined,anchorWorld:sameDate?base.anchorWorld:openedWorld,anchorDay:sameDate?base.anchorDay:proposedDay,anchorSecond:sameDate?base.anchorSecond:h*3600+m*60,weekdays:v.week.split(/\r?\n/).map(s=>s.trim()),showWeekdays:v.show,season:v.season.slice(0,120),custom:v.custom.slice(0,500)});
++ await serialFor('calendar-advance',async()=>{requireWM();if(game.time.worldTime!==openedWorld||JSON.stringify(old)!==JSON.stringify(calendarConfig())||(!sameDate&&hasCalendarHistory()))throw Error('Calendar or time changed. Reopen date configuration.');await game.settings.set(S,K,JSON.parse(JSON.stringify(next)));});
+ }
+ async function appendRecord(j,r){
+@@ -82,18 +98,20 @@ async function appendRecord(j,r){
+  await j.setFlag(S,'cometCalendarRecords',[...rows,r]);
+ }
+-export async function advanceCalendar(seconds,{actorIds=[],consume=true,skipDamage=false,rest=false,reason='',expectedWorld}={}){
+- requireWM();if(!Number.isSafeInteger(seconds)||seconds<0||seconds>366*DAY||!reason.trim()||(!seconds&&!rest))throw Error('Confirm elapsed time or completed rest and give a reason.');
++export async function advanceCalendar(seconds,{actorIds=[],consume=true,skipDamage=false,rest=false,reason='',expectedWorld,expectedCalendar}={}){
++ requireWM();if(!Number.isSafeInteger(seconds)||seconds<0||seconds>366*daySeconds(calendarConfig())||!reason.trim()||(!seconds&&!rest))throw Error('Confirm elapsed time or completed rest and give a reason.');
+  return serialFor('calendar-advance',async()=>{
+   requireWM();const before=game.time.worldTime;if(expectedWorld!==undefined&&expectedWorld!==before)throw Error('World time changed; reopen calendar.');
+-  const c=calendarConfig(),after=before+seconds,days=elapsedDayIds(before,after,c),targets=[];
++  const c=calendarConfig();if(expectedCalendar&&JSON.stringify(c)!==JSON.stringify(expectedCalendar))throw Error('Calendar changed; reopen calendar.');
++  const raw=game.settings.get(S,K);if(raw?.hoursPerDay==null)await game.settings.set(S,K,c);
++  const after=before+seconds,days=elapsedDayIds(before,after,c),targets=[];
+   for(const key of new Set(actorIds)){const a=await resolveActor(key);if(!a||!actors().some(x=>actorKey(x)===key))throw Error('Actor is no longer available: '+key);targets.push(a);}
+   if(rest&&!targets.length)throw Error('Choose at least one Actor for qualifying rest.');
+   const j=await CometCampaignService.campaignJournal(),id=foundry.utils.randomID();
+   if((j.getFlag(S,'cometCalendarRecords')??[]).some(r=>r.state==='prepared'||r.state==='needs-reconciliation'))throw Error('Reconcile unfinished calendar receipt before advancing again.');
+-  const r={id,state:'prepared',before,after,days,actorIds:targets.map(actorKey),rest,reason,by:game.user.id,records:[]};
++  const r={id,state:'prepared',before,after,days,calendarHours:c.hoursPerDay,actorIds:targets.map(actorKey),rest,reason,by:game.user.id,records:[]};
+   const save=async()=>{const rows=j.getFlag(S,'cometCalendarRecords')??[];await j.setFlag(S,'cometCalendarRecords',rows.map(x=>x.id===id?structuredClone(r):x));};
+   await appendRecord(j,r);
+   try{
+-   if(seconds){await game.time.advance(seconds,{cometCalendar:id});if(game.time.worldTime!==after)throw Error('World time did not advance as expected.');await expireWorldTime();}
++   if(seconds){if(game.time.worldTime!==before||JSON.stringify(calendarConfig())!==JSON.stringify(c))throw Error('World time or calendar changed before passage.');await game.time.advance(seconds,{cometCalendar:id});if(game.time.worldTime!==after)throw Error('World time did not advance as expected.');await expireWorldTime();}
+    for(const a of targets){
+     if(['character','npc'].includes(a.type))for(const eventId of days){const prior=Object.values(a.getFlag(S,'cometDayReceipts')??{}).find(x=>x.eventId===eventId&&x.state==='committed');if(prior)continue;const rec=await a.advanceDay({consume,skipDamage,eventId,postChat:true});if(rec?.state!=='committed')throw Error('Daily upkeep not committed for '+a.name+' '+eventId);r.records.push({actor:actorKey(a),eventId,receipt:rec.id});await save();}
+@@ -115,5 +133,5 @@ export async function configureExpiry(){
+  if(!w?.confirm||!w.source.trim())return;requireWM();const effect=a.effects.get(w.effect);if(!effect||!editableEffect(effect))return;
+  if(w.kind==='clear')return linkCalendarEffect(effect,null);
+- const n=Number(w.minutes);if(w.kind==='time'&&(!Number.isSafeInteger(n)||n<1||n>366*1440))throw Error('Invalid elapsed minutes.');
++ const n=Number(w.minutes);if(w.kind==='time'&&(!Number.isSafeInteger(n)||n<1||n>366*daySeconds(calendarConfig())/60))throw Error('Invalid elapsed minutes.');
+  await linkCalendarEffect(effect,{kind:w.kind,source:w.source.trim(),end:w.kind==='time'?game.time.worldTime+n*60:null});
+ }
+@@ -123,5 +141,5 @@ export async function openCalendar(){
+  const rows=actors().filter(a=>['character','npc','companion','vehicle'].includes(a.type));
+  const rests=rows.flatMap(a=>Array.from(a.effects??[]).filter(e=>effectRule(e)?.kind==='rest').map(e=>a.name+' — '+e.name+': '+effectRule(e).source));
+- const c=calendarConfig(),openedWorld=game.time.worldTime,v=await readForm('Merchant calendar and rest','<form class="comet-calendar"><h2>'+esc(d.label)+' · '+esc(d.time)+'</h2><p>'+esc(d.ledger)+' · '+esc(d.clerk)+(c.showWeekdays?' · '+esc(d.weekday):'')+'</p><p>'+esc(c.season||'')+' '+esc(c.custom||'')+'</p><p>Due campaign clocks (review, not automatic): '+esc(due.map(t=>t.key).join(', ')||'None')+'</p><label>Action<select name="action"><option value="advance">Advance elapsed time / confirm rest</option><option value="date">Set ledger date or regional notes</option><option value="effects">Link an effect to time or rest</option><option value="clocks">Campaign clocks / due times</option><option value="receipt">Inspect unfinished receipts</option></select></label><label>Minutes elapsed<input name="minutes" type="number" min="0" value="0"></label><label>Hours elapsed<input name="hours" type="number" min="0" value="0"></label><label>Days elapsed<input name="days" type="number" min="0" value="0"></label><fieldset><legend>Actors receiving confirmed upkeep or rest</legend>'+rows.map((a,i)=>'<label><input type="checkbox" name="a'+i+'"> '+esc(a.name)+' ('+esc(a.isToken?'token':a.type)+')</label>').join('')+'</fieldset><details><summary>Recorded qualifying rest terms ('+rests.length+')</summary><ul>'+rests.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details><label><input type="checkbox" name="consume" checked> Consume actual rations/water for crossed days</label><label><input type="checkbox" name="skip"> Skip starvation/dehydration HP damage (WM override)</label><label><input type="checkbox" name="rest"> Confirm selected actors completed qualifying rest for all their linked rest effects</label><label>Reason / rest terms<textarea name="reason"></textarea></label></form>',['action','minutes','hours','days','consume','skip','rest','reason',...rows.map((_,i)=>'a'+i)],'Continue');
++ const c=calendarConfig(),openedWorld=game.time.worldTime,v=await readForm('Merchant calendar and rest','<form class="comet-calendar"><p>One merchant day = '+c.hoursPerDay+' hours. Use this workflow for upkeep and confirmed rest.</p><h2>'+esc(d.label)+' · '+esc(d.time)+'</h2><p>'+esc(d.ledger)+' · '+esc(d.clerk)+(c.showWeekdays?' · '+esc(d.weekday):'')+'</p><p>'+esc(c.season||'')+' '+esc(c.custom||'')+'</p><p>Due campaign clocks (review, not automatic): '+esc(due.map(t=>t.key).join(', ')||'None')+'</p><label>Action<select name="action"><option value="advance">Advance elapsed time / confirm rest</option><option value="date">Set ledger date or regional notes</option><option value="effects">Link an effect to time or rest</option><option value="clocks">Campaign clocks / due times</option><option value="receipt">Inspect unfinished receipts</option></select></label><label>Minutes elapsed<input name="minutes" type="number" min="0" value="0"></label><label>Hours elapsed<input name="hours" type="number" min="0" value="0"></label><label>Days elapsed<input name="days" type="number" min="0" value="0"></label><fieldset><legend>Actors receiving confirmed upkeep or rest</legend>'+rows.map((a,i)=>'<label><input type="checkbox" name="a'+i+'"> '+esc(a.name)+' ('+esc(a.isToken?'token':a.type)+')</label>').join('')+'</fieldset><details><summary>Recorded qualifying rest terms ('+rests.length+')</summary><ul>'+rests.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details><label><input type="checkbox" name="consume" checked> Consume actual rations/water for crossed days</label><label><input type="checkbox" name="skip"> Skip starvation/dehydration HP damage (WM override)</label><label><input type="checkbox" name="rest"> Confirm selected actors completed qualifying rest for all their linked rest effects</label><label>Reason / rest terms<textarea name="reason"></textarea></label></form>',['action','minutes','hours','days','consume','skip','rest','reason',...rows.map((_,i)=>'a'+i)],'Continue');
+  if(!v)return;
+  if(v.action==='date')return configureCalendar();
+@@ -130,27 +148,51 @@ export async function openCalendar(){
+  if(v.action==='receipt'){const pending=(j?.getFlag(S,'cometCalendarRecords')??[]).filter(r=>['prepared','needs-reconciliation'].includes(r.state));if(!pending.length)return ui.notifications.info('No unfinished calendar receipts.');const q=await readForm('Reconcile calendar receipt','<form><p>Inspect elapsed time, day receipts, rest effects, and fuel. Do not replay a partially completed transaction. Acknowledge after manual reconciliation.</p><label>Receipt<select name="id">'+pending.map(r=>'<option value="'+esc(r.id)+'">'+esc(r.id+' — '+r.state+' '+(r.error??''))+'</option>').join('')+'</select></label><label>Actual reconciliation notes<textarea name="note"></textarea></label><label><input type="checkbox" name="confirm"> Confirm actual reconciliation</label></form>',['id','note','confirm']);if(q?.confirm&&q.note.trim())await serialFor('calendar-advance',async()=>{requireWM();await j.setFlag(S,'cometCalendarRecords',(j.getFlag(S,'cometCalendarRecords')??[]).map(r=>r.id===q.id&&['prepared','needs-reconciliation'].includes(r.state)?{...r,state:'reconciled',reconciliation:q.note,by:game.user.id}:r));});return;}
+  const nums=[v.minutes,v.hours,v.days].map(Number);if(nums.some(n=>!Number.isSafeInteger(n)||n<0))throw Error('Use nonnegative whole time units.');
+- const seconds=nums[0]*60+nums[1]*3600+nums[2]*DAY,expectedWorld=openedWorld,targets=rows.filter((_,i)=>v['a'+i]).map(actorKey);
+- if(!Number.isSafeInteger(seconds)||seconds>366*DAY||!v.reason.trim()||!seconds&&!v.rest)return ui.notifications.warn('Confirm elapsed time or qualifying rest and enter the reason.');
++ const seconds=elapsedSeconds(...nums,c),expectedWorld=openedWorld,targets=rows.filter((_,i)=>v['a'+i]).map(actorKey);
++ if(!Number.isSafeInteger(seconds)||seconds>366*daySeconds(calendarConfig())||!v.reason.trim()||!seconds&&!v.rest)return ui.notifications.warn('Confirm elapsed time or qualifying rest and enter the reason.');
+  if(game.time.worldTime!==expectedWorld||JSON.stringify(c)!==JSON.stringify(calendarConfig()))return ui.notifications.warn('Time or calendar changed; reopen the calendar.');
+  const next=calendarAt(expectedWorld+seconds,c);
+  if(!await confirmCricDialog({title:'Confirm calendar passage',content:'<p>'+esc(d.label+' '+d.time+' → '+next.label+' '+next.time)+'</p><p>'+targets.length+' selected actors; '+elapsedDayIds(expectedWorld,expectedWorld+seconds,c).length+' crossed day boundaries. No automatic HP healing or faction consequences.</p><p>'+esc(v.reason)+'</p>'}))return;
+- return advanceCalendar(seconds,{actorIds:targets,consume:v.consume,skipDamage:v.skip,rest:v.rest,reason:v.reason,expectedWorld});
++ return advanceCalendar(seconds,{actorIds:targets,consume:v.consume,skipDamage:v.skip,rest:v.rest,reason:v.reason,expectedWorld,expectedCalendar:c});
++}
++let miniApp,miniClass;
++export async function openCalendarPopup(){
++ if(!miniClass)throw Error('Calendar window not initialized.');
++ miniApp??=new miniClass();
++ await miniApp.render({force:true});return miniApp;
+ }
+ function refreshDateDisplays(){
+  let d;try{d=currentDate();}catch{return;}
+  for(const el of document.querySelectorAll('.comet-calendar-date'))el.textContent=d.label+' · '+d.time+(calendarConfig().showWeekdays?' · '+d.weekday:'');
++ if(miniApp?.rendered)void Promise.resolve(miniApp.render({force:true})).catch(console.error);
+ }
+ function renderDateDisplay(app,html){
+  const root=html?.querySelector?html:html?.[0];if(!root||root.querySelector('.comet-calendar-date'))return;
+  const form=root.querySelector('#chat-form')??root.querySelector('form');if(!form)return;
+- const el=document.createElement('div');el.className='comet-calendar-date';el.setAttribute('aria-label','Campaign date');form.prepend(el);refreshDateDisplays();
++ const el=document.createElement('div');el.className='comet-calendar-date';el.setAttribute('aria-label','Campaign date');form.prepend(el);el.tabIndex=0;el.setAttribute('role','button');el.title='Open merchant calendar';el.addEventListener('click',()=>void openCalendarPopup().catch(console.error));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();void openCalendarPopup().catch(console.error);}});refreshDateDisplays();
+ }
+ export function registerCalendar(){
+  class CalendarSettings extends foundry.applications.api.ApplicationV2{static DEFAULT_OPTIONS={id:'comet-calendar-settings',window:{title:'Merchant calendar'}};async render(){await configureCalendar();return this;}}
+- game.settings.register(S,K,{name:'Merchant calendar anchor',scope:'world',config:false,type:Object,default:DEFAULT_CALENDAR,onChange:refreshDateDisplays});
++ const {ApplicationV2,HandlebarsApplicationMixin}=foundry.applications.api;
++ miniClass=class extends HandlebarsApplicationMixin(ApplicationV2){
++  static DEFAULT_OPTIONS={id:'comet-calendar-popup',classes:['crichtonis','comet-calendar-popup'],position:{width:365,height:'auto'},window:{title:'Merchant calendar',resizable:true},actions:{
++   manage:()=>void openCalendar().catch(err=>ui.notifications.error(err.message)),
++   external:()=>{try{if(!openExternalCalendar(moduleCompatibility()))ui.notifications.warn('Simple Calendar API unavailable.');}catch(err){ui.notifications.warn('Could not open Simple Calendar.');}}
++  }};
++  static PARTS={body:{template:'systems/crichtonis/templates/apps/comet-calendar.hbs'}};
++  async _prepareContext(){try{
++   const date=currentDate(),config=calendarConfig(),status=moduleCompatibility();
++   return {date,config,month:MONTHS[date.month-1],cells:monthGrid(date),week:config.weekdays.map(w=>({full:w,short:w.slice(0,3)})),wm:activeWM(),status};
++  }catch(err){return {error:err.message,wm:activeWM()};}}
++ };
++ game.settings.register(S,'cometCalendarPopup',{name:'Merchant calendar popup at login',hint:'Open a compact read-only calendar when entering this world. Click the date above chat to open it manually.',scope:'client',config:true,type:Boolean,default:false,onChange:enabled=>{if(!game.ready)return;if(enabled)void openCalendarPopup().catch(console.error);else if(miniApp?.rendered)void miniApp.close();}});
++ game.settings.register(S,K,{name:'Merchant calendar anchor',scope:'world',config:false,type:Object,default:{...DEFAULT_CALENDAR,hoursPerDay:null},onChange:refreshDateDisplays});
+  game.settings.registerMenu(S,'cometCalendarMenu',{name:'Merchant Calendar',label:'Set ledger date and customs',hint:'Configure the AS date and optional local week or season labels.',icon:'fas fa-calendar-days',type:CalendarSettings,restricted:true});
+  Hooks.on('renderChatLog',renderDateDisplay);
+  Hooks.on('renderApplicationV2',(app,element)=>{if(/chat/i.test(app?.id??app?.constructor?.name??''))renderDateDisplay(app,element);});
+- Hooks.on('updateWorldTime',()=>{refreshDateDisplays();void expireWorldTime().catch(console.error);});
+- Hooks.once('ready',()=>void expireWorldTime().catch(console.error));
++ Hooks.on('updateWorldTime',(world,delta,options)=>{
++  refreshDateDisplays();void expireWorldTime().catch(console.error);
++  if(!activeWM()||options?.cometCalendar||!Number.isFinite(delta)||!delta)return;
++  try{const c=calendarConfig();if(calendarAt(world,c).absoluteDay!==calendarAt(world-delta,c).absoluteDay)ui.notifications.warn('External time crossed a merchant day. Review upkeep manually; no automatic consumption or rest.');}catch{}
++ });
++ Hooks.once('ready',async()=>{try{await initializeCalendar();await expireWorldTime();if(game.settings.get(S,'cometCalendarPopup'))await openCalendarPopup();}catch(err){console.error('Crichtonis | calendar startup',err);}});
+ }
+diff --git a/module/services/comet-campaign-service.mjs b/module/services/comet-campaign-service.mjs
+index 4f56ee2..a86e0de 100644
+--- a/module/services/comet-campaign-service.mjs
++++ b/module/services/comet-campaign-service.mjs
+@@ -62,5 +62,5 @@ export async function trackerDialog(){
+  values.max=Number(values.max);values.value=Number(values.value);
+  const next=changeTracker(state,values),t=next[values.kind+':'+values.key];
+- if(values.clearDue)t.dueWorld=null;else if(values.dueHours!==''){const hours=Number(values.dueHours);if(!Number.isSafeInteger(hours)||hours<1||hours>366*24)throw Error('Invalid reminder hours.');t.dueWorld=game.time.worldTime+hours*3600;}
++ if(values.clearDue)t.dueWorld=null;else if(values.dueHours!==''){const hours=Number(values.dueHours);if(!Number.isSafeInteger(hours)||hours<1||hours>366*25)throw Error('Invalid reminder hours.');t.dueWorld=game.time.worldTime+hours*3600;}
+ if(!await confirmCricDialog({title:'Confirm bookkeeping',content:'<p>'+e(t.key)+': '+t.value+'/'+t.max+'</p><p>'+e(values.reason)+'</p>'}))return;
+  if(!activeWM())throw Error('Active WasteMaster required.');
+diff --git a/module/services/comet-module-compatibility.mjs b/module/services/comet-module-compatibility.mjs
+new file mode 100644
+index 0000000..3b47a4b
+--- /dev/null
++++ b/module/services/comet-module-compatibility.mjs
+@@ -0,0 +1,33 @@
++// Optional integration only. No core patches, socket RPCs, permissions delegation or time writes.
++import {MONTHS} from './comet-calendar-contract.mjs';
++export const REBORN='foundryvtt-simple-calendar-reborn';
++export function moduleStatus(modules,id){
++ const m=modules?.get?.(id);
++ return {id,installed:!!m,active:!!m?.active,version:m?.version??null};
++}
++export function compareCalendar(api,date,config){
++ if(!api)return {state:'unavailable',issues:['Calendar API not ready or unavailable.']};
++ try{
++  const time=api.getTimeConfiguration(),months=api.getAllMonths(),week=api.getAllWeekdays(),now=api.currentDateTime();
++  const issues=[];
++  const leap=api.getLeapYearConfiguration?.();if(leap&&leap.rule!=='none')issues.push('Disable leap years for the merchant calendar.');
++  const weekday=api.getCurrentWeekday?.();if(weekday&&weekday.name!==date.weekday)issues.push('Current weekday differs; reset at Wun-Struk.');
++  const clock=api.clockStatus?.();if(clock?.started&&!clock?.paused)issues.push('Pause the independent real-time clock before Comet passage.');
++  if(time?.hoursInDay!==config.hoursPerDay||time?.minutesInHour!==60||time?.secondsInMinute!==60)issues.push('Day length or time units differ.');
++  if(!Array.isArray(months)||months.length!==12||MONTHS.some((m,i)=>months[i]?.name!==m.name||months[i]?.numberOfDays!==m.days||months[i]?.numberOfLeapYearDays!==m.days||months[i]?.intercalary))issues.push('Tally names or day counts differ.');
++  if(!Array.isArray(week)||week.length!==7||config.weekdays.some((w,i)=>week[i]?.name!==w))issues.push('Weekday labels differ.');
++  if(!now||now.year!==date.year||now.month!==date.month-1||now.day!==date.day-1||now.hour!==date.hour||now.minute!==date.minute)issues.push('Current date/time differs; align date and shared world time.');
++  return {state:issues.length?'mismatch':'matched',issues};
++ }catch(err){return {state:'unavailable',issues:['Could not read the installed calendar API.']};}
++}
++export function compatibilityStatus(date,config,modules=globalThis.game?.modules,api=globalThis.SimpleCalendar?.api){
++ const reborn=moduleStatus(modules,REBORN),original=moduleStatus(modules,'foundryvtt-simple-calendar');
++ const both=reborn.active&&original.active,calendar=reborn.active||original.active;
++ return {reborn,original,socketlib:moduleStatus(modules,'socketlib'),libWrapper:moduleStatus(modules,'lib-wrapper'),diceSoNice:moduleStatus(modules,'dice-so-nice'),
++  calendar:both?{state:'conflict',issues:['Enable only one Simple Calendar implementation.']}:calendar?compareCalendar(api,date,config):{state:'inactive',issues:[]},
++  canOpen:calendar&&!both&&typeof api?.showCalendar==='function'};
++}
++export function openExternalCalendar(status,api=globalThis.SimpleCalendar?.api){
++ if(!status?.canOpen||typeof api?.showCalendar!=='function')return false;
++ api.showCalendar(null,true);return true;
++}
+diff --git a/module/tests/quench-comet-calendar.mjs b/module/tests/quench-comet-calendar.mjs
+index e31dc65..78dd59a 100644
+--- a/module/tests/quench-comet-calendar.mjs
++++ b/module/tests/quench-comet-calendar.mjs
+@@ -1,10 +1,18 @@
+ import {batch,ok,eq,throws} from './quench-fixtures.mjs';
+ import {MONTHS,YEAR_DAYS,DAY,ordinal,calendarAt,DEFAULT_CALENDAR,elapsedDayIds,effectDue,dueClock} from '../services/comet-calendar-contract.mjs';
++import {normalizeCalendar,upgradeDayLength,daySeconds,elapsedSeconds,monthGrid} from '../services/comet-calendar-contract.mjs';
++import {compatibilityStatus,compareCalendar} from '../services/comet-module-compatibility.mjs';
+ import {fontEntry,validFontPath,mergeLanguages,customCipher} from '../services/comet-custom-language.mjs';
+ import {actorKnowsLanguage} from '../services/comet-language-contract.mjs';
+-import {advanceCalendar,expireActorEffects,linkCalendarEffect} from '../services/comet-calendar-service.mjs';
++import {advanceCalendar,expireActorEffects,linkCalendarEffect,openCalendarPopup,calendarConfig,moduleCompatibility} from '../services/comet-calendar-service.mjs';
+ batch('calendarLanguages','Merchant calendar and custom language lifecycle',[
+  ['Exact AS merchant date, Starfall and dual-year boundary',()=>{eq(YEAR_DAYS,341);eq(MONTHS[0].days,7);eq(calendarAt(ordinal(142,5,19)*DAY).ledger,'142 • ⇄ • 19');eq(calendarAt(ordinal(142,11,1)*DAY).label,'1 Klef, 142/143 AS');eq(calendarAt((ordinal(142,12,28)+1)*DAY).label,'1 Wun-Struk, 143 AS');throws(()=>ordinal(142,1,8));},'pure'],
+  ['Elapsed boundary IDs, due clock and exact effect gates',()=>{const cfg={...DEFAULT_CALENDAR,anchorSecond:DAY-60};eq(elapsedDayIds(0,60,cfg)[0],'AS-day:1');eq(effectDue({source:'rule',kind:'rest'},100),false);eq(effectDue({source:'rule',kind:'rest'},100,{rest:true}),true);eq(dueClock({dueWorld:20,value:0,max:2},20),true);},'pure'],
++ ['25-hour day: 24:59 reaches midnight without changing the 24h cooldown',()=>{eq(DAY,90000);eq(calendarAt(86400).time,'24:00');eq(calendarAt(DAY-1).time,'24:59');eq(calendarAt(DAY).day,2);eq(elapsedSeconds(0,0,1),90000);eq(elapsedDayIds(0,86400).length,0);eq(elapsedDayIds(0,DAY).length,1);},'pure'],
++ ['Legacy receipt-safe conversion retains the date, exact second and next day ID',()=>{const {hoursPerDay,...old}=DEFAULT_CALENDAR;const legacy=normalizeCalendar(old),world=ordinal(142,5,19)*86400+86399,d=calendarAt(world,legacy),next=upgradeDayLength(legacy,world);eq(daySeconds(legacy),86400);eq(daySeconds(next),90000);eq(calendarAt(world,next).label,d.label);eq(calendarAt(world,next).second,d.second);eq(elapsedDayIds(world,world+3601,next)[0],'AS-day:'+(d.absoluteDay+1));eq(normalizeCalendar({...old,hoursPerDay:null},{legacyReceipts:true}).hoursPerDay,24);},'pure'],
++ ['Module detection and missing calendar API cannot prevent standalone operation',()=>{const cfg=DEFAULT_CALENDAR,d=calendarAt(0);eq(compatibilityStatus(d,cfg,new Map(),undefined).calendar.state,'inactive');eq(compareCalendar({},d,cfg).state,'unavailable');const cells=monthGrid(d);eq(cells.filter(c=>c.today).length,1);eq(cells.filter(c=>!c.blank).length,7);},'pure'],
++ ['Native compact calendar renders without advancing world time or writing documents',async f=>{const before=game.time.worldTime,cfg=JSON.stringify(calendarConfig());const app=await openCalendarPopup();f.apps.push(app);ok(app.rendered);ok(app.element.querySelector('.comet-calendar-mini'));eq(game.time.worldTime,before);eq(JSON.stringify(calendarConfig()),cfg);ok(moduleCompatibility().calendar.state);}],
++ ['Native 25-hour midnight consumes one ration and water per selected actor; exact repeat is harmless',async f=>{const j=await f.campaign(),a=await f.actor('npc');const r=await f.embed(a,'consumable',{name:'Ration',system:{quantity:2,consumable:true,category:'ration'}}),w=await f.embed(a,'consumable',{name:'Water',system:{quantity:2,consumable:true,category:'water'}});const before=game.time.worldTime,prior=game.settings.get('crichtonis','cometCalendar');try{await game.settings.set('crichtonis','cometCalendar',{...DEFAULT_CALENDAR,anchorWorld:before,anchorSecond:DAY-60});const rec=await advanceCalendar(60,{actorIds:[a.uuid],consume:true,skipDamage:true,reason:'Quench day boundary',expectedWorld:before});eq(rec.calendarHours,25);eq(rec.days.length,1);eq(rec.days[0],'AS-day:1');eq(r.system.quantity,1);eq(w.system.quantity,1);await a.advanceDay({eventId:rec.days[0],consume:true,skipDamage:true,postChat:false});eq(r.system.quantity,1);eq(w.system.quantity,1);eq(j.getFlag('crichtonis','cometCalendarRecords').at(-1).state,'committed');}finally{if(game.time.worldTime!==before)await game.time.advance(before-game.time.worldTime);await game.settings.set('crichtonis','cometCalendar',prior);}}],
++ ['Native external worldTime changes refresh calendar without implicit upkeep receipt',async f=>{const j=await f.campaign();const before=game.time.worldTime;try{await game.time.advance(60);eq(game.time.worldTime,before+60);eq((j.getFlag('crichtonis','cometCalendarRecords')??[]).length,0);}finally{if(game.time.worldTime!==before)await game.time.advance(before-game.time.worldTime);}}],
+  ['Local-only font validation and distinct public random glyphs',()=>{ok(validFontPath('worlds/test/custom.woff2'));throws(()=>fontEntry('invalid',{path:'https://example.org/f.ttf'}));const reg=mergeLanguages({'Dust Cant':{font:'Comet local',written:true}},{ });ok(reg['Dust Cant']);eq(reg['Trade Talk'].font,'Comet trade');eq(customCipher('secret','latin',{getRandomValues:a=>a.fill(4)}),'EEEEEE');},'pure'],
+  ['Native custom language Item respects actual read and write knowledge',async f=>{const a=await f.actor('npc');await f.embed(a,'language',{name:'Dust Cant',system:{spoken:true,read:true,write:false}});const item=a.items.find(i=>i.type==='language');ok(item);eq(actorKnowsLanguage(a,item.name,'read'),true);eq(actorKnowsLanguage(a,item.name,'write'),false);eq(actorKnowsLanguage(a,'Unlearned Tongue','read'),false);}],
+diff --git a/package.json b/package.json
+index eedd9bd..f93c650 100644
+--- a/package.json
++++ b/package.json
+@@ -2,5 +2,5 @@
+   "name": "crichtonis-foundry-system",
+   "private": true,
+-  "version": "0.12.17-dev.1",
++  "version": "0.12.18-dev.1",
+   "type": "module",
+   "scripts": {
+@@ -20,5 +20,6 @@
+     "validate:quench": "python3 tools/generate-quench-matrix.py --verify && node tools/validate-quench-registration.mjs",
+     "validate:01211": "node tools/comet-01211-regression.mjs",
+-    "validate:01212": "node tools/comet-01212-regression.mjs"
++    "validate:01212": "node tools/comet-01212-regression.mjs",
++    "validate:01218": "node tools/comet-01218-regression.mjs"
+   },
+   "devDependencies": {
+diff --git a/styles/crichtonis.css b/styles/crichtonis.css
+index 8829bf5..ebd1b57 100644
+--- a/styles/crichtonis.css
++++ b/styles/crichtonis.css
+@@ -1945,2 +1945,16 @@ html[data-crichtonis-theme-texture="true"][data-crichtonis-theme-preset="prime"]
+ .cric-range-preview{position:fixed;z-index:10000;height:5px;transform-origin:0 50%;background:rgba(255,213,132,.65);box-shadow:0 0 10px #f6d39780;pointer-events:none;border-radius:5px}
+ .cric-range-preview span{position:absolute;left:50%;top:-25px;background:#171c21e6;color:#fff4c5;padding:3px 6px;white-space:nowrap;font:600 13px system-ui,sans-serif}
++
++/* Compact merchant calendar: Foundry window; no independent timer or core overrides. */
++.comet-calendar-mini {display:flex;flex-direction:column;gap:.5rem;padding:.5rem;overflow:auto}
++.comet-calendar-mini header {text-align:center;border-bottom:1px solid var(--color-border-light-primary,#999);padding-bottom:.5rem}
++.comet-calendar-mini h2 {font-size:1.2rem;margin:0}
++.comet-calendar-clock {font-size:1.7rem;font-weight:bold;font-variant-numeric:tabular-nums}
++.comet-calendar-clock small {font-size:.8rem;font-weight:normal}
++.comet-calendar-grid {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
++.comet-calendar-grid span {padding:.35em .1em;border:1px solid var(--color-border-light-secondary,#7774);border-radius:3px}
++.comet-calendar-grid .comet-calendar-week {font-size:.8em;border:0}
++.comet-calendar-grid .comet-calendar-today {font-weight:bold;outline:2px solid currentColor;outline-offset:-2px;background:var(--color-bg-option,#bdac7733)}
++.comet-calendar-mini p {margin:0;overflow-wrap:anywhere}
++.comet-calendar-date[role=button] {cursor:pointer}
++.comet-calendar-date[role=button]:focus-visible {outline:2px solid currentColor}
+diff --git a/system.json b/system.json
+index 890894b..8ad708e 100644
+--- a/system.json
++++ b/system.json
+@@ -2,6 +2,6 @@
+   "id": "crichtonis",
+   "title": "Crichtonis",
+-  "description": "Crichtonis \u2014 coin-flipping tabletop system. Private 0.12.17 development for Foundry VTT 14.371; native acceptance pending.",
+-  "version": "0.12.17-dev.1",
++  "description": "Crichtonis \u2014 coin-flipping tabletop system. Private 0.12.18 development for Foundry VTT 14.371; native acceptance pending.",
++  "version": "0.12.18-dev.1",
+   "compatibility": {
+     "minimum": "14.371",
+@@ -546,5 +546,24 @@
+     }
+   ],
+-  "relationships": {},
++  "relationships": {
++    "recommends": [
++      {
++        "id": "foundryvtt-simple-calendar-reborn",
++        "type": "module"
++      },
++      {
++        "id": "socketlib",
++        "type": "module"
++      },
++      {
++        "id": "lib-wrapper",
++        "type": "module"
++      },
++      {
++        "id": "dice-so-nice",
++        "type": "module"
++      }
++    ]
++  },
+   "readme": "README.md",
+   "type": "system"
+diff --git a/templates/apps/comet-calendar.hbs b/templates/apps/comet-calendar.hbs
+new file mode 100644
+index 0000000..1053195
+--- /dev/null
++++ b/templates/apps/comet-calendar.hbs
+@@ -0,0 +1,16 @@
++<section class="comet-calendar-mini">
++ {{#if error}}<p>{{error}}</p>{{else}}
++ <header><h2>{{date.label}}</h2><div class="comet-calendar-clock">{{date.time}} <small>/ {{config.hoursPerDay}}h</small></div><div>{{date.ledger}} · {{date.clerk}}</div>{{#if config.showWeekdays}}<div>{{date.weekday}}</div>{{/if}}</header>
++ <div class="comet-calendar-grid" role="group" aria-label="Current merchant month">
++ {{#each week}}<span class="comet-calendar-week" title="{{full}}">{{short}}</span>{{/each}}
++ {{#each cells}}{{#if blank}}<span></span>{{else}}<span class="{{#if today}}comet-calendar-today{{/if}}" {{#if today}}aria-current="date"{{/if}}>{{day}}</span>{{/if}}{{/each}}
++ </div>
++ <p>{{month.note}}</p>{{#if config.season}}<p>{{config.season}}</p>{{/if}}{{#if config.custom}}<p>{{config.custom}}</p>{{/if}}
++ {{#if status.canOpen}}<button type="button" data-action="external">Open Simple Calendar</button>{{/if}}
++ {{#if wm}}<details><summary>Optional modules · {{status.calendar.state}}</summary>
++ {{#each status.calendar.issues}}<p>{{this}}</p>{{/each}}
++ <p>Reborn: {{#if status.reborn.active}}enabled {{status.reborn.version}}{{else}}inactive{{/if}} · socketlib: {{#if status.socketlib.active}}enabled {{status.socketlib.version}}{{else}}inactive{{/if}} · libWrapper: {{#if status.libWrapper.active}}enabled {{status.libWrapper.version}}{{else}}inactive{{/if}} · DSN: {{#if status.diceSoNice.active}}enabled {{status.diceSoNice.version}}{{else}}inactive{{/if}}</p>
++ <p>World-time match is a snapshot, not a native smoke-test result. Use Comet for upkeep and rest.</p></details>{{/if}}
++ {{/if}}
++ {{#if wm}}<button type="button" data-action="manage"><i class="fa-solid fa-calendar-days"></i> Manage time and rest</button>{{/if}}
++</section>
+diff --git a/tools/comet-01217-regression.mjs b/tools/comet-01217-regression.mjs
+index 700f1ae..5c28c8b 100644
+--- a/tools/comet-01217-regression.mjs
++++ b/tools/comet-01217-regression.mjs
+@@ -14,5 +14,5 @@ assert.equal(at(142,1,2).weekday,'Second Monday');
+ assert.equal(at(1,1,1,6*3600+1*60).time,'06:01');
+ assert.throws(()=>ordinal(142,1,8));assert.throws(()=>ordinal(142,12,29));
+-const anchored={...DEFAULT_CALENDAR,anchorWorld:123,anchorDay:ordinal(142,5,19),anchorSecond:23*3600+59*60};
++const anchored={...DEFAULT_CALENDAR,anchorWorld:123,anchorDay:ordinal(142,5,19),anchorSecond:DAY-60};
+ assert.equal(calendarAt(123,anchored).label,'19 Bart, 142 AS');
+ assert.deepEqual(elapsedDayIds(123,183,anchored),['AS-day:'+(ordinal(142,5,19)+1)]);
+diff --git a/tools/comet-01218-regression.mjs b/tools/comet-01218-regression.mjs
+new file mode 100644
+index 0000000..442a824
+--- /dev/null
++++ b/tools/comet-01218-regression.mjs
+@@ -0,0 +1,31 @@
++import assert from 'node:assert/strict';
++import {DAY,MONTHS,YEAR_DAYS,DEFAULT_CALENDAR,calendarAt,ordinal,daySeconds,elapsedDayIds,elapsedSeconds,normalizeCalendar,upgradeDayLength,monthGrid} from '../module/services/comet-calendar-contract.mjs';
++import {compatibilityStatus,compareCalendar,openExternalCalendar,REBORN} from '../module/services/comet-module-compatibility.mjs';
++import {dischargeRadiological} from '../module/services/comet-mutation-service.mjs';
++assert.equal(DAY,90000);assert.equal(YEAR_DAYS*DAY,30690000);
++assert.equal(calendarAt(86400).time,'24:00');assert.equal(calendarAt(DAY-1).time,'24:59');assert.equal(calendarAt(DAY).day,2);
++assert.equal(calendarAt(YEAR_DAYS*DAY).label,'1 Wun-Struk, 2 AS');
++assert.equal(calendarAt((ordinal(142,5,19))*DAY).ledger,'142 • ⇄ • 19');
++assert.equal(elapsedSeconds(2,3,1),100920);assert.equal(elapsedSeconds(0,0,366),32940000);
++assert.throws(()=>elapsedSeconds(0,0,367));assert.throws(()=>elapsedDayIds(2,1));
++assert.deepEqual(elapsedDayIds(0,86400),[]);assert.deepEqual(elapsedDayIds(0,DAY),['AS-day:1']);
++assert.equal(dischargeRadiological({points:10},0).cooldownUntil,86400);
++const {hoursPerDay,...old}=DEFAULT_CALENDAR;
++const legacy=normalizeCalendar(old),fresh=normalizeCalendar({...old,hoursPerDay:null}),withReceipts=normalizeCalendar({...old,hoursPerDay:null},{legacyReceipts:true});
++assert.equal(daySeconds(legacy),86400);assert.equal(daySeconds(fresh),DAY);assert.equal(daySeconds(withReceipts),86400);
++const w=ordinal(142,12,28)*86400+86399,d=calendarAt(w,legacy),upgraded=upgradeDayLength(legacy,w);
++assert.deepEqual(calendarAt(w,upgraded),d);assert.deepEqual(calendarAt(w-86400,upgraded),calendarAt(w-86400,legacy));assert.equal(calendarAt(w+3600,upgraded).time,'24:59');
++assert.deepEqual(elapsedDayIds(w,w+3601,upgraded),['AS-day:'+(d.absoluteDay+1)]);
++assert.equal(calendarAt(w+3601,upgraded).label,'1 Wun-Struk, 143 AS');
++for(let m=1;m<=12;m++){const date=calendarAt(ordinal(2,m,1)*DAY),cells=monthGrid(date);assert.equal(cells.length%7,0);assert.equal(cells.filter(x=>!x.blank).length,MONTHS[m-1].days);assert.equal(cells.filter(x=>x.today).length,1);assert.equal(cells.findIndex(x=>x.today),date.absoluteDay%YEAR_DAYS%7);}
++const date=calendarAt(0),cfg=DEFAULT_CALENDAR,packs=new Map([[REBORN,{active:true,version:'fixture'}],['socketlib',{active:true}],['lib-wrapper',{active:true}],['dice-so-nice',{active:true}]]);
++let opened=0;
++const api={getTimeConfiguration:()=>({hoursInDay:25,minutesInHour:60,secondsInMinute:60}),getAllMonths:()=>MONTHS.map(m=>({name:m.name,numberOfDays:m.days,numberOfLeapYearDays:m.days,intercalary:false})),getAllWeekdays:()=>cfg.weekdays.map(name=>({name})),currentDateTime:()=>({year:1,month:0,day:0,hour:0,minute:0}),showCalendar:(a,b)=>{assert.equal(a,null);assert.equal(b,true);opened++}};
++assert.equal(compatibilityStatus(date,cfg,packs,api).calendar.state,'matched');
++assert.equal(openExternalCalendar(compatibilityStatus(date,cfg,packs,api),api),true);assert.equal(opened,1);
++assert.equal(compareCalendar({...api,getTimeConfiguration:()=>({hoursInDay:24,minutesInHour:60,secondsInMinute:60})},date,cfg).state,'mismatch');
++assert.equal(compareCalendar({...api,currentDateTime:()=>({year:1,month:1,day:1,hour:0,minute:0})},date,cfg).state,'mismatch');
++assert.equal(compareCalendar(null,date,cfg).state,'unavailable');assert.equal(compareCalendar({},date,cfg).state,'unavailable');
++assert.equal(compatibilityStatus(date,cfg,new Map(),api).calendar.state,'inactive');assert.equal(openExternalCalendar(compatibilityStatus(date,cfg,new Map(),api),api),false);
++packs.set('foundryvtt-simple-calendar',{active:true});assert.equal(compatibilityStatus(date,cfg,packs,api).calendar.state,'conflict');assert.equal(openExternalCalendar(compatibilityStatus(date,cfg,packs,api),api),false);
++console.log('0.12.18: 25h, legacy anchor, month grid, exact hour cooldown and optional module contracts passed.');
