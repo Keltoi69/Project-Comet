@@ -1,0 +1,439 @@
+diff --git a/crichtonis.mjs b/crichtonis.mjs
+index 2afe383..2cc8b8e 100644
+--- a/crichtonis.mjs
++++ b/crichtonis.mjs
+@@ -1,3 +1,4 @@
++import {trackProvisioning} from './module/services/comet-background-work.mjs';
+ import {registerCalendar,openCalendar,currentDate,advanceCalendar,openCalendarPopup,moduleCompatibility} from './module/services/comet-calendar-service.mjs';
+ import {registerMountedPairs,openMountedPairs} from './module/services/comet-mounted-pair.mjs';
+ import {registerRangeSettings} from './module/services/comet-range-service.mjs';
+@@ -486,7 +487,7 @@ Hooks.once('init', () => {
+   registerRecordPages();
+   registerPrivateNotes();
+   registerEquipmentAuthority();
+-  console.log('Crichtonis | Initializing system');
++  console.log('Crichtonis | Initializing system', game.system.version);
+   CONFIG.statusEffects = buildCrichtonisStatusEffects();
+   CONFIG.Token.hudClass = CrichtonisTokenHUD;
+ 
+@@ -618,6 +619,7 @@ Hooks.once('ready', async () => {
+   try { await ensureCrichtonisData(); } catch(err) { console.error("Crichtonis | Core data unavailable",err); ui.notifications.error("Crichtonis core data failed to load. Reload the world or reinstall the system."); return; }
+   CONFIG.statusEffects = buildCrichtonisStatusEffects(game.crichtonis.data.reference);
+   if (game.user.isGM) console.log('Crichtonis | Core data loaded', game.crichtonis.data);
++  if (game.user.isGM) console.log('Crichtonis | Build', {system:game.system.version,foundry:game.release?.display??game.version,quench:game.modules.get('quench')?.version??null});
+   // Notices are not a migration, and never block world startup or Quench.
+   if(canOpenWMNotices())void showCometStartupNotices().catch(err=>console.error('Crichtonis | WasteMaster notices failed',err));
+   // No automatic world migration in a private development build.
+@@ -635,7 +637,7 @@ Hooks.on('createItem', (item, _options, userId) => {
+   if (game.user?.id !== userId) return;
+   const parent = item?.parent;
+   if (parent?.documentName === 'Actor' && ['character','npc'].includes(parent.type) && CrichtonisControlledAssetService.isControlledAssetItem(item) && CrichtonisControlledAssetService.canManageControlledAssets(game.user)) {
+-    queueMicrotask(() => CrichtonisControlledAssetService.ensureControlledActorForItem(parent, item, { skipPrompt: true, forceCreate: true }).catch(err => console.warn('Crichtonis | Controlled asset actor creation failed.', err)));
++    void trackProvisioning(parent.uuid,()=>CrichtonisControlledAssetService.ensureControlledActorForItem(parent, item, { skipPrompt: true, forceCreate: true })).catch(err=>reportCometBackground('controlled asset creation',parent,err));
+   }
+ });
+ Hooks.on('updateItem', (item, ...args) => { if (args.at(-1) !== game.user?.id) return; if (item?.parent?.syncDerivedLanguages) item.parent.syncDerivedLanguages(); });
+@@ -654,7 +656,7 @@ Hooks.on('updateActor', async (actor, changed, _options, userId) => {
+   if (enabled === true && actor.setFlag && actor.getFlag('core','sheetClass') !== 'crichtonis.CrichtonisVendorSheet') await actor.setFlag('core', 'sheetClass', 'crichtonis.CrichtonisVendorSheet').catch(() => null);
+ });
+ Hooks.on('createActor', async (actor, _options, userId) => {
+-  if(game.user?.isGM&&(!game.users?.activeGM||game.users.activeGM.id===game.user.id)&&actor.type==='character')await CometCampaignService.linkedJournals(actor).catch(err=>reportCometBackground('journal link',actor,err));
++  if(game.user?.isGM&&(!game.users?.activeGM||game.users.activeGM.id===game.user.id)&&actor.type==='character')await trackProvisioning(actor.uuid,()=>CometCampaignService.linkedJournals(actor)).catch(err=>reportCometBackground('journal link',actor,err));
+   if(game.user?.isGM&&(!game.users?.activeGM||game.users.activeGM.id===game.user.id)&&(actor.getFlag('crichtonis','cometPartyBacking')||actor.getFlag('crichtonis','cometContainerBacking')))await actor.setFlag('core','sheetClass','crichtonis.CrichtonisStorageSheet');
+   if (game.user?.id===userId&&actor?.type === 'npc' && actor.system?.vendor?.enabled && actor.setFlag) await actor.setFlag('core', 'sheetClass', 'crichtonis.CrichtonisVendorSheet').catch(() => null);
+ });
+diff --git a/module/services/comet-background-work.mjs b/module/services/comet-background-work.mjs
+new file mode 100644
+index 0000000..eba3529
+--- /dev/null
++++ b/module/services/comet-background-work.mjs
+@@ -0,0 +1,21 @@
++// Track document-provisioning promises so fixture teardown can await the real work,
++// rather than racing Foundry's non-awaited document hooks.
++const pending=new Map();
++export function trackProvisioning(uuid,work){
++ const bucket=pending.get(uuid)??new Set();
++ pending.set(uuid,bucket);
++ const task=Promise.resolve().then(work);
++ bucket.add(task);
++ task.finally(()=>{bucket.delete(task);if(!bucket.size&&pending.get(uuid)===bucket)pending.delete(uuid);}).catch(()=>{});
++ return task;
++}
++export async function waitForProvisioning(uuid,{timeoutMs=15000}={}){
++ const deadline=Date.now()+timeoutMs;
++ while(pending.get(uuid)?.size){
++  const remaining=deadline-Date.now();
++  if(remaining<=0)throw Error('Provisioning did not settle for '+uuid);
++  let timer;
++  try{await Promise.race([Promise.allSettled([...pending.get(uuid)]),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Provisioning did not settle for '+uuid)),remaining);})]);}
++  finally{clearTimeout(timer);}
++ }
++}
+diff --git a/module/services/controlled-asset-service.mjs b/module/services/controlled-asset-service.mjs
+index 58536a2..6405ef3 100644
+--- a/module/services/controlled-asset-service.mjs
++++ b/module/services/controlled-asset-service.mjs
+@@ -116,17 +116,19 @@ function copyOwnershipFromActor(ownerActor) {
+ async function resolveActor(uuid) { if (!uuid) return null; try { return await fromUuid(uuid); } catch { return null; } }
+ async function resolveDocument(uuid) { if (!uuid) return null; try { return await fromUuid(uuid); } catch { return null; } }
+ 
+-async function ensureFolder(name, parent = null) {
++async function ensureFolder(name, parent = null, fixture = null) {
+   const existing = game.folders?.find(f => f.type === 'Actor' && f.name === name && (f.folder?.id || null) === (parent?.id || null));
+   if (existing) return existing;
+   if (!canManageControlledAssets(game.user)) return null;
+-  return Folder.create({ name, type: 'Actor', folder: parent?.id || null });
++  return Folder.create({ name, type: 'Actor', folder: parent?.id || null, ...(fixture?{flags:{crichtonis:{cometQuenchFixture:fixture}}}:{}) });
+ }
+ 
+ async function ensureAssetFolder(ownerActor, kind) {
+-  const root = await ensureFolder('Player Assets');
+-  const ownerFolder = await ensureFolder(clean(ownerActor?.name) || 'Unassigned', root);
+-  return ensureFolder(kind === 'vehicle' ? 'Vehicles' : 'Companions', ownerFolder);
++  // Never mark an existing folder; propagate only an explicit fixture marker.
++  const fixture = ownerActor?.getFlag?.('crichtonis','cometQuenchFixture')??null;
++  const root = await ensureFolder('Player Assets',null,fixture);
++  const ownerFolder = await ensureFolder(clean(ownerActor?.name) || 'Unassigned', root,fixture);
++  return ensureFolder(kind === 'vehicle' ? 'Vehicles' : 'Companions', ownerFolder,fixture);
+ }
+ 
+ function itemWeight(item) {
+diff --git a/module/tests/quench-fixtures.mjs b/module/tests/quench-fixtures.mjs
+index 6321aed..8f2207c 100644
+--- a/module/tests/quench-fixtures.mjs
++++ b/module/tests/quench-fixtures.mjs
+@@ -1,4 +1,5 @@
+-import {assertQuenchArmed,requireQuenchDependency} from './quench-guard.mjs';
++import {waitForProvisioning} from '../services/comet-background-work.mjs';
++import {requireQuenchDependency,collections} from './quench-guard.mjs';
+ import {registerSmokeBatchWhenReady,smokeIt,startSmokeRun,finishSmokeRun} from './smoke-test-utils.mjs';
+ export const ok=(v,m='Expected truthy value')=>{if(!v)throw Error(m);};
+ export const eq=(a,b,m='Values differ')=>{if(!Object.is(a,b))throw Error(m+': '+JSON.stringify(a)+' !== '+JSON.stringify(b));};
+@@ -9,7 +10,7 @@ export const rows=c=>Array.from(c??[]);
+ export const uid=()=>foundry.utils.randomID();
+ const scope='crichtonis',marker='cometQuenchFixture';
+ export class Fixtures {
+-  constructor(){assertQuenchArmed();this.id=uid();this.name='[COMET QUENCH '+this.id+']';this.docs=[];this.apps=[];}
++  constructor(){this.id=uid();this.name='[COMET QUENCH '+this.id+']';this.docs=[];this.apps=[];}
+   data(data){return {...data,name:this.name+' '+(data.name??data.type??'fixture'),ownership:{default:0,...data.ownership},flags:{...data.flags,[scope]:{...data.flags?.[scope],[marker]:this.id}}};}
+   track(d){ok(d?.uuid,'Document creation returned no document');this.docs.push(d);return d;}
+   async create(cls,data){return this.track(await cls.create(this.data(data)));}
+@@ -23,8 +24,8 @@ export class Fixtures {
+   async embed(a,type='gear',data={}){const [d]=await a.createEmbeddedDocuments('Item',[this.data({type,...data})]);ok(d,'Embedded item creation returned nothing');return d;}
+   journal(data={}){return this.create(JournalEntry,{pages:[],...data});}
+   scene(data={}){return this.create(Scene,{active:false,width:1000,height:1000,padding:.25,grid:{size:100,distance:5,units:'ft'},...data});}
+-  async campaign(){ok(!game.journal.some(j=>j.getFlag(scope,'cometJournalKind')==='wmCampaign'),'Existing campaign journal; abort rather than write to it');return this.journal({name:'WM transaction ledger',flags:{crichtonis:{cometJournalKind:'wmCampaign'}}});}
+-  async combat(actors){ok(!game.combat,'Existing active combat; abort');const c=await this.create(Combat,{active:true,round:0,turn:null});await c.createEmbeddedDocuments('Combatant',actors.map((a,i)=>({actorId:a.id,name:a.name,initiative:actors.length-i})));c.setupTurns();await c.startCombat();eq(c.round,1,"Native encounter started at round one");eq(game.combat?.id,c.id,'Native encounter not active');return c;}
++  async campaign(){requireQuenchDependency(!game.journal.some(j=>j.getFlag(scope,'cometJournalKind')==='wmCampaign'),'This case requires its own campaign journal; an existing journal will not be overwritten');return this.journal({name:'WM transaction ledger',flags:{crichtonis:{cometJournalKind:'wmCampaign'}}});}
++  async combat(actors){requireQuenchDependency(!game.combat,'This case requires its own combat; an existing encounter will not be overwritten');const c=await this.create(Combat,{active:true,round:0,turn:null});await c.createEmbeddedDocuments('Combatant',actors.map((a,i)=>({actorId:a.id,name:a.name,initiative:actors.length-i})));c.setupTurns();await c.startCombat();eq(c.round,1,"Native encounter started at round one");eq(game.combat?.id,c.id,'Native encounter not active');return c;}
+   async render(doc,selectors=[]){
+     const app=doc.sheet;ok(app,'Document has no registered sheet');this.apps.push(app);
+     await app.render({force:true});
+@@ -33,12 +34,12 @@ export class Fixtures {
+     throw Error('Sheet did not render: '+doc.uuid);
+   }
+   async cleanup(){
+-    assertQuenchArmed();
+     const errors=[];
+     for(const a of this.apps.reverse())try{await a.close({force:true});}catch(e){errors.push(String(e));}
+     // Advancement creates linked notes/history; select by exact fixture actor UUID and known journal kind,
+     // never a fuzzy name. Party publication is explicitly tracked by the calling case.
+     const actorIds=new Set(this.docs.filter(d=>d.documentName==='Actor').map(d=>d.uuid));
++    for(const uuid of actorIds)await waitForProvisioning(uuid);
+     for(const a of game.actors??[])if(a.getFlag(scope,'controlledAssetActor')&&actorIds.has(a.getFlag(scope,'ownerActorUuid')||a.system?.asset?.ownerActorUuid)&&!this.docs.includes(a))this.docs.push(a);
+     for(const j of game.journal??[])if(actorIds.has(j.getFlag(scope,'cometActorUuid'))&&['advancementHistory','playerNotes','wmActorAnnex'].includes(j.getFlag(scope,'cometJournalKind'))&&!this.docs.includes(j))this.docs.push(j);
+     for(const d of this.docs.reverse())try{
+@@ -50,9 +51,26 @@ export class Fixtures {
+       await d.delete();
+       ok(!(await fromUuid(d.uuid)),'Fixture still exists '+d.uuid);
+     }catch(e){errors.push(d.uuid+': '+String(e.message??e));}
++    try{await cleanupFixtureFolders(this.id);}catch(e){errors.push(String(e.message??e));}
+     if(errors.length)throw Error('Fixture cleanup failed: '+errors.join('; '));
+   }
+ }
++// Delete only folders created with this exact fixture ID, after checking all
++// current world collections and descendants. Never delete contents or unmarked folders.
++export async function cleanupFixtureFolders(id){
++ if(!id)throw Error('Fixture ID is required.');
++ const owned=()=>Array.from(game.folders??[]).filter(f=>f.type==='Actor'&&f.getFlag(scope,marker)===id);
++ const parentId=d=>d.folder?.id??d.folder??null;
++ for(let remaining=owned();remaining.length;remaining=owned()){
++  const leaves=remaining.filter(f=>!Array.from(game.folders??[]).some(d=>parentId(d)===f.id));
++  if(!leaves.length)throw Error('Fixture folders contain unverified children; left intact.');
++  for(const f of leaves){
++     if(collections.filter(k=>k!=='folders').some(k=>Array.from(game[k]??[]).some(d=>parentId(d)===f.id)))throw Error('Fixture folder not empty: '+f.uuid);
++   await f.delete({deleteSubfolders:false,deleteContents:false});
++   if(game.folders.has(f.id))throw Error('Fixture folder deletion failed: '+f.uuid);
++  }
++ }
++}
+ // Cases are recorded in a machine-readable inventory; pure/read-only cases use the same safety gate.
+ export const quenchInventory=[];
+ export function batch(id,title,cases){
+diff --git a/module/tests/quench-guard.mjs b/module/tests/quench-guard.mjs
+index de1f760..ec843ad 100644
+--- a/module/tests/quench-guard.mjs
++++ b/module/tests/quench-guard.mjs
+@@ -1,62 +1,42 @@
+-// Development only. Arming is held in memory; no world settings or chat are changed.
+-let armed = null;
+-export const QUENCH_CONFIRMATION = 'I CONFIRM DISPOSABLE COMET QUENCH WORLD';
+-const worldPattern = /^comet-quench-[a-z0-9-]+$/i;
+-const collections = ['actors','items','journal','combats','scenes','tables','macros','playlists','cards','folders'];
++// Private development build: observational diagnostics, no arming/world-name/
++// empty-world or single-client execution gate. Dependency errors remain distinct.
++export const collections=['actors','items','journal','combats','scenes','tables','macros','playlists','cards','folders'];
++export const QUENCH_CONFIRMATION=''; // legacy console compatibility only
+ export class QuenchBlockedError extends Error {
+-  constructor(message,code='SAFETY_GATE') { super(message);this.name='QuenchBlockedError';this.code=code; }
+-}
+-export function requireQuenchDependency(condition,message) {
+-  if(!condition)throw new QuenchBlockedError(message,'DEPENDENCY');
+-}
+-function inspect() {
+-  const g = globalThis.game;
+-  const world = g?.world?.id ?? null;
+-  const user = g?.user?.id ?? null;
+-  const otherClients = Array.from(g?.users ?? []).filter(u => u.active && u.id !== user).map(u => ({id:u.id,name:u.name ?? u.id}));
+-  const occupied = collections.filter(k => g?.[k]?.size).map(k => ({collection:k,count:g[k].size}));
+-  const messages=g?.messages?.size??0;
+-  const blockers = [];
+-  if (!g?.ready) blockers.push('Foundry is not ready; wait for world initialization.');
+-  if (!g?.user?.isGM) blockers.push('Log in as a WasteMaster.');
+-  if (g?.users?.activeGM && g.users.activeGM.id !== user) blockers.push('Run as the active WasteMaster.');
+-  if (!worldPattern.test(world ?? '')) blockers.push('Create a fresh world with ID comet-quench-<name>.');
+-  if (otherClients.length) blockers.push('Disconnect other clients: '+otherClients.map(u=>u.name).join(', ')+'.');
+-  // A breached gate ends this authorization; reconnecting does not silently re-arm.
+-  if(blockers.length)armed=null;
+-  const sessionMatches = !!armed && armed.world === world && armed.user === user;
+-  return {world,user,armed:sessionMatches,otherClients,occupied,messages,blockers};
+-}
+-export function quenchStatus() {
+-  const s=inspect();
+-  const armBlockers=[...s.blockers];
+-  if (s.occupied.length) armBlockers.push('Use a newly created empty test world; existing documents: '+s.occupied.map(o=>o.collection+' ('+o.count+')').join(', ')+'.');
+-  const runBlockers=[...s.blockers];
+-  if (!s.armed) runBlockers.push('Comet Quench is disarmed for this browser session. Use the WasteMaster Quench launcher to authorize a disposable test world.');
+-  return {...s,canArm:armBlockers.length===0,canRun:runBlockers.length===0,armBlockers,runBlockers};
+-}
+-export function armQuench(confirmation) {
+-  if (confirmation !== QUENCH_CONFIRMATION) throw new QuenchBlockedError('Explicit disposable test world confirmation required.');
+-  const s=quenchStatus();
+-  if (!s.canArm) throw new QuenchBlockedError('Comet Quench cannot arm: '+s.armBlockers.join(' '));
+-  armed={world:s.world,user:s.user};
+-  return {...armed,armed:true};
+-}
+-export function disarmQuench(){armed=null;return {armed:false};}
+-export function assertQuenchArmed() {
+-  const s=quenchStatus();
+-  if (!s.canRun) throw new QuenchBlockedError('Comet Quench safety gate: '+s.runBlockers.join(' '));
+-}
+-export function assertFreshRun() {
+-  assertQuenchArmed();
+-  const s=quenchStatus();
+-  if(s.occupied.length){disarmQuench();throw new QuenchBlockedError('Existing non-chat documents prevent a new run: '+s.occupied.map(o=>o.collection+' ('+o.count+')').join(', '));}
+-}
+-
+-// World folders can be generated by a controlled-asset fixture. They are not
+-// mutated or removed here. The stricter launch preflight still requires no folders.
+-export function assertCaseSafe() {
+-  assertQuenchArmed();
+-  const occupied=quenchStatus().occupied.filter(o=>o.collection!=='folders');
+-  if(occupied.length){disarmQuench();throw new QuenchBlockedError('Previous test left documents or documents were added: '+occupied.map(o=>o.collection+' ('+o.count+')').join(', '));}
++ constructor(message,code='DEPENDENCY'){super(message);this.name='QuenchBlockedError';this.code=code;}
++}
++export function requireQuenchDependency(condition,message){if(!condition)throw new QuenchBlockedError(message,'DEPENDENCY');}
++export function worldDocuments(){
++ const g=globalThis.game;
++ return collections.flatMap(collection=>Array.from(g?.[collection]?.values?.()??[],d=>({
++  collection,id:d.id??null,uuid:d.uuid??null,name:d.name??null,
++  fixture:d.getFlag?.('crichtonis','cometQuenchFixture')??null,
++  linkedActor:d.getFlag?.('crichtonis','cometActorUuid')??d.getFlag?.('crichtonis','ownerActorUuid')??null
++ })));
++}
++const key=d=>d.collection+':'+(d.id??d.uuid);
++export function documentDelta(before,after=worldDocuments()){
++ const a=new Set(before.map(key)),b=new Set(after.map(key));
++ return {added:after.filter(d=>!a.has(key(d))),removed:before.filter(d=>!b.has(key(d)))};
++}
++export function quenchStatus(){
++ const g=globalThis.game,world=g?.world?.id??null,user=g?.user?.id??null;
++ const otherClients=Array.from(g?.users??[]).filter(u=>u.active&&u.id!==user).map(u=>({id:u.id,name:u.name??u.id}));
++ const occupied=collections.filter(k=>g?.[k]?.size).map(k=>({collection:k,count:g[k].size}));
++ const blockers=g?.ready?[]:['Foundry is not ready; wait for world initialization.'];
++ return {world,user,armed:null,requiresArming:false,otherClients,occupied,documents:g?.user?.isGM?worldDocuments():[],messages:g?.messages?.size??0,blockers,canArm:true,canRun:!blockers.length,armBlockers:[],runBlockers:blockers};
++}
++// Older macros may still call these; they do not authorize or prevent execution.
++export function armQuench(){return {armed:null,requiresArming:false};}
++export function disarmQuench(){return {armed:null,requiresArming:false};}
++export function assertQuenchArmed(){}
++export function assertFreshRun(){}
++export function assertCaseSafe(){}
++export function assertCaseClean(before){
++ const delta=documentDelta(before);
++ if(delta.added.length||delta.removed.length){
++  const error=Error('World document change across case: '+delta.added.length+' added, '+delta.removed.length+' removed. Inspect report; unrelated concurrent changes may also appear.');
++  error.records=[...delta.added.map(d=>({...d,change:'added'})),...delta.removed.map(d=>({...d,change:'removed'}))];
++  throw error;
++ }
+ }
+diff --git a/module/tests/quench-index.mjs b/module/tests/quench-index.mjs
+index c5a5e80..1641b61 100644
+--- a/module/tests/quench-index.mjs
++++ b/module/tests/quench-index.mjs
+@@ -23,18 +23,39 @@ import './quench-comet-transactions.mjs';
+ import './quench-comet-content.mjs';
+ import './quench-comet-wm.mjs';
+ import './quench-comet-calendar.mjs';
+-import {armQuench,disarmQuench,quenchStatus,assertFreshRun,QUENCH_CONFIRMATION,QuenchBlockedError} from './quench-guard.mjs';
++import {armQuench,disarmQuench,quenchStatus,worldDocuments,documentDelta,QUENCH_CONFIRMATION,QuenchBlockedError} from './quench-guard.mjs';
+ import {quenchInventory} from './quench-fixtures.mjs';
+ import {ensureQuenchResultsUI} from './quench-ui-ready.mjs';
+ import {CricDialogV2} from '../utils/dialog-v14.mjs';
+-let launch=null;
++let launch=null,launchBaseline=[];
+ import {selectPlan,validatePlanModules} from './quench-plans.mjs';
+ function batches(plan='full'){return selectPlan(plan,quenchInventory.map(b=>b.id),globalThis.crichtonisRegisteredSmokeBatches??[]);}
+ function checkSupplements(plan){validatePlanModules(plan,id=>game.modules.get(id)?.active);}
++function preflight(plan='base-only'){
++ const s=quenchStatus(),blockers=[...s.runBlockers];
++ let selected=[];
++ try{checkSupplements(plan);selected=batches(plan);if(!selected.length)blockers.push('No batches registered for this plan.');if(selected.some(id=>!(globalThis.crichtonisRegisteredSmokeBatches??[]).includes(id)))blockers.push('Selected batches not registered. Wait for Quench initialization.');}catch(err){blockers.push(String(err.message??err));}
++ if(!globalThis.quench?.runBatches||!game.modules.get('quench')?.active)blockers.push('Enable the Quench module first.');
++ if(['preparing','running'].includes(launch?.state))blockers.push('A launcher run is already in progress.');
++ return {...s,plan,selected,canStart:!blockers.length,startBlockers:blockers,system:game.system.version,foundry:game.release?.display??game.version,quench:game.modules.get('quench')?.version??null,activeModules:Array.from(game.modules.values()).filter(m=>m.active).map(m=>({id:m.id,version:m.version}))};
++}
++async function launchPlan(plan){
++ const check=preflight(plan);
++ if(!check.canStart)return {ok:false,preflight:check};
++ try{await run(plan);return {ok:true,launch};}
++ catch(err){return {ok:false,error:String(err.message??err),preflight:preflight(plan)};}
++}
++function completeLaunch(){
++ if(launch?.state!=='running')return;
++ const delta=documentDelta(launchBaseline);
++ launch.residualDocuments=delta.added;launch.removedDocuments=delta.removed;
++ launch.state=(delta.added.length||delta.removed.length)?'finished-with-residue':'finished';
++ launch.finishedAt=new Date().toISOString();
++}
+ function report(){
+   const runs=globalThis.crichtonisSmokeRuns??{};
+   const totals=Object.values(runs).reduce((a,r)=>{for(const k of Object.keys(a))a[k]+=r[k]??0;return a;},{tests:0,passes:0,failures:0,blocked:0,pending:0});
+-  return structuredClone({format:3,generatedAt:new Date().toISOString(),system:game.system.version,foundry:game.release?.display??game.version,world:game.world.id,quench:game.modules.get('quench')?.version??null,launch,preflight:quenchStatus(),totals,runs,lastQuenchReport:globalThis.crichtonisLastQuenchReport??null});
++  return structuredClone({format:4,generatedAt:new Date().toISOString(),system:game.system.version,foundry:game.release?.display??game.version,world:game.world.id,quench:game.modules.get('quench')?.version??null,launch,preflight:preflight(launch?.plan??'base-only'),totals,runs,lastQuenchReport:globalThis.crichtonisLastQuenchReport??null});
+ }
+ function exportReport(){
+   if(!game.user?.isGM)throw Error('WasteMaster only.');
+@@ -45,39 +66,37 @@ function exportReport(){
+ async function run(plan){
+   if(['preparing','running'].includes(launch?.state))throw new QuenchBlockedError('A launcher run is already in progress.');
+   if(!globalThis.quench?.runBatches||!game.modules.get('quench')?.active)throw new QuenchBlockedError('Enable the Quench module first.','DEPENDENCY');
+-  assertFreshRun();
+   const selected=batches(plan),registered=new Set(globalThis.crichtonisRegisteredSmokeBatches??[]);
+   if(!selected.length||selected.some(id=>!registered.has(id)))throw new QuenchBlockedError('Selected batches are not registered yet. Wait for Quench initialization.','DEPENDENCY');
+   checkSupplements(plan);
+   globalThis.crichtonisSmokeRuns={};globalThis.crichtonisCurrentSmokeCase=null;globalThis.crichtonisLastQuenchReport=null;
++  launchBaseline=worldDocuments();
+   launch={plan,selected,startedAt:new Date().toISOString(),state:'preparing'};
+   try{
+     // Documented Quench report hook is the completion boundary; no server upload is requested.
+     await ensureQuenchResultsUI(globalThis.quench);
+-    // A world/client may change while the results application is rendering.
+-    assertFreshRun();
+     launch.state='running';
+     const runner=await globalThis.quench.runBatches(selected);
+-    if(launch.state==='running'&&runner?.once)runner.once('end',()=>{if(launch.state==='running'){launch.state='finished';launch.finishedAt=new Date().toISOString();disarmQuench();}});
++    if(launch.state==='running'&&runner?.once)runner.once('end',completeLaunch);
+     return runner;
+-  }catch(err){launch.state='error';launch.error=String(err.message??err);launch.finishedAt=new Date().toISOString();disarmQuench();throw err;}
++  }catch(err){launch.state='error';launch.error=String(err.message??err);const delta=documentDelta(launchBaseline);launch.residualDocuments=delta.added;launch.removedDocuments=delta.removed;launch.finishedAt=new Date().toISOString();throw err;}
+ }
+-Hooks.on('quenchReports',()=>{if(launch?.state==='running'){launch.state='finished';launch.finishedAt=new Date().toISOString();disarmQuench();ui.notifications.info('Comet Quench run finished. Open the launcher to export its report.');}});
++Hooks.on('quenchReports',()=>{if(launch?.state==='running'){completeLaunch();if(launch.state==='finished-with-residue')ui.notifications.warn('Comet Quench detected world document changes. Export the report to inspect them.');else ui.notifications.info('Comet Quench run finished. Open the launcher to export its report.');}});
+ async function open(){
+   if(!game.user?.isGM)return ui.notifications.warn('WasteMaster only.');
+   const s=quenchStatus(),e=foundry.utils.escapeHTML;
+   const enabled=!!globalThis.quench?.runBatches&&game.modules.get('quench')?.active;
+-  const blockers=[...s.armBlockers,...(!enabled?['Enable the Quench module and reload the world.']:[]),...(['preparing','running'].includes(launch?.state)?['A launcher run is in progress.']:[])];
+-  const content='<p><strong>Disposable development worlds only.</strong> No production-world testing or automatic document cleanup.</p>'+
+-    '<p>Keep the Quench results window open while tests run.</p><p>World: '+e(s.world??'unknown')+' | '+(s.armed?'Armed':'Disarmed')+' | Chat messages: '+s.messages+' (ignored; not deleted)</p>'+
+-    (blockers.length?'<ul>'+blockers.map(b=>'<li>'+e(b)+'</li>').join('')+'</ul>':'<p>Preflight passed. Select a plan and explicitly confirm.</p>')+
+-    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="legacy">Legacy smoke tests</option></select></label>'+
+-    '<p><label><input name="disposable" type="checkbox"> I confirm this is a disposable test world, not a campaign.</label></p>';
+-  const buttons=[{action:'export',label:'Export JSON report',callback:()=>exportReport()},{action:'disarm',label:'Disarm',callback:()=>disarmQuench()},{action:'close',label:'Close',default:true}];
+-  if(!blockers.length)buttons.unshift({action:'run',label:'Authorize and run',callback:(_event,button)=>{const form=button.form;if(!form?.elements.disposable?.checked){ui.notifications.warn('Explicit disposable-world confirmation required.');return null;}return {plan:form.elements.plan.value};}});
++  const blockers=[...s.runBlockers,...(!enabled?['Enable the Quench module and reload the world.']:[]),...(['preparing','running'].includes(launch?.state)?['A launcher run is in progress.']:[])];
++  const content='<p><strong>Private development tests.</strong> No arming required. Tests can change world state; back up any world you care about.</p>'+
++    '<p>Keep the Quench results window open while tests run.</p><p>World: '+e(s.world??'unknown')+' | Arming not required | Chat messages: '+s.messages+' (ignored; not deleted)</p>'+
++    (blockers.length?'<ul>'+blockers.map(b=>'<li>'+e(b)+'</li>').join('')+'</ul>':'<p>Choose a test plan.</p>')+
++    (s.documents.length?'<details open><summary>Existing world documents (not a blocker)</summary><ul>'+s.documents.map(d=>'<li>'+e(d.collection+': '+(d.name??'unnamed')+' — '+(d.uuid??d.id??'unknown')+(d.fixture?' [fixture '+d.fixture+']':'')+(d.linkedActor?' [linked '+d.linkedActor+']':''))+'</li>').join('')+'</ul><p>Only exact known fixture documents are cleaned. Unrelated documents are not automatically deleted.</p></details>':'')+
++    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="legacy">Legacy smoke tests</option></select></label>';
++  const buttons=[{action:'export',label:'Export JSON report',callback:()=>exportReport()},{action:'close',label:'Close',default:true}];
++  if(!blockers.length)buttons.unshift({action:'run',label:'Run tests',callback:(_event,button)=>({plan:button.form.elements.plan.value})});
+   const selection=await CricDialogV2.wait({window:{title:'Comet Quench — development tests'},content,buttons,modal:true,rejectClose:false});
+-  if(selection?.plan){try{armQuench(QUENCH_CONFIRMATION);return await run(selection.plan);}catch(err){disarmQuench();ui.notifications.error(String(err.message??err));}}
++  if(selection?.plan){const result=await launchPlan(selection.plan);if(!result.ok)ui.notifications.error(result.error??result.preflight.startBlockers.join(' '));return result;}
+ }
+ Hooks.once('ready',()=>{
+-  game.crichtonis.quench={arm:armQuench,disarm:disarmQuench,status:quenchStatus,confirmation:QUENCH_CONFIRMATION,inventory:()=>structuredClone(quenchInventory),batches,report,run,open,exportReport};
++  game.crichtonis.quench={arm:armQuench,disarm:disarmQuench,status:quenchStatus,preflight,launch:launchPlan,confirmation:QUENCH_CONFIRMATION,inventory:()=>structuredClone(quenchInventory),batches,report,run,open,exportReport};
+ });
+diff --git a/module/tests/smoke-test-utils.mjs b/module/tests/smoke-test-utils.mjs
+index bef9fd9..22ce8d0 100644
+--- a/module/tests/smoke-test-utils.mjs
++++ b/module/tests/smoke-test-utils.mjs
+@@ -1,4 +1,5 @@
+-import {assertQuenchArmed,assertCaseSafe,QuenchBlockedError} from './quench-guard.mjs';
++import {waitForProvisioning} from '../services/comet-background-work.mjs';
++import {worldDocuments,assertCaseClean,QuenchBlockedError} from './quench-guard.mjs';
+ const REPORT_HOOK_FLAG = '__crichtonisSmokeReportHookRegistered';
+ 
+ export function ensureSmokeGlobals() {
+@@ -95,12 +96,18 @@ ${detail.message}`);
+ export function smokeIt(batch, it, name, fn) {
+   it(name, async function () {
+     try {
+-      // Every case starts in an empty disposable world, including direct Quench UI runs.
+-      assertCaseSafe();
++      // Existing documents are not a blocker; compare only changes across the case.
++      const baseline=worldDocuments();
+       const run=currentSmokeRun(batch)??startSmokeRun(batch);
+       const before=run.backgroundDiagnostics.length;
+       globalThis.crichtonisCurrentSmokeCase={batch,name};
+-      await fn.call(this);
++      let bodyError;
++      try { await fn.call(this); } catch(err) { bodyError=err; }
++      try { assertCaseClean(baseline); } catch(err) {
++        if(bodyError) { err.message=String(bodyError.message??bodyError)+'; '+err.message; }
++        throw err;
++      }
++      if(bodyError) throw bodyError;
+       if(run.backgroundDiagnostics.length>before){const err=Error('System background workflow failed during case');err.records=run.backgroundDiagnostics.slice(before);throw err;}
+       recordSmokePass(batch);
+     } catch (err) {
+@@ -184,9 +191,9 @@ export async function createSmokeItem(type, name, parent = null, data = {}) {
+ 
+ export async function safeDeleteDocument(doc) {
+   if (!doc?.delete) return;
+-  assertQuenchArmed();
+   if (doc.collection?.has && doc.id && !doc.collection.has(doc.id)) return;
+   if(doc.documentName==='Actor'){
++    await waitForProvisioning(doc.uuid);
+     if(doc.type==='character'){const end=Date.now()+8000;while(Date.now()<end&&!doc.getFlag('crichtonis','cometJournals'))await new Promise(r=>setTimeout(r,50));}
+     const linked=Array.from(game.journal??[]).filter(j=>j.getFlag('crichtonis','cometActorUuid')===doc.uuid&&['advancementHistory','playerNotes','wmActorAnnex'].includes(j.getFlag('crichtonis','cometJournalKind')));
+     for(const j of linked)await safeDeleteDocument(j);
+diff --git a/system.json b/system.json
+index 8ad708e..abb9162 100644
+--- a/system.json
++++ b/system.json
+@@ -1,8 +1,8 @@
+ {
+   "id": "crichtonis",
+   "title": "Crichtonis",
+-  "description": "Crichtonis \u2014 coin-flipping tabletop system. Private 0.12.18 development for Foundry VTT 14.371; native acceptance pending.",
+-  "version": "0.12.18-dev.1",
++  "description": "Crichtonis \u2014 coin-flipping tabletop system. Private 0.12.19 development for Foundry VTT 14.371; native acceptance pending.",
++  "version": "0.12.19-dev.1",
+   "compatibility": {
+     "minimum": "14.371",
+     "verified": "14.371",

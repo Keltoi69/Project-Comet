@@ -1,0 +1,6 @@
+# 0.12.19 private development compatibility overlay
+Apply this code-only patch from the root of an authorized private 0.12.18-dev.1 system source tree. It is not a release or a complete system, and should not be applied to a production/playtest installation. The public development branch is older than the patch baseline. No private packs, manuscripts, artwork, QA fixture datasets or playtest reports are included. Only the generic test harness changes and core provisioning/version code are included. The actual private test suite and evidence remain private.
+
+The owner requested removing mandatory Arming, world-ID, empty-world and single-client launch gates in the private developer build. The launcher still validates the plan's dependency set, avoids overlapping launcher runs and requires Quench. Do not bulk-remove existing documents. Fixtures clean only known documents and matching empty fixture-created folders. Case/report delta comparisons are diagnostic, not a rollback or guarantee of no alterations. Older arm/disarm calls are no-ops.
+
+Foundry V14's deprecated Game and SearchFilter warning in Quench is upstream; update the module when a supported version is available. Do not patch Foundry globals. The future player-facing package must exclude test imports, launcher, test sources and fixtures. Verify no missing imports or Quench registration.
