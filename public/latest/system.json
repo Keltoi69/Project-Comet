@@ -1,8 +1,8 @@
 {
   "id": "crichtonis",
   "title": "Crichtonis",
-  "description": "Crichtonis — coin-flipping tabletop system. Public 0.12.19 development for Foundry VTT 14.371; native acceptance pending.",
-  "version": "0.12.19-dev.1",
+  "description": "Crichtonis — coin-flipping tabletop system. Public 0.12.20 development for Foundry VTT 14.371; native acceptance pending.",
+  "version": "0.12.20-dev.1",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371",
@@ -548,10 +548,6 @@
   "relationships": {
     "recommends": [
       {
-        "id": "foundryvtt-simple-calendar-reborn",
-        "type": "module"
-      },
-      {
         "id": "socketlib",
         "type": "module"
       },
@@ -569,5 +565,5 @@
   "type": "system",
   "url": "https://github.com/Keltoi69/Project-Comet",
   "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/development/0.12.0-v14/public/latest/system.json",
-  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/development/0.12.0-v14/public/0.12.19-dev.1/crichtonis-0.12.19-dev.1.zip"
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/development/0.12.0-v14/public/0.12.20-dev.1/crichtonis-0.12.20-dev.1.zip"
 }
