@@ -1,0 +1,33 @@
+{
+  "id": "crichtonis-dev-test",
+  "title": "Crichtonis — Ruins Test Grounds (development)",
+  "description": "Development-only manual acceptance fixture; disposable worlds only. Not an adventure or a production supplement.",
+  "version": "0.12.16-dev.1",
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14.371",
+    "maximum": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "crichtonis",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.12.16-dev.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "test-scene.mjs"
+  ],
+  "authors": [
+    {
+      "name": "Project Comet / Crichtonis"
+    }
+  ],
+  "url": "https://github.com/Keltoi69/Project-Comet",
+  "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/development/0.12.0-v14/public/latest/crichtonis-dev-test/module.json",
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/development/0.12.0-v14/public/0.12.19-dev.1/crichtonis-dev-test-0.12.16-dev.1.zip"
+}
