@@ -1,0 +1,337 @@
+diff --git a/docs/APPEARANCE_QUENCH_01221.md b/docs/APPEARANCE_QUENCH_01221.md
+new file mode 100644
+index 0000000..e62934e
+--- /dev/null
++++ b/docs/APPEARANCE_QUENCH_01221.md
+@@ -0,0 +1,19 @@
++# 0.12.21-dev.1 — Appearance and coin presentation acceptance
++
++Use Foundry VTT 14.371 and enable Quench. Reload, confirm the system version, and use WasteMaster Tools > Quench development tests > Theme and board coin visuals only. Alternatively:
++
++```js
++game.system.version
++game.crichtonis.quench.preflight("appearance-only")
++await game.crichtonis.quench.run("appearance-only")
++```
++
++This plan also works with supplements enabled. It runs the new `crichtonis.comet.appearance` batch (12 cases). It is included in base-only and full plans.
++
++- 3 pure cases: authoritative receipts, privacy access gate, and raw manual coin bounds.
++- 9 native cases: all five society presets, return to legacy palette, texture/override/density/tab width, static reduced-motion board toss, normal animated toss (honors OS reduced motion), compact custom palette and >16 cap, off/invalid inputs, actual self-only manual chat receipt, reduced-motion DSN native fallback, and chat-only setting. Some cases cover several features.
++- Native tests restore changed client settings, remove their own overlays, and track/delete only their own chat messages with existing fixture cleanup. Use a disposable or backed-up development world. No setting or visual changes modify mechanics. The board effect is a DOM overlay, not a scene document.
++- Observe actual board toss in a viewed scene: choose Full / Board toss and disable Reduced coin motion if appropriate, submit 3 coins from the chat flip bar using Self visibility, compare the visual faces/count to the chat card, and confirm the overlay clears. Repeat Compact, Off, and optional Dice So Nice modes. When DSN is installed, verify both appearance modes independently, including second player visibility. The native automated privacy test does not simulate a second connected Foundry client.
++- Export the JSON report after the run; keep Quench Results open. The recent legacy runs contained both failures and intentional journal-dependent skips; this update is not certification that all those failures are resolved.
++
++Offline on the exact published 0.12.20 baseline: all 33 consolidated batches registered, 259 cases, 45 pure passed, 214 native/read not run. 36 base LevelDB packs (2,402 primary, 1,452 embedded) matched canonical source. The 55-pack 3,409-primary matrix and source-route verifier were verified with local authorized supplement source; no supplements included in this release. Standard build/canon/creation/UI/combat/item/effect/Psy-Gem checks and V14 static regression passed. Headless Chromium could not launch in the execution environment; DOM and native checks must be run in Foundry.
+diff --git a/module/documents/actor.mjs b/module/documents/actor.mjs
+index b9af4bf..44a0a58 100644
+--- a/module/documents/actor.mjs
++++ b/module/documents/actor.mjs
+@@ -1,3 +1,4 @@
++import {CRIC_LIMB_TARGETS} from '../data/mechanics-taxonomy.mjs';
+ import {receiptFor} from '../ui/comet-coin-renderer.mjs';
+ import {addSkillExamples,confirmedSkillRank,validSkillRow} from '../data/comet-skill-examples.mjs';
+ import {ensureCrichtonisData} from '../utils/data-loader.mjs';
+diff --git a/module/services/comet-welcome-service.mjs b/module/services/comet-welcome-service.mjs
+index 1331645..6de1e5e 100644
+--- a/module/services/comet-welcome-service.mjs
++++ b/module/services/comet-welcome-service.mjs
+@@ -64,7 +64,7 @@ function makeNoticeContent(kind){
+  }else{
+   content.append(node('p','The means by which we prepare the wastes for our survivors have changed a little with this iteration. Several of the tools used to create characters and prepare an encounter have been revised; the agreed rules remain the same.'),
+     node('ul'));const list=content.lastElementChild;
+-  for(const text of ['Only a full Game Master can open these notices and their feature guide shortcuts.','Prepare a copy of an adversary template and keep its carried gear distinct from its claws or built-in weapons. The survivors may still devise their own skills.','A survivor can kindle or extinguish a confirmed light from the token controls. Choose the fuel and burn time before use.','Choose a society appearance and a coin finish under system settings. Coins depict settled results.','Riders and mounts use independent records. Language translations appear only for eligible accounts. Optional Dice So Nice coin packs depict settled results.','The merchant calendar tracks the date of Starfall with 25-hour days. Click the date above chat or enable the compact calendar at login; the optional module panel checks alignment with Simple Calendar Reborn. You may add a tongue and its own font from WasteMaster Tools. Use the calendar to confirm upkeep, qualifying rest and timed effects.'])list.append(node('li',text));
++  for(const text of ['Only a full Game Master can open these notices and their feature guide shortcuts.','Prepare a copy of an adversary template and keep its carried gear distinct from its claws or built-in weapons. The survivors may still devise their own skills.','A survivor can kindle or extinguish a confirmed light from the token controls. Choose the fuel and burn time before use.','Choose a society appearance and a coin finish under system settings. Coins depict settled results.','Riders and mounts use independent records. Language translations appear only for eligible accounts. Optional Dice So Nice coin packs depict settled results.','The merchant calendar tracks the date of Starfall with 25-hour days. Click the date above chat or enable the compact calendar at login; the calendar is standalone and requires no external calendar module. You may add a tongue and its own font from WasteMaster Tools. Use the calendar to confirm upkeep, qualifying rest and timed effects.'])list.append(node('li',text));
+   content.append(node('h3','Related feature guides'),guideLinks(UPDATE_GUIDES));
+  }
+  content.append(node('p','You can reopen this window from WasteMaster Tools whenever you need it.'));
+@@ -77,7 +77,9 @@ export async function openCometNotice(kind,{automatic=false}={}){
+  if(automatic&&shownThisSession.has(kind))return;
+  shownThisSession.add(kind);
+  const run=(async()=>{
+-  const result=await CricDialogV2.wait({window:{title:kind==='welcome'?'Welcome to Crichtonis':'Crichtonis — What has changed ('+NOTICE_MILESTONE+')',resizable:true},position:{width:670},content:makeNoticeContent(kind),buttons:[
++  // V14 DialogV2 requires an attribute-free root; preserve links/listeners on its child.
++  const wrapper=node('div');wrapper.append(makeNoticeContent(kind));
++  const result=await CricDialogV2.wait({window:{title:kind==='welcome'?'Welcome to Crichtonis':'Crichtonis — What has changed ('+NOTICE_MILESTONE+')',resizable:true},position:{width:670},content:wrapper,buttons:[
+    {action:'dismiss',label:'Dismiss',default:true},
+    {action:'suppress',label:kind==='welcome'?'Do not show again':'Do not show this release again'}
+   ],modal:false,rejectClose:false,
+diff --git a/module/tests/quench-comet-appearance.mjs b/module/tests/quench-comet-appearance.mjs
+new file mode 100644
+index 0000000..d740001
+--- /dev/null
++++ b/module/tests/quench-comet-appearance.mjs
+@@ -0,0 +1,147 @@
++import {batch,ok,eq,throws,uid} from './quench-fixtures.mjs';
++import {COMET_THEMES,mayAnimate} from '../ui/comet-theme-presets.mjs';
++import {animateCoins,receiptFor} from '../ui/comet-coin-renderer.mjs';
++import {manualCoinFlip,validateManualFlips} from '../ui/comet-chat-tools.mjs';
++
++const scope='crichtonis', root=()=>document.documentElement;
++const token=k=>root().style.getPropertyValue(k).trim();
++const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
++const set=(k,v)=>game.settings.set(scope,k,v);
++async function withClientSettings(values,fn){
++ const original=Object.fromEntries(Object.keys(values).map(k=>{
++  eq(game.settings.settings.get(scope+'.'+k)?.scope,'client',k+' must be local');
++  return [k,game.settings.get(scope,k)];
++ }));
++ try{for(const [k,v] of Object.entries(values))await set(k,v);return await fn();}
++ finally{
++  const errors=[];
++  for(const [k,v] of Object.entries(original).reverse())try{await set(k,v);}catch(e){errors.push(k+': '+e.message);}
++  if(errors.length)throw Error('Client settings restoration failed: '+errors.join('; '));
++ }
++}
++function stages(label){return Array.from(document.querySelectorAll('.cric-coin-stage')).filter(e=>e.getAttribute('aria-label')?.startsWith(label+': '));}
++async function waitFor(check,description,timeout=6000){
++ const end=Date.now()+timeout;
++ do{const result=check();if(result)return result;await sleep(25);}while(Date.now()<end);
++ throw Error(description);
++}
++async function withReceipt(flips,fn){
++ const group={label:'Quench coin '+uid(),flips,autoSuccesses:2};
++ try{return await fn(group);}finally{for(const el of stages(group.label))el.remove();}
++}
++function assertStage(stage,group){
++ eq(stage.getAttribute('role'),'status');
++ ok(stage.parentElement===document.body,'Board overlay is not attached to the game viewport');
++ eq(stage.getAttribute('aria-label'),group.label+': '+group.flips.map(f=>f?'Heads':'Tails').join(', '));
++ const bodies=Array.from(stage.querySelectorAll('.cric-coin-body'));
++ eq(bodies.length,Math.min(16,group.flips.length));
++ for(const [i,body] of bodies.entries()){
++  eq(body.style.getPropertyValue('--turn'),group.flips[i]?'1080deg':'1260deg','settled face '+i);
++  for(const selector of ['.cric-coin-heads','.cric-coin-tails']){
++   const face=body.querySelector(selector);ok(face,'Missing coin face');
++   eq(face.width,256);eq(face.height,256);
++   ok(face.getContext('2d').getImageData(128,128,1,1).data[3]>0,'Coin face is blank');
++  }
++ }
++ const css=getComputedStyle(stage);eq(css.position,'fixed');eq(css.pointerEvents,'none');
++ ok(stage.querySelector('.cric-coin-caption').textContent.includes(group.flips.filter(Boolean).length+' heads'));
++ ok(stage.querySelector('.cric-coin-caption').textContent.includes(group.flips.filter(x=>!x).length+' tails'));
++}
++batch('appearance','Client theme and board coin visuals',[
++ ['Settled receipts preserve exact heads/tails and separate automatic successes',()=>{
++  const roll={flips:[1,0,1],successes:4};const r=receiptFor(roll,'Fixture');
++  eq(r.flips.join(','),'1,0,1');eq(r.autoSuccesses,2);eq(roll.flips.join(','),'1,0,1');
++  eq(receiptFor({flips:[],successes:2}),null);
++ },'pure'],
++ ['Visibility gate rejects hidden, blind and nonrecipient coin receipts',()=>{
++  const player={id:'player',isGM:false},msg={visible:true,isContentVisible:true,whisper:[],author:{id:'other'}};
++  eq(mayAnimate(msg,player),true);eq(mayAnimate({...msg,visible:false},player),false);
++  eq(mayAnimate({...msg,isContentVisible:false},player),false);eq(mayAnimate({...msg,blind:true},player),false);
++  eq(mayAnimate({...msg,whisper:['other']},player),false);eq(mayAnimate({...msg,whisper:['player']},player),true);
++ },'pure'],
++ ['Manual flip count and target bounds are enforced without changing rolls',()=>{
++  eq(validateManualFlips('3','').n,3);eq(validateManualFlips(100,0).t,0);
++  for(const n of [0,101,1.5,NaN])throws(()=>validateManualFlips(n,''));
++  for(const t of [-1,101,1.5])throws(()=>validateManualFlips(1,t));
++ },'pure'],
++ ['Apply every society preset, then switch back to a legacy palette',async()=>{
++  await withClientSettings({customThemeOverrides:false,preset:'wasteland'},async()=>{
++   const legacy=token('--cric-surface-0');
++   for(const [key,theme] of Object.entries(COMET_THEMES)){
++    await set('preset',key);eq(root().dataset.crichtonisThemePreset,key);
++    eq(token('--crichtonis-sheet-accent'),theme.accent);eq(token('--cric-surface-0'),theme.bg);
++   }
++   await set('preset','wasteland');eq(token('--cric-surface-0'),legacy,'Legacy surface must be restored');
++  });
++ }],
++ ['Enable and disable theme textures, custom colors, density and tab sizing',async()=>{
++  await withClientSettings({preset:'lost',themeTextures:false,customThemeOverrides:false,accent:'#123456',density:'compact',tabWidth:200},async()=>{
++   const probe=document.createElement('div');probe.className='crichtonis';const content=document.createElement('div');content.className='window-content';probe.append(content);document.body.append(probe);
++   try{
++    eq(root().dataset.crichtonisThemeTexture,'false');const plain=getComputedStyle(content).backgroundImage;
++    await set('themeTextures',true);eq(root().dataset.crichtonisThemeTexture,'true');
++    const textured=getComputedStyle(content).backgroundImage;ok(textured!==plain&&textured.includes('gradient'),'Texture CSS not applied');
++    await set('themeTextures',false);eq(getComputedStyle(content).backgroundImage,plain);
++    eq(token('--crichtonis-sheet-accent'),COMET_THEMES.lost.accent);await set('customThemeOverrides',true);
++    eq(token('--crichtonis-sheet-accent'),'#123456');await set('customThemeOverrides',false);eq(token('--crichtonis-sheet-accent'),COMET_THEMES.lost.accent);
++    eq(token('--crichtonis-density-scale'),'0.88');await set('density','roomy');eq(token('--crichtonis-density-scale'),'1.12');eq(token('--cric-tab-width'),'200px');
++   }finally{probe.remove();}
++  });
++ }],
++ ['Board toss paints settled heads and tails, is noninteractive and clears itself',async()=>{
++  await withClientSettings({coinVisualMode:'full',coinReducedMotion:true,coinStyle:'match',preset:'prime'},()=>withReceipt([1,0,1],async group=>{
++   animateCoins(group);const stage=stages(group.label)[0];ok(stage,'Board overlay missing');
++   assertStage(stage,group);ok(!stage.classList.contains('compact'));ok(stage.classList.contains('still'));
++   eq(getComputedStyle(stage.querySelector('.cric-coin-body')).animationName,'none');
++   await waitFor(()=>!stage.isConnected,'Board overlay did not clear');
++  }));
++ }],
++ ['Normal motion uses toss and spin CSS unless the operating system requests reduced motion',async()=>{
++  await withClientSettings({coinVisualMode:'full',coinReducedMotion:false},()=>withReceipt([0,1],async group=>{
++   animateCoins(group);const stage=stages(group.label)[0];ok(stage);assertStage(stage,group);
++   const reduced=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
++   eq(getComputedStyle(stage.querySelector('.cric-coin-throw')).animationName,reduced?'none':'cric-toss');
++   eq(getComputedStyle(stage.querySelector('.cric-coin-body')).animationName,reduced?'none':'cric-spin');
++   await waitFor(()=>!stage.isConnected,'Animated overlay did not clear');
++  }));
++ }],
++ ['Compact custom coin mode and large pool cap preserve total receipt',async()=>{
++  await withClientSettings({coinVisualMode:'compact',coinReducedMotion:true,coinStyle:'custom',coinCustomMetal:'#123456',coinCustomLight:'#abcdef',coinCustomDark:'#345678'},()=>withReceipt(Array.from({length:19},(_,i)=>i%2),async group=>{
++   animateCoins(group);const stage=stages(group.label)[0];ok(stage);ok(stage.classList.contains('compact'));assertStage(stage,group);
++   ok(stage.querySelector('.cric-coin-caption').textContent.includes('3 more in chat'));ok(stage.querySelector('.cric-coin-caption').textContent.includes('2 automatic successes'));
++  }));
++ }],
++ ['Disabled visuals and malformed or empty receipts create no board elements',async()=>{
++  await withClientSettings({coinVisualMode:'off'},()=>withReceipt([1,0],async group=>{
++   animateCoins(group);eq(stages(group.label).length,0);await set('coinVisualMode','full');
++   animateCoins({...group,flips:[]});animateCoins({...group,flips:[2]});eq(stages(group.label).length,0);
++  }));
++ }],
++ ['Native manual self-only chat flip triggers a board overlay with the actual settled receipt',async f=>{
++  await withClientSettings({coinVisualMode:'full',coinReducedMotion:true},async()=>{
++   const prior=new Set(stages('Manual coin flip'));let stage;
++   try{
++    const msg=f.track(await manualCoinFlip(3,2,'self'));const r=msg.flags.crichtonis.coinVisualReceipt;
++    ok(msg.flags.crichtonis.manualFlip);eq(r.flips.length,3);eq(r.autoSuccesses,0);
++    eq(Array.from(msg.whisper??[]).join(','),game.user.id,'Manual flip must be addressed only to self');
++    eq(mayAnimate(msg,game.user),true);
++    stage=await waitFor(()=>stages(r.label).find(e=>!prior.has(e)),'Chat receipt did not reach board');
++    assertStage(stage,r);await waitFor(()=>!stage.isConnected,'Chat board overlay did not clear');
++   }finally{if(stage)stage.remove();}
++  });
++ }],
++ ['Reduced-motion Dice So Nice setting falls back to native settled faces',async f=>{
++  await withClientSettings({coinVisualMode:'dsn',coinReducedMotion:true},()=>withReceipt([1,0],async group=>{
++   const msg=f.track(await ChatMessage.create({content:'Quench private DSN fallback',whisper:[game.user.id],flags:{crichtonis:{coinVisualReceipt:group}}}));
++   eq(mayAnimate(msg,game.user),true);
++   const stage=await waitFor(()=>stages(group.label)[0],'Native fallback missing');
++   assertStage(stage,group);ok(stage.classList.contains('still'));await waitFor(()=>!stage.isConnected,'Fallback overlay did not clear');
++  }));
++ }],
++ ['Native self-only chat receipt stays in chat when board visuals are disabled',async f=>{
++  await withClientSettings({coinVisualMode:'off'},()=>withReceipt([0,1],async group=>{
++   const msg=f.track(await ChatMessage.create({content:'Quench private coin receipt',whisper:[game.user.id],flags:{crichtonis:{coinVisualReceipt:group}}}));
++   eq(mayAnimate(msg,game.user),true);await sleep(400);eq(stages(group.label).length,0);
++  }));
++ }]
++]);
+diff --git a/module/tests/quench-comet-content.mjs b/module/tests/quench-comet-content.mjs
+index c2c265d..3acd051 100644
+--- a/module/tests/quench-comet-content.mjs
++++ b/module/tests/quench-comet-content.mjs
+@@ -205,9 +205,9 @@ batch('skillsAndNotices','Custom skills, startup notices and source guide access
+   eq(hudActionAllowed({isOwner:true},{isGM:false}),true);eq(hudActionAllowed({isOwner:false},{isGM:true}),true);
+  },'pure'],
+  ['Native update window can be opened and dismissed without setting persistent suppression',async()=>{
+-  const {openCometNotice}=await import('../services/comet-welcome-service.mjs');
++  const {openCometNotice,NOTICE_MILESTONE}=await import('../services/comet-welcome-service.mjs');
+   const prior=game.settings.get('crichtonis','cometReleaseDismissed');const pending=openCometNotice('release');let el;
+-  try{el=await awaitCreationUI(()=>document.querySelector('.comet-wm-notice'),'Release notice did not render');ok(el.querySelector('[data-comet-guide="Development release 0.12.15"]'));}
++  try{el=await awaitCreationUI(()=>document.querySelector('.comet-wm-notice'),'Release notice did not render');ok(el.querySelector('[data-comet-guide="Development release '+NOTICE_MILESTONE+'"]'));}
+   finally{const b=(el??document.querySelector('.comet-wm-notice'))?.closest('.application')?.querySelector('[data-action="dismiss"]');if(b){b.click();await pending;}}
+   eq(game.settings.get('crichtonis','cometReleaseDismissed'),prior);
+  }],
+diff --git a/module/tests/quench-index.mjs b/module/tests/quench-index.mjs
+index 1641b61..4305f0b 100644
+--- a/module/tests/quench-index.mjs
++++ b/module/tests/quench-index.mjs
+@@ -23,6 +23,7 @@ import './quench-comet-transactions.mjs';
+ import './quench-comet-content.mjs';
+ import './quench-comet-wm.mjs';
+ import './quench-comet-calendar.mjs';
++import './quench-comet-appearance.mjs';
+ import {armQuench,disarmQuench,quenchStatus,worldDocuments,documentDelta,QUENCH_CONFIRMATION,QuenchBlockedError} from './quench-guard.mjs';
+ import {quenchInventory} from './quench-fixtures.mjs';
+ import {ensureQuenchResultsUI} from './quench-ui-ready.mjs';
+@@ -91,7 +92,7 @@ async function open(){
+     '<p>Keep the Quench results window open while tests run.</p><p>World: '+e(s.world??'unknown')+' | Arming not required | Chat messages: '+s.messages+' (ignored; not deleted)</p>'+
+     (blockers.length?'<ul>'+blockers.map(b=>'<li>'+e(b)+'</li>').join('')+'</ul>':'<p>Choose a test plan.</p>')+
+     (s.documents.length?'<details open><summary>Existing world documents (not a blocker)</summary><ul>'+s.documents.map(d=>'<li>'+e(d.collection+': '+(d.name??'unnamed')+' — '+(d.uuid??d.id??'unknown')+(d.fixture?' [fixture '+d.fixture+']':'')+(d.linkedActor?' [linked '+d.linkedActor+']':''))+'</li>').join('')+'</ul><p>Only exact known fixture documents are cleaned. Unrelated documents are not automatically deleted.</p></details>':'')+
+-    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="legacy">Legacy smoke tests</option></select></label>';
++    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="appearance-only">Theme and board coin visuals only</option><option value="legacy">Legacy smoke tests</option></select></label>';
+   const buttons=[{action:'export',label:'Export JSON report',callback:()=>exportReport()},{action:'close',label:'Close',default:true}];
+   if(!blockers.length)buttons.unshift({action:'run',label:'Run tests',callback:(_event,button)=>({plan:button.form.elements.plan.value})});
+   const selection=await CricDialogV2.wait({window:{title:'Comet Quench — development tests'},content,buttons,modal:true,rejectClose:false});
+diff --git a/module/tests/quench-plans.mjs b/module/tests/quench-plans.mjs
+index d911fb3..d6a63c4 100644
+--- a/module/tests/quench-plans.mjs
++++ b/module/tests/quench-plans.mjs
+@@ -4,16 +4,17 @@ const supplementPlans={
+  'lights-only':['crichtonis-lights-in-the-deep','lightsPacks','profiles-lights'],
+  'pit-only':['crichtonis-pit-of-perdition','pitPacks','profiles-pit']
+ };
+-const choices=['full','base-only','legacy',...Object.keys(supplementPlans)];
++const choices=['full','base-only','appearance-only','legacy',...Object.keys(supplementPlans)];
+ export function selectPlan(plan,all,registered=[]){
+  if(!choices.includes(plan))throw Error('Choose '+choices.join(', ')+'.');
+  const optional=new Set(Object.values(supplementPlans).flatMap(r=>r.slice(1))),suffix=x=>x.split('.').at(-1);
++ if(plan==='appearance-only')return all.filter(x=>suffix(x)==='appearance');
+  if(plan==='legacy')return registered.filter(x=>!x.startsWith('crichtonis.comet.'));
+  return all.filter(x=>plan==='full'?!x.endsWith('.baseOnly'):plan==='base-only'?!optional.has(suffix(x)):supplementPlans[plan].slice(1).includes(suffix(x)));
+ }
+ export function validatePlanModules(plan,isActive){
+  if(!choices.includes(plan))throw Error('Unsupported Quench plan.');
+- if(plan==='legacy')return;
++ if(['legacy','appearance-only'].includes(plan))return;
+  const active=Object.values(supplementPlans).map(r=>r[0]).filter(isActive);
+  const expected=plan==='full'?Object.values(supplementPlans).map(r=>r[0]):plan==='base-only'?[]:[supplementPlans[plan][0]];
+  if(active.length!==expected.length||expected.some(id=>!active.includes(id)))throw new QuenchBlockedError('For '+plan+', enable exactly: '+(expected.join(', ')||'no Comet supplements')+'. Active: '+(active.join(', ')||'none')+'.','DEPENDENCY');
+diff --git a/module/ui/comet-coin-renderer.mjs b/module/ui/comet-coin-renderer.mjs
+index 6eb3da6..121b892 100644
+--- a/module/ui/comet-coin-renderer.mjs
++++ b/module/ui/comet-coin-renderer.mjs
+@@ -35,7 +35,10 @@ export function registerCoinSettings(){
+   coinCustomDark:{name:'Custom coin relief color',type:String,default:'#39281B'},
+   coinReducedMotion:{name:'Reduced coin motion',type:Boolean,default:false},
+   coinPromptSeen:{name:'Coin style selected',type:Boolean,default:false,config:false}
+- }))game.settings.register(M,k,{scope:'client',config:true,...v});
++ })){
++  const hints={coinVisualMode:'Choose native board, compact, chat-only or optional Dice So Nice visuals; results never change.',coinStyle:'Choose the visual finish independently of your character.',coinCustomMetal:'Hex color for the custom coin base.',coinCustomLight:'Hex color for the custom coin highlights.',coinCustomDark:'Hex color for the custom coin relief.',coinReducedMotion:'Show settled coin faces without animated tossing.'};
++  game.settings.register(M,k,{scope:'client',config:true,hint:hints[k]??'',...v});
++ }
+ }
+ function palette(){
+  let k=game.settings.get(M,'coinStyle');if(k==='match')k=game.settings.get(M,'preset');if(k==='custom'){
+diff --git a/module/ui/theme-manager.mjs b/module/ui/theme-manager.mjs
+index 681551f..d43daa1 100644
+--- a/module/ui/theme-manager.mjs
++++ b/module/ui/theme-manager.mjs
+@@ -111,6 +111,8 @@ function settingName(key) {
+ 
+ function settingHint(key) {
+   const map = {
++    customThemeOverrides: 'Use your configured color overrides instead of the selected preset.',
++    themeTextures: 'Show decorative weathering on society-themed sheets.',
+     preset: 'Applies a safe preset to Crichtonis theme variables before individual overrides.',
+     bodyFont: 'Body text font stack used across Crichtonis sheets.',
+     headingFont: 'Heading font stack used for section titles and emphasis.',
+@@ -163,6 +165,9 @@ function currentTokenBundle() {
+   const preset = PRESETS[getSetting('preset')] ?? PRESETS.wasteland;
+   return {
+     ...preset,
++    '--cric-surface-0': preset['--cric-surface-0'] ?? preset['--crichtonis-sheet-bg'],
++    '--cric-surface-1': preset['--cric-surface-1'] ?? preset['--crichtonis-sheet-panel'],
++    '--cric-surface-2': preset['--cric-surface-2'] ?? preset['--crichtonis-sheet-panel-alt'],
+     '--crichtonis-sheet-bg': (getSetting('customThemeOverrides') && getSetting('sheetBg')) || preset['--crichtonis-sheet-bg'],
+     '--crichtonis-sheet-panel': (getSetting('customThemeOverrides') && getSetting('panelBg')) || preset['--crichtonis-sheet-panel'],
+     '--crichtonis-sheet-accent': (getSetting('customThemeOverrides') && getSetting('accent')) || preset['--crichtonis-sheet-accent'],
+diff --git a/tools/validate-quench-registration.mjs b/tools/validate-quench-registration.mjs
+index d662be2..1fa371f 100644
+--- a/tools/validate-quench-registration.mjs
++++ b/tools/validate-quench-registration.mjs
+@@ -10,7 +10,7 @@ assert.doesNotThrow(()=>armQuench(''));
+ game.actors=new Map([['real',{id:'real',name:'Existing actor'}]]);
+ game.users.push({id:'other',active:true});assert.doesNotThrow(()=>assertQuenchArmed());
+ game.users.pop();game.actors.clear();
+-for(const f of ['combat','transactions','content','wm','calendar'])await import('../module/tests/quench-comet-'+f+'.mjs');
++for(const f of ['combat','transactions','content','wm','calendar','appearance'])await import('../module/tests/quench-comet-'+f+'.mjs');
+ const {quenchInventory}=await import('../module/tests/quench-fixtures.mjs');
+ const registrations=new Map();
+ const q={registerBatch(id,fn,opts){assert(!registrations.has(id));assert.equal(opts.preSelected,false);const tests=[];const context={describe(_t,f){f.call({timeout(){}})},it(name,fn){tests.push({name,fn})},before(){},after(){}};fn(context);registrations.set(id,tests)}};
+@@ -22,6 +22,12 @@ for(const b of quenchInventory){const tests=registrations.get(b.id);assert(tests
+ }
+ disarmQuench();assert.doesNotThrow(()=>assertQuenchArmed());
+ assert.equal(registrations.size,quenchInventory.length);
++const {selectPlan,validatePlanModules}=await import('../module/tests/quench-plans.mjs');
++const ids=quenchInventory.map(b=>b.id);
++assert.deepEqual(selectPlan('appearance-only',ids),['crichtonis.comet.appearance']);
++assert(selectPlan('base-only',ids).includes('crichtonis.comet.appearance'));
++assert(selectPlan('full',ids).includes('crichtonis.comet.appearance'));
++assert.doesNotThrow(()=>validatePlanModules('appearance-only',()=>true));
+ fs.writeFileSync(process.env.COMET_QUENCH_INVENTORY||'docs/quench-suite-inventory.json',JSON.stringify({batches:quenchInventory,totals:{batches:quenchInventory.length,cases:total,purePassed:pure,nativeNotRun:total-pure},errors},null,2)+'\n');
+ console.log('Registered',registrations.size,'new batches;',total,'cases;',pure,'pure passed;',errors.length,'pure failed; native/read cases NOT RUN');
+ if(errors.length){console.error(errors);process.exitCode=1}
