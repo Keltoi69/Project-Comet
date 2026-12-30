@@ -1,8 +1,8 @@
 {
   "id": "crichtonis",
   "title": "Crichtonis",
-  "description": "Crichtonis — Core v3 canon reconciliation for Foundry VTT 14.371; development playtest.",
-  "version": "0.12.24-dev.1",
+  "description": "Crichtonis \u2014 Core v3 canon reconciliation for Foundry VTT 14.371; development playtest.",
+  "version": "0.12.25-dev.1",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371",
@@ -437,7 +437,7 @@
     },
     {
       "name": "crichtonis-core-v3-reference",
-      "label": "Core Rulebook v3 — working reference",
+      "label": "Core Rulebook v3 \u2014 working reference",
       "path": "packs/crichtonis-core-v3-reference",
       "type": "JournalEntry",
       "ownership": {
@@ -449,7 +449,7 @@
     },
     {
       "name": "crichtonis-player-v3-reference",
-      "label": "Player Reference v3 — working reference",
+      "label": "Player Reference v3 \u2014 working reference",
       "path": "packs/crichtonis-player-v3-reference",
       "type": "JournalEntry",
       "ownership": {
@@ -461,7 +461,7 @@
     },
     {
       "name": "crichtonis-wm-guide-v3-reference",
-      "label": "WasteMaster Guide v3 — working reference",
+      "label": "WasteMaster Guide v3 \u2014 working reference",
       "path": "packs/crichtonis-wm-guide-v3-reference",
       "type": "JournalEntry",
       "ownership": {
@@ -473,7 +473,7 @@
     },
     {
       "name": "crichtonis-wm-printout-v3-reference",
-      "label": "WasteMaster Reference v3 — working reference",
+      "label": "WasteMaster Reference v3 \u2014 working reference",
       "path": "packs/crichtonis-wm-printout-v3-reference",
       "type": "JournalEntry",
       "ownership": {
@@ -485,7 +485,7 @@
     },
     {
       "name": "crichtonis-approved-rules",
-      "label": "Approved Rules Register — WM authority",
+      "label": "Approved Rules Register \u2014 WM authority",
       "path": "packs/crichtonis-approved-rules",
       "type": "JournalEntry",
       "ownership": {
@@ -497,7 +497,7 @@
     },
     {
       "name": "crichtonis-core-errata",
-      "label": "Core Rulebook Errata — WM authority",
+      "label": "Core Rulebook Errata \u2014 WM authority",
       "path": "packs/crichtonis-core-errata",
       "type": "JournalEntry",
       "ownership": {
@@ -509,7 +509,7 @@
     },
     {
       "name": "crichtonis-wm-foundry-tools",
-      "label": "WasteMaster — Foundry feature guides",
+      "label": "WasteMaster \u2014 Foundry feature guides",
       "path": "packs/crichtonis-wm-foundry-tools",
       "type": "JournalEntry",
       "ownership": {
@@ -533,7 +533,7 @@
     },
     {
       "name": "crichtonis-wm-adversary-templates",
-      "label": "WasteMaster — Adversary Templates",
+      "label": "WasteMaster \u2014 Adversary Templates",
       "path": "packs/crichtonis-wm-adversary-templates",
       "type": "Actor",
       "ownership": {
@@ -546,7 +546,7 @@
     },
     {
       "name": "crichtonis-world-lore",
-      "label": "Crichtonis — World Lore (v3 review)",
+      "label": "Crichtonis \u2014 World Lore (v3 review)",
       "path": "packs/crichtonis-world-lore",
       "type": "JournalEntry",
       "ownership": {
@@ -577,5 +577,5 @@
   "type": "system",
   "url": "https://github.com/Keltoi69/Project-Comet",
   "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json",
-  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.24-dev.1/crichtonis-0.12.24-dev.1.zip"
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.25-dev.1/crichtonis-0.12.25-dev.1.zip"
 }
