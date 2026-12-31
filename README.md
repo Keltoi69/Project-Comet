@@ -1,27 +1,18 @@
-# Crichtonis 0.12.27-dev.1 — development playtest
+# Project Comet — Crichtonis
+## Current playtest: 0.12.28-dev.1
+Foundry VTT 14.371 only. Development playtest; native acceptance remains outstanding.
 
-Main is the testing distribution. This is a development prerelease, not live acceptance.
+**Install/update:** In Foundry Setup → Game Systems → Install System, use:
+`https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json`
 
-[Versioned release notes](releases/0.12.27-dev.1/README.md) | [Previous prerelease](https://github.com/Keltoi69/Project-Comet/releases/tag/v0.12.26-dev.1)
+Or download [crichtonis-0.12.28-dev.1.zip](https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/crichtonis-0.12.28-dev.1.zip), extract the single `crichtonis` folder under `Data/systems/` while Foundry is stopped, and restart. Back up the previous installation and world data; replace rather than merge system directories.
 
-## Foundry VTT 14.371 installation
+- [Current release notes and acceptance checklist](Playtest-notes.md)
+- [SHA-256 checksum](SHA256SUMS.txt)
+- [Current manifest](system.json)
 
-- [Permanent Foundry manifest](https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json)
-- [Installable versioned ZIP](https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.27-dev.1/crichtonis-0.12.27-dev.1.zip)
-- [SHA-256](https://github.com/Keltoi69/Project-Comet/blob/main/releases/0.12.27-dev.1/SHA256SUMS.txt)
+Base system includes Core v3 reference, World Lore, character creation, occupational grants, coin-based combat, calendar, appearance and WM tools. Matching Gear Box, Lights in the Deep, and Pit of Perdition are separate private supplements and are not distributed on GitHub.
 
-This testing build includes all 0.12.26-dev.1 live-review repairs.
+**Quench warning:** No enforced arming or disposable-world gate. Use a separate test world. 40 registered batches, 310 cases; 70 pure passed locally, 240 native/read cases not run locally. Theme and board coin tests remain available.
 
-- 113 player-facing Core Play Reference journals: the 77 origins, occupational features, required starting assets/languages, ability families and tiers, equipment and action references, calendar, world and faith indexes and core procedures.
-- All 53 original WM world-lore records and original pages are preserved; four species family hubs and cross-linked societies, factions, religions and deities; 32 total folder records across the two reference packs.
-- Removed unsupported legacy name/tag-based automatic successes. Explicit approved occupation checks remain; contextual species and occupation tags now retain independent meaning.
-- Full and optional-only Quench plans target matching separately supplied private supplements. No new private manuscript or adventure archive is included in this public release.
-
-
-Back up data and stop the world before updating. Do not merge LevelDB pack directories. Use a disposable test world; Quench remains ungated.
-
-## Validation
-
-38 packs, 2,572 primary and 1,675 embedded records, 32 folder records. 1,708 reference links validated offline. Standard validators passed. 37 COMET Quench batches contain 303 cases: 65 pure passed, 238 native/read tests pending. 15 consolidated regressions passed against the matching private supplemental snapshot. Neither the private LAN instance nor live V14 folder loading has been verified.
-
-All 0.12.26 repairs remain included; see [previous release notes](releases/0.12.26-dev.1/README.md). Unpublished supplemental material remains separate.
+The visible main tree publishes only the current playtest. Prior development commits are retained in history for recovery.

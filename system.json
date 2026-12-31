@@ -1,8 +1,8 @@
 {
   "id": "crichtonis",
   "title": "Crichtonis",
-  "description": "Crichtonis \u2014 Core v3 reference and mechanics reconciliation for Foundry VTT 14.371; development playtest.",
-  "version": "0.12.27-dev.1",
+  "description": "Crichtonis \u2014 Core v3 consolidated development playtest for Foundry VTT 14.371.",
+  "version": "0.12.28-dev.1",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371",
@@ -589,5 +589,5 @@
   "type": "system",
   "url": "https://github.com/Keltoi69/Project-Comet",
   "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json",
-  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/releases/0.12.27-dev.1/crichtonis-0.12.27-dev.1.zip"
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/crichtonis-0.12.28-dev.1.zip"
 }
