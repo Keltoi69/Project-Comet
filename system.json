@@ -2,7 +2,7 @@
   "id": "crichtonis",
   "title": "Crichtonis",
   "description": "Crichtonis — Core v3 consolidated development playtest for Foundry VTT 14.371.",
-  "version": "0.12.35",
+  "version": "0.12.36",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371",
@@ -589,5 +589,5 @@
   "type": "system",
   "url": "https://github.com/Keltoi69/Project-Comet",
   "manifest": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/system.json",
-  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/crichtonis-0.12.35.zip"
+  "download": "https://raw.githubusercontent.com/Keltoi69/Project-Comet/main/crichtonis-0.12.36.zip"
 }

@@ -1,27 +1,23 @@
-# Crichtonis 0.12.35 — development playtest
+# Crichtonis 0.12.36 — development playtest
 
-Built from 0.12.34 main (42109354183cdde5fb917980f7127e4a0ea5e0fe). All prior source, creation, guided mechanics and art changes retained.
+Built from 0.12.35 main (e56acd6e60531fd4095a802a20ef80b2aa14d9d3).
 
-## Religion artwork
-- Installed every image in the author's religion images.zip: 29 distinct faith/deity/Electronic God subjects plus the separate Pantheon icons illustration. Explicitly mapped supplied Mokshilka.jpeg to canonical Mokshika; no canonical names changed.
-- 30 single-copy, full-frame WebP derivatives at up to 1800 px (quality 85; original JPEG archive retained). Each is linked by a stable managed page ID. 66 native image pages across 62 journals: 30 Pantheons, 33 World Lore, and 3 Core v3 Reference pages. Original journal pages, text and IDs unchanged. The core faith chapters also link their illustrated individual reference journals.
-- data/religion-artwork-provenance.json records original filename, dimensions and SHA-256 hashes for each original and installed asset.
-- WasteMaster Tools → Religion journal artwork now offers Current system illustrations. Preview and confirm the actual imported world journals; no re-import or overwrite of world text is required. Existing custom images, journal ownership and unmanaged pages are preserved. Optional replacement only affects previously managed artwork slots. The tool also supports local images. Separate main pantheon and icon slots are revalidated individually, with exact readback.
-- The offline importer supports supplemental artwork slots, core-reference destinations and persistent installed asset paths. Validate with node tools/validate-religion-artwork.mjs.
-
-## Adventure preparation
-- New WasteMaster Tools → Adventure NPC profile review queue lists pending, stale and reviewed world NPCs and independent token NPCs on the current scene. Linked tokens are deduplicated without conflating independent token profiles.
-- Select the actual profile to review; no automatic profile approval, invented statistics or inferred equipment. The 40 existing numerical profile gates remain for author/WM review. The three private supplements are version-aligned; content is unchanged from 0.12.34.
+## Adventure preparation and encounter integrity
+- All 39 location dossiers (25 Lights in the Deep, 14 Pit of Perdition) now include a location-specific preparation page, with 141 exact local actor, equipment/reference and handout links. Each retains the canonical source and flags numerical review, map review and explicit WM adjudication as appropriate. Existing dossier pages, scene records, maps, actors and art are preserved.
+- Adventure map preparation → Review / import location-specific cast shows exact source Actor status (missing, duplicate, review required, ready or unavailable), including renamed native imports by provenance. Explicitly import one missing NPC or all missing local sources. No automatic placement, new statistics, gear awards or encounter start. Multiple source copies are not silently selected.
+- Encounter staging → Review incomplete group/region receipts: complete independent token sets and single behavior-free Regions may be adopted with an explicit note; empty group receipts may return to draft if retained combatants do not exist, and empty hazard receipts may be retired. Partial/duplicate/mismatched document identities remain blocked pending manual correction. No automatic deletion or recreation.
+- Encounter plan writes compare a stable snapshot and serialize journal persistence; active WM/current-scene guards recheck after dialogs. Release verifies each actual staged token and exactly one matching combatant with finite initiative. Hazard geometry/level and loot document identity are checked before commit.
+- Retains all 30 author-supplied religion illustrations and the 66 managed image pages from 0.12.35. All source NPC numerical profile gates remain in place; no new canon statistics were invented.
 
 ## Validation
-- 38 rebuilt base native compendiums: 2,580 primary, 1,812 embedded, 36 folder records; exact native database parity. All 19 unchanged supplementary packs verified. 57 total packs and 3,719 primary records.
-- 30 asset checksums, 66 managed image pages, and 62 destination journals verified; original pages in all three religion/reference source packs compared exactly to 0.12.34.
-- 46 batches / 376 registered Quench cases. 117 pure passed, zero failed; 259 native/read cases not run. New development35-only plan includes packaged asset resolution, multiple managed art slots, stale replacement, provenance and NPC queue tests.
-- No deployment to a live server or native acceptance test performed.
+- Rebuilt and verified 57 native databases, 3,720 primary records. Base: 38 packs, 2,581 primary, 1,813 embedded and 36 folder records. Private packs: 19; added 39 embedded location pages.
+- All 39 existing scenes unchanged; prior dossier pages exactly preserved; new 141 source links validated. Existing religion artwork byte-for-byte preserved.
+- 47 Quench batches; 387 registered cases; 125 pure passed, zero failed; 262 native/read cases not run. New development36-only plan covers receipt identity, partial evidence, combatant validation, source provenance and a native independent-token fixture. Supplement map plans test all location prep pages.
+- Offline verification only; no live Foundry deployment or acceptance performed.
 
-## Acceptance checklist (Foundry 14.371)
-1. Back up world and system, update Foundry package to version 0.12.35; use matching private supplements.
-2. Browse Pantheons and World Lore compendiums, both faith indexes and Core v3 chapters 114 and 115. Verify illustrations, icon sheet, titles, links and permissions.
-3. In a disposable world, import a faith journal and a deity, preserve a custom text/image page, then open Religion journal artwork → Current system illustrations. Preview, confirm and repeat (expect no duplicated pages). Verify secondary WM cannot run the tool; confirm managed replacement only when intentionally enabled.
-4. Open Adventure NPC profile review queue after importing adventure NPCs and independent tokens; verify pending, stale and reviewed statuses, select and review the intended actor only.
-5. Run development35-only and full/native Quench testing in a disposable world. Quench remains ungated; never use the campaign world for full tests.
+## Acceptance checklist
+1. Install 0.12.36 and matching private supplements; use a disposable world only (Quench remains ungated).
+2. Open a supplemental staging scene, check local cast preparation; import one missing actor and repeat (no duplicates). Verify pending, unavailable and duplicate statuses.
+3. Review newly linked location checklists. Confirm map scale and numerical actor profiles before placement.
+4. Test incomplete staging receipts with intentionally interrupted fixture operations, partial groups, altered identities, inactive/secondary WM and changed scene. Confirm that recovery never creates or deletes documents without separate native action.
+5. Release complete groups and check combatant identities and initiative; test stale plan dialogs and source-linked hazards. Run development36-only, then full testing including supplements, and base-only with supplements disabled.
