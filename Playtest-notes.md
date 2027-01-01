@@ -1,24 +1,27 @@
-# Crichtonis 0.12.34 — development playtest
+# Crichtonis 0.12.35 — development playtest
 
-Built from the author's 0.12.33 main (13d82528f3f324a07f7e9fb98f4dab54d6bb93bb). Numeric versioning, origin changes, portrait picker, kit parsing and creation choice corrections retained.
+Built from 0.12.34 main (42109354183cdde5fb917980f7127e4a0ea5e0fe). All prior source, creation, guided mechanics and art changes retained.
 
-## Changes
-- Religion reference: 29 distinct subjects, 60 exact journal destinations, four nested pantheon folders, and direct cross-links to relevant faiths, corresponding lore and core text. Existing source pages and IDs retained.
-- Artwork: no new religion art; author will supply it in a later build. The catalog in data/religion-artwork.json provides stable IDs. Offline importer: node tools/import-religion-art.mjs --input <directory> previews; --apply writes recognized raster artwork and journal image pages; --replace explicitly replaces managed art. Use --mapping <json> for explicit filename-to-subject mapping. Rebuild native packs with node tools/build-packs.mjs after source import. The WasteMaster Tools Religion journal artwork manager previews and applies to identifiable imported world journals only.
-- Private supplements: source-linked readiness pages for 46 adventure cast members plus two review registers. Existing core gear/creature references included where supported. Forty numerical profile gates remain pending author/WM review; no invented stat blocks, attack profiles or gear awards.
-- NPC profile review: WM can access the review tool from NPC sheets and enter explicitly confirmed skills, stats and source notes.
-- Guided ability transactions: commit checks revalidate active WasteMaster, owned source, exact targets, resource cost/use limits; unresolved staged receipts block replay and can be reconciled manually by WM. Mutation activation and round-use checks tightened.
-- Creation regression coverage for strict item-type and small-gem choice matching, nested kit parsing, and free attribute cap/lock behavior.
+## Religion artwork
+- Installed every image in the author's religion images.zip: 29 distinct faith/deity/Electronic God subjects plus the separate Pantheon icons illustration. Explicitly mapped supplied Mokshilka.jpeg to canonical Mokshika; no canonical names changed.
+- 30 single-copy, full-frame WebP derivatives at up to 1800 px (quality 85; original JPEG archive retained). Each is linked by a stable managed page ID. 66 native image pages across 62 journals: 30 Pantheons, 33 World Lore, and 3 Core v3 Reference pages. Original journal pages, text and IDs unchanged. The core faith chapters also link their illustrated individual reference journals.
+- data/religion-artwork-provenance.json records original filename, dimensions and SHA-256 hashes for each original and installed asset.
+- WasteMaster Tools → Religion journal artwork now offers Current system illustrations. Preview and confirm the actual imported world journals; no re-import or overwrite of world text is required. Existing custom images, journal ownership and unmanaged pages are preserved. Optional replacement only affects previously managed artwork slots. The tool also supports local images. Separate main pantheon and icon slots are revalidated individually, with exact readback.
+- The offline importer supports supplemental artwork slots, core-reference destinations and persistent installed asset paths. Validate with node tools/validate-religion-artwork.mjs.
+
+## Adventure preparation
+- New WasteMaster Tools → Adventure NPC profile review queue lists pending, stale and reviewed world NPCs and independent token NPCs on the current scene. Linked tokens are deduplicated without conflating independent token profiles.
+- Select the actual profile to review; no automatic profile approval, invented statistics or inferred equipment. The 40 existing numerical profile gates remain for author/WM review. The three private supplements are version-aligned; content is unchanged from 0.12.34.
 
 ## Validation
-- All 57 native pack databases rebuilt and checked against 3,718 primary source records. Base: 38 packs, 2,579 primary and 1,742 embedded records, 36 folders. All 39 draft maps verified.
-- 45 batches / 367 registered cases. 110 pure cases passed, zero failed; 257 native/read cases not run. Existing coin and theme tests retained.
-- Offline artwork test verified two image pages added in a temporary fixture, dry run no changes and original source pages exactly preserved.
+- 38 rebuilt base native compendiums: 2,580 primary, 1,812 embedded, 36 folder records; exact native database parity. All 19 unchanged supplementary packs verified. 57 total packs and 3,719 primary records.
+- 30 asset checksums, 66 managed image pages, and 62 destination journals verified; original pages in all three religion/reference source packs compared exactly to 0.12.34.
+- 46 batches / 376 registered Quench cases. 117 pure passed, zero failed; 259 native/read cases not run. New development35-only plan includes packaged asset resolution, multiple managed art slots, stale replacement, provenance and NPC queue tests.
+- No deployment to a live server or native acceptance test performed.
 
 ## Acceptance checklist (Foundry 14.371)
-Use a disposable world only; Quench remains ungated. Install version-matched supplements separately.
-1. Verify system version and native pack opening/import; inspect religion navigation and empty artwork slots (no new images expected).
-2. Run development34-only, then other registered batches including theme, board coin, creation, NPC review, mutation and guided ability reconciliation.
-3. Try primary and secondary WasteMaster, owner/nonowner actors, stale target and round state, and failed resource writes. Reconcile uncertain receipts manually before retry.
-4. Review adventure cast numerical gates; do not stage unreviewed actors as automated combat-ready opponents.
-5. Run the complete native suite in a disposable world, and base-only with optional modules disabled. Do not treat offline checks as native live acceptance.
+1. Back up world and system, update Foundry package to version 0.12.35; use matching private supplements.
+2. Browse Pantheons and World Lore compendiums, both faith indexes and Core v3 chapters 114 and 115. Verify illustrations, icon sheet, titles, links and permissions.
+3. In a disposable world, import a faith journal and a deity, preserve a custom text/image page, then open Religion journal artwork → Current system illustrations. Preview, confirm and repeat (expect no duplicated pages). Verify secondary WM cannot run the tool; confirm managed replacement only when intentionally enabled.
+4. Open Adventure NPC profile review queue after importing adventure NPCs and independent tokens; verify pending, stale and reviewed statuses, select and review the intended actor only.
+5. Run development35-only and full/native Quench testing in a disposable world. Quench remains ungated; never use the campaign world for full tests.
