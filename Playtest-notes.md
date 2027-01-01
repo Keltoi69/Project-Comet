@@ -1,26 +1,21 @@
-# Crichtonis 0.12.40 — dependency and artwork development build
+# Crichtonis 0.12.44 — photorealistic actor artwork
+Target: Foundry VTT 14.371. Development playtest; native acceptance remains outstanding.
 
-Target: Foundry VTT 14.371. This is a development playtest, not a native-runtime acceptance release.
+## Base and artwork
+- Built directly from GitHub main 0.12.43 (f79708ef506c122c2cd90cbe40cb164acff2bfa5); retained both the author's 0.12.42 species local-language prompt, dialog z-index/contrast/select overflow, sidebar contrast and Quench timing repairs and 0.12.43 light-theme heading contrast, native sidebar contrast, deferred dialog bringToFront and wizard lookup repairs.
+- 40 adversary NPCs, 6 companions and 3 vehicles now use 48 unique photorealistic illustrations. All 23 WM templates link to the applicable core profile; Android is explicitly the Automaton Enforcer-derived example, and both Thunderhorse variants share one vehicle illustration.
+- The private adventure supplements separately include 42 newly generated unique illustrations: 14 for Lights in the Deep plus 2 shared core creatures and 2 retained dedicated images; all 28 Pit of Perdition actors. 117 linked generated image pages across encounter references and manuscript journals, including 32 refreshed existing pages. All 90 unique new images have 512px portraits and 256px token textures.
+- Earlier generated assets, the two dedicated Lights actor illustrations, and all 30 author-supplied religion illustrations remain intact. Actor IDs, statistics, mechanics, equipment and source biographies are unchanged.
+- All images are generated provisional playtest artwork; the v3 text and approved rules remain canon. See docs/ART_STYLE_GUIDE.md and docs/NPC_ARTWORK_REGISTER.md. Minor cast appearances are role-based interpretations where text did not specify visual details.
 
-## Refactoring
-- Extracted passive mutation grants and dermal protection into an independent contract. Wound calculations no longer depend on the interactive mutation service.
-- Extracted shared DialogV2 form reading from equipment service; migrated internal callers while retaining legacy named exports.
-- Added a static ESM dependency graph gate; it includes import and re-export edges. All static cycle groups are eliminated from the current module graph.
-- Reopening the creation wizard during kit resolution returns the existing instance rather than re-rendering it or bringing it over a modal.
+## Imported actor review
+- Active WasteMaster → NPC and companion artwork. The preview matches only exact installed compendium IDs. Generic/blank art is eligible; replacement of earlier generated art and linked placed token textures require opt-in. Custom images, unlinked token instances, characters, and mechanical fields are excluded.
+- Confirm the listed changes only after backing up the world. Changed/stale proposals are skipped. This is not an automatic migration and does not guess source identity from names.
 
-## Artwork
-- 18 new unique core adversary illustrations (512px portrait and 256px token); 8 matching WasteMaster templates.
-- 6 unique named Lights in the Deep portraits, from the manuscript's own portrait directions, plus 2 shared core adversary images for identical named profiles. Added 32 linked image pages across the private cast journals and references. Existing Harl Venn and Victory Hall Host art retained.
-- Public and private review registers enumerate missing art. All 30 previously supplied religion illustrations preserved. Generated images are explicitly provisional. The illustrations do not add mechanical or narrative canon.
+## Verification
+- 57 packs / 3,725 primary source IDs; exact LevelDB source parity across base and private supplements. All prior asset files byte-identical. All 90 portrait/token pairs independently verified at 512×512 and 256×256. 93 generated actor records (some share images), 23 templates, 117 adventure image pages verified.
+- 52 Quench batches, 428 registered tests: 152 pure passed, 0 failed, 276 native/read not run. New development44-only plan validates exact source resolution, preservation of custom images, earlier-art opt-in, stale targets, installed assets and native fixture actor/linked token updates.
+- Core-reference, religion artwork, creation catalog, art index, theme contract, ESM graph (179 modules, 751 static edges, no cycles), source identity matrix and JavaScript syntax checks passed.
+- Native Foundry testing was not performed. Run development44-only, development40-only and appearance-only in a disposable Foundry 14.371 world. Confirm actual portraits and tokens, dialog focus/cancel/reopen, compact sheets, theme switches and coin visuals. Quench remains ungated; never run in a campaign world.
 
-## Tests and acceptance
-- Run `node tools/validate-service-dependencies.mjs`, `node tools/validate-theme-contract.mjs`, `node tools/validate-npc-artwork.mjs`, and `node tools/validate-quench-registration.mjs`.
-- Quench development40-only: form and passive mutation contracts; native wizard focus and cancellation, 660px wizard layout, companion tab rail, theme switching on a rendered wizard, installed portrait and token assets.
-- Prior appearance-only plan retains all board coin and theme tests; development39-only retains the previous live-review corrections.
-- Native Foundry verification could not be performed: the previous LAN endpoint refused the build-environment connection and the browser reported certificate common-name mismatch. The local Chromium wrapper lacks its browser binary. The token-setting contract executed in Node, not a live Foundry UI. Native cases remain outstanding.
-- Quench remains ungated by project decision. Use a backed-up, disposable world only. Enable all supplements for the full plan. Verify cancel/reopen/resume of a real kit dialog, all five themes, character/NPC/companion/item sheets at minimum usable size, and imported portraits/tokens.
-- Imported world actors retain their existing art; import updated compendium actors or manually choose supplied artwork. No destructive bulk migration of existing world art.
-
-Private supplements are distributed separately and are not hosted on GitHub. Earlier commits and prior playtest notes remain recoverable.
-
-Build verification: 57 packs / 3,724 primary source IDs; exact LevelDB source parity across base and supplements. 51 Quench batches, 422 registered cases: 148 pure passed, zero failed, 274 native/read not run. All module syntax checks, core-reference, creation-catalog, generated-art and religion-art validation passed.
+Private supplements are distributed separately. Older public commits are recoverable.
