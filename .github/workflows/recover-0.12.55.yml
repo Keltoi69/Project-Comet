@@ -1,0 +1,30 @@
+name: Recover verified development source
+on:
+  push:
+    branches: [development/0.12.55]
+    paths: [.github/workflows/recover-0.12.55.yml]
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: development/0.12.55
+      - name: Verify and recover exact previously published system
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download v0.12.54 --repo "$GITHUB_REPOSITORY" --pattern crichtonis-0.12.54.zip --dir /tmp
+          echo "ba1ccaef4c587342df104be912ad26d8bb7bad4cd0b1c8fab154ebe01755c605  /tmp/crichtonis-0.12.54.zip" | sha256sum -c -
+          unzip -tq /tmp/crichtonis-0.12.54.zip
+          unzip -q /tmp/crichtonis-0.12.54.zip
+          test "$(jq -r .version crichtonis/system.json)" = 0.12.54
+          test ! -d crichtonis/assets/portraits
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f crichtonis
+          git commit -m "Recover exact verified 0.12.54 release source for 0.12.55 development"
+          git push origin HEAD:development/0.12.55
