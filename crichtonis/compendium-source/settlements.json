@@ -1,0 +1,1659 @@
+[
+  {
+    "name": "The Dustwilds",
+    "pages": [
+      {
+        "name": "The Dustwilds",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Dustwilds is a vast and untamed region reminiscent of the Wild West and populated by pioneers. It is home to rugged settlements and individuals who value independence and self-reliance. The Dustwilds are a place of unforgiving heat and little water where Water exceeds the value of TC.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Dustwilds</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.j4lu7oyent3kaypp]{The Dustwilds}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.ba437eee1cb609ac]{The Dustwilds — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "NQIZAVGCKQBO7NX6"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-dustwilds",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "water",
+            "TC",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Water can exceed TC in practical value here.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.d7f720763a2a5ac3",
+              "actorName": "Dustwilds Water Broker",
+              "vendorType": "food-water",
+              "tradeRestrictions": "Water exceeds TC; ration and filter trades common.",
+              "currenciesAccepted": [
+                "water",
+                "TC",
+                "rations",
+                "barter"
+              ],
+              "notes": "Water exceeds TC; ration and filter trades common."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 2,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [
+              "water-scarce"
+            ],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.j4lu7oyent3kaypp"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "region"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Dustwilds"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Dustwilds",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "019076e6ad1da3bf"
+  },
+  {
+    "name": "Kingdom of Johan",
+    "pages": [
+      {
+        "name": "Kingdom of Johan",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Kingdom of Johan is a feudal realm that combines elements of a slightly modernized medieval society with remnants of advanced technology. Ruled by the enigmatic Foo, it boasts a vibrant culture with chivalry, honor, Knights, and a social code of conduct. However, beneath its noble exterior lies a complex web of political intrigue and shifting allegiances.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Kingdom of Johan</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.d4kag2urvl4q4eyd]{Kingdom of Johan}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.6be5868290852693]{Kingdom of Johan — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "Ab7HMNpBMEcl764i"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "kingdom-of-johan",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.ezq2vc3b3afeisw6"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "political territory"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Kingdom of Johan"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Kingdom of Johan",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "d6fe70bc927b4b9f"
+  },
+  {
+    "name": "Ferldar",
+    "pages": [
+      {
+        "name": "Ferldar",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Ferldar, a lawless and anarchic region, is a pot-marked wasteland characterized by arid expanses where tribes of violent Tamer gangs roam freely. United under the leadership of their cunning Tamer King, Rudolph, these unruly groups have loosely united to become a genuine threat to the region. The highways of Ferldar are treacherous, marked by vehicular combat, and dotted with makeshift settlements and black markets, while fortified outposts serve as centers of authority and commerce. In this chaotic land, survival depends on speed, cunning, and the embrace of the wild wasteland lifestyle.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Ferldar</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.y45mw5l5dfemgk6n]{Ferldar}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.2bd135239bd3e0a5]{Ferldar — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "brtWlJ89jcdCwJay"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "ferldar",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.y45mw5l5dfemgk6n"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "region"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Ferldar"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Ferldar",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "0cb39a1dfc3c500d"
+  },
+  {
+    "name": "Toralden",
+    "pages": [
+      {
+        "name": "Toralden",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Home to primary tribes of nomadic wild ones. Toralden is a unique mobile settlement built on the shells of massive migrating tortoises. Home to a hodgepodge of wild ones and the occasional stray stallman looking to trade with them, finding this settlement without aid is in itself a considerable challenge.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Toralden</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.vcneprv5vg6wqc4r]{Toralden}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.8ac3b7f54af01d71]{Toralden — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "ahPH8F6ZF26kT4I8"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "toralden",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.vcneprv5vg6wqc4r"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "mobile settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Toralden"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Toralden",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ccdcb1b1a2ac6276"
+  },
+  {
+    "name": "New Hope Landing",
+    "pages": [
+      {
+        "name": "New Hope Landing",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "New Hope Landing is a settlement that represents the remnants of a Lost society. Refugees from various backgrounds and Oath Sworn work together to explore and reclaim the ruins of a fallen floating island known to them as the Bastion. It is a place where the pursuit of lost knowledge and magical artifacts intertwines with the hope of rebuilding the mythic community they have so long desired.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> New Hope Landing</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.amiogk2ct7nyqrft]{New Hope Landing}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.19006aaf0c0d6b6b]{New Hope Landing — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "YMw0ZCzN5kqe5ePc"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "new-hope-landing",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.amiogk2ct7nyqrft"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "New Hope Landing"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "New Hope Landing",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "0d393906e0957cfc"
+  },
+  {
+    "name": "Deepski",
+    "pages": [
+      {
+        "name": "Deepski",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Deepski is a mining camp amid towering mountains, home to humans and mutants. These inhabitants share a common ancestor who passed various forms of medical dwarfism to the entire native population. Deepski thrives on extracting valuable resources from the earth, but the isolation and challenging terrain make it a place of resilience and hardship.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Deepski</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.h3xj67m5l2oa6q7m]{Deepski}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.fe8196daaf1a5747]{Deepski — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "aU92hh55MySYGc5A"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "deepski",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.h3xj67m5l2oa6q7m"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "mining settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Deepski"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Deepski",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "112c31c27d1201e3"
+  },
+  {
+    "name": "The Greenbelt",
+    "pages": [
+      {
+        "name": "The Greenbelt",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Greenbelt consists of agricultural and naturalist settlements nestled in fertile glacial valleys. These communities prioritize sustainable living and coexistence with nature. The Greenbelt is a place of lush landscapes where people work together to harness the land's bounty and protect it from wasteland threats.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Greenbelt</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.aym5bi5chhqu7ueh]{The Greenbelt}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.795ea6beaac855ba]{The Greenbelt — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "SuPiJMF6Y1GHdEV3"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-greenbelt",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.354842a761b85340",
+              "actorName": "Greenbelt Bio-Market Grower",
+              "vendorType": "food-water",
+              "tradeRestrictions": "Agricultural goods, seed stock, poultices, and naturalist services.",
+              "currenciesAccepted": [
+                "rations",
+                "water",
+                "barter",
+                "TC"
+              ],
+              "notes": "Agricultural goods, seed stock, poultices, and naturalist services."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.aym5bi5chhqu7ueh"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "region of settlements"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Greenbelt"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Greenbelt",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "fd72e68f716cd2c2"
+  },
+  {
+    "name": "MacPhersons Refuge",
+    "pages": [
+      {
+        "name": "MacPhersons Refuge",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Located on a southeastern peninsula of the New World, it is primarily inhabited by hyper-capitalist human survivors focused on farming, scavenging, and trade. They rely on the submerged ruin of \"The Sink\" for valuable materials, making the settlement a magnet for travelers and resource-seekers.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MacPhersons Refuge</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.afdddqsc6ghdqrvw]{MacPhersons Refuge}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.f88f7228d1f84d50]{MacPhersons Refuge — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "dqTmpa6K1cLGX6uC"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "macphersons-refuge",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.93345186a2075a0e",
+              "actorName": "MacPhersons Sink Salvage Factor",
+              "vendorType": "scavenger",
+              "tradeRestrictions": "Sink salvage broker with farm and submerged ruin trade contacts.",
+              "currenciesAccepted": [
+                "TC",
+                "water",
+                "rations",
+                "barter"
+              ],
+              "notes": "Sink salvage broker with farm and submerged ruin trade contacts."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.afdddqsc6ghdqrvw"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MacPhersons Refuge"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MacPhersons Refuge",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "e050ebeb0bef5502"
+  },
+  {
+    "name": "The Scar",
+    "pages": [
+      {
+        "name": "The Scar",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Scar is a massive canyon and fault line that separates the DarkLands, a region of swamps, from the rest of the world. This hazardous area is patrolled and controlled by the Trade Clans, who have established a neutral zone called Trade Towne. Here, weapons are confiscated, and a police state maintains order, allowing safe trade and negotiations.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Scar</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.xwcwacbveegfi46e]{The Scar}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.68969dba9a1693f3]{The Scar — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "61JsYBzArlxQ7EE4"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-scar",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "Trade Towne confiscates weapons and enforces neutral trade.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.f9691e0f8c5e22af",
+              "actorName": "Trade Towne Neutral Appraiser",
+              "vendorType": "relic-broker",
+              "tradeRestrictions": "Police-state neutral exchange; weapons checked, relics inspected.",
+              "currenciesAccepted": [
+                "TC",
+                "water",
+                "rations",
+                "barter"
+              ],
+              "notes": "Police-state neutral exchange; weapons checked, relics inspected."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.xwcwacbveegfi46e"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "region / trade zone"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Scar"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Scar",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "8268eb49e524604c"
+  },
+  {
+    "name": "Cutburg",
+    "pages": [
+      {
+        "name": "Cutburg",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Cutburg is a settlement inhabited by a degenerate slaver community. They have established their domain as a hub of vice and sin, where gladiatorial contests are held for entertainment. Cutburg is where cruelty reigns; its leaders exploit the weak and vulnerable for profit, and anything goes.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Cutburg</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.wflgal6d5xtezswo]{Cutburg}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.8bf555dbe9a12e9f]{Cutburg — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "Zflxf1T8hX0go0wc"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "cutburg",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "Black-market and slaver trade; WM adjudication required.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.0b7935d865615d5d",
+              "actorName": "Cutburg Black Market Surgeon",
+              "vendorType": "black-market",
+              "tradeRestrictions": "Cruel service market with gladiator medicine and forbidden augment work.",
+              "currenciesAccepted": [
+                "TC",
+                "nibs",
+                "barter"
+              ],
+              "notes": "Cruel service market with gladiator medicine and forbidden augment work."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.wflgal6d5xtezswo"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Cutburg"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Cutburg",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "088eef8353a4bf0f"
+  },
+  {
+    "name": "Bounties Peril",
+    "pages": [
+      {
+        "name": "Bounties Peril",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Bounties Peril is a bustling trade settlement frequented by privateers, mercenaries, and outright pirates. It is a haven for those seeking adventure and fortune on the high seas. The settlement is a melting pot of diverse and often morally ambiguous characters, making it a place where alliances shift like the tides.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Bounties Peril</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.ei3wc46scf3dqg4h]{Bounties Peril}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.0bf89008aa3d20d2]{Bounties Peril — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "kpoy0kuwv0RDbPzI"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "bounties-peril",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.fe07f17a775654f4",
+              "actorName": "Bounties Peril Dockside Quartermaster",
+              "vendorType": "caravan",
+              "tradeRestrictions": "Pirate/privateer supply, repair contracts, and shipboard stores.",
+              "currenciesAccepted": [
+                "TC",
+                "water",
+                "rations",
+                "nibs",
+                "barter"
+              ],
+              "notes": "Pirate/privateer supply, repair contracts, and shipboard stores."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.ei3wc46scf3dqg4h"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "port settlement"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Bounties Peril"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Bounties Peril",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "d3565c833f8ffb05"
+  },
+  {
+    "name": "The Whispering Roots",
+    "pages": [
+      {
+        "name": "The Whispering Roots",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Whispering Roots is a sprawling city built within and atop massive mutated trees and plants. The oldest and largest group of Squamch, a sentient plant-based species, rules it. The city is a place of natural wonder and communal living, where the Squamch maintain a deep connection with the surrounding flora.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Whispering Roots</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.l5b5a3i5puxosigy]{The Whispering Roots}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.fc5f6dc37a756fde]{The Whispering Roots — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "YWdNJ6fwz1QZL73r"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-whispering-roots",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Squamch",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.l5b5a3i5puxosigy"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "city"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Whispering Roots"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Whispering Roots",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "c945febf9ccaeeb1"
+  },
+  {
+    "name": "The Trade Tribes",
+    "pages": [
+      {
+        "name": "The Trade Tribes",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Overview: The Trade Tribes are a loose coalition of nomadic clans and settlements that specialize in trade, commerce, and resource acquisition. Their caravans traverse the wastelands, connecting remote communities and acting as intermediaries between factions. Culture: The Trade Tribes have a diverse and eclectic culture, with members drawn from various backgrounds and species. They are known for their adaptability, resourcefulness, and keen sense of negotiation. Goals: The primary goal of the Trade Tribes is to amass wealth, forge alliances, and maintain their position as essential intermediaries in the post-apocalyptic world. They seek to thrive amidst the chaos by facilitating trade and cooperation. Relations: The Trade Tribes are generally well-received by other factions due to their indispensable role in connecting isolated communities. They pride themselves on being neutral and unbiased in their dealings.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Trade Tribes</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> factions of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.ag2nrqllyojcu2bs]{The Trade Tribes}</li><li>@UUID[Compendium.crichtonis.crichtonis-settlement-management.JournalEntry.ea7eef8c462d0a74]{The Trade Tribes — Settlement management reference}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "dKRhFI1qss71fEga"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-trade-tribes",
+        "settlement": {
+          "enabled": true,
+          "settlementLanguage": "Trade Talk",
+          "currenciesAccepted": [
+            "TC",
+            "water",
+            "rations",
+            "barter"
+          ],
+          "tradeRestrictions": "WM-adjudicated local restrictions.",
+          "barterNotes": "Use local scarcity and faction posture.",
+          "vendorList": [
+            {
+              "actorUuid": "Compendium.crichtonis.crichtonis-example-vendors.f9691e0f8c5e22af",
+              "actorName": "Trade Towne Neutral Appraiser",
+              "vendorType": "relic-broker",
+              "tradeRestrictions": "Police-state neutral exchange; weapons checked, relics inspected.",
+              "currenciesAccepted": [
+                "TC",
+                "water",
+                "rations",
+                "barter"
+              ],
+              "notes": "Police-state neutral exchange; weapons checked, relics inspected."
+            }
+          ],
+          "currencyProfile": {
+            "tcWeight": 1,
+            "waterWeight": 1,
+            "rationsWeight": 1,
+            "plumesWeight": 1,
+            "nibsWeight": 1,
+            "scarcityTags": [],
+            "notes": ""
+          },
+          "brokenVendorLinks": [],
+          "availableServices": "WM-defined services based on settlement role.",
+          "securityNotes": "",
+          "lawNotes": "",
+          "factionControl": "",
+          "playerNotes": "",
+          "wmNotes": "",
+          "linkedGazetteerUuid": "Compendium.crichtonis.crichtonis-gazetteer.ag2nrqllyojcu2bs"
+        },
+        "dedicatedSettlementPack": true,
+        "cometLocationClass": "coalition"
+      },
+      "core": {
+        "sheetClass": "crichtonis.CrichtonisSettlementJournalSheet"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Trade Tribes"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Trade Tribes",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "99146410b08af822"
+  },
+  {
+    "_id": "e899d55a7fd75e02",
+    "name": "Settlements, Regions and Ruins — Location Index",
+    "ownership": {
+      "default": 2
+    },
+    "flags": {
+      "crichtonis": {
+        "cometLocationIndex": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "eb3a1456f89039f7",
+        "name": "Location Index",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Locations differ in scope. Use a settlement management record only for an actual place or group requiring WasteMaster management; a city ruin is not automatically a functioning settlement.</p><h3>Settlements and regional references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.019076e6ad1da3bf]{The Dustwilds} — region</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d6fe70bc927b4b9f]{Kingdom of Johan} — political territory</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0cb39a1dfc3c500d]{Ferldar} — region</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.ccdcb1b1a2ac6276]{Toralden} — mobile settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0d393906e0957cfc]{New Hope Landing} — settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.112c31c27d1201e3]{Deepski} — mining settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.fd72e68f716cd2c2]{The Greenbelt} — region of settlements</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e050ebeb0bef5502]{MacPhersons Refuge} — settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.8268eb49e524604c]{The Scar} — region / trade zone</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.088eef8353a4bf0f]{Cutburg} — settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d3565c833f8ffb05]{Bounties Peril} — port settlement</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.c945febf9ccaeeb1]{The Whispering Roots} — city</li><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.99146410b08af822]{The Trade Tribes} — coalition</li></ul><h3>Other gazetteer locations</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.tbq6iavl3dtk2mbv]{MegaCity of Elysium Prime} — protected city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.ztaayq6opxl3uyhg]{MegaCity of Zenithopolis} — submerged city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.aml4yphdfkpyzy6o]{MegaCity of Aetheria Prime} — overgrown city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.a5ld5psmmbphj4vf]{MegaCity of Serenopolis} — irradiated city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.swp4sxhqbjcz5ncq]{MegaCity of Lumina} — contested city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.tb4mrio7plyq6rmw]{MegaCity of Zenovia} — AI city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.wudre32fmxdpeq57]{Mega /Domed City, Horizonopolis} — swamp city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.hn7zxrhbsxcslos3]{MegaCity, The Sink} — submerged city ruin</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.yelq2nmaokdht7cd]{Mega /Domed City, NeoVista} — inhabited domed city</li><li>@UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.szfatqeleibmdlwu]{DarkLands} — region</li></ul><h3>Factions</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.a42fd558c1b93b80]{Oath Sworn of the Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.41a8223d49cc7dc8]{The Kingdom of Johan}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c5cf9befc5ff2d33]{The Trade Tribes}</li></ul>"
+        }
+      }
+    ]
+  }
+]

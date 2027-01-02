@@ -1,0 +1,1210 @@
+import {canSpendFreeAttributePoint} from '../services/comet-creation-choice-contract.mjs';
+import {sheetAction} from '../utils/comet-sheet-action.mjs';
+import {safeMediaPath} from '../utils/comet-safe-markup.mjs';
+import {actorLanguageMirrorNames} from '../data/comet-actor-languages.mjs';
+import {occupationFeatures} from '../data/v3-occupation-contract.mjs';
+import {addSkillExamples} from '../data/comet-skill-examples.mjs';
+import {ensureCrichtonisData} from '../utils/data-loader.mjs';
+const { HandlebarsApplicationMixin } = foundry.applications.api;
+import { syncCrichtonisCreationGuide, closeCrichtonisCreationGuide } from './creation-guide.mjs';
+import { creationChoiceEffectiveType as wizardChoiceEffectiveType, creationChoiceKey, choiceSourceKey, normalizeHierarchicalChoiceKey } from '../utils/creation-choice-normalizer.mjs';
+
+const WIZARD_INSTANCES = new Map();
+const ATTRIBUTE_ORDER = ["mind", "power", "resistance", "precision", "tact"];
+
+function roleValue(user) {
+  return Number(user?.role ?? 0);
+}
+
+function roleName(user) {
+  const roles = CONST?.USER_ROLES ?? {};
+  const value = roleValue(user);
+  if (value >= Number(roles.GAMEMASTER ?? 4)) return 'Gamemaster';
+  if (value >= Number(roles.ASSISTANT ?? roles.ASSISTANT_GAMEMASTER ?? 3)) return 'Assistant WM';
+  if (value >= Number(roles.TRUSTED ?? 2)) return 'Trusted Player';
+  if (value >= Number(roles.PLAYER ?? 1)) return 'Player';
+  return 'User';
+}
+
+function canManagePlayerAssignments(user = game.user) {
+  const roles = CONST?.USER_ROLES ?? {};
+  const assistantRole = Number(roles.ASSISTANT ?? roles.ASSISTANT_GAMEMASTER ?? 3);
+  return !!user?.isGM || roleValue(user) >= assistantRole;
+}
+
+function selectedPlayerUserIdForActor(actor) {
+  const flagged = String(actor?.getFlag?.('crichtonis', 'assignedPlayerUserId') ?? actor?.flags?.crichtonis?.assignedPlayerUserId ?? '').trim();
+  if (flagged && game.users?.get?.(flagged)) return flagged;
+  const playerName = String(actor?.system?.player ?? '').trim().toLowerCase();
+  if (!playerName) return '';
+  const matched = Array.from(game.users ?? []).find(user => String(user?.name ?? '').trim().toLowerCase() === playerName);
+  return matched?.id || '';
+}
+
+function playerAssignmentOptions(actor) {
+  const selected = selectedPlayerUserIdForActor(actor);
+  return Array.from(game.users ?? [])
+    .filter(user => user?.id && roleValue(user) >= Number(CONST?.USER_ROLES?.PLAYER ?? 1))
+    .sort((a, b) => String(a.name || '').localeCompare(String(b.name || '')))
+    .map(user => ({
+      id: user.id,
+      name: user.name || user.id,
+      role: roleName(user),
+      active: !!user.active,
+      selected: user.id === selected
+    }));
+}
+
+import { WIZARD_STEP_ORDER, furthestWizardStep, wizardStepReachable } from '../data/comet-wizard-progress.mjs';
+const DEFAULT_PORTRAIT='systems/crichtonis/assets/icons/defaults/player-characters/character.svg';
+const isCustomPortrait=img=>!!safeMediaPath(img)&&!['icons/svg/mystery-man.svg','icons/svg/mystery-man-black.svg',DEFAULT_PORTRAIT,'systems/crichtonis/assets/icons/defaults/player-characters/player_characters.svg','systems/crichtonis/assets/icons/defaults/item-generic.svg'].includes(img);
+
+function optionLabel(entry, kind, selectedSociety = "") {
+  if (!entry) return "";
+  if (kind === "occupation") {
+    const left = entry.variant || entry.family || selectedSociety || "General";
+    return `${left} - ${entry.name}`;
+  }
+  return entry.name || "";
+}
+
+function previewForEntry(entry, fallbackTitle) {
+  if (!entry) return null;
+  return {
+    title: entry.name || fallbackTitle,
+    description: entry.description || "",
+    stats: entry.stats || entry.statsText || "",
+    kit: entry.kit || entry.kitText || "",
+    family: entry.family || "",
+    variant: entry.variant || "",
+    keyAttributes: entry.keyAttributes || "",
+    commonSociety: entry.commonSociety || "",
+    limitations: entry.limitations || ""
+  };
+}
+
+function buildInstructions(step) {
+  const common = [
+    "Use Next to advance through the builder one step at a time; future steps stay locked until the current step is complete.",
+    "Changing species, society, background, or occupation requires the origin packages to be applied again before the build can continue.",
+    "Finalize is only available from the Review step after all required selections, kit choices, and free stat points are complete."
+  ];
+  const byStep = {
+    identity: ["Enter the character name first, then add portrait, player, faction, and community work details.", "Power remains a normal trait that can be bought during the Stats step. Dynamic Power and Corruption are tracked separately and come from selected packages, traits, and kit items."],
+    origins: ["Choose a species, society, background, and occupation before leaving this step.", "Next applies those packages, resets stale kit results, and opens any required kit-choice prompts."],
+    kits: ["Proceed through each pending kit choice generated by species, society, background, and occupation packages.", "Each kit choice is staged first; after the final kit choice, all selections are applied together and the wizard moves to Stats."],
+    stats: ["Apply every package-granted trait point in its assigned trait, then spend every free stat point before continuing.", "Attribute caps and locks shown below each stat come directly from package text when present."],
+    story: ["Write the character backstory, confirm the portrait, and review any optional WasteMaster story kit notes.", "The core rules call for a short backstory, an image, and any story-specific kit the WasteMaster provides before play begins."],
+    review: ["Review all warnings and blockers before finalizing.", "Finalizing closes the builder and opens the finished actor sheet for normal play."]
+  };
+  return [...common, ...(byStep[step] || [])];
+}
+
+function buildTrack(value, max = 12) {
+  const numeric = Number(value || 0);
+  return Array.from({ length: max }, (_, i) => ({ value: i + 1, filled: i < numeric }));
+}
+
+function statGrantRemainingTotal(granted = {}, spent = {}) {
+  return ATTRIBUTE_ORDER.reduce((sum, key) => sum + Math.max(0, Number(granted?.[key] || 0) - Number(spent?.[key] || 0)), 0);
+}
+
+
+
+function isWizardOutstandingChoice(choice) {
+  const type = wizardChoiceEffectiveType(choice);
+  return type !== 'attribute' && type !== 'mark';
+}
+
+function decoratedPendingKitChoices(actor) {
+  if (actor?.isCreationKitResolutionComplete?.()) return [];
+  return (actor?.system?.creation?.pendingChoices ?? [])
+    .map((choice, index) => ({ ...choice, choiceIndex: index, effectiveType: wizardChoiceEffectiveType(choice) }))
+    .filter(isWizardOutstandingChoice);
+}
+
+function deferredStatChoiceCount(actor) {
+  return (actor?.system?.creation?.pendingChoices ?? []).filter(choice => wizardChoiceEffectiveType(choice) === 'attribute').length;
+}
+
+function wizardChoiceSignature(choice) {
+  return [
+    choiceSourceKey(choice),
+    wizardChoiceEffectiveType(choice),
+    String(choice?.text || choice?.name || '').trim().toLowerCase(),
+    String(choice?.type || '').trim().toLowerCase()
+  ].join('|');
+}
+
+function shadowEntryForChoice(choice, index) {
+  return {
+    index,
+    key: creationChoiceKey(choice),
+    sourceKey: choiceSourceKey(choice),
+    signature: wizardChoiceSignature(choice),
+    text: String(choice?.text || choice?.name || '').trim()
+  };
+}
+
+function currentOutstandingChoiceEntries(actor) {
+  return (actor?.system?.creation?.pendingChoices ?? [])
+    .map((choice, index) => ({ choice, index }))
+    .filter(entry => isWizardOutstandingChoice(entry.choice));
+}
+
+function originGroups(data) {
+  const origins = data?.origins ?? {};
+  return {
+    species: origins.species ?? [],
+    societies: origins.societies ?? [],
+    backgrounds: origins.backgrounds ?? [],
+    occupations: origins.occupations ?? []
+  };
+}
+
+export function getCrichtonisCreationWizard(actor) {
+  return actor ? WIZARD_INSTANCES.get(actor.uuid) ?? null : null;
+}
+
+function wizardIdForActor(actor) {
+  const raw = String(actor?.id || actor?.uuid || foundry.utils.randomID());
+  return `crichtonis-creation-wizard-${raw.replace(/[^A-Za-z0-9_-]/g, '-')}`;
+}
+
+function safelyBringWizardToFront(app) {
+  if (!app?.rendered || !app?.element || app._choiceResolutionGuard?.promise || document.querySelector("dialog:modal")) return;
+  try {
+    app.bringToFront?.();
+  } catch (err) {
+    console.warn('Crichtonis | Could not bring creation wizard to front.', err);
+  }
+}
+
+export function openCrichtonisCreationWizard(actor, { force = false, sourceSheet = null } = {}) {
+  if (!actor) return null;
+  if(actor.getFlag?.('crichtonis','creationWorkflow')!=='wizard')Promise.resolve(actor.setFlag?.('crichtonis', 'creationWorkflow', 'wizard')).catch(err => console.warn('Crichtonis | Could not mark actor for wizard creation workflow.', err));
+  const existing = getCrichtonisCreationWizard(actor);
+  if (existing && !force) {
+    // A kit resolution owns its native modal until completion or cancellation.
+    // Reopening the builder during that interval must not replace its DOM or raise it.
+    if (existing._choiceResolutionGuard?.promise) return existing;
+    existing._crichtonisRenderPromise = Promise.resolve(existing.render({force:true})).then(() => {
+      safelyBringWizardToFront(existing);
+      return existing;
+    }).catch(err => {
+      console.error('Crichtonis | Creation wizard failed to re-render.', err);
+      ui.notifications?.error?.('Crichtonis creation wizard failed to render. Check the console for details.');
+    });
+    return existing;
+  }
+  if (existing) existing.close({ force: true });
+  const app = new CrichtonisCreationWizard({ actor, id: wizardIdForActor(actor) });
+  WIZARD_INSTANCES.set(actor.uuid, app);
+  app._crichtonisRenderPromise = Promise.resolve(app.render({force:true})).catch(err => {
+    console.error('Crichtonis | Creation wizard failed to render.', err);
+    WIZARD_INSTANCES.delete(actor.uuid);
+    ui.notifications?.error?.('Crichtonis creation wizard failed to render. Check the console for details.');
+  });
+  if (sourceSheet && sourceSheet !== app) {
+    app._crichtonisRenderPromise.finally(() => {
+      window.setTimeout(() => {
+        try {
+          if (actor.getFlag?.('crichtonis','creationWorkflow')==='wizard' && sourceSheet.rendered && (app.rendered || app.element?.isConnected)) sourceSheet.close({ force: true });
+        } catch (err) {
+          console.warn('Crichtonis | Could not close temporary creation fallback sheet.', err);
+        }
+      }, 0);
+    });
+  }
+  return app;
+}
+
+export class CrichtonisCreationWizard extends HandlebarsApplicationMixin(foundry.applications.api.ApplicationV2) {
+  constructor(options = {}) {
+    super(options);
+    this.actor = options.actor;
+    this._step = WIZARD_STEP_ORDER.includes(this.actor?.system?.creation?.step)?this.actor.system.creation.step:'identity';
+    this._furthestStep=furthestWizardStep(this._step,this.actor?.system?.creation?.furthestStep);
+    this._backgroundSyncGuard = { timer: null, inProgress: false };
+    this._kitPromptGuard = { scheduled: false, timer: null };
+    this._choiceResolutionGuard = { promise: null, shadowQueue: [] };
+    this._stepAdvanceGuard = { inProgress: false };
+    this._originApplyGuard = { promise: null };
+    this._moveToKitsGuard = { inProgress: false };
+    this._scrollLayoutGuard = { observer: null };
+  }
+
+  static DEFAULT_OPTIONS = foundry.utils.mergeObject(super.DEFAULT_OPTIONS ?? {}, {
+    id: 'crichtonis-creation-wizard',
+    classes: ['crichtonis', 'sheet', 'creation-wizard-app'],
+    tag: 'section',
+    position: { width: 980, height: 840 },
+    window: { title: 'Crichtonis Character Creation Wizard', resizable: true },
+    form: { submitOnChange: false, closeOnSubmit: false }
+  });
+
+  static PARTS = {
+    form: {
+      template: 'systems/crichtonis/templates/actor/creation-wizard.hbs',
+      root: true,
+      scrollable: ['.cric-wizard__body', '.cric-wizard__sidebar', '.cric-wizard__main', '.cric-wizard__panel.is-active']
+    }
+  };
+
+  async _prepareContext(options) {
+    const context = await super._prepareContext(options);
+    await ensureCrichtonisData();
+    if ((this._step === 'stats' || this._step === 'review') && !this._contextStatSyncInProgress) {
+      this._contextStatSyncInProgress = true;
+      try {
+        await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+      } finally {
+        this._contextStatSyncInProgress = false;
+      }
+    }
+    const data = game.crichtonis?.data ?? {};
+    const groups = originGroups(data);
+    const system = this.actor.system ?? {};
+    const warnings = this.actor.getBuildWarnings?.() ?? [];
+    const finalizationBlockers = this.#collectFinalizationBlockers();
+    const selectedSociety = system.society || '';
+    const selectedSocietyVariant = ({
+      'The Lost': 'The Lost',
+      'The Degenerates': 'The Degenerates',
+      'The Survivalists': 'The Middleway',
+      'The Prime Ones': 'The Middleway',
+      'The Wild Ones': 'The Middleway'
+    })[selectedSociety] ?? '';
+    const occupationOptions = (groups.occupations ?? []).filter(entry => !selectedSocietyVariant || !entry.variant || entry.variant === selectedSocietyVariant);
+    const selectedSpecies = (groups.species ?? []).find(entry => entry.name === system.species);
+    const selectedSocietyEntry = (groups.societies ?? []).find(entry => entry.name === system.society);
+    const selectedBackground = (groups.backgrounds ?? []).find(entry => entry.name === system.background);
+    const selectedOccupation = (groups.occupations ?? []).find(entry => entry.name === system.occupation);
+    const kitItemEntries = this.actor.items
+      .filter(item => item.flags?.crichtonis?.fromKit || item.flags?.crichtonis?.resolvedChoice || item.flags?.crichtonis?.progressionPackage || item.flags?.crichtonis?.progressionLinkedItem)
+      .map(item => ({ name: item.name, type: item.type, quantity: item.system?.quantity ?? 1, source: item.system?.notes || item.flags?.crichtonis?.progressionSourceName || '' }))
+      .sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    const kitGrantEntries = Array.from(new Set(system.creation?.appliedKitGrantSummary ?? [])).filter(Boolean).sort();
+    const resolvedChoiceEntries = Array.from(new Set(system.creation?.resolvedKitChoiceSummary ?? [])).filter(Boolean).sort();
+    const currency = system.resources?.currency ?? {};
+    const resourceEntries = [
+      `${Number(currency.tc ?? system.resources?.tc ?? 0)} TC`,
+      `${Number(currency.plumes ?? 0)} plumes`,
+      `${Number(currency.nibs ?? 0)} nibs`,
+      `${Number(system.resources?.rations ?? 0)} rations`,
+      `${Number(system.resources?.water ?? 0)} water`
+    ];
+    const currentStepIndex = Math.max(0, WIZARD_STEP_ORDER.indexOf(this._step));
+    if (this._step!=='review') this._reviewPreview=false;
+    if (!this._reviewPreview) this._furthestStep=furthestWizardStep(this._step,this._furthestStep);
+    const reachedIndex=WIZARD_STEP_ORDER.indexOf(this._furthestStep);
+    const stepLabels = { identity: 'Identity', origins: 'Origins', kits: 'Kits', stats: 'Stats', story: 'Backstory & Image', review: 'Review' };
+    const currentStepBlockers = this.#collectCurrentStepBlockers();
+    const currentStepNeedsAttention = currentStepBlockers.length > 0;
+    const currentStepCanAdvance = this._step !== 'review' && !this.#collectAdvanceBlockers(this._step).length;
+    const appliedSelections = this.actor.getFlag?.('crichtonis', 'creationAppliedSelections') ?? {};
+    const canAssignPlayer = canManagePlayerAssignments(game.user);
+    const canManageStoryKit = canManagePlayerAssignments(game.user);
+    const playerOptions = playerAssignmentOptions(this.actor);
+    const pendingKitChoices = decoratedPendingKitChoices(this.actor);
+    const statChoiceCount = deferredStatChoiceCount(this.actor);
+    const grantedStatPoints = this.actor.effectiveCreationGrantedStatPoints?.() ?? system.creation?.grantedStatPoints ?? {};
+    const spentGrantedStatPoints = this.actor.effectiveCreationSpentGrantedStatPoints?.(grantedStatPoints) ?? system.creation?.spentGrantedStatPoints ?? {};
+    const grantedStatRemainingTotal = statGrantRemainingTotal(grantedStatPoints, spentGrantedStatPoints);
+    const packageGrantTotal = ATTRIBUTE_ORDER.reduce((sum, key) => sum + Math.max(0, Number(grantedStatPoints?.[key] || 0)), 0);
+    const spentStatPointCount = Object.values(system.creation?.spentStatPoints ?? {}).reduce((sum, value) => sum + Math.max(0, Number(value || 0)), 0);
+    const earnedFreeStatPoints = Number(system.creation?.earnedFreeStatPoints || 0);
+    const freeStatPointsRemaining = Math.max(0, Number(system.creation?.freeStatPoints ?? (earnedFreeStatPoints - spentStatPointCount)));
+    const contextualFreeStatNote = grantedStatRemainingTotal > 0
+      ? `${grantedStatRemainingTotal} fixed package-granted attribute point(s) remain to be assigned.`
+      : freeStatPointsRemaining > 0
+        ? `${freeStatPointsRemaining} free attribute point(s) remain available.`
+        : packageGrantTotal > 0
+          ? 'Fixed package trait grants have been applied automatically.'
+          : '';
+    const skillPointTotal = this.actor.creationSkillPointTotal?.() ?? (system.skills ?? []).reduce((sum, skill) => sum + Math.max(0, Math.min(3, Number(skill.rank || 0))), 0);
+    const skillPointRemaining = Math.max(0, 10 - skillPointTotal);
+    const skillSuggestions = this.actor.suggestCreationSkills?.() ?? [];
+    const biographyText = String(system.biography ?? '');
+    const hasBiography = biographyText.replace(/<[^>]*>/g, '').trim().length > 0;
+    const storyKit = this.actor.getFlag?.('crichtonis', 'wastemasterStoryKit') ?? {};
+    const storyKitAssigned = !!(storyKit?.name || storyKit?.notes || storyKit?.items?.length);
+    const hasCustomImage=isCustomPortrait(this.actor.img);
+    const portraitSrc=safeMediaPath(this.actor.img)||DEFAULT_PORTRAIT;
+    return {
+      ...context,
+      actor: this.actor,
+      portraitSrc,
+      system,
+      document: this.actor,
+      cricData: data,
+      buildWarnings: warnings,
+      creationFinalized: !!system.creation?.finalized,
+      currentStep: this._step,
+      wizardSteps: WIZARD_STEP_ORDER.map((id, index) => ({
+        id,
+        label: stepLabels[id] || id,
+        active: id === this._step,
+        locked: id !== 'review' && index > reachedIndex,
+        complete: index < reachedIndex
+      })),
+      wizardInstructions: buildInstructions(this._step),
+      currentStepLabel: stepLabels[this._step] || this._step,
+      currentStepBlockers,
+      currentStepNeedsAttention,
+      currentStepCanAdvance,
+      isReviewStep: this._step === 'review',
+      appliedSelections,
+      canAssignPlayer,
+      playerOptions,
+      selectedPlayerUserId: selectedPlayerUserIdForActor(this.actor),
+      selectedPackagesNeedApply: this.#selectedPackagesNeedApply(),
+      speciesOptions: (groups.species ?? []).map(entry => ({ ...entry, label: optionLabel(entry, 'species', selectedSociety) })),
+      societyOptions: (groups.societies ?? []).map(entry => ({ ...entry, label: optionLabel(entry, 'society', selectedSociety) })),
+      backgroundOptions: (groups.backgrounds ?? []).map(entry => ({ ...entry, label: optionLabel(entry, 'background', selectedSociety) })),
+      occupationOptions: occupationOptions.map(entry => ({ ...entry, label: optionLabel(entry, 'occupation', selectedSociety) })),
+      selectedSpeciesPreview: previewForEntry(selectedSpecies, 'Species'),
+      selectedSocietyPreview: previewForEntry(selectedSocietyEntry, 'Society'),
+      selectedBackgroundPreview: previewForEntry(selectedBackground, 'Background'),
+      selectedOccupationPreview: previewForEntry(selectedOccupation, 'Occupation'),
+      occupationalFeatures: occupationFeatures(selectedOccupation?.name),
+      languageEntries: this.actor.knownLanguageNames?.() ?? actorLanguageMirrorNames(system.languages),
+      kitItemEntries,
+      kitGrantEntries,
+      resolvedChoiceEntries,
+      resourceEntries,
+      attributeEntries: ATTRIBUTE_ORDER.map(key => {
+        const value = Number(system.attributes?.[key] ?? 0);
+        const delta = value - 3;
+        const grantTotal = Math.max(0, Number(grantedStatPoints?.[key] || 0));
+        const grantSpent = Math.max(0, Math.min(grantTotal, Number(spentGrantedStatPoints?.[key] || 0)));
+        const grantRemaining = Math.max(0, grantTotal - grantSpent);
+        const lock = system.creation?.attributeLocks?.[key] ?? -1;
+        const cap = system.creation?.attributeCaps?.[key] ?? -1;
+        return {
+          key,
+          label: key.charAt(0).toUpperCase() + key.slice(1),
+          value,
+          delta,
+          deltaLabel: delta > 0 ? `+${delta}` : `${delta}`,
+          hasDelta: delta !== 0,
+          grantTotal,
+          grantSpent,
+          grantRemaining,
+          hasGrantPool: grantTotal > 0,
+          freeSpent: Math.max(0, Number(system.creation?.spentStatPoints?.[key] || 0)),
+          lock,
+          cap,
+          canSpendFreePoint: canSpendFreeAttributePoint(freeStatPointsRemaining,lock,cap,value)
+        };
+      }),
+      powerTrack: buildTrack(system.resources?.dynamicPower ?? system.resources?.power ?? 0),
+      corruptionTrack: buildTrack(Math.round(Number(system.resources?.corruption ?? 0))),
+      hasPendingChoices: pendingKitChoices.length > 0,
+      pendingKitChoices,
+      pendingKitChoiceCount: pendingKitChoices.length,
+      storedKitChoiceCount: (system.creation?.pendingChoices??[]).length,
+      buildBlockerCount: finalizationBlockers.length,
+      deferredStatChoiceCount: statChoiceCount,
+      earnedFreeStatPoints,
+      spentStatPointCount,
+      skillPointTotal,
+      skillPointRemaining,
+      skillSuggestions,
+      biographyText,
+      hasBiography,
+      hasCustomImage,
+      storyKit,
+      storyKitAssigned,
+      canManageStoryKit,
+      contextualFreeStatNote,
+      grantedStatRemainingTotal,
+      packageGrantTotal,
+      buildBlockers: finalizationBlockers,
+      finalizationBlockers,
+      hasFinalizationBlockers: finalizationBlockers.length > 0,
+      canFinalize: !finalizationBlockers.length
+    };
+  }
+
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    const root = this.element;
+    if (!root) return;
+    root.dataset.cricTest="creation-wizard";
+    this.#observeScrollableLayout();
+    for(const img of root.querySelectorAll('img[data-cric-wizard-portrait]')){
+      if(!img.getAttribute('src'))img.src=DEFAULT_PORTRAIT;
+      img.addEventListener('error',()=>{if(img.getAttribute('src')!==DEFAULT_PORTRAIT)img.src=DEFAULT_PORTRAIT;},{once:true});
+    }
+    this.#forceScrollableLayout();
+    window.setTimeout(() => this.#forceScrollableLayout(), 0);
+    for (const tab of root.querySelectorAll('[data-step-nav]')) {
+      tab.addEventListener('click', sheetAction(this,'Change creation step',async ev => {
+        ev.preventDefault();
+        const targetStep = ev.currentTarget.dataset.stepNav;
+        if (!targetStep || targetStep === this._step) return;
+        const currentIndex = WIZARD_STEP_ORDER.indexOf(this._step);
+        const targetIndex = WIZARD_STEP_ORDER.indexOf(targetStep);
+        if (targetIndex < 0) return;
+        if (targetStep !== 'review' && !wizardStepReachable(targetStep,this._reviewPreview?this._furthestStep:this._step,this._furthestStep)) {
+          ui.notifications.warn('Use Next to reach new steps. Previously visited steps remain available for review.');
+          return;
+        }
+        await this.#saveIdentityAndSelections({ applyOrigins: false });
+        this._reviewPreview=targetStep==='review' && this._furthestStep!=='review';
+        this._step = targetStep;
+        await this.#persistWizardStep();
+        await this.render();
+      }));
+    }
+
+    for (const btn of root.querySelectorAll('.cric-wizard__portrait')) {
+      btn.addEventListener('click', ev => {
+        ev.preventDefault();
+        const fp = new foundry.applications.apps.FilePicker.implementation({
+          type: 'imagevideo',
+          current: this.actor.img,
+          callback: sheetAction(this,'Choose portrait',async path => {
+            if (!safeMediaPath(path)) return;
+            await this.actor.update({ img: path });
+            await this.render();
+          })
+        });
+        Promise.resolve(fp.render(true)).then(() => fp.bringToFront?.()).catch(() => {});
+      });
+    }
+
+    const act = (selector, fn) => {
+      for (const el of root.querySelectorAll(selector)) el.addEventListener('click', sheetAction(this,'Creation wizard '+selector,fn));
+    };
+
+    const identitySyncSelector = [
+      '[name="name"]',
+      '[name="system.player"]',
+      '[name="crichtonis.assignedPlayerUserId"]',
+      '[name="system.faction"]',
+      '[name="system.communityWork"]',
+      '[name="system.movement.speed"]',
+      '[name="system.biography"]',
+      '[name="flags.crichtonis.wastemasterStoryKit.name"]',
+      '[name="flags.crichtonis.wastemasterStoryKit.notes"]',
+      '[name="flags.crichtonis.wastemasterStoryKit.items"]'
+    ].join(',');
+    for (const input of root.querySelectorAll(identitySyncSelector)) {
+      input.addEventListener('input', () => this.#scheduleBackgroundSync({ applyOrigins: false }));
+      input.addEventListener('change', () => this.#scheduleBackgroundSync({ applyOrigins: false, immediate: true, rerenderWizard: false }));
+      input.addEventListener('blur', () => this.#scheduleBackgroundSync({ applyOrigins: false, immediate: true, rerenderWizard: false }));
+    }
+
+    for (const select of root.querySelectorAll('.cric-wizard-origin-select')) {
+      select.addEventListener('change', async ev => {
+        ev.preventDefault();
+        const inputs=Array.from(root.querySelectorAll('.cric-wizard-origin-select'));
+        const nav=Array.from(root.querySelectorAll('.cric-wizard-next,.cric-wizard-prev,.cric-wizard-apply'));
+        const enabled=[...inputs,...nav].filter(el=>!el.disabled);
+        for(const el of enabled)el.disabled=true;
+        try { if(select.name==='system.society'){const occupation=root.querySelector('[name="system.occupation"]');const variant=({ 'The Lost':'The Lost','The Degenerates':'The Degenerates','The Survivalists':'The Middleway','The Prime Ones':'The Middleway','The Wild Ones':'The Middleway' })[select.value];const existing=game.crichtonis.data.origins.occupations.find(x=>x.name===occupation?.value);if(occupation&&variant&&existing?.variant&&existing.variant!==variant)occupation.value='';}
+        await this.#saveIdentityAndSelections({ applyOrigins: false, notify: false });
+        this.#syncOpenActorSheet();
+        await this.render();
+        } catch(err) { console.error('Crichtonis | Origin selection failed',err); ui.notifications.error(err.message); } finally { for(const el of enabled)if(el.isConnected)el.disabled=false; }
+      });
+    }
+
+    act('.cric-wizard-init', async ev => {
+      ev.preventDefault();
+      await this.actor.initializeNewCharacter();
+      this._reviewPreview=false;this._step='identity';this._furthestStep='identity';await this.#persistWizardStep();
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      this.#syncOpenActorSheet();
+      await this.render();
+    });
+
+    act('.cric-wizard-apply', async ev => {
+      ev.preventDefault();
+      if(this.#notifyBlockers(this.#collectOriginSelectionBlockers()))return;
+      await this.#saveIdentityAndSelections({ applyOrigins: true });
+      this.#syncOpenActorSheet();
+      await this.#moveToKitsAndPromptChoices();
+    });
+
+    act('.cric-wizard-resolve-all-choices', async ev => {
+      ev.preventDefault();
+      await this.#resolvePendingChoicesFlow();
+      await this.render();
+    });
+
+    act('.cric-wizard-save', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+      this.#syncOpenActorSheet();
+      ui.notifications.info(`${this.actor.name || 'Actor'}: creation progress saved.`);
+      await this.render();
+    });
+
+    act('.cric-wizard-open-sheet', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      await this.actor.update({'flags.crichtonis.creationWorkflow':'manual','system.creation.step':'manual'});
+      const sheet=this.actor.sheet;
+      if(sheet?.tabGroups)sheet.tabGroups.primary='creation';
+      await sheet.render({force:true});
+      await this.close({force:true});
+    });
+
+
+    act('.cric-wizard-add-skill', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      const skills = foundry.utils.deepClone(this.actor.system.skills ?? []);
+      skills.push({ name: 'New Skill', attribute: 'mind', rank: 0 });
+      await this.actor.update({ 'system.skills': skills });
+      await this.render();
+    });
+
+    act('.cric-wizard-seed-suggestions', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({applyOrigins:false});
+      const suggestions=this.actor.suggestCreationSkills?.()??[];
+      if(!suggestions.length)return ui.notifications.warn('Select origins for suggestions, or use Add Skill to create your own.');
+      await this.actor.update({'system.skills':addSkillExamples(this.actor.system.skills,suggestions)});
+      await this.render();
+    });
+
+    act('.cric-wizard-delete-skill', async ev => {
+      ev.preventDefault();
+      const index = Number(ev.currentTarget.dataset.skillIndex ?? -1);
+      const skills = foundry.utils.deepClone(this.actor.system.skills ?? []);
+      if (index >= 0) skills.splice(index, 1);
+      await this.actor.update({ 'system.skills': skills });
+      await this.render();
+    });
+
+    act('.cric-wizard-clear-kits', async ev => {
+      ev.preventDefault();
+      if (!await this.actor.clearKitItems()) return;
+      await this.actor.clearStagedCreationKitChoices?.();
+      await this.actor.update({ 'system.creation.pendingChoices': [], 'system.creation.resolvedKitSources': [], 'system.creation.resolvedKitChoiceKeys': [], 'system.creation.resolvedKitChoiceSummary': [], 'system.creation.kitResolutionComplete': false, 'system.creation.kitResolutionSelectionKey': '', 'flags.crichtonis.creationKitResolutionComplete': null });
+      await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+      this.#syncOpenActorSheet();
+      await this.render();
+    });
+
+    act('.cric-wizard-review-blockers', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      const blockers = this.#collectFinalizationBlockers();
+      if (blockers.length) ui.notifications.warn(blockers.join(' | '));
+      this._step = this.#firstIncompleteStep();
+      await this.#persistWizardStep();
+      await this.render();
+    });
+
+    act('.cric-wizard-finalize', async ev => {
+      ev.preventDefault();
+      if (this._step !== 'review') {
+        ui.notifications.warn('Complete each Crichtonis creation step before finalizing on the Review step.');
+        return;
+      }
+      await this.#saveIdentityAndSelections({ applyOrigins: false });
+      let blockers = this.#collectFinalizationBlockers();
+      if (blockers.length) {
+        ui.notifications.warn(blockers.join(' | '));
+        this._step = this.#firstIncompleteStep();
+        await this.#persistWizardStep();
+        await this.render();
+        return;
+      }
+      if (!this.actor.system.creation?.kitResolutionComplete) await this.actor.ensureCreationChoiceCoverage?.();
+      blockers = this.#collectFinalizationBlockers();
+      if (blockers.length) {
+        ui.notifications.warn(blockers.join(' | '));
+        this._step = this.#firstIncompleteStep();
+        await this.#persistWizardStep();
+        await this.render();
+        return;
+      }
+      const finalized = await this.actor.finalizeCreation();
+      if (!finalized) {
+        this._step = this.#firstIncompleteStep();
+        await this.#persistWizardStep();
+        await this.render();
+        return;
+      }
+      await this.close();
+      await this.actor.sheet.render({force:true});
+    });
+
+    act('.cric-wizard-resolve-choice', async ev => {
+      ev.preventDefault();
+      const choiceIndex = Number(ev.currentTarget.dataset.choiceIndex ?? -1);
+      if (!Number.isInteger(choiceIndex) || choiceIndex < 0) {
+        ui.notifications.warn('Could not identify the selected kit choice. Use Start Kit Resolution to continue.');
+        return;
+      }
+      await this.#resolvePendingChoicesFlow({ startIndex: choiceIndex });
+      await Promise.resolve(this.render(true));
+    });
+
+    act('.cric-wizard-spend-stat', async ev => {
+      ev.preventDefault();
+      await this.actor.spendFreeStat(ev.currentTarget.dataset.attribute, 1);
+      this.#syncOpenActorSheet();
+      await this.render();
+    });
+
+    act('.cric-wizard-next', async ev => {
+      ev.preventDefault();
+      await this.#advanceWizardStep();
+    });
+
+    act('.cric-wizard-prev', async ev => {
+      ev.preventDefault();
+      await this.#saveIdentityAndSelections({applyOrigins:false});
+      const steps = WIZARD_STEP_ORDER;
+      const idx = this._reviewPreview?steps.indexOf(this._furthestStep):Math.max(0, steps.indexOf(this._step) - 1);
+      this._reviewPreview=false;
+      this._step = steps[idx];
+      await this.#persistWizardStep();
+      await this.render();
+    });
+  }
+
+
+
+  async #persistWizardStep(){
+    if (this._step!=='review') this._reviewPreview=false;
+    if (!this._reviewPreview) this._furthestStep=furthestWizardStep(this._step,this._furthestStep);
+    await this.actor.update({'system.creation.step':this._reviewPreview&&this._step==='review'?this._furthestStep:this._step,'system.creation.furthestStep':this._furthestStep});
+  }
+
+  #syncOpenActorSheet() {
+    try {
+      const sheet = this.actor?.sheet;
+      if (sheet?.rendered) void Promise.resolve(sheet.render(false)).catch(err=>console.warn('Crichtonis | Actor sheet refresh failed',err));
+    } catch (err) {
+      console.warn('Crichtonis | Could not refresh the open actor sheet from the creation wizard.', err);
+    }
+  }
+
+  #scheduleBackgroundSync({ applyOrigins = false, immediate = false, rerenderWizard = false } = {}) {
+    if (this._backgroundSyncGuard.timer) window.clearTimeout(this._backgroundSyncGuard.timer);
+    const run = async () => {
+      this._backgroundSyncGuard.timer = null;
+      if (this._backgroundSyncGuard.inProgress) return;
+      this._backgroundSyncGuard.inProgress = true;
+      try {
+        await this.#saveIdentityAndSelections({ applyOrigins, notify: false });
+        await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+        this.#syncOpenActorSheet();
+        if (rerenderWizard && this.rendered) await this.render(false);
+      } catch (err) {
+        console.warn('Crichtonis | Background creation-wizard sync failed.', err);
+      } finally {
+        this._backgroundSyncGuard.inProgress = false;
+      }
+    };
+    if (immediate) return run();
+    this._backgroundSyncGuard.timer = window.setTimeout(run, applyOrigins ? 150 : 300);
+  }
+
+  #allCreationPackagesSelected() {
+    const { species, society, background, occupation } = this.#currentCreationSelections();
+    return !!(species && society && background && occupation);
+  }
+
+  #notifyBlockers(blockers) {
+    const unique = Array.from(new Set((blockers ?? []).filter(Boolean)));
+    if (!unique.length) return false;
+    ui.notifications.warn(unique.join(' | '));
+    return true;
+  }
+
+
+  async #moveToKitsAndPromptChoices() {
+    if (this._moveToKitsGuard.inProgress) {
+      console.debug('Crichtonis | Creation wizard is already moving to kit resolution; duplicate request ignored.');
+      return;
+    }
+    this._moveToKitsGuard.inProgress = true;
+    try {
+      this._step = 'kits';
+      await this.#persistWizardStep();
+      await this.actor.ensureCreationChoiceCoverage?.();
+      const pendingChoices = decoratedPendingKitChoices(this.actor);
+      const pending = Number(pendingChoices.length ?? 0);
+      if (pending > 0 && !this._kitPromptGuard.scheduled) {
+        const first = pendingChoices[0]?.text ? ` First: ${pendingChoices[0].text}` : '';
+        ui.notifications.info(`${this.actor.name || 'Actor'}: ${pending} required Crichtonis kit choice(s) queued for resolution.${first}`);
+      }
+      await this.render();
+      if (pending > 0 && !this._kitPromptGuard.scheduled) {
+        this._kitPromptGuard.scheduled = true;
+        this._kitPromptGuard.timer = window.setTimeout(async () => {
+          try {
+            if (this._step !== 'kits') return;
+            await this.#resolvePendingChoicesFlow();
+            await this.render();
+          } catch (err) {
+            console.error('Crichtonis | Creation kit choice resolution failed.', err);
+            ui.notifications?.error?.('Crichtonis kit choice prompt failed. Check the console for details.');
+          } finally {
+            this._kitPromptGuard.scheduled = false;
+            this._kitPromptGuard.timer = null;
+          }
+        }, 75);
+      } else if (pending > 0) {
+        console.debug('Crichtonis | Kit choice prompt flow is already scheduled; duplicate schedule request ignored.');
+      }
+    } finally {
+      this._moveToKitsGuard.inProgress = false;
+    }
+  }
+
+  #collectIdentityBlockers() {
+    const root = this.element;
+    const name = root?.querySelector('[name="name"]')?.value?.trim() || this.actor.name || '';
+    return name.trim() ? [] : ['Enter a character name before continuing.'];
+  }
+
+  #collectOriginSelectionBlockers() {
+    const { species, society, background, occupation } = this.#currentCreationSelections();
+    const missing = [];
+    if (!species) missing.push('species');
+    if (!society) missing.push('society');
+    if (!background) missing.push('background');
+    if (!occupation) missing.push('occupation');
+    return missing.length ? [`Select ${missing.join(', ')} before continuing.`] : [];
+  }
+
+  #collectKitBlockers() {
+    const blockers = [];
+    if (this.#selectedPackagesNeedApply()) blockers.push('Apply the selected species, society, background, and occupation packages before resolving kit choices.');
+    const pending = decoratedPendingKitChoices(this.actor).length;
+    if (pending > 0) blockers.push(`Proceed through ${pending} pending non-stat kit choice(s) before continuing.`);
+    return blockers;
+  }
+
+  #collectStatsBlockers() {
+    const blockers = [];
+    const freePoints = Number(this.actor.system.creation?.freeStatPoints || 0);
+    if (freePoints > 0) blockers.push(`Spend ${freePoints} remaining free stat point(s) before continuing.`);
+    const limits = this.actor.system.creation?.attributeCaps ?? {};
+    const locks = this.actor.system.creation?.attributeLocks ?? {};
+    for (const key of ATTRIBUTE_ORDER) {
+      const value = Number(this.actor.system.attributes?.[key] || 0);
+      if (Number(locks[key] ?? -1) >= 0 && value !== Number(locks[key])) blockers.push(`${key} must remain locked at ${locks[key]}.`);
+      if (Number(limits[key] ?? -1) >= 0 && value > Number(limits[key])) blockers.push(`${key} exceeds its cap of ${limits[key]}.`);
+    }
+    return Array.from(new Set(blockers));
+  }
+
+  #collectStoryBlockers() {
+    const root = this.element;
+    const bio = String(root?.querySelector('[name="system.biography"]')?.value ?? this.actor.system.biography ?? '').replace(/<[^>]*>/g, '').trim();
+    const img = String(this.actor.img || '');
+    const blockers = [];
+    if (!bio) blockers.push('Write a short backstory before finalizing creation.');
+    if (!isCustomPortrait(img)) blockers.push('Choose a character image before finalizing creation.');
+    return blockers;
+  }
+
+  #collectAdvanceBlockers(step = this._step) {
+    if (step === 'identity') return this.#collectIdentityBlockers();
+    if (step === 'origins') return this.#collectOriginSelectionBlockers();
+    if (step === 'kits') return this.#collectKitBlockers();
+    if (step === 'stats') return this.#collectStatsBlockers();
+    if (step === 'story') return this.#collectStoryBlockers();
+    if (step === 'review') return this.#collectFinalizationBlockers();
+    return [];
+  }
+
+  #collectCurrentStepBlockers() {
+    if (this._step === 'origins') {
+      const blockers = this.#collectOriginSelectionBlockers();
+      if (!blockers.length && this.#selectedPackagesNeedApply()) blockers.push('Next will apply the selected packages and open required kit choices.');
+      return blockers;
+    }
+    if (this._step === 'review') return this.#collectFinalizationBlockers();
+    return this.#collectAdvanceBlockers(this._step);
+  }
+
+  #firstIncompleteStep() {
+    if (this.#collectIdentityBlockers().length) return 'identity';
+    if (this.#collectOriginSelectionBlockers().length || this.#selectedPackagesNeedApply()) return 'origins';
+    if (this.#collectKitBlockers().length) return 'kits';
+    if (this.#collectStatsBlockers().length) return 'stats';
+    if (this.#collectStoryBlockers().length) return 'story';
+    return 'review';
+  }
+
+  async #advanceWizardStep() {
+    if (this._stepAdvanceGuard.inProgress) {
+      console.debug('Crichtonis | Creation wizard advance already in progress; duplicate click ignored.');
+      return;
+    }
+    this._stepAdvanceGuard.inProgress = true;
+    try {
+      if (this._step === 'review') {
+      ui.notifications.info('Review the build and use Finalize Character when ready.');
+      return;
+    }
+
+    await this.#saveIdentityAndSelections({ applyOrigins: false });
+    const blockers = this.#collectAdvanceBlockers(this._step);
+    if (this.#notifyBlockers(blockers)) {
+      await this.render();
+      return;
+    }
+
+    if (this._step === 'origins') {
+      await this.#saveIdentityAndSelections({ applyOrigins: true });
+      this.#syncOpenActorSheet();
+      await this.#moveToKitsAndPromptChoices();
+      return;
+    }
+
+    if (this._step === 'kits') {
+      if (decoratedPendingKitChoices(this.actor).length) await this.#resolvePendingChoicesFlow();
+      const remaining = this.#collectKitBlockers();
+      if (this.#notifyBlockers(remaining)) {
+        await this.render();
+        return;
+      }
+      await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+    }
+
+    const steps = WIZARD_STEP_ORDER;
+    const idx = Math.min(steps.length - 1, steps.indexOf(this._step) + 1);
+      this._step = steps[idx];
+      await this.#persistWizardStep();
+      await this.render();
+    } finally {
+      this._stepAdvanceGuard.inProgress = false;
+    }
+  }
+
+
+  setPosition(position = {}) {
+    try {
+      const appElement = this.element?.closest?.('.application') ?? this.element;
+      if (!appElement?.isConnected) {
+        const deferredPosition = foundry.utils.mergeObject(this.position ?? {}, position ?? {}, { inplace: false });
+        try { this.position = deferredPosition; } catch (assignErr) { /* ApplicationV2 may keep position read-only before mount. */ }
+        return this.position ?? deferredPosition;
+      }
+      const result = super.setPosition(position);
+      window.setTimeout(() => this.#forceScrollableLayout(), 0);
+      return result;
+    } catch (err) {
+      if (/offsetWidth|offsetHeight|Cannot read properties of null/.test(String(err?.message ?? err))) {
+        console.warn('Crichtonis | Creation wizard position update deferred until the application shell is mounted.', err);
+        const deferredPosition = foundry.utils.mergeObject(this.position ?? {}, position ?? {}, { inplace: false });
+        try { this.position = deferredPosition; } catch (assignErr) { /* ApplicationV2 may keep position read-only before mount. */ }
+        window.setTimeout(() => this.#forceScrollableLayout(), 0);
+        return this.position ?? deferredPosition;
+      }
+      throw err;
+    }
+  }
+
+
+  #observeScrollableLayout() {
+    const app = this.element?.closest?.('.application') ?? this.element;
+    if (!app || typeof ResizeObserver === 'undefined') return;
+    if (this._scrollLayoutGuard.observer) this._scrollLayoutGuard.observer.disconnect();
+    this._scrollLayoutGuard.observer = new ResizeObserver(() => this.#forceScrollableLayout({ fallback: true }));
+    this._scrollLayoutGuard.observer.observe(app);
+  }
+
+  #forceScrollableLayout({ fallback = false } = {}) {
+    const element = this.element;
+    if (!element) return;
+    const app = element.closest?.('.application') ?? element;
+    const content = app.querySelector?.('.window-content') ?? element.querySelector?.('.window-content') ?? element;
+    const wizard = app.querySelector?.('.cric-wizard') ?? (element.classList?.contains('cric-wizard') ? element : element.querySelector?.('.cric-wizard'));
+    if (!wizard) return;
+
+    // CSS owns the layout. JS only supplies a measured fallback height for Foundry shells
+    // that fail to give ApplicationV2 children a usable flex height.
+    const appRect = app.getBoundingClientRect?.() ?? {};
+    const headerHeight = app.querySelector?.('.window-header')?.getBoundingClientRect?.().height || 0;
+    const measured = Math.max(0, Number(appRect.height || this.position?.height || 840) - headerHeight - 12);
+    const heightValue = `${measured}px`;
+    content.style.setProperty('--cric-wizard-content-height', heightValue);
+    wizard.style.setProperty('--cric-wizard-content-height', heightValue);
+
+    Object.assign(content.style, {
+      display: 'flex',
+      flexDirection: 'column',
+      minHeight: '0',
+      overflow: 'hidden'
+    });
+    Object.assign(wizard.style, {
+      display: 'flex',
+      flex: '1 1 auto',
+      flexDirection: 'column',
+      minHeight: '0',
+      overflow: 'hidden'
+    });
+    if (fallback && !content.style.height) content.style.maxHeight = heightValue;
+  }
+
+
+  #assignmentUserIdFromForm(root = this.element) {
+    if (!canManagePlayerAssignments(game.user)) return '';
+    return String(root?.querySelector('[name="crichtonis.assignedPlayerUserId"]')?.value ?? this.actor.getFlag?.("crichtonis","assignedPlayerUserId") ?? '').trim();
+  }
+
+  async #applyPlayerAssignment(userId) {
+    if (!canManagePlayerAssignments(game.user)) return;
+    const selectedUserId = String(userId || '').trim();
+    if (!selectedUserId) return;
+    const user = game.users?.get?.(selectedUserId);
+    if (!user) {
+      ui.notifications?.warn?.('The selected player no longer exists in this world. Actor ownership was not changed.');
+      return;
+    }
+    const ownerLevel = Number(CONST?.DOCUMENT_OWNERSHIP_LEVELS?.OWNER ?? 3);
+    const noneLevel = Number(CONST?.DOCUMENT_OWNERSHIP_LEVELS?.NONE ?? 0);
+    const ownership = foundry.utils.deepClone(this.actor.ownership ?? {});
+    ownership.default = Number(ownership.default ?? noneLevel);
+    ownership[selectedUserId] = Math.max(Number(ownership[selectedUserId] ?? 0), ownerLevel);
+    try {
+      await this.actor.update({ ownership });
+    } catch (err) {
+      console.warn('Crichtonis | Could not assign actor ownership from creation wizard.', err);
+      ui.notifications?.warn?.(`Could not assign ${this.actor.name || 'this actor'} to ${user.name}. Check user permissions/ownership manually.`);
+    }
+  }
+
+  #currentCreationSelections() {
+    const root = this.element;
+    return {
+      species: root?.querySelector('[name="system.species"]')?.value ?? this.actor.system.species ?? '',
+      society: root?.querySelector('[name="system.society"]')?.value ?? this.actor.system.society ?? '',
+      background: root?.querySelector('[name="system.background"]')?.value ?? this.actor.system.background ?? '',
+      occupation: root?.querySelector('[name="system.occupation"]')?.value ?? this.actor.system.occupation ?? ''
+    };
+  }
+
+  #selectedPackagesNeedApply() {
+    const selected = this.#currentCreationSelections();
+    if (!selected.species || !selected.society || !selected.background || !selected.occupation) return false;
+    const applied = this.actor.getFlag?.('crichtonis', 'creationAppliedSelections') ?? {};
+    return ['species', 'society', 'background', 'occupation'].some(key => String(applied[key] || '') !== String(selected[key] || ''));
+  }
+
+  #collectFinalizationBlockers() {
+    const root = this.element;
+    const name = root?.querySelector('[name="name"]')?.value?.trim() || this.actor.name || '';
+    const { species, society, background, occupation } = this.#currentCreationSelections();
+    const blockers = [];
+    if (!name.trim()) blockers.push('Enter a character name before finalizing creation.');
+    const missing = [];
+    if (!species) missing.push('species');
+    if (!society) missing.push('society');
+    if (!background) missing.push('background');
+    if (!occupation) missing.push('occupation');
+    if (missing.length) blockers.push(`Select ${missing.join(', ')} before finalizing creation.`);
+    if (!missing.length && this.#selectedPackagesNeedApply()) blockers.push('Apply the selected species, society, background, and occupation packages before finalizing creation.');
+    blockers.push(...this.#collectStatsBlockers().filter(b => /skill|free stat|cap|locked/i.test(b)));
+    blockers.push(...this.#collectStoryBlockers());
+    blockers.push(...(this.actor.getBuildWarnings?.({ species, society, background, occupation, blockingOnly: true }) ?? []));
+    return Array.from(new Set(blockers));
+  }
+
+
+  #primeChoiceShadowQueue({ startIndex = -1 } = {}) {
+    const entries = currentOutstandingChoiceEntries(this.actor).map(entry => shadowEntryForChoice(entry.choice, entry.index));
+    if (Number.isInteger(startIndex) && startIndex >= 0) {
+      const selected = entries.find(entry => Number(entry.index) === Number(startIndex));
+      if (selected) return [selected, ...entries.filter(entry => entry !== selected)];
+    }
+    return entries;
+  }
+
+  #refreshChoiceShadowQueue() {
+    const queue = this._choiceResolutionGuard.shadowQueue ?? [];
+    const existing = new Set(queue.map(entry => entry.key || entry.signature).filter(Boolean));
+    for (const entry of currentOutstandingChoiceEntries(this.actor).map(e => shadowEntryForChoice(e.choice, e.index))) {
+      const marker = entry.key || entry.signature;
+      if (marker && !existing.has(marker)) {
+        queue.push(entry);
+        existing.add(marker);
+      }
+    }
+    this._choiceResolutionGuard.shadowQueue = queue.filter(Boolean);
+    return this._choiceResolutionGuard.shadowQueue;
+  }
+
+  #pendingChoiceIndexForShadowEntry(entry) {
+    const choices = this.actor?.system?.creation?.pendingChoices ?? [];
+    const outstanding = choices.map((choice, index) => ({ choice, index })).filter(row => isWizardOutstandingChoice(row.choice));
+    if (!outstanding.length) return -1;
+    const wantedKey = normalizeHierarchicalChoiceKey(entry?.key || '');
+    if (wantedKey) {
+      const keyed = outstanding.find(row => normalizeHierarchicalChoiceKey(creationChoiceKey(row.choice)) === wantedKey);
+      if (keyed) return keyed.index;
+    }
+    const wantedSource = String(entry?.sourceKey || '').trim();
+    const wantedSignature = String(entry?.signature || '').trim();
+    const exact = outstanding.find(row => wizardChoiceSignature(row.choice) === wantedSignature);
+    if (exact) return exact.index;
+    if (wantedSource) {
+      const sameSource = outstanding.find(row => choiceSourceKey(row.choice) === wantedSource);
+      if (sameSource) return sameSource.index;
+    }
+    return outstanding[0].index;
+  }
+
+  async #resolvePendingChoicesFlow({ startIndex = -1 } = {}) {
+    if (this._choiceResolutionGuard.promise) return this._choiceResolutionGuard.promise;
+    this._choiceResolutionGuard.promise = (async () => {
+      const requested = currentOutstandingChoiceEntries(this.actor).find(e=>e.index===startIndex);
+      await this.actor.ensureCreationChoiceCoverage?.();
+      const matched = requested ? currentOutstandingChoiceEntries(this.actor).find(e=>creationChoiceKey(e.choice)===creationChoiceKey(requested.choice)) : null;
+      this._choiceResolutionGuard.shadowQueue = this.#primeChoiceShadowQueue({ startIndex: matched?.index ?? -1 });
+      const startingChoices = decoratedPendingKitChoices(this.actor).length;
+      let safety = 0;
+      while (decoratedPendingKitChoices(this.actor).length && safety < 50) {
+        safety += 1;
+        await this.actor.ensureCreationChoiceCoverage?.();
+        const queue = this.#refreshChoiceShadowQueue();
+        const shadow = queue.shift() ?? null;
+        const nextIndex = this.#pendingChoiceIndexForShadowEntry(shadow);
+        if (nextIndex < 0) break;
+        const before = decoratedPendingKitChoices(this.actor).length;
+        const outcome = await this.actor.resolvePendingChoice(nextIndex, { deferApply: true });
+        await this.actor.ensureCreationChoiceCoverage?.();
+        const after = decoratedPendingKitChoices(this.actor).length;
+        if (outcome === 'busy') return false;
+        if (outcome === 'resolved') {
+          if (after >= before) {
+            ui.notifications.warn('A kit resolver reported completion without reducing the pending choice count. The current staged workflow will stop so the remaining choices stay visible.');
+            this._step = 'kits';
+            await this.#persistWizardStep();
+            return false;
+          }
+          // Do not render or raise the wizard between native modal kit dialogs.
+          if (after > 0) ui.notifications.info(`${this.actor.name || 'Actor'}: proceeding to the next kit that needs resolution (${after} remaining).`);
+          continue;
+        }
+        if (outcome === 'cancelled') {
+          this._step = 'kits';
+          await this.#persistWizardStep();
+          return false;
+        }
+        if (after >= before) break;
+      }
+      await this.actor.ensureCreationChoiceCoverage?.();
+      const remaining = decoratedPendingKitChoices(this.actor).length;
+      if (remaining > 0) {
+        ui.notifications.warn(`${remaining} required Crichtonis non-stat kit choice(s) still need selection before finalizing.`);
+        this._step = 'kits';
+        await this.#persistWizardStep();
+        return false;
+      }
+      if (startingChoices > 0) {
+        await this.actor.applyStagedCreationKitChoices?.();
+        await this.actor.syncCreationAttributesAndFreeStats?.({ includeItems: true, resetSpent: false });
+        this.#syncOpenActorSheet();
+        ui.notifications.info(`${this.actor.name || 'Actor'}: all pending non-stat Crichtonis kit choices are selected and applied. Continue on the Stats step.`);
+      }
+      this._step = 'stats';
+      await this.#persistWizardStep();
+      this.#syncOpenActorSheet();
+      return true;
+    })().finally(() => { this._choiceResolutionGuard.promise = null; this._choiceResolutionGuard.shadowQueue = []; });
+    return this._choiceResolutionGuard.promise;
+  }
+
+
+  async #saveIdentityAndSelections({ applyOrigins = false, notify = true } = {}) {
+    const root = this.element;
+    if (!root) return;
+    const assignedPlayerUserId = this.#assignmentUserIdFromForm(root);
+    const assignedUser = assignedPlayerUserId ? game.users?.get?.(assignedPlayerUserId) : null;
+    const canAssignPlayer = canManagePlayerAssignments(game.user);
+    const playerName = canAssignPlayer
+      ? (assignedUser?.name || '')
+      : (root.querySelector('[name="system.player"]')?.value?.trim() || this.actor.system.player || '');
+    const rawSpeed = root.querySelector('[name="system.movement.speed"]')?.value;
+    const speedValue = rawSpeed !== undefined && rawSpeed !== '' ? Number(rawSpeed) : Number(this.actor.system.movement?.speed ?? 60);
+    const payload = {
+      name: root.querySelector('[name="name"]')?.value?.trim() || this.actor.name || 'New Character',
+      'system.player': playerName,
+      'system.faction': root.querySelector('[name="system.faction"]')?.value?.trim() ?? this.actor.system.faction ?? '',
+      'system.communityWork': root.querySelector('[name="system.communityWork"]')?.value?.trim() ?? this.actor.system.communityWork ?? '',
+      'system.movement.speed': Number.isFinite(speedValue) ? speedValue : 60,
+      'system.species': root.querySelector('[name="system.species"]')?.value ?? this.actor.system.species ?? '',
+      'system.society': root.querySelector('[name="system.society"]')?.value ?? this.actor.system.society ?? '',
+      'system.background': root.querySelector('[name="system.background"]')?.value ?? this.actor.system.background ?? '',
+      'system.occupation': root.querySelector('[name="system.occupation"]')?.value ?? this.actor.system.occupation ?? '',
+      'system.biography': root.querySelector('[name="system.biography"]')?.value ?? this.actor.system.biography ?? '',
+      'system.creation.step': this._step
+    };
+    const skillRows = Array.from(root.querySelectorAll('.cric-wizard-skill-line'));
+    if (skillRows.length) {
+      payload['system.skills'] = skillRows.map((row, index) => ({
+        name: row.querySelector(`[name="system.skills.${index}.name"]`)?.value?.trim() || 'New Skill',
+        attribute: row.querySelector(`[name="system.skills.${index}.attribute"]`)?.value || 'mind',
+        rank: Math.max(0, Math.min(3, Number(row.querySelector(`[name="system.skills.${index}.rank"]`)?.value || 0)))
+      })).filter(skill => skill.name);
+    }
+    if (canManagePlayerAssignments(game.user)) {
+      const storyKitName = root.querySelector('[name="flags.crichtonis.wastemasterStoryKit.name"]')?.value?.trim() ?? this.actor.getFlag?.('crichtonis','wastemasterStoryKit')?.name ?? '';
+      const storyKitNotes = root.querySelector('[name="flags.crichtonis.wastemasterStoryKit.notes"]')?.value?.trim() ?? this.actor.getFlag?.('crichtonis','wastemasterStoryKit')?.notes ?? '';
+      const existingStoryKitItems = this.actor.getFlag?.('crichtonis','wastemasterStoryKit')?.items;
+      const fallbackStoryKitItems = Array.isArray(existingStoryKitItems) ? existingStoryKitItems : (existingStoryKitItems ? String(existingStoryKitItems).split(/[,;|]+/).map(s => s.trim()).filter(Boolean) : []);
+      const storyKitItems = root.querySelector('[name="flags.crichtonis.wastemasterStoryKit.items"]')?.value?.split(/[,;|]+/).map(s => s.trim()).filter(Boolean) ?? fallbackStoryKitItems;
+      payload['flags.crichtonis.wastemasterStoryKit'] = { name: storyKitName, notes: storyKitNotes, items: storyKitItems };
+    }
+    if (canAssignPlayer) payload['flags.crichtonis.assignedPlayerUserId'] = assignedPlayerUserId;
+    await this.actor.update(payload);
+    if (applyOrigins && this.#selectedPackagesNeedApply()) {
+      if (this._originApplyGuard.promise) return this._originApplyGuard.promise;
+      this._originApplyGuard.promise = (async () => {
+        await this.actor.applyCreationSelections({
+          species: payload['system.species'],
+          society: payload['system.society'],
+          background: payload['system.background'],
+          occupation: payload['system.occupation'],
+          reset: true,
+          notify
+        });
+        await this.actor.ensureCreationChoiceCoverage?.({
+          species: payload['system.species'],
+          society: payload['system.society'],
+          background: payload['system.background'],
+          occupation: payload['system.occupation']
+        });
+        const finalPayload = {
+          name: payload.name,
+          'system.player': payload['system.player'],
+          'system.faction': payload['system.faction'],
+          'system.communityWork': payload['system.communityWork'],
+          'system.creation.step': this._step
+        };
+        if (canAssignPlayer) finalPayload['flags.crichtonis.assignedPlayerUserId'] = assignedPlayerUserId;
+        await this.actor.update(finalPayload);
+        await this.#applyPlayerAssignment(assignedPlayerUserId);
+      })().finally(() => { this._originApplyGuard.promise = null; });
+      return this._originApplyGuard.promise;
+    }
+    await this.#applyPlayerAssignment(assignedPlayerUserId);
+  }
+
+  async close(options) {
+    if (this._backgroundSyncGuard?.timer) window.clearTimeout(this._backgroundSyncGuard.timer);
+    if (this._kitPromptGuard?.timer) window.clearTimeout(this._kitPromptGuard.timer);
+    if (this._scrollLayoutGuard?.observer) this._scrollLayoutGuard.observer.disconnect();
+    if (this.actor?.uuid) {
+      WIZARD_INSTANCES.delete(this.actor.uuid);
+      closeCrichtonisCreationGuide(this.actor);
+    }
+    return super.close(options);
+  }
+}

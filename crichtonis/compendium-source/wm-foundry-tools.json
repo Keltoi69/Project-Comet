@@ -1,0 +1,3226 @@
+[
+  {
+    "_id": "a190bdfd7187d43f",
+    "name": "Combat dashboard",
+    "sort": 1000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D09, D17–D23, D27, D29"
+      }
+    },
+    "pages": [
+      {
+        "_id": "8b81e90873458bfc",
+        "name": "Combat dashboard",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Combat dashboard</h1><p><strong>Open:</strong> Open any owned Actor sheet → Combat Dashboard. WM: token controls → WasteMaster combat dashboard.</p><h2>Procedure</h2><p>Select or start the encounter; inspect remaining tactical movement, main action, dodge state, individual hit locations and active defenses for every participant. Use the correction buttons only to reconcile the recorded state.</p><p><strong>Rule authority:</strong> D09, D17–D23, D27, D29</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "440651f1680b110e",
+    "name": "Persistent cover designer",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D14–D17, D23, D28"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e98bbf3c929efa96",
+        "name": "Persistent cover designer",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Persistent cover designer</h1><p><strong>Open:</strong> Scene controls → Crichtonis Cover → Designate.</p><h2>Procedure</h2><p>Create a native drawing for the cover footprint or enter scene pixel bounds; select material, HP, Block, full/partial exposure and relevant direction. Review the geometry before confirming. The cover record is stored on the Scene and shared by all defenders. Use Manage to edit or attack the cover. Geometry supports rotated rectangles, concave polygons, optional elevation bounds and directional arcs. Native rectangle and polygon drawings are copied as a snapshot; re-designate after editing the drawing.</p><p><strong>Rule authority:</strong> D14–D17, D23, D28</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a1db0c200cb3001b",
+    "name": "Direct attacks against cover",
+    "sort": 3000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D14–D15, D28c"
+      }
+    },
+    "pages": [
+      {
+        "_id": "2dea94b87246d96d",
+        "name": "Direct attacks against cover",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Direct attacks against cover</h1><p><strong>Open:</strong> Crichtonis Cover → Manage / repair / attack cover.</p><h2>Procedure</h2><p>Choose the cover object and enter confirmed eligible HP damage; direct attacks damage the cover rather than subtracting its protective Block. Block remains unchanged until destruction.</p><p><strong>Rule authority:</strong> D14–D15, D28c</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5df250e5675c94b0",
+    "name": "Tactical movement accounting",
+    "sort": 4000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D10, D22, D29"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f440075fbf02679e",
+        "name": "Tactical movement accounting",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Tactical movement accounting</h1><p><strong>Open:</strong> Actor Combat Dashboard; WM: Record round movement.</p><h2>Procedure</h2><p>Set the Scene distance scale; movement is tracked against the current round allowance. Token movement records supported path distance; use the manual record for terrain or corrections. Separate travel movement from encounter movement. Movement can be split around the main action.</p><p><strong>Rule authority:</strong> D10, D22, D29</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1077dbc6d8c43a84",
+    "name": "Attack and called-shot resolution",
+    "sort": 5000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D24–D25d"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4ce39fa50ead3a6f",
+        "name": "Attack and called-shot resolution",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Attack and called-shot resolution</h1><p><strong>Open:</strong> Actor weapon/action → attack; select target before committing.</p><h2>Procedure</h2><p>Torso is the default; choose a called location when appropriate. An additional-success threshold is eligibility, not spending; all attack successes oppose dodge. Confirm exceptions with the WM. A practice flip without a target does not use ammunition.</p><p><strong>Rule authority:</strong> D24–D25d</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9babe71d5f99eddd",
+    "name": "Dodge, Block and Resistance",
+    "sort": 6000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D14–D18, D22–D23"
+      }
+    },
+    "pages": [
+      {
+        "_id": "fe33ca5eb586cd66",
+        "name": "Dodge, Block and Resistance",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Dodge, Block and Resistance</h1><p><strong>Open:</strong> Defense prompt or pending defense chat card.</p><h2>Procedure</h2><p>Dodge once per round. Failed dodge may be followed by Block or Resistance. Select applicable blocking items in the displayed order; shared positioned cover is resolved first. Block and Resistance may be combined. No reaction permission is required. WM resolves player requests on the original card.</p><p><strong>Rule authority:</strong> D14–D18, D22–D23</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b3347f77ab365b4f",
+    "name": "Independent location health and Wounded",
+    "sort": 7000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D09, D19–D21"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b350b89ac4f85e3c",
+        "name": "Independent location health and Wounded",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Independent location health and Wounded</h1><p><strong>Open:</strong> Actor Combat Dashboard → health rows.</p><h2>Procedure</h2><p>Each hand and foot is tracked separately. Wounded attribute reductions are rounded down and can reach zero; recover at half HP or above. Local zero HP is not automatic Dying. Review severe trauma with the WM.</p><p><strong>Rule authority:</strong> D09, D19–D21</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8b750d1a87852a6f",
+    "name": "Initiative and encounter order",
+    "sort": 8000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D27a–c"
+      }
+    },
+    "pages": [
+      {
+        "_id": "7f8d4167e2e8ceed",
+        "name": "Initiative and encounter order",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Initiative and encounter order</h1><p><strong>Open:</strong> Token controls → Initiative.</p><h2>Procedure</h2><p>Use effective Precision, actual coin flips and explicit bonuses. Resolve a tie with higher Precision, then a coin flip; WM may reorder. Roll once per encounter.</p><p><strong>Rule authority:</strong> D27a–c</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8f7a2b218b41d22f",
+    "name": "Loaded ammunition and reloads",
+    "sort": 9000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D38"
+      }
+    },
+    "pages": [
+      {
+        "_id": "58b7cac6894bb7ea",
+        "name": "Loaded ammunition and reloads",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Loaded ammunition and reloads</h1><p><strong>Open:</strong> Actor Combat Dashboard / inventory → Equipment.</p><h2>Procedure</h2><p>Review loaded versus spare stock. Confirm ambiguous profiles with the WM; reload consumes the main action in an encounter. Bow and sling exceptions use their approved profiles.</p><p><strong>Rule authority:</strong> D38</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "57a63c33b22999c1",
+    "name": "Equipment condition and maintenance",
+    "sort": 10000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D140, equipment approvals"
+      }
+    },
+    "pages": [
+      {
+        "_id": "76d302e70ccd4660",
+        "name": "Equipment condition and maintenance",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Equipment condition and maintenance</h1><p><strong>Open:</strong> Actor Equipment tab or owned Item sheet → maintenance.</p><h2>Procedure</h2><p>Track current and maximum HP, quality, sockets, load, repair and maintenance history independently. The WM may confirm damage and repair; never repair above maximum HP.</p><p><strong>Rule authority:</strong> D140, equipment approvals</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1e68842d6a612815",
+    "name": "Gem sockets and workbench",
+    "sort": 11000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Approved Gem interactions"
+      }
+    },
+    "pages": [
+      {
+        "_id": "40770098319ac645",
+        "name": "Gem sockets and workbench",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Gem sockets and workbench</h1><p><strong>Open:</strong> Inventory Gem/socket tools; Gem Workbench.</p><h2>Procedure</h2><p>Select a specific compatible host and unique Gem. Review passive exposure and explicit activation effects; avoid duplicate installation. Unresolved combinations require WM confirmation.</p><p><strong>Rule authority:</strong> Approved Gem interactions</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6de1a8541cfb31c6",
+    "name": "Mutation abilities",
+    "sort": 12000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D65-M01–M18"
+      }
+    },
+    "pages": [
+      {
+        "_id": "d12285a59342e399",
+        "name": "Mutation abilities",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Mutation abilities</h1><p><strong>Open:</strong> Actor mutations and generated action buttons.</p><h2>Procedure</h2><p>Use the approved tier and distinct action profile. Confirm unresolved ranges, conditions or feasibility with the WM; do not substitute an inferred number. Location-specific dermal reduction occurs on residual damage.</p><p><strong>Rule authority:</strong> D65-M01–M18</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9033b89d6df82010",
+    "name": "Natural weapons and creature abilities",
+    "sort": 13000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D137a–e; E01–E18"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4f4d2327ae279c00",
+        "name": "Natural weapons and creature abilities",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Natural weapons and creature abilities</h1><p><strong>Open:</strong> Adversary/companion sheet → attacks and abilities.</p><h2>Procedure</h2><p>Use the approved individual size and weapon profile, not a universal bite or claw stat. Eligible injury effects require their stated trigger and confirmation. Narrative-only people without a numeric source need WM stats before combat.</p><p><strong>Rule authority:</strong> D137a–e; E01–E18</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "cb195ec72066ab83",
+    "name": "Psy and Psychic Vampirism",
+    "sort": 14000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D178"
+      }
+    },
+    "pages": [
+      {
+        "_id": "57470e0f07eb5287",
+        "name": "Psy and Psychic Vampirism",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Psy and Psychic Vampirism</h1><p><strong>Open:</strong> Actor Psy actions → Psychic Vampirism / generated action.</p><h2>Procedure</h2><p>Use the corresponding approved tier. Confirm eligible target and resource transfer, apply the opposing coin check, and review outcome/exhaustion. Do not use a generic weapon damage formula for D178.</p><p><strong>Rule authority:</strong> D178</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "47db837946a9e2fb",
+    "name": "Technological actions and Synapsearms",
+    "sort": 15000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D132–D139"
+      }
+    },
+    "pages": [
+      {
+        "_id": "defa95b1ecd8e13a",
+        "name": "Technological actions and Synapsearms",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Technological actions and Synapsearms</h1><p><strong>Open:</strong> Actor Equipment and Item sheets → technology/weapon action.</p><h2>Procedure</h2><p>Use the specified equipment profile and item HP. Distinguish utility use from a weapon use. Confirm missing action costs or payloads before resolving.</p><p><strong>Rule authority:</strong> D132–D139</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9922b89c2a85bc9c",
+    "name": "Mount, vehicle and mech management",
+    "sort": 16000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D10, D26, D126a, D146–D154"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a40f7614772e8485",
+        "name": "Mount, vehicle and mech management",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Mount, vehicle and mech management</h1><p><strong>Open:</strong> Owned mount, companion, vehicle or mech Actor → Combat Dashboard / transport fields.</p><h2>Procedure</h2><p>Set travel and tactical speed separately. Record payload, occupants, cargo, towing and installed equipment; review the overload warning. Owners and WM can edit the relevant sheet; WM confirms missing capacities.</p><p><strong>Rule authority:</strong> D10, D26, D126a, D146–D154</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "71910c46fa24c20a",
+    "name": "Character creation and origin review",
+    "sort": 17000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D192 and approved creation rules"
+      }
+    },
+    "pages": [
+      {
+        "_id": "07f3a7a7fd4d3917",
+        "name": "Character creation and origin review",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Character creation and origin review</h1><p><strong>Open:</strong> Character creation wizard; actor history/origin review.</p><h2>Procedure</h2><p>Apply prerequisites and canonical source packages. A player may request review; WM reviews source changes without duplicating starting grants. Existing recorded decisions are retained. Reopening the entire wizard is not automatic.</p><p><strong>Rule authority:</strong> D192 and approved creation rules</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p><p>Use the manual draft sheet when skipping the wizard. Origin selection menus now read the installed records. Skills are examples; players can add custom skills. See @UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.0f17dadd1fc83692]{Coin flips and custom skills}.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "152e63320d14dba0",
+    "name": "Character advancement",
+    "sort": 18000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D194"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f0e24a38025d1e65",
+        "name": "Character advancement",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Character advancement</h1><p><strong>Open:</strong> WM control → Record approved advancement.</p><h2>Procedure</h2><p>Review the character, prerequisites, proposed advancement/retraining and cost. Record only WM-approved changes and retain history; do not use player requests as permission to alter the character.</p><p><strong>Rule authority:</strong> D194</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "28a1cd2effdb663a",
+    "name": "Encounter loot ledger",
+    "sort": 19000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "25cbe9d910e292d6",
+        "name": "Encounter loot ledger",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Encounter loot ledger</h1><p><strong>Open:</strong> WM control → Encounter loot ledger.</p><h2>Procedure</h2><p>Select adversary tokens to view recommendations. Enter item/currency, quantity, quality, recipient and disposition. Confirm and retain the encounter record; the WM separately grants verified inventory. Recommendations are not usable carried gear.</p><p><strong>Rule authority:</strong> D141–D145</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "baee1b4a0c3c1121",
+    "name": "Encounter preparation",
+    "sort": 20000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "WasteMaster Guide v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "04b4b9538dc3b69b",
+        "name": "Encounter preparation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Encounter preparation</h1><p><strong>Open:</strong> WM control → Encounter preparation.</p><h2>Procedure</h2><p>Select scene and primary actor; record the source, Want, Obstacle, Pressure, Witness, Escape, Consequence, morale, loot, clocks and hazards. Prepare only what the encounter needs.</p><p><strong>Rule authority:</strong> WasteMaster Guide v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8342f85cd7d15fa8",
+    "name": "Campaign clocks and Heat",
+    "sort": 21000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "WasteMaster Guide v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b52df8ba68e9bb0c",
+        "name": "Campaign clocks and Heat",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Campaign clocks and Heat</h1><p><strong>Open:</strong> WM control → Campaign clock and Heat.</p><h2>Procedure</h2><p>Use separate, named trackers with a recorded current and maximum value. Confirm changes and their reason; do not automatically infer story outcomes.</p><p><strong>Rule authority:</strong> WasteMaster Guide v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "4d780b412c812a93",
+    "name": "Campaign and character journals",
+    "sort": 22000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "WasteMaster Guide v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "97617d7b7c26daef",
+        "name": "Campaign and character journals",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Campaign and character journals</h1><p><strong>Open:</strong> WM control → WasteMaster campaign journal / Character history and notes.</p><h2>Procedure</h2><p>Keep campaign events and private character notes in the appropriate journal. Check ownership before sharing.</p><p><strong>Rule authority:</strong> WasteMaster Guide v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "65cfe176913183de",
+    "name": "Session summaries",
+    "sort": 23000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "WasteMaster Guide v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "50c1353bd51ee020",
+        "name": "Session summaries",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Session summaries</h1><p><strong>Open:</strong> WM control → Session wrap-up.</p><h2>Procedure</h2><p>Review recorded clocks and recent loot, then fill in events, consequences and next hooks. Confirm the text before writing a persistent session summary.</p><p><strong>Rule authority:</strong> WasteMaster Guide v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "560affdc13af74e7",
+    "name": "Controlled handout distribution",
+    "sort": 24000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "WasteMaster Guide v3, supplemental handouts"
+      }
+    },
+    "pages": [
+      {
+        "_id": "dbebd23bc7a86499",
+        "name": "Controlled handout distribution",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Controlled handout distribution</h1><p><strong>Open:</strong> WM control → Reveal selected source handout.</p><h2>Procedure</h2><p>Choose a source page and recipient; preview and confirm. Reveal only intended handouts, never the entire private adventure source journal. Duplicate reveals are guarded.</p><p><strong>Rule authority:</strong> WasteMaster Guide v3, supplemental handouts</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b4b8b9ddaf0b2ba2",
+    "name": "Integrated rules library",
+    "sort": 25000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "All four base manuscripts"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b02df75ea2f15d15",
+        "name": "Integrated rules library",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Integrated rules library</h1><p><strong>Open:</strong> Compendium sidebar → Core Rulebook v3, Player Reference v3, WasteMaster Guide v3, WasteMaster Reference v3.</p><h2>Procedure</h2><p>Search the indexed journal headings; open entries in source order. The approved rules register and errata remain WM authorities. Working manuscript tables and embedded art remain in context. Final publication typography and native printing require live review.</p><p><strong>Rule authority:</strong> All four base manuscripts</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "58db41ff602fb696",
+    "name": "Installing independent supplements",
+    "sort": 26000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D156, D157, D158"
+      }
+    },
+    "pages": [
+      {
+        "_id": "98e53b23f1d99784",
+        "name": "Installing independent supplements",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Installing independent supplements</h1><p><strong>Open:</strong> Foundry Setup → Add-on Modules; install and enable the relevant package in the world.</p><h2>Procedure</h2><p>Gear Box, Lights in the Deep, and Pit of Perdition are separate module packages. Browse their compendiums only when installed; never require purchase for unchanged base equipment. No transfers or public publication authorized.</p><p><strong>Rule authority:</strong> D156, D157, D158</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7a6e39edc877400b",
+    "name": "Supplemental encounter staging",
+    "sort": 27000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Lights in the Deep / Pit of Perdition v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e61656a5beadc961",
+        "name": "Supplemental encounter staging",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Supplemental encounter staging</h1><p><strong>Open:</strong> Open the adventure Scene, then choose Adventure staging sources from the WM controls. Open its linked location journal, Actors and Items.</p><h2>Procedure</h2><p>Review scene flags and source journal references. Import an explicitly selected verified actor using the launcher, then place it using Foundry native tools. Mapless staging scenes are deliberately not invented battle maps; set the scale and geometry with the WM.</p><p><strong>Rule authority:</strong> Lights in the Deep / Pit of Perdition v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "008f50f56d141932",
+    "name": "Contested actions",
+    "sort": 28000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Core Rulebook v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "83dd8cc5317eb72c",
+        "name": "Contested actions",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Contested actions</h1><p><strong>Open:</strong> WM control → Crichtonis Contested Action.</p><h2>Procedure</h2><p>Select participants and attributes; use actual coin flips and explicit bonuses. Review the result and record consequences separately.</p><p><strong>Rule authority:</strong> Core Rulebook v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "dc5c0464ac9bcb00",
+    "name": "Survival and condition clocks",
+    "sort": 29000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Core Rulebook and WM Guide v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "65d7beb3efaba6a0",
+        "name": "Survival and condition clocks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Survival and condition clocks</h1><p><strong>Open:</strong> WM control → Daily survival, actor conditions.</p><h2>Procedure</h2><p>Use applicable named clocks, sources, exposure and authorized frequency. Review injury or treatment before applying HP changes; do not confuse daily travel with combat rounds.</p><p><strong>Rule authority:</strong> Core Rulebook and WM Guide v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p><p>When a token belongs to you, the native Token HUD provides Consume Ration and Consume Water controls, alongside the sheet shortcut. These use the same inventory and survival procedures as the Actor sheet. No external HUD library is required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b20de64f91ac35fe",
+    "name": "Vendors and crafting",
+    "sort": 30000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D158 and approved equipment rules"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a1a240f0ca333c65",
+        "name": "Vendors and crafting",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendors and crafting</h1><p><strong>Open:</strong> Vendor sheet, settlement tools, and workbench.</p><h2>Procedure</h2><p>Prepare verified stock and quality; review the currency/payment, requirements and available materials before committing. Do not generate missing recipe values.</p><p><strong>Rule authority:</strong> D158 and approved equipment rules</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "aebe3f663804eff9",
+    "name": "Language and restricted chat",
+    "sort": 31000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Core Rulebook v3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4ef74f653e596a6f",
+        "name": "Language and restricted chat",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Language and restricted chat</h1><p><strong>Open:</strong> Use the system language chat controls.</p><h2>Procedure</h2><p>Select the intended language/recipient and inspect ownership and visibility; the WM adjudicates exceptional comprehension. Do not put private scenario details in public chat.</p><p><strong>Rule authority:</strong> Core Rulebook v3</p><p>Private developmental build. Verify behaviour in Foundry 14.371; the WM adjudicates unresolved mechanics.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1c00b7b0f995db4e",
+    "name": "Ability registry and source profiles",
+    "sort": 32000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D65, D137, D159–D179, D60"
+      }
+    },
+    "pages": [
+      {
+        "_id": "61fc37cd82783d36",
+        "name": "Ability registry and source profiles",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Ability registry and source profiles</h1><p><strong>Open:</strong> Actor sheet → Combat Dashboard → Ability registry</p><h2>Procedure</h2><p>Inspect the owned item’s source, route and decision. Fixed profiles open the existing specialized workflow; source-specific guided abilities require WM confirmation of prerequisites, targets, exact cost and consequence. A player may submit a private request. Passive and reference-only entries do not roll or spend. Socketed Gems require their exact live host and context.</p><p><strong>Rule authority:</strong> D65, D137, D159–D179, D60</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a83ab15ea951f312",
+    "name": "Private ability request inbox",
+    "sort": 33000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D60, D65, D137, D178"
+      }
+    },
+    "pages": [
+      {
+        "_id": "1604e8a7631488a9",
+        "name": "Private ability request inbox",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Private ability request inbox</h1><p><strong>Open:</strong> WM session console → Ability requests</p><h2>Procedure</h2><p>Select a pending request and review ownership, current item identity, and current targets. Resolve with the source procedure or dismiss with a reason. Requests do not spend actions or resources. Guided receipts record actual coin outcomes and leave consequences to the WM.</p><p><strong>Rule authority:</strong> D60, D65, D137, D178</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "aa449628bb994f21",
+    "name": "Reversible advancement and retraining",
+    "sort": 34000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D78, D194, D195"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4a691fc7a75588e4",
+        "name": "Reversible advancement and retraining",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Reversible advancement and retraining</h1><p><strong>Open:</strong> WM session console → Character advancement, with a finalized character selected</p><h2>Procedure</h2><p>Choose skill, base attribute, retrain, feat or the next owned canonical tier. Confirm prerequisites, source and reason. Review the explicit change. Reversal restores only verified unchanged receipt fields and items. Stop if a later edit or incomplete transaction creates a conflict. Retraining has no inferred conversion rate or XP system.</p><p><strong>Rule authority:</strong> D78, D194, D195</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "46aab6238dbb5984",
+    "name": "Psychshow amplifier exposure",
+    "sort": 35000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D130"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b73847015a6e0d86",
+        "name": "Psychshow amplifier exposure",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Psychshow amplifier exposure</h1><p><strong>Open:</strong> WM session console → Verify amplifier exposure (D130)</p><h2>Procedure</h2><p>Choose the owned amplifier, identify the unique event and enter only actual amplifier corruption already applied. Do not count unrelated corruption or cleansing. Two points of verified exposure earn a threshold for one exact adjacent Psy tier with WM approval. Do not re-enter events. This special threshold workflow is separate from general retraining.</p><p><strong>Rule authority:</strong> D130</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "75e105b3e46bf608",
+    "name": "WasteMaster session console",
+    "sort": 36000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D27–D29, D187–D195"
+      }
+    },
+    "pages": [
+      {
+        "_id": "3e86b5bda213d7fa",
+        "name": "WasteMaster session console",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>WasteMaster session console</h1><p><strong>Open:</strong> Scene token controls → WM session console</p><h2>Procedure</h2><p>Select an active scene and inspect readiness warnings, missing initiative, ammo, Gem links and outstanding requests. Open combat, encounter prep, loot, clocks, handouts, advancement and wrap-up from one place. Correct rather than replay interrupted receipts.</p><p><strong>Rule authority:</strong> D27–D29, D187–D195</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "98a2694f25770c40",
+    "name": "Pending defense inbox",
+    "sort": 37000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D14–D23"
+      }
+    },
+    "pages": [
+      {
+        "_id": "16a81f3d14a035f3",
+        "name": "Pending defense inbox",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Pending defense inbox</h1><p><strong>Open:</strong> WM session console → Pending defenses</p><h2>Procedure</h2><p>Review the pending original attack card, defender, and selected mitigation. Open the source chat card where possible for complete layered defenses, or apply the available WM resolution controls. Never repeat a receipt marked resolving until reconciled.</p><p><strong>Rule authority:</strong> D14–D23</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d90517e2383da982",
+    "name": "Character advancement history and notes",
+    "sort": 38000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D194–D195"
+      }
+    },
+    "pages": [
+      {
+        "_id": "ea474f6bb3fc287e",
+        "name": "Character advancement history and notes",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Character advancement history and notes</h1><p><strong>Open:</strong> Actor Combat Dashboard → Advancement history or Player Notes</p><h2>Procedure</h2><p>Advancement history is WM-written, player-readable; player notes are separately editable by the character owner. The private campaign journal contains transaction receipts. The WM reviews actual changes and any conflicts before corrections.</p><p><strong>Rule authority:</strong> D194–D195</p><p>Private developmental candidate. Actual Foundry runtime validation required.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "91a01ea9991ce763",
+    "name": "Incomplete transaction recovery",
+    "sort": 39000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D130, D194, D195; technical receipt safeguards"
+      }
+    },
+    "pages": [
+      {
+        "_id": "1c8792dffcd772a3",
+        "name": "Incomplete transaction recovery",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Incomplete transaction recovery</h1><p><strong>Open:</strong> WM session console → Incomplete transaction receipts.</p><p>The read-only queue flags prepared, committing, reversing, and needs-reconciliation records and pending history. Compare the live document with the saved receipt; never replay an uncertain award or activation. Restore from a test-world backup or make an explicit WM correction and record it. This is not an automatic multi-document rollback.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0311cefad15512da",
+    "name": "Advanced cover geometry",
+    "sort": 40000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D14–D18, D23, D28"
+      }
+    },
+    "pages": [
+      {
+        "_id": "77341054b2af6114",
+        "name": "Advanced cover geometry",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Advanced cover geometry</h1><p><strong>Open:</strong> Scene controls → Crichtonis Cover → Designate / Manage</p><h2>Procedure</h2><p>Use a native rectangle or polygon drawing, rotated rectangle or absolute vertices. Assign HP, Block, location exposure, optional bottom/top heights and incoming bearing/arc. Confirm ambiguous paths and full-cover exceptions. Drawings are snapshots; refresh cover when map geometry moves. Direct attacks subtract actual eligible damage with explicit armor, not Block.</p><p><strong>Rule authority:</strong> D14–D18, D23, D28</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "33b828a17707292c",
+    "name": "Independent NPC token instances",
+    "sort": 41000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D09, D17–D23, D27, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "0824a0e63ee5a7b5",
+        "name": "Independent NPC token instances",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Independent NPC token instances</h1><p><strong>Open:</strong> WasteMaster token controls → Independent NPC instances</p><h2>Procedure</h2><p>Drop an NPC multiple times. Each new token is unlinked and stores its own actor delta, limbs, item quantities and effects. Existing linked tokens are not converted. Use an explicit shared linkage exception only for recurring NPCs; verify each instance after changing prototype data. Keep ordinary PCs linked.</p><p><strong>Rule authority:</strong> D09, D17–D23, D27, D141–D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e05eb1273f5643a7",
+    "name": "Encounter staging area and reinforcements",
+    "sort": 42000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D27, D29, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "ac4038cb777ac94d",
+        "name": "Encounter staging area and reinforcements",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Encounter staging area and reinforcements</h1><p><strong>Open:</strong> WasteMaster token controls → Encounter staging area</p><h2>Procedure</h2><p>Create a private source-linked plan. Add an initial or reinforcement group with actor source, approved count, coordinates, spacing, level and elevation. Place independent tokens; attach PCs and release a group into combat only at its actual trigger. Roll missing initiative once; explicitly start the tracker. Inspect interrupted receipts instead of replaying them.</p><p><strong>Rule authority:</strong> D27, D29, D141–D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "c0b31bd5324d2d9a",
+    "name": "Environmental regions",
+    "sort": 43000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D23, D29; WM adjudication"
+      }
+    },
+    "pages": [
+      {
+        "_id": "114fcd99db9835e9",
+        "name": "Environmental regions",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Environmental regions</h1><p><strong>Open:</strong> Encounter staging area → Stage environmental Region</p><h2>Procedure</h2><p>Select the native drawing or enter polygon vertices, elevation and level. Record private source, trigger, check and consequence. The Region has no automatic harm behaviour; adjudicate the approved rule and use existing condition/damage tools.</p><p><strong>Rule authority:</strong> D23, D29; WM adjudication</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "88a8781e586621b1",
+    "name": "Vendor stock and physical trade",
+    "sort": 44000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D127, D140, D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "3f1afa4f592631d8",
+        "name": "Vendor stock and physical trade",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendor stock and physical trade</h1><p><strong>Open:</strong> WasteMaster token controls → Vendor trading; player token controls → Trade</p><h2>Procedure</h2><p>Configure an actual vendor Actor. Publish selected physical stock, review purchase and sale requests; specify exact TC valuation, accepted named physical denomination and whole amount. Record change, goods or credit separately with explicit confirmation. Inspect capacity consequences and receipts; no inferred exchange rates, automatic barter or automatic restock.</p><p><strong>Rule authority:</strong> D126a, D127, D140, D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8c4b0b1c8d2c779d",
+    "name": "Lootable scene containers",
+    "sort": 45000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e9b5cc8e64cb3bdd",
+        "name": "Lootable scene containers",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Lootable scene containers</h1><p><strong>Open:</strong> Scene controls → Tiles or Map Notes → Create lootable container marker</p><h2>Procedure</h2><p>Select an image, tile or drawing or enter the position, then designate. A native map note links to a private backing NPC inventory. Drag compendium or world Item templates into that inventory, or use Arm / cancel one Item drop to create a new lootable marker when dropping one Item onto the active scene. Click again to cancel; changing scenes disarms the tool. Move actual owned items through the transfer workflow. Publish selected quantities; never grant access to private notes or inventory.</p><p><strong>Rule authority:</strong> D141–D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "328fa0fed6d2426e",
+    "name": "Defeated adversary loot and acquisition",
+    "sort": 46000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "6598fa8f81302a21",
+        "name": "Defeated adversary loot and acquisition",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Defeated adversary loot and acquisition</h1><p><strong>Open:</strong> Token controls → Mark dead / unconscious; player token controls → Loot scene</p><h2>Procedure</h2><p>Mark an independent NPC Dead or Unconscious (Dying alone is insufficient). Publish selected actual carried stock or named currency. Players use the Loot HUD, marker or scene list to request stock for their own character. The designated WM reviews reach, quantity and capacity; the system transfers inventory and records the receipt.</p><p><strong>Rule authority:</strong> D141–D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "667d43d3e7e61e22",
+    "name": "Inventory receipt recovery",
+    "sort": 47000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D127, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "5a453355afbbfe12",
+        "name": "Inventory receipt recovery",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Inventory receipt recovery</h1><p><strong>Open:</strong> WasteMaster token controls → Inventory transaction recovery</p><h2>Procedure</h2><p>A failed multi-document transfer may have debited the source before completion. Inspect the receipt, original quantities, payment, destination item and current stock. Correct actual documents and record a reconciliation note. Never replay an interrupted transaction or blind rollback.</p><p><strong>Rule authority:</strong> D126a, D127, D141–D145</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "937388b438f5c9e7",
+    "name": "Adventure map preparation and journal pins",
+    "sort": 48000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D23, D29; source manuscripts"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e4c17f909bab6259",
+        "name": "Adventure map preparation and journal pins",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Adventure map preparation and journal pins</h1><p><strong>Open:</strong> WasteMaster token controls → Adventure preparation</p><h2>Procedure</h2><p>Use a verified map asset or WM-approved schematic, set V14 level background and scene scale, create walls from explicit coordinates/drawings and lights from confirmed positions. Place native source-linked private journal pins; stage actors and environmental Regions via the encounter planner. Import and reveal player handouts separately. Mapless compendium Scenes are not finished tactical maps.</p><p><strong>Rule authority:</strong> D23, D29; source manuscripts</p><p>Private developmental build; verify in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "3870d0d1daa815e4",
+    "name": "Party management",
+    "sort": 49000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Campaign bookkeeping; D126a, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "08c69f5604b9af91",
+        "name": "Party management",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Party management</h1><p><strong>Open:</strong> WM token controls or Session Console → Party management.</p><h2>Procedure</h2><p>Create a named party with a roster of actual world characters, WM notes, shareable notes and a travel record. Set capacity only from an explicit WM-confirmed source. The shared inventory is a private backing Actor; do not place it on the scene. Refresh member-only publication when character ownership or roster changes.</p><p><strong>Rule authority:</strong> Campaign bookkeeping; D126a, D141–D145</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9b210594d4d0e96f",
+    "name": "Party contributions, withdrawals and expenses",
+    "sort": 50000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a215ec4e47e87ce6",
+        "name": "Party contributions, withdrawals and expenses",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Party contributions, withdrawals and expenses</h1><p><strong>Open:</strong> Character Combat Dashboard → Party Management; WM Party management → requests or bulk transfers.</p><h2>Procedure</h2><p>Members can view the shared journal and request quantities from their own actual inventory or the party store. The active WM reviews ownership, current stock, overload and purpose. Each row has an inventory receipt. Inspect acquisition/expense history and recovery before retrying a failed batch.</p><p><strong>Rule authority:</strong> D126a, D141–D145</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6b75976f2dab14d2",
+    "name": "Container capacity, locks and access",
+    "sort": 51000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "7d1b7698b449edec",
+        "name": "Container capacity, locks and access",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Container capacity, locks and access</h1><p><strong>Open:</strong> Tiles or Map Notes → Create lootable container marker; Manage container stock and access → Capacity, lock and access.</p><h2>Procedure</h2><p>Use a loot marker over a crate or chest location. Assign a capacity in lb only when known, with its source. Public access shares only released rows; restricted access publishes to selected users in a permission-controlled journal; private, locked or archived storage is not lootable. The marker itself can remain visible. Reopen and publish again after changing policy or stock.</p><p><strong>Rule authority:</strong> D126a, D141–D145</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6be0f986af3b7266",
+    "name": "Container inventory, movement and archive",
+    "sort": 52000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D141–D145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "18630f2ab67f22b9",
+        "name": "Container inventory, movement and archive",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Container inventory, movement and archive</h1><p><strong>Open:</strong> Tiles or Map Notes → Manage container stock and access → Bulk deposit, Bulk withdrawal, Rename / move marker, Archive / restore.</p><h2>Procedure</h2><p>Move actual owned items or named physical currency; preserve quality and HP. A world or compendium item template is a separate, explicit stock declaration. Transfers are individually receipted and stop on failure; inspect recovery before retry. Archive only empty containers, retaining the backing Actor, marker and audit history.</p><p><strong>Rule authority:</strong> D141–D145</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "17a7f08644012c1a",
+    "name": "Settlement journals",
+    "sort": 53000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D187–D188; existing settlement references"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e3d7609e9644443d",
+        "name": "Settlement journals",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Settlement journals</h1><p><strong>Open:</strong> WM Settlement management → Create native Settlement journal or Import source reference.</p><h2>Procedure</h2><p>A private JournalEntry contains the Settlement page type. Enter region, leadership, law, security, scarcity, trade, private notes and map placeholder. Import the thirteen supplied reference records as working copies; source journals remain intact. Publish only an explicitly written player-facing overview via its separate journal.</p><p><strong>Rule authority:</strong> D187–D188; existing settlement references</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "cd7f24085ae1dada",
+    "name": "Settlement vendors, services, factions and Heat",
+    "sort": 54000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D127, D141–D145, D187–D188"
+      }
+    },
+    "pages": [
+      {
+        "_id": "6da5b7d0eb808571",
+        "name": "Settlement vendors, services, factions and Heat",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Settlement vendors, services, factions and Heat</h1><p><strong>Open:</strong> Open the Settlement page → Manage settlement.</p><h2>Procedure</h2><p>Associate persistent world NPC vendors; actual Actor stock is authoritative, with future tokens intentionally linked. Restock through real transfers. Record service availability, faction relationships, clock changes and Heat from 0 to 5, each with WM reason. No automatic prices, faction events or encounters. Republish stock after restocking.</p><p><strong>Rule authority:</strong> D127, D141–D145, D187–D188</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a1ac115e847ce765",
+    "name": "Vehicle positions and component damage",
+    "sort": 55000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D30a–D30c, D126a; existing vehicle durability and damage taxonomy"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e5c2b03fbe0a2443",
+        "name": "Vehicle positions and component damage",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vehicle positions and component damage</h1><p><strong>Open:</strong> Vehicle sheet → Crew positions and durability/component records.</p><h2>Procedure</h2><p>Enter operators, gunners, passengers and other crew with actual seat or station, optional Actor/token link, and occupant weight when known. Record confirmed final damage or repair as WM against existing durability or installed Item HP. Add a distinct source-confirmed component only when not already represented; leave uncertain HP unassigned. No automated vehicle encounter procedure or crew injury propagation.</p><p><strong>Rule authority:</strong> D30a–D30c, D126a; existing vehicle durability and damage taxonomy</p><p>Private developmental build. Verify behaviour in Foundry 14.371.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "68ab466da338e1b8",
+    "name": "Round expenditure authority",
+    "sort": 56000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D18, D22, D29"
+      }
+    },
+    "pages": [
+      {
+        "_id": "1c67e9f0eb6f95ad",
+        "name": "Round expenditure authority",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Round expenditure authority</h1><p><strong>Open:</strong> Combat Dashboard / native movement</p><h2>Procedure</h2><p>During an active encounter, the active WasteMaster confirms round expenditures from the exact Actor or token instance. Main actions and Dodge are reserved separately. Movement that times out or is declined after the token moved must be reconciled before continuing. No expenditure is assumed on timeouts.</p><p><strong>Authority:</strong> D18, D22, D29. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7c6dbf2d449f9f78",
+    "name": "Actual inventory and cargo reconciliation",
+    "sort": 57000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D30, D126a"
+      }
+    },
+    "pages": [
+      {
+        "_id": "9e46834d0f61519b",
+        "name": "Actual inventory and cargo reconciliation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Actual inventory and cargo reconciliation</h1><p><strong>Open:</strong> WasteMaster session console → Reconcile legacy linked-asset cargo</p><h2>Procedure</h2><p>A controlled asset is the actual store. Review old owner-side mirror rows and matching copies by source and quantity. Transfer only a verified actual item. Do not merge quantities by name or automatically delete duplicate rows.</p><p><strong>Authority:</strong> D30, D126a. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "3a8d3a5285838033",
+    "name": "Ammunition receipts and recovery",
+    "sort": 58000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D38a"
+      }
+    },
+    "pages": [
+      {
+        "_id": "270bde1bf965e93a",
+        "name": "Ammunition receipts and recovery",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Ammunition receipts and recovery</h1><p><strong>Open:</strong> Equipment Management / WasteMaster session console → Equipment transaction recovery</p><h2>Procedure</h2><p>Confirm the ammunition family and linked spare stock. Reloading and firing use separate recorded actions and quantities. Loaded ammunition retains its weight. A prepared or incomplete receipt must be inspected and reconciled before retrying.</p><p><strong>Authority:</strong> D38a. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2d614f2ea79c4ebf",
+    "name": "Private Actor notes",
+    "sort": 59000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D190"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b59f9d9dfbe5238b",
+        "name": "Private Actor notes",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Private Actor notes</h1><p><strong>Open:</strong> Actor Notes → Open private WM notes; session console → Migrate private Actor notes</p><h2>Procedure</h2><p>Back up the world. Copy legacy notes and tactics to a restricted annex and clear old fields only after the copy is saved. Do not grant player ownership until legacy private data is reconciled.</p><p><strong>Authority:</strong> D190. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5b1e00dcf273c574",
+    "name": "Storage sheet",
+    "sort": 60000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D141–145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "2adebd61efe88cea",
+        "name": "Storage sheet",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Storage sheet</h1><p><strong>Open:</strong> Party Management, or Tiles / Map Notes → Manage container stock and access → Open private storage sheet</p><h2>Procedure</h2><p>Storage is backed by an actual inventory, not a creature sheet. Use the management tool for access, capacity, history and bulk transfers. Owned stock moves rather than copies. A source template requires explicit WM declaration.</p><p><strong>Authority:</strong> D126a, D141–145. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "519c990abb88d0c8",
+    "name": "Party Record",
+    "sort": 61000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D190, D194"
+      }
+    },
+    "pages": [
+      {
+        "_id": "db781f800a258c7f",
+        "name": "Party Record",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Party Record</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal</p><h2>Procedure</h2><p>Use the Party Record for roster roles and associated notes. Actual party storage and membership remain in the Party Management workflow. Publish only explicitly selected player-facing records.</p><p><strong>Authority:</strong> D190, D194. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "77246a1240c03da2",
+    "name": "Container Record",
+    "sort": 62000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D126a, D141–145"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b8ecb99499b7a03f",
+        "name": "Container Record",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Container Record</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal</p><h2>Procedure</h2><p>Record the existing marker, backing store and source-confirmed capacity. Actual stock and access remain in Container Management. Do not duplicate quantities here.</p><p><strong>Authority:</strong> D126a, D141–145. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "16e546a4c86fb9c5",
+    "name": "Faction Dossier",
+    "sort": 63000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D187, D188"
+      }
+    },
+    "pages": [
+      {
+        "_id": "2d6046b34fe41b72",
+        "name": "Faction Dossier",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Faction Dossier</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal</p><h2>Procedure</h2><p>Record leadership, relationships, territory and goals. Link existing faction clocks. A dossier does not automatically advance clocks or trigger encounters.</p><p><strong>Authority:</strong> D187, D188. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "17d5b45f4077084e",
+    "name": "Campaign Objective",
+    "sort": 64000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D189"
+      }
+    },
+    "pages": [
+      {
+        "_id": "2dad2b55e1479770",
+        "name": "Campaign Objective",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Campaign Objective</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal</p><h2>Procedure</h2><p>Record a source hook, prerequisites, locations, selected status and reward reference. The WasteMaster determines outcomes and encounters; nothing is automatically spawned.</p><p><strong>Authority:</strong> D189. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2df4b5438b175a6f",
+    "name": "Session Record",
+    "sort": 65000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D191"
+      }
+    },
+    "pages": [
+      {
+        "_id": "6f7c44e2118f303d",
+        "name": "Session Record",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Session Record</h1><p><strong>Open:</strong> WasteMaster session console → Session wrap-up / Create structured campaign journal</p><h2>Procedure</h2><p>Inspect actual inventory and advancement receipts. Record the session outcome and next hook. The optional day/rest record is disabled by default; it neither advances time nor heals characters.</p><p><strong>Authority:</strong> D191. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f0e0257c2ea95f6c",
+    "name": "Handout and Dossier",
+    "sort": 66000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D190"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b9baebef1cfd5e83",
+        "name": "Handout and Dossier",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Handout and Dossier</h1><p><strong>Open:</strong> WasteMaster session console → Reveal handout / Revoke handout access</p><h2>Procedure</h2><p>Select a source-marked player handout, actual party roster or individual player, and exact approved page. Preview before publication. Revocation removes future document access; information already seen remains known.</p><p><strong>Authority:</strong> D190. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "561747a1ba58d54b",
+    "name": "Advancement History Index",
+    "sort": 67000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D192–195"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a50863c203403e83",
+        "name": "Advancement History Index",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Advancement History Index</h1><p><strong>Open:</strong> Actor → Advancement / Create structured campaign journal</p><h2>Procedure</h2><p>Read the actual approved advancement transactions, prerequisite references and history. The WasteMaster performs changes and reversals. Opening a character sheet never re-grants finalized origins.</p><p><strong>Authority:</strong> D192–195. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "52ae1724c040e8f8",
+    "name": "Project and Workbench Record",
+    "sort": 68000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D185, D193"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f9537f6c6782ad89",
+        "name": "Project and Workbench Record",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Project and Workbench Record</h1><p><strong>Open:</strong> WasteMaster session console → Crafting and workbench projects</p><h2>Procedure</h2><p>Choose the exact creator and source recipe. Record earned successes, source-confirmed tools, and actual material quantities. Material debits receive recovery records. The draft is not a granted finished item; the WM confirms the final outcome.</p><p><strong>Authority:</strong> D185, D193. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "05dbb306ffa24fbd",
+    "name": "Vendor and Service Register",
+    "sort": 69000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D141–145, D188"
+      }
+    },
+    "pages": [
+      {
+        "_id": "8e12ecd1e1b09926",
+        "name": "Vendor and Service Register",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendor and Service Register</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal / Vendor stock and trading</p><h2>Procedure</h2><p>Link the actual settlement, merchant and services. Use its published stock and transaction workflows. No second stock list or automatic price rules.</p><p><strong>Authority:</strong> D141–145, D188. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1ee1ac2441c18c39",
+    "name": "Location and Landmark Record",
+    "sort": 70000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D189"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a0b251c2f5cda68c",
+        "name": "Location and Landmark Record",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Location and Landmark Record</h1><p><strong>Open:</strong> WasteMaster session console → Create structured campaign journal</p><h2>Procedure</h2><p>Link the actual source and location journal. Record the map placeholder and associated scene, Actors and journals. No exploration dashboard or map generation.</p><p><strong>Authority:</strong> D189. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ad1dd1046019db7f",
+    "name": "Temporary ice cover",
+    "sort": 71000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D176"
+      }
+    },
+    "pages": [
+      {
+        "_id": "87269d6c79aac78a",
+        "name": "Temporary ice cover",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Temporary ice cover</h1><p><strong>Open:</strong> Cryokinesis Tier 2 → Temporary ice cover</p><h2>Procedure</h2><p>Confirm eligibility, activation and costs, then enter actual HP, maximum, Block, geometry, exposed locations and melt time. Created cover uses the shared cover system. WM removes it when the confirmed melting condition occurs.</p><p><strong>Authority:</strong> D176. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f5c84668eefe6dcf",
+    "name": "Bioelectric Command",
+    "sort": 72000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D177"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a280188c984f85f6",
+        "name": "Bioelectric Command",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Bioelectric Command</h1><p><strong>Open:</strong> Activate owned Bioelectric Command source</p><h2>Procedure</h2><p>Confirm one eligible biological nervous system or compatible cybernetic interface. Use the tier-specific Precision check and opposition. Confirm the actual permitted effect; do not infer generic control or stun.</p><p><strong>Authority:</strong> D177. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "888ca7b792f18c4f",
+    "name": "Psychic Vampirism restoration review",
+    "sort": 73000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D178a–d"
+      }
+    },
+    "pages": [
+      {
+        "_id": "940171331492d67a",
+        "name": "Psychic Vampirism restoration review",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Psychic Vampirism restoration review</h1><p><strong>Open:</strong> WasteMaster session console → Psychic Vampirism restoration records</p><h2>Procedure</h2><p>Use the exact owned tier and an eligible target. A successful allowed drain may restore a documented psychic resource or relieve an impairment. Inspect the capped pending receipt and record the actual restoration once. No ordinary HP or universal reserve.</p><p><strong>Authority:</strong> D178a–d. Development candidate; test in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "4120989b6499dda9",
+    "name": "Consolidated stock and recovery",
+    "sort": 74000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D38, D126, D185"
+      }
+    },
+    "pages": [
+      {
+        "_id": "5b49c46ee5aa6173",
+        "name": "Consolidated stock and recovery",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Consolidated stock and recovery</h1><p><strong>Authority:</strong> D38, D126, D185</p><p>Use actor Equipment, reload, unload, maintenance, Party/Container or actual inventory transfer. The active WM serializes stock mutations. Pending receipts prevent retries. Inspect actual source/debit/destination, correct manually, then use recovery. A prepared receipt is not proof of completion.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d0685ad70b18269e",
+    "name": "Gear Box reference catalog",
+    "sort": 75000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D157, D184"
+      }
+    },
+    "pages": [
+      {
+        "_id": "200d9620cb374296",
+        "name": "Gear Box reference catalog",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Gear Box reference catalog</h1><p><strong>Authority:</strong> D157, D184</p><p>Enable the independent add-on. Open the Gear Box catalog button on Character/Vendor or WM Session Console. Search type/category, purpose/profession source wording and source table/row. Bookmark locally. Inspect exact linked source or Gem size category. No bulk grants; all conditional base exceptions remain base.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a4c0aaa0d5cde007",
+    "name": "Vendor and workbench planning",
+    "sort": 76000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D185"
+      }
+    },
+    "pages": [
+      {
+        "_id": "1913c72fb3941245",
+        "name": "Vendor and workbench planning",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendor and workbench planning</h1><p><strong>Authority:</strong> D185</p><p>Session Console → Vendor/workbench planning worksheets. Select an existing source document, create private editable JournalEntryPage. Print blank worksheet below or use current journal. Use authoritative stock, cost and project receipts separately. No automatic inventory or grants.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f2d8ee211f742299",
+    "name": "Lauriencian Multitool utility",
+    "sort": 77000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D173–175"
+      }
+    },
+    "pages": [
+      {
+        "_id": "95145bf035281ff1",
+        "name": "Lauriencian Multitool utility",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Lauriencian Multitool utility</h1><p><strong>Authority:</strong> D173–175</p><p>Use a source-identified Lauriencian Multitool with the actual installed compatible Gem and tool-use context. Do not substitute a generic Multi-tool. Confirm area/material/direction and actual range/duration/time. Sulfur is utility with appropriate Resistance if contested; Phosphorus is cutting, about one foot unless better supported; Selenium suppresses light, no automatic Blinded or damage. All use main action.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d11f3f7faf29b84a",
+    "name": "Daily consumption and care",
+    "sort": 78000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D45–49, D95, D191"
+      }
+    },
+    "pages": [
+      {
+        "_id": "ae19e46988d61ed3",
+        "name": "Daily consumption and care",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Daily consumption and care</h1><p><strong>Authority:</strong> D45–49, D95, D191</p><p>Character consumes actual owned ration or water through active WM stock authority. For daily upkeep record the same unique day label for each character; not an automatic rest. Review equipment/day receipts and source-based treatment. Daily condition clocks use event ID. Do not replay an interrupted day.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "501c00faf287a806",
+    "name": "Specialized Item interfaces",
+    "sort": 79000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D38, D57–61, D65"
+      }
+    },
+    "pages": [
+      {
+        "_id": "39299d21db46338d",
+        "name": "Specialized Item interfaces",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Specialized Item interfaces</h1><p><strong>Authority:</strong> D38, D57–61, D65</p><p>Arms and Ammunition, Source Ability, Supplies and Storage use the existing canonical Item types with appropriate tabs. Inspect source and route, loaded ammunition, reload/unload/confirm profile, maintenance. Pending, disabled and source-only Items cannot activate.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "29a8f33e3b44a2b2",
+    "name": "Adventure reference library",
+    "sort": 80000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D190; Lights in the Deep and Pit of Perdition"
+      }
+    },
+    "pages": [
+      {
+        "_id": "46618cd46dfdcfe5",
+        "name": "Adventure reference library",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Adventure reference library</h1><p><strong>Authority:</strong> D190; Lights in the Deep and Pit of Perdition</p><p>Enable either adventure. Session Console → Adventure reference library / handouts. Choose exact pack, filter title, open source or route explicitly marked handout through selected recipient reveal. No automatically spawned encounters, grants or generated maps.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f448db63bca3982e",
+    "name": "Round request recovery",
+    "sort": 81000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D10, D22, D29"
+      }
+    },
+    "pages": [
+      {
+        "_id": "31733566361a6cb8",
+        "name": "Round request recovery",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Round request recovery</h1><p><strong>Authority:</strong> D10, D22, D29</p><p>Active WM verifies actual round, actor token UUID, ownership, and unique request. Repeated resolved request returns recorded result; prepared request requires ledger inspection. Do not retry on timeout without checking movement/action state.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "bc6a0f95401c712f",
+    "name": "Vendor preparation worksheet (printable)",
+    "sort": 82000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D185; WM T59; GB T51"
+      }
+    },
+    "pages": [
+      {
+        "_id": "22440e5018ebb9fd",
+        "name": "Vendor preparation worksheet (printable)",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Vendor preparation worksheet (printable)</h1><p><strong>Authority:</strong> D185; WM T59; GB T51</p><table><thead><tr><th>Field</th><th>WM notes</th></tr></thead><tbody><tr><td>Vendor / settlement and source</td><td>&nbsp;</td></tr><tr><td>Availability / goods and service</td><td>&nbsp;</td></tr><tr><td>Actual item UUID / quantity / quality</td><td>&nbsp;</td></tr><tr><td>Confirmed quote and accepted currency</td><td>&nbsp;</td></tr><tr><td>Buyer / seller / capacity</td><td>&nbsp;</td></tr><tr><td>Transfer or service receipt / unresolved issues</td><td>&nbsp;</td></tr></tbody></table><p>No automatically generated stock or payment.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "795633bee6579a83",
+    "name": "Workbench planning worksheet (printable)",
+    "sort": 83000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "D185; WM T59; GB T51"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4057b251c9adbd65",
+        "name": "Workbench planning worksheet (printable)",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Workbench planning worksheet (printable)</h1><p><strong>Authority:</strong> D185; WM T59; GB T51</p><table><thead><tr><th>Field</th><th>WM notes</th></tr></thead><tbody><tr><td>Creator and exact recipe / source</td><td>&nbsp;</td></tr><tr><td>Tools / prerequisites</td><td>&nbsp;</td></tr><tr><td>Material UUID and confirmed quantity</td><td>&nbsp;</td></tr><tr><td>Confirmed success target / actual successes</td><td>&nbsp;</td></tr><tr><td>Confirmed time / currency / cost</td><td>&nbsp;</td></tr><tr><td>Outcome and receipt / repair / unresolved issues</td><td>&nbsp;</td></tr></tbody></table><p>No automatic creation, expenditure, grant or invented recipe.</p><p>Private development candidate. Verify in a backed-up Foundry 14.371 world.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e9381c67b49fe4cb",
+    "name": "Native acceptance smoke test",
+    "sort": 84000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Implementation acceptance checklist A1–A3"
+      }
+    },
+    "pages": [
+      {
+        "_id": "5bcf1334860e5bdb",
+        "name": "Native acceptance smoke test",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Native acceptance smoke test</h1><p>Only in a separate, disposable Foundry 14.371 test world: Session Console → Native smoke test. Type the explicit confirmation. The tool creates marked private Actor, Item and Journal records and checks native creation, saving and source pack indexes. Inspect recorded failures, remove the marked test documents, and perform separate multi-client and visual acceptance. Never run this in an existing campaign. No automatic run or migration.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "4dc5c2758f88bd74",
+    "name": "First steps for a WasteMaster",
+    "sort": 85000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f52a043443e8f7e5",
+        "name": "First steps for a WasteMaster",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>First steps for a WasteMaster</h1><p>Welcome to Crichtonis, WasteMaster. Before the survivors set out into the wastes, take a little time to familiarize yourself with the tools at your disposal. The system handles much of the bookkeeping, but it is still you who decides what the circumstances of a given encounter demand.</p><h2>Preparing your world</h2><ol><li>Open the Compendium Packs sidebar. The installed Crichtonis compendiums are already available; there is no required bulk import. Use the Origins, Feats, Skills, Actions and Core Equipment packs as references during creation. Drag a particular Item or Actor into the world or an appropriate sheet when needed.</li><li>Create a character in the Actors directory. Assign ownership to the intended player. The wizard guides the survivor through origin selections, kits, attributes and story; the manual sheet is available if you prefer to build the survivor yourself.</li><li>Skills are examples, not an exhaustive list. A player may create a skill of their own and discuss its use and linked attribute with the WasteMaster. Apply only the rules and starting points that belong to that character.</li><li>Open the compass tab for WasteMaster Tools. Establish a party, prepare a settlement, stage an encounter or open the campaign records when you have need of them. For containers use Tiles or Map Notes; for shared cover use its scene controls.</li><li>The Gear Box and the two adventures are independent supplements. Enable only those you own and intend to use; they are not prerequisites for a new world.</li></ol><p>Keep private WasteMaster notes private. A handout should be released to its intended recipients, rather than revealing the original JournalEntry.</p><p>The welcome notice and release notes can always be reopened from WasteMaster Tools. The Do not show again option affects only your account in this world.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "832289c92c9ed715",
+    "name": "Compendium use and world imports",
+    "sort": 86000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e7d55775906c4393",
+        "name": "Compendium use and world imports",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Compendium use and world imports</h1><p>Open Compendium Packs to find the source records installed with Crichtonis. The character wizard and source-based grants read the installed records directly. Importing every pack is neither necessary nor recommended.</p><p>Use a source Item when building a survivor or use a specific adversary as an Actor template. Import an individual Actor if you need to edit it for the world. The original stays available as a reference. A dropped unlinked adversary token keeps its own damage and inventory; do not link adversary tokens when independent injury and loot are needed.</p><p>The Copy Missing Crichtonis Entries command, where available, is an optional world-copy procedure. It should not overwrite existing entries; do not treat a copied world record as automatically updated when a new system is installed. Review customized records separately. Enable only your installed supplements. Private source materials and WasteMaster guides are not player handouts.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0f17dadd1fc83692",
+    "name": "Coin flips and custom skills",
+    "sort": 87000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "33ac648a0bf60417",
+        "name": "Coin flips and custom skills",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Coin flips and custom skills</h1><p>Crichtonis uses coins. Begin by deciding what the survivor is actually attempting and which of their attributes governs the task. Flip the appropriate number of coins; the applicable skill rank contributes its automatic successes. Compare the successes against the required difficulty. A skill should describe an ability the survivor has learned, rather than encompassing every activity they might undertake.</p><p>Example skills found in the Skills compendium may be used or ignored. A player may add and name a skill, select its linked attribute, and assign the permitted rank during creation. Use Add Example Skills if desired; it adds only missing examples and does not replace the survivor’s custom skills. The example attributes are suggestions, not exclusive rulings.</p><p>The installed adversaries now have editable starting skill ranks, based on their habits and duties. A legacy record without reviewed ranks still needs WasteMaster confirmation. Use only an appropriate skill for each individual check. Merely having a name in the source does not award successes. Advancements to finalized player characters go through the WasteMaster’s advancement tools.</p><p>Use the Flip button beside the appropriate attribute or confirmed skill. If the circumstances are contested, open Contested Action from the compass tab. The WasteMaster may determine which skill actually applies.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9cd8e1d593d5f125",
+    "name": "Adversary skill and attack preparation",
+    "sort": 88000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e693a9d651eb4222",
+        "name": "Adversary skill and attack preparation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Adversary skill and attack preparation</h1><p>Use an adversary’s source profile and tactics as a starting point, rather than treating its name or description as a new numerical rule. Place unlinked tokens when several creatures use the same Actor. Open each token’s sheet for attributes, limb health, items and attacks.</p><p>Adversaries have editable starting skill profiles. Ranks have been assigned to the work, tactics and natural habits described in the source. The WasteMaster may change them for a particular individual. A rank applies only to a specific relevant check; it does not increase fixed damage or grant a secondary effect. Unreviewed legacy skill strings remain unconfirmed until a WasteMaster assigns a rank.</p><p>Select the exact owned weapon or natural weapon. Check ammunition, item health, the target and hit location. A natural weapon derives its damage only from its approved form and size profile; other incomplete attack profiles must be adjudicated rather than assigned a default attack. Where a secondary effect has an agreed procedure, use that procedure; otherwise resolve it as the situation demands.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fdb8a3c67403cb30",
+    "name": "Reading Item profiles and source fields",
+    "sort": 89000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "9b9c68d48068cc68",
+        "name": "Reading Item profiles and source fields",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Reading Item profiles and source fields</h1><p>The source record describes both the object and the manner in which it is used. Enter only what is known. Weight, carrying capacity, item health, value, ammunition and socket capacity are separate fields; an absent value is not necessarily zero. If a source does not establish a required number, record the WasteMaster’s ruling for that particular entry before use.</p><p>A reference, language, passive feature or service need not have a weapon damage score. For an actual weapon, review the approved damage type, fixed damage or natural weapon formula, the applicable attack check, and ammunition. Use source names and the listed action rather than a similarly named Item from another tier. Keep aliases and source identities intact.</p><p>Unresolved numerical profiles should be reviewed in the context of the encounter. The system does not invent new damage, range, price, rank or effects to fill in a missing source value.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f2e5dd979e4c44c2",
+    "name": "Approval, recognition and custom Items",
+    "sort": 90000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b3f98548d364bb07",
+        "name": "Approval, recognition and custom Items",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Approval, recognition and custom Items</h1><p>When a player requests a new Item or an unfamiliar ability, use the approval queue. Check the Item’s name, category, tier where required, selection group and source; confirm that the intended use is supported by the rules. Pending or disabled Items cannot be activated. A custom Item may stay a draft while its details are worked out.</p><p>Set only the necessary metadata for that kind of Item. A language or feat differs from a weapon, and a service differs from carried stock. For an approved feature whose effect still depends on the circumstances, use the ability request and confirm the effect without adding unsupported damage.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "acfc6eff49c9d4c1",
+    "name": "Occupational actions and workbench procedures",
+    "sort": 91000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "408216fbe5a4d6e0",
+        "name": "Occupational actions and workbench procedures",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Occupational actions and workbench procedures</h1><p>Some occupations provide procedures rather than attacks. Open the actual action on the survivor’s sheet: the Oracle manifestation is handled through its own choice workflow; the Mechanic and Spellbrand actions open the crafting or workbench procedure. Check the required occupation, tools, materials, desired result and WasteMaster approval. A draft result cannot be used as an approved Item.</p><p>Gnode Chaotic Manifestation is retained as a source reference where the particular outcome still requires a WasteMaster ruling. Do not resolve it as a generic attack. Review the source during the scene and determine the actual manifestation.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "c61239c9ad3ebf5c",
+    "name": "Corruption, Dynamic Power and active Gems",
+    "sort": 92000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "0b3ae23b088c3972",
+        "name": "Corruption, Dynamic Power and active Gems",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Corruption, Dynamic Power and active Gems</h1><p>Dynamic Power and Corruption track the effect of active sources on the survivor. They are not the ordinary Power attribute. Read the source item and the survivor’s derived tracks; simply carrying a loose Gem does not grant the socketed effect. A Gem must be in a compatible active host, and its source context determines its use. Use the Gem sockets and workbench procedure to install or remove it. The WasteMaster should review any unresolved manifestation or condition.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "307a766e429a5225",
+    "name": "Actor ownership and the manual creation sheet",
+    "sort": 93000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "d9bc01708dfb3808",
+        "name": "Actor ownership and the manual creation sheet",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Actor ownership and the manual creation sheet</h1><p>In the Actors directory create a player character and assign its intended owner. The player may use the creation wizard or select Skip Wizard to open an editable draft sheet. Neither selecting a workflow nor dropping a source Item finalizes the character. Apply eligible packages, resolve choices, assign the permitted starting points and complete the story. Finalize only once the build is ready; use the advancement record for subsequent changes.</p><p>NPCs, companions and controlled assets use their corresponding sheets. Ownership permits editing as appropriate, but does not reveal private WasteMaster records or permit the player to bypass item approval.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b04b09fff9538bb9",
+    "name": "System notices and release archive",
+    "sort": 94000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "aaf884f9a0c7cd81",
+        "name": "System notices and release archive",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>System notices and release archive</h1><p>The first welcome notice is intended to help a WasteMaster find the instructions, not to introduce rules beyond the Core Rulebook. Dismiss it to continue; choose Do not show again if you no longer require it. This preference belongs to the current user in this world.</p><p>When a significant system iteration is released, a separate notice describes the changed tools and links to the pertinent journals. Dismissing that notice does not alter the game; selecting Do not show this release again suppresses that edition only. The next significant release has its own notice. Both windows may be reopened at any time from WasteMaster Tools.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p><p>The welcome, release notices and linked feature guide shortcuts are restricted to the full Game Master role. Trusted Players and Assistant GMs do not receive these notices.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e88ffa39accc07e1",
+    "name": "System appearance and the pause indicator",
+    "sort": 95000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "85b77d66b9881768",
+        "name": "System appearance and the pause indicator",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>System appearance and the pause indicator</h1><p>The pause indicator uses the Crichtonis comet inside its stationary frame. Reduced-motion settings are respected. Use the Foundry configuration for accessibility and appearance preferences; the WasteMaster compass tab is separate from those settings. UI styling does not change the underlying rules or the mechanical state of the world.</p><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ff6006d0503bdd24",
+    "name": "Development release 0.12.13",
+    "sort": 96000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "a61d8f79fab89c2d",
+        "name": "Development release 0.12.13",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.13</h1><p>Several practical changes have been made to the ways in which the WasteMaster prepares a world and the survivors are brought into play. The installed origin lists populate character creation, the manual sheet opens when requested, and the navigation controls are easier to find. Container markers have been moved alongside Tiles and Map Notes. The WasteMaster can open the feature guides directly.</p><p>Skills remain a matter for the player and WasteMaster to establish; supplied examples are optional. Adversary skill names are retained as editable entries, with unspecified ranks marked for review. The system has also been reviewed for missing source fields and for action profiles which must be adjudicated rather than assumed.</p><p>Consult the related guides below as needed. The underlying agreed rules remain in place. This is a developmental distribution for Foundry 14.371, not a claim that the native playtest is complete.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.4dc5c2758f88bd74]{First steps for a WasteMaster}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.71910c46fa24c20a]{Character creation and origin review}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.0f17dadd1fc83692]{Coin flips and custom skills}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9cd8e1d593d5f125]{Adversary skill and attack preparation}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8c4b0b1c8d2c779d]{Lootable scene containers}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.fdb8a3c67403cb30]{Reading Item profiles and source fields}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.e9381c67b49fe4cb]{Native acceptance smoke test}</li></ul><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9492c2f115ed488c",
+    "name": "WasteMaster feature guide index",
+    "sort": 97000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "beb18451799ba028",
+        "name": "WasteMaster feature guide index",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>WasteMaster feature guide index</h1><p>Each entry explains one of the tools or procedures specific to Crichtonis. Open the entry that corresponds to the situation at your table. These instructions address the Foundry implementation; the Core Rulebook and approved rules remain the authority for the game.</p><h2>Getting started</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.297d29c3cce2146b]{Development release 0.12.44}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.7a4bb058fe192569]{Development release 0.12.29}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.7bd903f27489eb27]{Development release 0.12.28}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8e0a8bbbe9b829b4]{Development release 0.12.18}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.e45a6896dffd51d3]{Development release 0.12.14}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.4dc5c2758f88bd74]{First steps for a WasteMaster}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.832289c92c9ed715]{Compendium use and world imports}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.b04b09fff9538bb9]{System notices and release archive}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.ff6006d0503bdd24]{Development release 0.12.13}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.307a766e429a5225]{Actor ownership and the manual creation sheet}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.71910c46fa24c20a]{Character creation and origin review}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.0f17dadd1fc83692]{Coin flips and custom skills}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.b4b8b9ddaf0b2ba2]{Integrated rules library}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.58db41ff602fb696]{Installing independent supplements}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.e88ffa39accc07e1]{System appearance and the pause indicator}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.e9381c67b49fe4cb]{Native acceptance smoke test}</li></ul><h2>Coin checks, encounter and injury</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9cd8e1d593d5f125]{Adversary skill and attack preparation}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a190bdfd7187d43f]{Combat dashboard}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.1077dbc6d8c43a84]{Attack and called-shot resolution}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9babe71d5f99eddd]{Dodge, Block and Resistance}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.b3347f77ab365b4f]{Independent location health and Wounded}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8b750d1a87852a6f]{Initiative and encounter order}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.008f50f56d141932]{Contested actions}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.5df250e5675c94b0]{Tactical movement accounting}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.440651f1680b110e]{Persistent cover designer}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a1db0c200cb3001b]{Direct attacks against cover}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.0311cefad15512da]{Advanced cover geometry}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.68ab466da338e1b8]{Round expenditure authority}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f448db63bca3982e]{Round request recovery}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.98a2694f25770c40]{Pending defense inbox}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.33b828a17707292c]{Independent NPC token instances}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9033b89d6df82010]{Natural weapons and creature abilities}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.dc5c0464ac9bcb00]{Survival and condition clocks}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.d11f3f7faf29b84a]{Daily consumption and care}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.ad1dd1046019db7f]{Temporary ice cover}</li></ul><h2>Items, powers and advancement</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.fdb8a3c67403cb30]{Reading Item profiles and source fields}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f2e5dd979e4c44c2]{Approval, recognition and custom Items}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.acfc6eff49c9d4c1]{Occupational actions and workbench procedures}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.c61239c9ad3ebf5c]{Corruption, Dynamic Power and active Gems}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8f7a2b218b41d22f]{Loaded ammunition and reloads}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.57a63c33b22999c1]{Equipment condition and maintenance}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.1e68842d6a612815]{Gem sockets and workbench}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.6de1a8541cfb31c6]{Mutation abilities}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.cb195ec72066ab83]{Psy and Psychic Vampirism}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.47db837946a9e2fb]{Technological actions and Synapsearms}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.1c00b7b0f995db4e]{Ability registry and source profiles}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a83ab15ea951f312]{Private ability request inbox}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.46aab6238dbb5984]{Psychshow amplifier exposure}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f5c84668eefe6dcf]{Bioelectric Command}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.888ca7b792f18c4f]{Psychic Vampirism restoration review}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f2d8ee211f742299]{Lauriencian Multitool utility}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.501c00faf287a806]{Specialized Item interfaces}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.152e63320d14dba0]{Character advancement}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.aa449628bb994f21]{Reversible advancement and retraining}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.d90517e2383da982]{Character advancement history and notes}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.561747a1ba58d54b]{Advancement History Index}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.52ae1724c040e8f8]{Project and Workbench Record}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a4c0aaa0d5cde007]{Vendor and workbench planning}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.795633bee6579a83]{Workbench planning worksheet (printable)}</li></ul><h2>Inventory, transport and commerce</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8c4b0b1c8d2c779d]{Lootable scene containers}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.328fa0fed6d2426e]{Defeated adversary loot and acquisition}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.6b75976f2dab14d2]{Container capacity, locks and access}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.6be0f986af3b7266]{Container inventory, movement and archive}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.77246a1240c03da2]{Container Record}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.5b1e00dcf273c574]{Storage sheet}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.28a1cd2effdb663a]{Encounter loot ledger}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.7c6dbf2d449f9f78]{Actual inventory and cargo reconciliation}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.3a8d3a5285838033]{Ammunition receipts and recovery}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.4120989b6499dda9]{Consolidated stock and recovery}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.667d43d3e7e61e22]{Inventory receipt recovery}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.91a01ea9991ce763]{Incomplete transaction recovery}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9922b89c2a85bc9c]{Mount, vehicle and mech management}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a1ac115e847ce765]{Vehicle positions and component damage}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.88a8781e586621b1]{Vendor stock and physical trade}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.b20de64f91ac35fe]{Vendors and crafting}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.d0685ad70b18269e]{Gear Box reference catalog}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.05dbb306ffa24fbd]{Vendor and Service Register}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.bc6a0f95401c712f]{Vendor preparation worksheet (printable)}</li></ul><h2>Parties, settlements and campaign</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.75e105b3e46bf608]{WasteMaster session console}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.3870d0d1daa815e4]{Party management}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9b210594d4d0e96f]{Party contributions, withdrawals and expenses}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.519c990abb88d0c8]{Party Record}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.17a7f08644012c1a]{Settlement journals}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.cd7f24085ae1dada]{Settlement vendors, services, factions and Heat}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8342f85cd7d15fa8]{Campaign clocks and Heat}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.4d780b412c812a93]{Campaign and character journals}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.16e546a4c86fb9c5]{Faction Dossier}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.17d5b45f4077084e]{Campaign Objective}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.65cfe176913183de]{Session summaries}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.2df4b5438b175a6f]{Session Record}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.2d614f2ea79c4ebf]{Private Actor notes}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.560affdc13af74e7]{Controlled handout distribution}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f0e0257c2ea95f6c]{Handout and Dossier}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.aebe3f663804eff9]{Language and restricted chat}</li></ul><h2>Adventure and encounter preparation</h2><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.baee1b4a0c3c1121]{Encounter preparation}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.e05eb1273f5643a7]{Encounter staging area and reinforcements}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.c0b31bd5324d2d9a]{Environmental regions}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.937388b438f5c9e7]{Adventure map preparation and journal pins}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.7a6e39edc877400b]{Supplemental encounter staging}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.29a8f33e3b44a2b2]{Adventure reference library}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.1ee1ac2441c18c39]{Location and Landmark Record}</li></ul><p><em>Foundry implementation guide; approved rules remain authoritative.</em></p><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.9fd7f67efecb7288]{Language and translation}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.01801fbb8d3e9449]{Optional Dice So Nice coins}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.26026fea40dab175]{Mounted adversaries}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.d06acc31c0db5f0b]{Development release 0.12.16}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f024f0d796e44010]{Creating languages and fonts}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.41e3a37d0579b535]{Merchant calendar and rest}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.f668c74a0cba2c15]{Development release 0.12.17}</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.19f985853fe44571]{Building an Adversary}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a13b2130b9365a5e]{Token light sources}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.3ccd17b9bd280e67]{Theme and Coin Appearance}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.5cb79d8f66f5acb7]{Range and Targeting}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8a7587f8ec190980]{Development release 0.12.15}</li></ul><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.b553507ec14988fb]{Development release 0.12.30}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.5ffb66c451029113]{Development release 0.12.31}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.708d8217e623d28b]{Development release 0.12.32}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8ea05c42c5eb6e1b]{Development release 0.12.34}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.15a4886a02cce1b5]{Development release 0.12.35}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.760f20120c14c593]{Development release 0.12.36}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.8194ec09133abedf]{Development release 0.12.37}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.610a7a90c9bbf2d5]{Development release 0.12.38}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.3ae02631565f10df]{Development release 0.12.39}</p><p>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.000cdb9e358b26ad]{Development release 0.12.40}</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e45a6896dffd51d3",
+    "name": "Development release 0.12.14",
+    "sort": 98000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f4eba3fd8d905600",
+        "name": "Development release 0.12.14",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.14</h1><p>WasteMaster, you alone receive the starting and release notices when logged in with the full Game Master role. The guides can be opened from the compass tab. The adversaries have been given ranks to suit their habits and the work they perform. These are starting profiles for use at the table; alter a profile where the circumstances warrant it. Do not apply a skill to a check simply because the creature possesses it. The survivors may devise their own skills as before.</p><p>Where equipment and actions have not yet been given a source-supported value, consult the record and make a ruling. The rules concerning the use of coins remain unchanged.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "19f985853fe44571",
+    "name": "Building an Adversary",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "f2b2a172b7556626",
+        "name": "Building an Adversary",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Building an Adversary</h1><p>Import an example from the WasteMaster — Adversary Templates compendium. Keep its original in the compendium. Rename the Actor or its placed token, use unlinked tokens for independent combat and loot, then choose actual equipment, installed components, or natural attacks. An attack is not a second piece of loot. Correct an item or its source before using a gated signature attack. Add skills appropriate to the adversary; skill names are not limited to a catalog.</p><p>Template examples:</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.23806776e0215634]{Template — Wasteland Raider}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.3269e8fdb93b76f7]{Template — Rustback Scorpion}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.64234c5ae25e8386]{Template — Abyssal Leviathan}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.8f0f5a2e5043ad7c]{Template — Mutant Marauder}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.e3bb9b56c945fc53]{Template — Antoid Tunnel Soldier}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.1f646ae95ad1eb53]{Template — Automaton Enforcer}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.b04a81b391d0cbc6]{Template — Cyber Serpent}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.2779804dd4d7e2a1]{Template — Chrono Hunter}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.6b7d7fd24473b961]{Template — Psionic Harvester}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.3d7dc7fab370a517]{Template — Selenium Shade Beast}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.219aef1477df0817]{Template — War Relic Walker}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.d636adead246b448]{Template — Security Spider Swarm}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-adversary-templates.8b48e23b1a1e60d9]{Template — Tamer Road Reaver}</li></ul>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a13b2130b9365a5e",
+    "name": "Token light sources",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "478b10130f9d5f3d",
+        "name": "Token light sources",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Token light sources</h1><p>Select your own token (or a token the WasteMaster controls), open its token HUD and choose the lantern icon. Select an actual inventory light and valid profile, then activate or extinguish it. Dim and bright light are distinct. Proposed fuel values must be confirmed before use. Existing token lighting is not overwritten; only the system-owned source is restored. World-time progression accounts for fuel expenditure.</p><p>Development feature: verify operation in Foundry 14.371 before use in a live campaign.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "3ccd17b9bd280e67",
+    "name": "Theme and Coin Appearance",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "ec4958efcc21248a",
+        "name": "Theme and Coin Appearance",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Theme and Coin Appearance</h1><p>Choose a society theme and original coin finish in system settings. Every animation depicts actual resolved coin flips. Automatic successes are not additional coins. Disable animation or enable reduced motion. Private and blind results are restricted to eligible viewers.</p><p>Development feature: verify operation in Foundry 14.371 before use in a live campaign.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5cb79d8f66f5acb7",
+    "name": "Range and Targeting",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "978f28186f2e2435",
+        "name": "Range and Targeting",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Range and Targeting</h1><p>Select one exact attacker and target token. Verify measured range, scene scale, elevation, and persistent cover; optional editable distance endpoints must be deliberately enabled by the WasteMaster. Unverified area geometry is not a valid attack. A practice roll outside an encounter spends no resource.</p><p>Development feature: verify operation in Foundry 14.371 before use in a live campaign.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8a7587f8ec190980",
+    "name": "Development release 0.12.15",
+    "sort": 103000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "dc4e9ef65b447568",
+        "name": "Development release 0.12.15",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.15</h1><p>WasteMaster, take a moment to ready the adversaries before the survivors set out. You may begin with the examples in the new adversary compendium, then change their weapons, skills and gear to suit the encounter. Natural weapons and weapons built into machines are not carried gear.</p><p>Light may now be kindled from a survivor’s possessions. Confirm the fuel and distance first; extinguishing a light preserves what remains of its allotted use. The survivors may choose a coin and appearance of their own. The toss is a depiction of the settled coins, not another check.</p><p>Check the source profiles where a reach, damage value or condition is still unsettled. The following guides explain the new tools.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.19f985853fe44571]{Building an Adversary}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.a13b2130b9365a5e]{Token light sources}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.3ccd17b9bd280e67]{Theme and Coin Appearance}</li><li>@UUID[Compendium.crichtonis.crichtonis-wm-foundry-tools.JournalEntry.5cb79d8f66f5acb7]{Range and Targeting}</li></ul>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9fd7f67efecb7288",
+    "name": "Language and translation",
+    "sort": 104000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "97f4520dc8ee7d33",
+        "name": "Language and translation",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Language and translation</h1><p>Choose a language known to the speaking character from the chat selector. Others see its symbolic depiction. Those whose assigned characters know this tongue see the translation beneath it. WasteMasters can read translations. Commands, whispers and out-of-character chat retain Foundry’s own visibility. The marks used to depict gesture, scent or machine signal are for play; they are not an invented written form of those tongues.</p><p>Use the language Item to record spoken, reading and writing abilities. A settlement tongue must be individually named; knowing one does not grant the others. Translations are sent only to eligible accounts at the time of speaking.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "01801fbb8d3e9449",
+    "name": "Optional Dice So Nice coins",
+    "sort": 105000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "cc3f96af55ae3d27",
+        "name": "Optional Dice So Nice coins",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Optional Dice So Nice coins</h1><p>Choose Dice So Nice within Coin visualization under system settings after enabling that optional module. Use the chosen Crichtonis finish, or choose the module appearance and select a Crichtonis coin pack in its settings. The toss depicts the already settled heads and tails; it creates no additional check. The standalone toss remains available without the module. Reduced motion remains available.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "26026fea40dab175",
+    "name": "Mounted adversaries",
+    "sort": 106000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e7b274d4ea4ade63",
+        "name": "Mounted adversaries",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Mounted adversaries</h1><p>A Thunderhorse Raider or Aether Glider Corsair is a rider, not the craft itself. The rider has his or her own health, weapons, kit and occupation. Drop the matching vehicle and rider separately. Record the operator and station in the vehicle sheet; damage the appropriate Actor or component. The movement allowance belongs to the vehicle while it conveys a rider; do not add the two allowances together. Collisions and dropped payloads require their own source procedure.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d06acc31c0db5f0b",
+    "name": "Development release 0.12.16",
+    "sort": 107000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "f782e209780cf7f8",
+        "name": "Development release 0.12.16",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.16</h1><p>WasteMaster, a number of the adversaries have been revised to better reflect the folk and creatures of the wastes. Their profiles now distinguish the weapons they bear from what is part of their bodies. A rider and the craft upon which they ride have separate records. The survivors may choose to depict their settled coins with the optional Dice So Nice module, or keep the Crichtonis display. Language chat now depicts the tongue used and supplies a translation to those who understand it.</p><p>Read the relevant guides before taking the survivors into the wastes. Approved conditional profiles still require the actual supplies or circumstances they describe.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f024f0d796e44010",
+    "name": "Creating languages and fonts",
+    "sort": 108000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "ec1f2d391b247af5",
+        "name": "Creating languages and fonts",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Creating languages and fonts</h1><p>Tongues differ even between neighbouring settlements. To add one of your own, open the WasteMaster Tools compass and choose <strong>Languages and fonts</strong>, or open the corresponding system setting. The active WasteMaster creates the world record. Give the tongue a unique, stable name, choose its appearance, identify its region or society, and note whether it has speech/signals or a written form. Select the option to create a corresponding world Language Item; drag that Item onto the survivors who know it. Check the spoken/read/write boxes on the individual Actor's copy to reflect actual knowledge. Merely registering a tongue grants nobody knowledge.</p><p>Register a font before choosing it for the language. Use an original or appropriately licensed WOFF, WOFF2, TTF or OTF face. Select the file to upload to the world, or give a Data-relative path (for example fonts/my-tongue.woff2). Choose Latin A–Z and digits 2–9 if your glyphs occupy those slots, or U+E000–E01F if you designed a private-use face. Record ownership or license and confirm permission to serve the file. Test the face after reload. If your host forbids font uploads, place the font in the Data directory and enter the path. No remote font URLs are loaded. Font files are world resources; distribute separately only under their license. The system is not a font drawing editor.</p><p>Choose the tongue and speech/signals or writing from the chat selector. Those with qualifying knowledge of the language receive a separate visibility-controlled translation beneath the marks; those without see random symbols only. Test a known and an unknown player account; GM privileges are intentionally different. Never use language display to conceal sensitive real-world data. Editing the font does not revoke translations already delivered. Keep the stable name when editing appearance; old Actor Items use the name as their identity.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "41e3a37d0579b535",
+    "name": "Merchant calendar and rest",
+    "sort": 109000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "c5957b5bd786c6fa",
+        "name": "Merchant calendar and rest",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Merchant calendar and rest</h1><p>From WasteMaster Tools choose <strong>Merchant calendar and rest</strong>. The date appears above chat for everyone. The merchant calendar is a ledger over Foundry's world-time counter, not a second clock. Set the starting AS date before recording the first day; adjust regional season or weekday labels as needed. The year has 341 days in twelve tallies, opening with seven days of Wun-Struk. Klef and Naught use dual-year ledger notation. The suggested First Monday and Second Monday are editable, as are local trading customs.</p><p>Enter whole minutes, hours or days and choose the actual Actors receiving upkeep or rest. Confirm passage once. Each crossed day boundary invokes the existing daily survival and condition-clock rules for the selected characters or NPCs, using one calendar day ID per Actor; the separate Daily Survival tool applies the current day only and never advances time. Do not compensate for missed days by replaying elapsed time. Unselected actors are not charged supplies; native time, the lantern burn timer, and the radiation cooldown still advance globally. Rest is a separate confirmation, not automatic restoration of HP, rations, disease, or corruption.</p><p>For a temporary Active Effect that explicitly ends after time or rest, select Link an effect to time or rest. Choose the exact Actor or independent token effect, supply its source and duration or qualifying rest terms. Permanent wounds, transferred and item-derived effects are excluded. The calendar link is recorded in the private WasteMaster campaign journal; an Actor effect flag is only a display marker and does not authorize expiry. Time-linked sources expire when the agreed world-time deadline is reached; rest-linked sources expire only when you confirm the selected Actor completed all applicable qualifying rest terms. The system does not infer time from descriptive text. D178 psychic exhaustion retains its separate turn-based expiry.</p><p>Campaign clocks and Heat can carry an elapsed-hours reminder. A due clock is highlighted for review, never advanced without a recorded WasteMaster decision. The campaign journal keeps confirmed time transactions and session dates. If a receipt needs reconciliation, inspect actual time, survival receipts, fuel and remaining effects. Acknowledge only after correcting the actual state; never replay the time change. Existing date anchors cannot be changed after calendar day receipts or calendar history are recorded. Legacy manually named upkeep receipts are not rewritten; reconcile them before your first calendar day.</p><h2>0.12.18: 25-hour days and compact window</h2><p>New calendars have a 25-hour day. Midnight follows 24:59; a day is 90,000 seconds. Exact 24-hour timers remain 24 hours. In an older 24-hour world, select Adopt 25-hour days in Set ledger date and customs, retaining current date, exact seconds and old receipts. Resolve incomplete receipts first. Configure Settings → Crichtonis → Merchant calendar popup at login opens a per-client window; click the chat date to open it manually.</p><p>With Simple Calendar Reborn enabled, use the same 25-hour time units, 12 tallies and weekday labels; configure its module settings and verify shared time alignment. Use Comet to advance time and confirm upkeep or rest. The optional module panel checks alignment without changing Reborn settings. socketlib and libWrapper may remain enabled, but Comet performs no privileged socket calls or core method overrides. The optional DSN coin render remains separate. See the included module compatibility runbook.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f668c74a0cba2c15",
+    "name": "Development release 0.12.17",
+    "sort": 110000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "72b0594d138a00fe",
+        "name": "Development release 0.12.17",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.17</h1><p>WasteMaster, the traders of the wastes now keep their tallies on a shared calendar, and the tongues of your own settlements need not be confined to those already recorded in the rulebook. The calendar measures the passage of time and allows you to confirm those who have rested, when their supplies are consumed, and which source-specific effects have run their course. Your own tongues and licensed or original fonts can be registered without altering the system's files.</p><p>See the Merchant calendar and rest and Creating languages and fonts journals for instructions. The 0.12.16 mounted adversaries, coin displays, languages and private ruins test scene remain available.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8e0a8bbbe9b829b4",
+    "name": "Development release 0.12.18",
+    "sort": 111000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "3fcece2324e2cd64",
+        "name": "Development release 0.12.18",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.18</h1><p>WasteMaster, the merchants now reckon a day by twenty-five hours. The compact calendar can be opened above chat or at login. Optional module diagnostics help compare the merchant calendar with Simple Calendar Reborn. The earlier settlement and encounter tools, independent supplements, coin displays and source records remain in place. No external module is required. Follow the Merchant calendar and rest guide and the native acceptance checklist.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7bd903f27489eb27",
+    "name": "Development release 0.12.28",
+    "sort": 118000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "6f7770d720d4e208",
+        "name": "Development release 0.12.28",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.28</h1><p>WasteMaster, this consolidated playtest carries forward the Core v3 player references, world lore, occupation grants, appearance tools, and live-review repairs. The optional adventures now include 39 provisional map schematics. These are not published map geometry or verified scale.</p><h2>Preparing adventure scenes</h2><ol><li>Install the matching private supplements and import the desired staging Scene.</li><li>Open the scene and WasteMaster Tools → Adventure preparation. Review / install provisional tactical map previews the suggested background and scale. Confirm both only after checking the location source. Native wall suggestions are available separately; use the native controls to adjudicate doors, overlap, elevation and sight.</li><li>Any change to the confirmed background, dimensions, scale, grid or level requires renewed confirmation before staging encounter groups. This is intentional: avoid placing actors against stale geometry.</li><li>Unresolved narrative NPCs and hit locations without a confirmed HP track cannot receive automated numerical attacks. Prepare the actual numerical profile or resolve the narrative manually.</li></ol><h2>Playtest</h2><p>Use an isolated test world. Quench remains ungated; the Map readiness and target checks plan focuses on the new contract. The Lights-only and Pit-only plans check their map assets. Native acceptance is still pending.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7a4bb058fe192569",
+    "name": "Development release 0.12.29",
+    "sort": 119000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e3306bc4e2a9bc16",
+        "name": "Development release 0.12.29",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.29</h1><p>Use the linked Core reference chapters and location index to find source lore. Ruins and regions are not automatically stocked settlements.</p><h2>Gem reconciliation</h2><p>When ordinary socket capacity is reduced below the number of associated Gems, the ordinary socket effects are suspended. Remove surplus Gems or restore capacity; no physical Gem is deleted. A duplicate association across hosts also suspends that Gem. Explicit installed upgrades are tracked independently.</p><h2>Map staging</h2><p>Map preparation first records a private, unapproved receipt with old and requested values. If the Level or Scene write fails, review native scene configuration and reconfirm. Placement remains blocked until actual geometry matches a committed receipt.</p><h2>Native tests</h2><p>Use WasteMaster Tools → Quench development tests → 0.12.29 integrity and journals, and run base-only and full plans in separate disposable worlds. Do not run Quench on a campaign world.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b553507ec14988fb",
+    "name": "Development release 0.12.30",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "58a74edd5df9a438",
+        "name": "Development release 0.12.30",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>This playtest expands source-linked adventure preparation without inventing statistics or map geometry.</p><h2>Numerical profile review</h2><p>Import a source NPC; edit its base attributes, skills, speed and location maximums on the Actor sheet. In Adventure preparation, explicitly enter reviewed numbers and cite the source. Enter a dash for unsupported anatomy; review actions and equipment. Approval is invalidated by numerical changes, not ordinary wounds. Narrative NPCs cannot attack, receive automated damage or roll initiative before approval.</p><h2>Scene levels</h2><p>Confirm map and scale for each level. A change to shared scene geometry invalidates outdated receipts. If a write is interrupted, inspect previous and requested values before reconfirming.</p><h2>Interrupted defense</h2><p>Use the session console defense inbox. Inspect the last phase and actual target, equipment and cover. Never replay an interrupted defense. Record a reconciliation note visible to original card recipients and close the card; manually correct state only when necessary.</p><h2>Testing</h2><p>Use a disposable world and the 0.12.30 Quench plan; do not run development tests on a campaign world.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5ffb66c451029113",
+    "name": "Development release 0.12.31",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "cb42771568e8634c",
+        "name": "Development release 0.12.31",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>This playtest expands the private adventure library with individual room and cast dossiers. Open the Adventure preparation index or the Adventure runbook in the supplemental encounter-reference pack. Scene preparation opens the location dossier, named cast, related salvage and possible handout sources without awarding or publishing them.</p><h2>Using a dossier</h2><p>Read the exact location and chapter material, choose actual cast, prepare the map and level, and review clues, clocks, hazards, the party’s choices and possible handouts. The runbook contains source pressure and reward guidance. The 39 maps remain provisional. Narrative NPCs and source profiles with missing anatomy or movement need numerical review before automated combat; printed values are preserved. Do not treat a zero staging speed as confirmed immobility.</p><h2>Player reference</h2><p>Psy powers, mutations, Toiler affinities and augmentations now begin with existing v3 narrative context and direct source links. Related lore entries link the corresponding creation record.</p><h2>Testing</h2><p>Run the 0.12.31 content and navigation Quench plan, plus the individual supplement plans in a disposable world.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "708d8217e623d28b",
+    "name": "Development release 0.12.32",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b64979968dc27f58",
+        "name": "Development release 0.12.32",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>This playtest preserves the author’s Wave 2 and 3 art and introduces two provisional independent NPC portrait/token pairs, seven source-linked adventure pressure clocks, and draft feature proposals for all 39 adventure maps. Open WasteMaster Tools → Adventure map preparation on an imported staging scene.</p><h2>Pressure clocks</h2><p>The Refuge Heat track begins at 2 on its printed 0–5 scale. The Water Lock track uses its printed six marks. The four Victory Hall clocks and Pit coup pressure do not have a printed numerical capacity; explicitly select one with the WasteMaster. Record each change and reason. No automatic narrative consequence.</p><h2>Prepare native geometry</h2><p>Install and confirm the draft image, tactical scale and level before placing a feature. Review the proposal; walls can be selected in bulk, but doors, light radii, shared cover HP and Block, and hazard elevations require individual confirmation. Hazard regions do not automatically apply conditions. The schematics are provisional and must not be treated as canonical geography.</p><h2>Numerical and anatomy review</h2><p>From Adventure map preparation, review the exact world or token NPC. Enter the known base attributes, speed, supported HP tracks and current HP, reviewed ranks and source notes. Select edit to write and approve those numbers together. A dash excludes an unsupported anatomy track; labels can describe the existing tracks but cannot introduce new mechanical lanes. Five human profiles have printed independent limb tracks; remaining unverified mechanics still require review.</p><h2>Special mechanics</h2><p>D161: confirm a specific eligible nonessential owned function; activation of the exact item and its linked action is blocked through the target’s next turn. D165: confirm a permissible destination no more than ten feet away; native movement collision and footprint are checked before moving the exact combat token without spending voluntary movement. D167: tags retain exact source and removal guidance; WasteMaster Tools → Review beacon tags allows explicitly confirmed removal. Guided numerical ability checks require complete approved profiles, with no inferred damage or conditions.</p><p>Install matching private supplements separately. Use a disposable Foundry 14.371 world and run development32-only plus the corresponding adventure map and content tests. Native validation is still required.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8ea05c42c5eb6e1b",
+    "name": "Development release 0.12.34",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "aecb46a7b582afee",
+        "name": "Development release 0.12.34",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Version 0.12.34 uses the three-part numeric version format established by the author for Foundry update detection. All 29 Pantheon and Cooperative subjects have nested folders, dedicated source-navigation pages and stable artwork destinations across both religion compendiums. The author’s new religion artwork is not yet supplied; no missing image references are installed.</p><h2>Religion artwork</h2><p>For imported world journals, place local raster artwork in a Foundry Data folder and open WasteMaster Tools → Religion journal artwork. Enter the relative folder, preview the exact matches and confirm. The tool only edits marked artwork pages, preserves text and permissions, and never changes locked source packs. For the system build, use <code>node tools/import-religion-art.mjs --input /path/to/art</code>, review the dry run, then use <code>--apply</code> and rebuild native packs. Use exact journal filenames or the documented alias catalog; ambiguous matches are blocked.</p><h2>Adventure cast</h2><p>All 46 named cast dossiers now include a profile and equipment readiness page and each adventure runbook links its completion register. The actual NPC sheet has a numerical review button. Explicitly enter additional skill names, attributes and ranks, source notes and supported anatomy; no invented speed, damage, or rank is applied. Existing equipment references are comparison choices, not automatic awards.</p><h2>Guided abilities and creation</h2><p>Guided actions revalidate the owned profile, exact target tokens, active WasteMaster and source resource limit before spending. Receipt stages record confirmed costs. WasteMaster Tools → Guided ability reconciliation records a manual resolution of an uncertain receipt without replaying or refunding effects. Existing character creation fixes are covered by focused regression tests.</p><p>Use the development34-only Quench plan in a disposable world. Native acceptance still remains outstanding.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ]
+  },
+  {
+    "_id": "15a4886a02cce1b5",
+    "name": "Development release 0.12.35",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "dcb755b684adbfc8",
+        "name": "Development release 0.12.35",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.35</h1><p>The author supplied all 29 faith and individual deity portraits/illustrations plus the separate Pantheon icons illustration. The 30 assets are distributed as WebP derivatives, retaining the full framing. Image pages inherit the journal permissions. Existing canon text and source IDs remain unchanged.</p><h2>Religion journals already in the world</h2><p>Open WasteMaster Tools → Religion journal artwork. Select Current system illustrations, preview and confirm the exact identified pages. This does not import or overwrite text, permissions or custom artwork. The optional replacement checkbox is only for previously managed slots. A renamed journal still matches through its original compendium provenance. Select Local Foundry Data folder for your own replacements.</p><h2>Adventure NPC profile review queue</h2><p>Open WasteMaster Tools → Adventure NPC profile review queue. The queue lists pending, stale and approved profiles for imported world NPCs and independent actors on the current scene. Select an actual NPC to open its numerical review. Source-only narrative NPCs must remain manual until explicitly reviewed; no automatic statistics, equipment or attacks are invented.</p><h2>Validation</h2><p>Run development35-only in a disposable world to test packaged illustrations, managed replacement, independent NPC review and core chapter artwork. The existing creation, coin, theme and other Quench suites remain available.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "760f20120c14c593",
+    "name": "Development release 0.12.36",
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "b58584ab8d19f08d",
+        "name": "Development release 0.12.36",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.36</h1><h2>Location cast preparation</h2><p>Open a source-linked staging scene, then Adventure map preparation → Review / import location-specific cast. The tool identifies exact supplemental sources and imported copies, reports duplicates and missing profiles, and imports selected missing actors only after confirmation. Review numerical statistics before staging; the source gates remain unchanged.</p><h2>Encounter receipt reconciliation</h2><p>From Encounter staging area, choose Review incomplete group/region receipts. Adopt a complete set of exact independent tokens or one matching behavior-free Region; reset only an empty group with no retained combatants, or retire an empty hazard receipt. Partial or mismatched evidence requires manual correction. The tool never recreates or deletes scene documents. A reconciliation note is required.</p><h2>Location checklists</h2><p>All 39 adventure location dossiers include a source-specific preparation page with exact cast, equipment, handout and scene links. These are references rather than new rewards or numerical profiles.</p><h2>Testing</h2><p>Run development36-only in a disposable world. Test native scene receipt evidence, deliberate partial failures, stale dialogs, and duplicate actor imports before live use.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8194ec09133abedf",
+    "name": "Development release 0.12.37",
+    "sort": 1000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "361206780bbffbec",
+        "name": "Development release 0.12.37",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.37</h1><h2>Source action menu</h2><p>Install the matching private adventure supplements. On an imported NPC, open Source action menu in the numerical review area. Printed actions or tactical notes are displayed with their source, pressure, morale and aftermath where present. Manual adjudication is available before numerical review; a standard attribute coin check requires an approved actual actor profile and an explicit difficulty. Consequences are recorded privately. This does not execute a weapon attack, spend actions, award loot, or apply damage or conditions.</p><h2>Hazard exposure</h2><p>In Encounter staging, stage a hazard Region, then select Adjudicate staged hazard exposure. Select the exact Region and token, confirm exposure including level and elevation, perform any appropriate check separately, and record the result. The tool checks identity and changes to the Region/token while the dialog is open; it does not automate exposures or consequences.</p><p>Use development37-only in a disposable test world. Quench remains ungated.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "610a7a90c9bbf2d5",
+    "name": "Development release 0.12.38",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "4221a3e81d25c6f6",
+        "name": "Development release 0.12.38",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.38</h1><h2>Natural attacks</h2><p>The active WasteMaster confirms the exact owned attack, physical anatomy, size and eligibility separately from measured range. An optional approval allows an owner to use the same attack on the same actor or token while the profile, effective Power and hit location records remain unchanged. A different independent token needs its own approval. Power zero and Cyber Serpent physical attacks require fresh WasteMaster confirmation each use. No quality adjustments to natural damage. Moving tokens or a changed grid/level require renewed range confirmation before an action is committed.</p><h2>Creature pressure</h2><p>Core adversaries retain source-specific secondary effect profiles even when renamed. Only documented owned attack identities can prompt a condition after actual HP loss. Confirm exposure, severity, optional clock and Resistance difficulty when required; resisted exposure is recorded without a condition. On the NPC sheet, Creature pressure → Record separate exposure records actual confirmed burning, frost injury, shadow blindness, smoke or radiation for eligible source creatures. Other profiles support narrative record only. These represent already-resolved exposures, not new attacks or free movement. Do not use them to invent damage, area, automatic action costs or consequences. No extra immediate damage is dealt by recording an exposure.</p><p>Use development38-only in a disposable test world. Quench remains ungated.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "3ae02631565f10df",
+    "name": "Development release 0.12.39",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "db4e9a68e54740bf",
+        "name": "Development release 0.12.39",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.39</h1><p>Creation kits use the canonical structured grants. Fixed ration stacks and named awards are applied once. Search for eligible carried weapons and appropriate trinkets; natural weapons remain limited to anatomy-granting kits. Resetting linked creation assets requires one explicit WasteMaster confirmation and retains linked Actors. Secondary GMs submit inventory requests rather than approve them.</p><h2>Testing</h2><p>Use the development39-only Quench plan in a disposable world. Verify modal focus, all five society palettes, review preview and finalization blockers, custom local-language names, and the compact item and NPC sheets. Back up existing worlds first. Quench remains ungated by project decision.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "000cdb9e358b26ad",
+    "name": "Development release 0.12.40",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "29789b0302678f62",
+        "name": "Development release 0.12.40",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.40</h1><p>The import graph is now acyclic. Passive mutation modifiers and shared form reads no longer depend on interactive equipment or mutation services. The character builder does not re-render or raise itself over active kit resolution. Core adversaries and matching templates use new canon-brief playtest portraits and token textures; the private Lights in the Deep supplement includes additional cast portraits and image pages.</p><h2>Testing</h2><p>Run development40-only and appearance-only in a disposable Foundry 14.371 world. Check modal focus, cancelling and resuming kits, the wizard sidebar and footer at 660px, companion tab scrolling, and all five society themes. Native acceptance has not been performed by the build environment. Quench is ungated: never run it in a campaign world.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "297d29c3cce2146b",
+    "name": "Development release 0.12.44",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometFeatureGuide": true,
+        "source": "Foundry implementation guide; approved rules remain authoritative"
+      }
+    },
+    "pages": [
+      {
+        "_id": "29735dc84dbebbf2",
+        "name": "Development release 0.12.44",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<h1>Development release 0.12.44</h1><p>Photorealistic playtest portraits and smaller token textures replace generic or earlier generated images in the core actor packs. Existing author art and old asset paths remain intact. Images are illustrative; the v3 text and approved rules remain authoritative.</p><h2>Review artwork for imported actors</h2><p>Open WasteMaster tools → NPC and companion artwork as the active WasteMaster. The preview matches exact compendium source identifiers; it does not guess from names. Generic or blank art is eligible. Select the earlier generated artwork option if you wish to refresh old placeholders. Linked placed tokens are optional; unlinked tokens and custom artwork are not changed. Inspect the proposed changes and confirm only after backing up your world.</p><h2>Testing</h2><p>Run development44-only in a disposable world to test source identity, custom artwork protection, readback of installed images and updates to fixture actors and linked tokens. The native runtime still requires acceptance. The 0.12.42 and 0.12.43 language, theme and dialog corrections are retained.</p>"
+        }
+      }
+    ]
+  }
+]

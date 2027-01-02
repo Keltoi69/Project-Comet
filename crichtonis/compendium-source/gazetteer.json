@@ -1,0 +1,2213 @@
+[
+  {
+    "name": "MegaCity of Elysium Prime",
+    "pages": [
+      {
+        "name": "MegaCity of Elysium Prime",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "A city “ruin” sheltered by a field of energy and an army of robotic sentinels untouched through the ages while portions of its population remained locked away in a cryostasis.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Elysium Prime</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "GJUx8CcHzIQ3Yl6D"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-elysium-prime",
+        "cometLocationClass": "protected city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Elysium Prime"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Elysium Prime",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "tbq6iavl3dtk2mbv"
+  },
+  {
+    "name": "MegaCity of Zenithopolis",
+    "pages": [
+      {
+        "name": "MegaCity of Zenithopolis",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Zenithopolis was a towering mega-city that reached for the sky, a testament to humanity's ambition. Its spires once pierced the clouds hundreds of stories tall. Now, only the peaks of structures are visible above the angry sea. Survivors have only just begun exploring a city where secrets from the past and untapped resources await those bold enough to take them.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Zenithopolis</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "lLinjqOdJVkL1olx"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-zenithopolis",
+        "cometLocationClass": "submerged city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Zenithopolis"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Zenithopolis",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ztaayq6opxl3uyhg"
+  },
+  {
+    "name": "MegaCity of Aetheria Prime",
+    "pages": [
+      {
+        "name": "MegaCity of Aetheria Prime",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Once known as The Cradle, this military-driven city once boasted the significant weapons manufacturers of an ancient empire now it lay silent and overgrown awaiting some brave or foolish enough to risk an excursion.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Aetheria Prime</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "tZIrOsCqsw8zDFmd"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-aetheria-prime",
+        "cometLocationClass": "overgrown city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Aetheria Prime"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Aetheria Prime",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "aml4yphdfkpyzy6o"
+  },
+  {
+    "name": "MegaCity of Serenopolis",
+    "pages": [
+      {
+        "name": "MegaCity of Serenopolis",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Serenopolis was a mega-city known for its serene and harmonious way of life. Its citizens valued peace and nature, bucking the trends of ancient empires and seeking a diplomatic middleway during the Great War. The city was once adorned with lush gardens and flowing waterways. Now lies a shelled out and irradiated ruin home to hordes of violent mutties, and who knows what other ghastly weapons of war were used to eliminate its peace-loving population.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Serenopolis</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "XQ78a5h0KstRVG2i"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-serenopolis",
+        "cometLocationClass": "irradiated city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Serenopolis"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Serenopolis",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "a5ld5psmmbphj4vf"
+  },
+  {
+    "name": "MegaCity of Lumina",
+    "pages": [
+      {
+        "name": "MegaCity of Lumina",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Lumina was once a nation of its own dedicated to art and creative endeavors in the old world. Its streets were a dazzling display of light and color, and its residents embraced art and culture, leaving hauntingly beautiful ruins now populated by mutants and degenerates waring over the remaining resources of the long-dead Lumians.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Lumina</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "rcKz2bjR3vhqAKGj"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-lumina",
+        "cometLocationClass": "contested city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Lumina"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Lumina",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "swp4sxhqbjcz5ncq"
+  },
+  {
+    "name": "MegaCity of Zenovia",
+    "pages": [
+      {
+        "name": "MegaCity of Zenovia",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Once boasting of itself as the great AI city, this megacity ruin was the birthplace of advanced AIs and is rumored to host one of the most significant remaining pockets of functioning AIs and Robots that have survived the Age of Darkness.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity of Zenovia</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "cqGIi20smjfco2qh"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-of-zenovia",
+        "cometLocationClass": "AI city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity of Zenovia"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity of Zenovia",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "tb4mrio7plyq6rmw"
+  },
+  {
+    "name": "Mega /Domed City, Horizonopolis",
+    "pages": [
+      {
+        "name": "Mega /Domed City, Horizonopolis",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Now buried deep in the swamps and marshes of the Darklands and overrun with horrific mutated creatures and plants of that region. Horizonopolis was the largest manufacturing hub for consumer goods in the old world, hosting the headquarters of King’s Pride, ReCola, and Crispy's Plankton Snacks. Their signs and mascots still glow with pride over the ruins with enigmatic messages such as “It’s got what you crave” and “Yum diddly sumptuous,” and who could say why their goods are still restocked and in circulation elsewhere…\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Mega /Domed City, Horizonopolis</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "176c6849d84ccf31"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "mega-domed-city-planktonixopolis",
+        "cometLocationClass": "swamp city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Mega /Domed City, Horizonopolis"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Mega /Domed City, Horizonopolis",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "wudre32fmxdpeq57"
+  },
+  {
+    "name": "MegaCity, The Sink",
+    "pages": [
+      {
+        "name": "MegaCity, The Sink",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Sink is a mega-city located beneath the sea's surface. It was a hub of technological innovation and resource extraction along an ancient coast filled with now-collapsed structures and unexplored ruins.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MegaCity, The Sink</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "t5tgKwj0Xj5uSGHU"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "megacity-the-sink",
+        "cometLocationClass": "submerged city ruin"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MegaCity, The Sink"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MegaCity, The Sink",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "hn7zxrhbsxcslos3"
+  },
+  {
+    "name": "Mega /Domed City, NeoVista",
+    "pages": [
+      {
+        "name": "Mega /Domed City, NeoVista",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "NeoVista is a mega-city enclosed within a pristine energy dome that offers protection and stability to its Prime Ones. It serves as a bastion of order and governance, with advanced surveillance and security systems. However, the price of security is often personal freedom, leading to a complex and highly controlled society where individuals are culled at the age of 35 and never allowed to leave the safety of “paradise.”\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Mega /Domed City, NeoVista</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "COwB1pPD45Q8i8FE"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "mega-domed-city-neovista",
+        "cometLocationClass": "inhabited domed city"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Mega /Domed City, NeoVista"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Mega /Domed City, NeoVista",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "yelq2nmaokdht7cd"
+  },
+  {
+    "name": "The Dustwilds",
+    "pages": [
+      {
+        "name": "The Dustwilds",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Dustwilds is a vast and untamed region reminiscent of the Wild West and populated by pioneers. It is home to rugged settlements and individuals who value independence and self-reliance. The Dustwilds are a place of unforgiving heat and little water where Water exceeds the value of TC.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Dustwilds</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.019076e6ad1da3bf]{The Dustwilds}</li></ul>"
+        },
+        "_id": "eQEGxdxf5EtwfGKD"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-dustwilds",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.019076e6ad1da3bf",
+        "loreOnly": true,
+        "cometLocationClass": "region"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Dustwilds"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Dustwilds",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "j4lu7oyent3kaypp"
+  },
+  {
+    "name": "Kingdom of Johan",
+    "pages": [
+      {
+        "name": "Kingdom of Johan",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Kingdom of Johan is a feudal realm that combines elements of a slightly modernized medieval society with remnants of advanced technology. Ruled by the enigmatic Foo, it boasts a vibrant culture with chivalry, honor, Knights, and a social code of conduct. However, beneath its noble exterior lies a complex web of political intrigue and shifting allegiances.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Kingdom of Johan</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d6fe70bc927b4b9f]{Kingdom of Johan}</li></ul>"
+        },
+        "_id": "CqZIl6t50lTBtvZl"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "kingdom-of-johan",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.d6fe70bc927b4b9f",
+        "loreOnly": true,
+        "cometLocationClass": "political territory"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Kingdom of Johan"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Kingdom of Johan",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "d4kag2urvl4q4eyd"
+  },
+  {
+    "name": "Ferldar",
+    "pages": [
+      {
+        "name": "Ferldar",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Ferldar, a lawless and anarchic region, is a pot-marked wasteland characterized by arid expanses where tribes of violent Tamer gangs roam freely. United under the leadership of their cunning Tamer King, Rudolph, these unruly groups have loosely united to become a genuine threat to the region. The highways of Ferldar are treacherous, marked by vehicular combat, and dotted with makeshift settlements and black markets, while fortified outposts serve as centers of authority and commerce. In this chaotic land, survival depends on speed, cunning, and the embrace of the wild wasteland lifestyle.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Ferldar</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0cb39a1dfc3c500d]{Ferldar}</li></ul>"
+        },
+        "_id": "hgqYg8Utde7MQ76e"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "ferldar",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.0cb39a1dfc3c500d",
+        "loreOnly": true,
+        "cometLocationClass": "region"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Ferldar"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Ferldar",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "y45mw5l5dfemgk6n"
+  },
+  {
+    "name": "Toralden",
+    "pages": [
+      {
+        "name": "Toralden",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Home to primary tribes of nomadic wild ones. Toralden is a unique mobile settlement built on the shells of massive migrating tortoises. Home to a hodgepodge of wild ones and the occasional stray stallman looking to trade with them, finding this settlement without aid is in itself a considerable challenge.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Toralden</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.ccdcb1b1a2ac6276]{Toralden}</li></ul>"
+        },
+        "_id": "iyhoSWIxUXKpy2mH"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "toralden",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.ccdcb1b1a2ac6276",
+        "loreOnly": true,
+        "cometLocationClass": "mobile settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Toralden"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Toralden",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "vcneprv5vg6wqc4r"
+  },
+  {
+    "name": "New Hope Landing",
+    "pages": [
+      {
+        "name": "New Hope Landing",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "New Hope Landing is a settlement that represents the remnants of a Lost society. Refugees from various backgrounds and Oath Sworn work together to explore and reclaim the ruins of a fallen floating island known to them as the Bastion. It is a place where the pursuit of lost knowledge and magical artifacts intertwines with the hope of rebuilding the mythic community they have so long desired.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> New Hope Landing</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0d393906e0957cfc]{New Hope Landing}</li></ul>"
+        },
+        "_id": "5pspym1A5UyBtg7q"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "new-hope-landing",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.0d393906e0957cfc",
+        "loreOnly": true,
+        "cometLocationClass": "settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "New Hope Landing"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "New Hope Landing",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "amiogk2ct7nyqrft"
+  },
+  {
+    "name": "Deepski",
+    "pages": [
+      {
+        "name": "Deepski",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Deepski is a mining camp amid towering mountains, home to humans and mutants. These inhabitants share a common ancestor who passed various forms of medical dwarfism to the entire native population. Deepski thrives on extracting valuable resources from the earth, but the isolation and challenging terrain make it a place of resilience and hardship.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Deepski</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.112c31c27d1201e3]{Deepski}</li></ul>"
+        },
+        "_id": "EpI4nDg3LXeQqdoK"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "deepski",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.112c31c27d1201e3",
+        "loreOnly": true,
+        "cometLocationClass": "mining settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Deepski"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Deepski",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "h3xj67m5l2oa6q7m"
+  },
+  {
+    "name": "The Greenbelt",
+    "pages": [
+      {
+        "name": "The Greenbelt",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Greenbelt consists of agricultural and naturalist settlements nestled in fertile glacial valleys. These communities prioritize sustainable living and coexistence with nature. The Greenbelt is a place of lush landscapes where people work together to harness the land's bounty and protect it from wasteland threats.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Greenbelt</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.fd72e68f716cd2c2]{The Greenbelt}</li></ul>"
+        },
+        "_id": "CprMSteI1QZITwf1"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-greenbelt",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.fd72e68f716cd2c2",
+        "loreOnly": true,
+        "cometLocationClass": "region of settlements"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Greenbelt"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Greenbelt",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "aym5bi5chhqu7ueh"
+  },
+  {
+    "name": "MacPhersons Refuge",
+    "pages": [
+      {
+        "name": "MacPhersons Refuge",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Located on a southeastern peninsula of the New World, it is primarily inhabited by hyper-capitalist human survivors focused on farming, scavenging, and trade. They rely on the submerged ruin of \"The Sink\" for valuable materials, making the settlement a magnet for travelers and resource-seekers.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> MacPhersons Refuge</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e050ebeb0bef5502]{MacPhersons Refuge}</li></ul>"
+        },
+        "_id": "6r8Bp8NdJYB1M8kM"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "macphersons-refuge",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.e050ebeb0bef5502",
+        "loreOnly": true,
+        "cometLocationClass": "settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "MacPhersons Refuge"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "MacPhersons Refuge",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "afdddqsc6ghdqrvw"
+  },
+  {
+    "name": "The Scar",
+    "pages": [
+      {
+        "name": "The Scar",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Scar is a massive canyon and fault line that separates the DarkLands, a region of swamps, from the rest of the world. This hazardous area is patrolled and controlled by the Trade Clans, who have established a neutral zone called Trade Towne. Here, weapons are confiscated, and a police state maintains order, allowing safe trade and negotiations.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Scar</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.8268eb49e524604c]{The Scar}</li></ul>"
+        },
+        "_id": "LHYh7uXCogpLdiKs"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-scar",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.8268eb49e524604c",
+        "loreOnly": true,
+        "cometLocationClass": "region / trade zone"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Scar"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Scar",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "xwcwacbveegfi46e"
+  },
+  {
+    "name": "DarkLands",
+    "pages": [
+      {
+        "name": "DarkLands",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The DarkLands is a forbidding region characterized by vast swamps and eerie marshes. It is home to mutated creatures and mysterious phenomena, making it a place of peril and hidden treasures. Adventurers who dare to explore the DarkLands must contend with its unpredictable terrain and mutated inhabitants.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> DarkLands</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><p>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e899d55a7fd75e02]{Settlements, Regions and Ruins — Location Index}</p>"
+        },
+        "_id": "bncNYPnmlOJIOeHz"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "darklands",
+        "cometLocationClass": "region"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "DarkLands"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "DarkLands",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "szfatqeleibmdlwu"
+  },
+  {
+    "name": "Cutburg",
+    "pages": [
+      {
+        "name": "Cutburg",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Cutburg is a settlement inhabited by a degenerate slaver community. They have established their domain as a hub of vice and sin, where gladiatorial contests are held for entertainment. Cutburg is where cruelty reigns; its leaders exploit the weak and vulnerable for profit, and anything goes.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Cutburg</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.088eef8353a4bf0f]{Cutburg}</li></ul>"
+        },
+        "_id": "F9jHvH5TwYR9sy2j"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "cutburg",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.088eef8353a4bf0f",
+        "loreOnly": true,
+        "cometLocationClass": "settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Cutburg"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Cutburg",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "wflgal6d5xtezswo"
+  },
+  {
+    "name": "Bounties Peril",
+    "pages": [
+      {
+        "name": "Bounties Peril",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Bounties Peril is a bustling trade settlement frequented by privateers, mercenaries, and outright pirates. It is a haven for those seeking adventure and fortune on the high seas. The settlement is a melting pot of diverse and often morally ambiguous characters, making it a place where alliances shift like the tides.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Bounties Peril</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d3565c833f8ffb05]{Bounties Peril}</li></ul>"
+        },
+        "_id": "A9QwxZYJYCIIzdBW"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "bounties-peril",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.d3565c833f8ffb05",
+        "loreOnly": true,
+        "cometLocationClass": "port settlement"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Bounties Peril"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Bounties Peril",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ei3wc46scf3dqg4h"
+  },
+  {
+    "name": "The Whispering Roots",
+    "pages": [
+      {
+        "name": "The Whispering Roots",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Whispering Roots is a sprawling city built within and atop massive mutated trees and plants. The oldest and largest group of Squamch, a sentient plant-based species, rules it. The city is a place of natural wonder and communal living, where the Squamch maintain a deep connection with the surrounding flora.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Whispering Roots</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.c945febf9ccaeeb1]{The Whispering Roots}</li></ul>"
+        },
+        "_id": "mG5Foe3lSSqU1AaO"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-whispering-roots",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.c945febf9ccaeeb1",
+        "loreOnly": true,
+        "cometLocationClass": "city"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Whispering Roots"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Whispering Roots",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "l5b5a3i5puxosigy"
+  },
+  {
+    "name": "Oath Sworn of the Great Truth",
+    "pages": [
+      {
+        "name": "Oath Sworn of the Great Truth",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Overview: The Oath Sworn of the Great Truth is a highly organized and, to their knowledge, ancient faction, often simply referred to as the Oath Sworn. They trace their lineage to the Age of Darkness when the Council of Lectonia, an advanced civilization, governed the land. The Oath Sworn are characterized by their distinct Elven-like appearance, with pointed ears and refined features. Their society revolves around a deep-seated belief in the Great Truth, a faith and code of ethics that guides their actions. Culture: The Oath Sworn are divided into castes, including the High Born, Wiseacres, and Commoners. The High Born possess divine channeling abilities and serve as leaders and enforcers of the Great Truth's laws. The Wiseacres are scholars and researchers, while the Commoners form the rank and file of their society, engaging in various roles like soldiers, artisans, and teachers. Goals: The Oath Sworn seek to maintain order, preserve knowledge, and fulfill the ancient prophecy that promises their return to the skies. They believe that by adhering to the Great Truth, they can ascend once more to the heavens. Relations: They often interact with other factions cautiously, seeking to advance their goals while sharing limited knowledge about their true origins. They are respected for their knowledge but also seen as enigmatic and aloof.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Oath Sworn of the Great Truth</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> factions of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Faction reference</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.a42fd558c1b93b80]{Oath Sworn of the Great Truth}</li></ul>"
+        },
+        "_id": "zkbj8gtUinJzldol"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "oath-sworn-of-the-great-truth",
+        "cometLocationClass": "faction / coalition"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Oath Sworn of the Great Truth"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Oath Sworn of the Great Truth",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "pklb74yjw2ik4yfk"
+  },
+  {
+    "name": "The Kingdom of Johan",
+    "pages": [
+      {
+        "name": "The Kingdom of Johan",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Overview: The Kingdom of Johan is a feudal society that has established a degree of stability in the post-apocalyptic world. Led by the Foo royal family, this faction holds sway over a vast territory. Their power is derived from their control of resources, skilled knights, and a well-organized system of governance. Culture: The people of Johan's Kingdom adhere to a strict code of feudal loyalty, where peasants serve their lords, who in turn swear allegiance to the king. The society is hierarchical, with a strong emphasis on chivalry, honor, and noblesse oblige. Goals: The Foo King's primary objective is to maintain his rule and protect his kingdom from external threats, including rival factions and wandering bands of raiders. The Kingdom of Johan values stability and the continuation of their way of life. Relations: They often engage in diplomacy with neighboring factions, seeking to secure alliances or tributes. Their strict code of honor can make them predictable but also inflexible in negotiations.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Kingdom of Johan</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> locations of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Faction reference</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.41a8223d49cc7dc8]{The Kingdom of Johan}</li></ul><p>Territory: @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.d4kag2urvl4q4eyd]{Kingdom of Johan}</p>"
+        },
+        "_id": "H28WxH5PLsXWTgmd"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-kingdom-of-johan",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.d6fe70bc927b4b9f",
+        "loreOnly": true,
+        "cometLocationClass": "government / faction"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Kingdom of Johan"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Kingdom of Johan",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ezq2vc3b3afeisw6"
+  },
+  {
+    "name": "The Trade Tribes",
+    "pages": [
+      {
+        "name": "The Trade Tribes",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Overview: The Trade Tribes are a loose coalition of nomadic clans and settlements that specialize in trade, commerce, and resource acquisition. Their caravans traverse the wastelands, connecting remote communities and acting as intermediaries between factions. Culture: The Trade Tribes have a diverse and eclectic culture, with members drawn from various backgrounds and species. They are known for their adaptability, resourcefulness, and keen sense of negotiation. Goals: The primary goal of the Trade Tribes is to amass wealth, forge alliances, and maintain their position as essential intermediaries in the post-apocalyptic world. They seek to thrive amidst the chaos by facilitating trade and cooperation. Relations: The Trade Tribes are generally well-received by other factions due to their indispensable role in connecting isolated communities. They pride themselves on being neutral and unbiased in their dealings.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> The Trade Tribes</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> factions of the New World</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p><h3>Location references</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.99146410b08af822]{The Trade Tribes}</li></ul><h3>Faction reference</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c5cf9befc5ff2d33]{The Trade Tribes}</li></ul>"
+        },
+        "_id": "ayD8M92LxmTpp4oN"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "the-trade-tribes",
+        "operationalSettlementUuid": "Compendium.crichtonis.crichtonis-settlements.99146410b08af822",
+        "loreOnly": true,
+        "cometLocationClass": "faction / coalition"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Trade Tribes"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Trade Tribes",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ag2nrqllyojcu2bs"
+  },
+  {
+    "name": "Example Settlement Details",
+    "pages": [
+      {
+        "name": "Example Settlement Details",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Settlement Name: MacPherson's Refuge Location: Southeastern Peninsula of the New World Primary Inhabitants: Human Survivors Description: MacPherson's Refuge is a resilient and resourceful settlement nestled on the southeastern peninsula of the New World. Founded by a group of determined human survivors, this community has become a beacon of hope in the harsh and unforgiving landscape. The settlement's survival is closely tied to its ingenious use of the submerged mega city known as \"The Sink,\" which lies nearby. This sprawling ruin of a bygone era is a treasure trove of materials and technology. The citizens of MacPherson's Refuge have mastered the art of scavenging and trading, extracting valuable resources from The Sink to sustain their livelihood. Despite the dangers posed by The Sink, MacPherson's Refuge attracts a constant stream of travelers, traders, and opportunists seeking to exploit the ruins' rich resources. This influx has transformed the settlement into a bustling hub of commerce and interaction, where goods, information, and stories flow freely. Thus allowing for more tolerance of Non-Humans than might otherwise be found in the area, as their TC is just as good as that of others. Key Features: Resourceful Farming: The residents of MacPherson's Refuge have cultivated arable land on the peninsula, enabling them to grow essential crops and rear livestock. This agricultural prowess ensures a stable source of food for the community, and surplus provides ample opportunities for trade with neighbors. Trade Hub: The settlement's strategic location near The Sink has turned it into a vital trade hub. Traders exchange resources, artifacts, and knowledge here, making it a melting pot of cultures and commodities traveling by land or sea. Scavenging Expeditions: Groups of brave scavengers regularly venture into The Sink to retrieve valuable technology, materials, and artifacts either for personal gain or on behalf of benefactors from elsewhere. These expeditions are not for the faint-hearted, as the ruins are fraught with danger, but the lure of striking it rich still continues to draw fresh blood to the area. Defensive Measures: MacPherson's Refuge is well-defended against potential threats, with watchtowers, barriers, and a network of scouts who monitor the surroundings. The citizens are prepared to protect their way of life and might have a stash of weapons for just such an occasion. Council of Elders: The settlement is governed by a council of elders (Mostly Master Craftsmen and Former Stallmen) who make crucial decisions for the community. They ensure that resources are allocated appropriately for the continued growth of the settlement and that the population remains united in the face of external threats.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> gazetteer</p>\n<p><strong>Name:</strong> Example settlement Details </p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> World Building Resources</p>\n<p><strong>Source Page Ref:</strong> 24-28 (Notable Locations On the Map)</p>"
+        },
+        "_id": "4b11b26efb85b80a"
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Gazetteer",
+        "workbookSlug": "example-settlement-details"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Example settlement Details"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Example settlement Details",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2.0,
+        "calledShotDifficultyBonus": 0.0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ubybaxlklyjyreep"
+  }
+]

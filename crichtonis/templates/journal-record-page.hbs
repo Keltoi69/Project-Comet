@@ -1,0 +1,5 @@
+<article class="cric-panel comet-record-scroll">
+ <h2>{{title}}</h2>
+ {{#if wm}}<div class="cric-row-between"><button type="button" data-record-edit>Edit structured record</button>{{#if sourceUuid}}<button type="button" data-record-source>Open linked source</button>{{/if}}{{#if tool}}<button type="button" data-record-tool>Open linked management workflow</button>{{/if}}</div>{{/if}}
+ {{#each recordFields as |f|}}<section><h3>{{f.label}}</h3><p style="white-space:pre-wrap;overflow-wrap:anywhere">{{f.value}}</p></section>{{/each}}
+</article>

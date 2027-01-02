@@ -1,0 +1,10 @@
+@layer crichtonis.theme-tokens {
+  :root,
+  body {
+    --crichtonis-sheet-body-font: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --crichtonis-sheet-heading-font: "Cinzel", Georgia, serif;
+    --crichtonis-density-scale: 1;
+    --crichtonis-scroll-thumb: rgba(167, 119, 61, 0.85);
+    --crichtonis-scroll-track: rgba(80, 59, 34, 0.14);
+  }
+}

@@ -1,0 +1,373 @@
+<form class="cric-wizard flexcol" data-cric-test="creation-wizard" autocomplete="off">
+  <header class="cric-wizard__header">
+    <div class="cric-wizard__identity">
+      <button type="button" class="cric-wizard__portrait" title="Choose portrait">
+        <img data-cric-wizard-portrait src="{{portraitSrc}}" alt="{{actor.name}}" />
+      </button>
+      <div class="cric-wizard__titleblock">
+        <h1>Crichtonis Character Builder</h1>
+        <p>This character creation wizard will assist you in creating your Crichtonis character, applying origin packages, resolving kit choices, spending free stat points, and preparing the finished actor sheet.</p>
+        <div class="cric-wizard__meta">
+          <span>Actor: {{actor.name}}</span>
+          <span>Finalized: {{#if creationFinalized}}Yes{{else}}No{{/if}}</span>
+          <span>Step: {{currentStepLabel}}</span>
+        </div>
+      </div>
+    </div>
+    <nav class="cric-wizard__steps">
+      {{#each wizardSteps as |step|}}
+        <button type="button" data-step-nav="{{step.id}}" class="{{#if step.active}}is-active{{/if}} {{#if step.complete}}is-complete{{/if}} {{#if step.locked}}is-locked{{/if}}" {{#if step.locked}}disabled aria-disabled="true"{{/if}}>{{step.label}}</button>
+      {{/each}}
+    </nav>
+  </header>
+
+  <section class="cric-wizard__body" data-cric-test="creation-wizard-scroll">
+    <aside class="cric-wizard__sidebar flexcol">
+      <section class="cric-panel cric-wizard__sidebar-panel">
+        <h2>Creation Instructions</h2>
+        <ol class="cric-wizard__instruction-list">
+          {{#each wizardInstructions as |instruction|}}<li>{{instruction}}</li>{{/each}}
+        </ol>
+      </section>
+
+      <section class="cric-panel cric-wizard__sidebar-panel">
+        <h2>Creation Actions</h2>
+        <div class="cric-wizard__sidebar-actions">
+          <button type="button" class="cric-wizard-init">Initialize New Actor</button>
+          <button type="button" class="cric-wizard-apply">Apply Selected Kits + Resolve Choices</button>
+          <button type="button" class="cric-wizard-clear-kits">Clear Kit Items</button>
+          <button type="button" class="cric-wizard-save">Save Progress</button>
+          <button type="button" class="cric-wizard-open-sheet">Switch to Manual Sheet</button>
+        </div>
+      </section>
+
+      <section class="cric-panel cric-wizard__sidebar-panel">
+        <h2>Current Package Summary</h2>
+        <ul class="cric-wizard__summary-list">
+          <li><strong>Species:</strong> {{system.species}}</li>
+          <li><strong>Society:</strong> {{system.society}}</li>
+          <li><strong>Background:</strong> {{system.background}}</li>
+          <li><strong>Occupation:</strong> {{system.occupation}}</li>
+          <li><strong>Free Stat Points:</strong> {{system.creation.freeStatPoints}}</li>
+          <li><strong>Actionable kit choices:</strong> {{pendingKitChoiceCount}}</li>
+          <li><strong>Stored pending choice rows:</strong> {{storedKitChoiceCount}} (includes deferred or resolved rows)</li>
+          <li><strong>Remaining build blockers:</strong> {{buildBlockerCount}}</li>
+          <li><strong>Current Traits:</strong>
+            <ul class="cric-wizard__trait-summary">
+              {{#each attributeEntries as |entry|}}
+                <li>{{entry.label}} {{entry.value}}{{#if entry.hasDelta}} <small>({{entry.deltaLabel}})</small>{{/if}}</li>
+              {{/each}}
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      {{#if currentStepNeedsAttention}}
+      <section class="cric-warning-box cric-wizard__sidebar-panel">
+        <h2>Required on {{currentStepLabel}}</h2>
+        <ul>{{#each currentStepBlockers as |blocker|}}<li>{{blocker}}</li>{{/each}}</ul>
+      </section>
+      {{/if}}
+      {{#if hasFinalizationBlockers}}
+      <section class="cric-warning-box cric-wizard__sidebar-panel">
+        <h2>Required Before Finalizing</h2>
+        <ul>{{#each finalizationBlockers as |blocker|}}<li>{{blocker}}</li>{{/each}}</ul>
+      </section>
+      {{/if}}
+    </aside>
+
+    <section class="cric-wizard__main flexcol">
+      <section class="cric-wizard__panel {{#if (eq currentStep 'identity')}}is-active{{/if}}" data-step-panel="identity">
+        <h2>Identity</h2>
+        <div class="cric-grid cric-grid-2">
+          <label>Character Name<input type="text" name="name" value="{{actor.name}}" /></label>
+          {{#if canAssignPlayer}}
+          <label>Player
+            <select name="crichtonis.assignedPlayerUserId">
+              <option value="">No assigned player</option>
+              {{#each playerOptions as |user|}}
+                <option value="{{user.id}}" {{#if user.selected}}selected{{/if}}>{{user.name}} - {{user.role}}{{#if user.active}} (active){{/if}}</option>
+              {{/each}}
+            </select>
+          </label>
+          {{else}}
+          <label>Player<input type="text" name="system.player" value="{{system.player}}" /></label>
+          {{/if}}
+          <label>Faction<input type="text" name="system.faction" value="{{system.faction}}" /></label>
+          <label>Community Work<input type="text" name="system.communityWork" value="{{system.communityWork}}" /></label>
+          <label>Speed<input type="number" name="system.movement.speed" value="{{system.movement.speed}}" /></label>
+        </div>
+        {{#if canAssignPlayer}}<p class="cric-muted">Assign this character to an existing player using the Player dropdown.</p>{{/if}}
+      </section>
+
+      <section class="cric-wizard__panel {{#if (eq currentStep 'origins')}}is-active{{/if}}" data-step-panel="origins">
+        <h2>Origins and Occupation</h2>
+        <p>Select the Crichtonis packages that define the character. Applying the packages resets the build to baseline attributes, then layers in the chosen species, society, background, and occupation data.</p>
+        {{#if selectedPackagesNeedApply}}
+          <div class="cric-warning-box"><strong>Pending:</strong> These selections have not been applied yet. Press Next to apply them and open any required kit-choice prompts.</div>
+        {{/if}}
+        <div class="cric-grid cric-grid-2">
+          <label>Species
+            <select name="system.species" class="cric-wizard-origin-select">
+              <option value=""></option>
+              {{#each speciesOptions as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.species entry.name)}}selected{{/if}}>{{entry.label}}</option>{{/each}}
+            </select>
+          </label>
+          <label>Society
+            <select name="system.society" class="cric-wizard-origin-select">
+              <option value=""></option>
+              {{#each societyOptions as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.society entry.name)}}selected{{/if}}>{{entry.label}}</option>{{/each}}
+            </select>
+          </label>
+          <label>Background
+            <select name="system.background" class="cric-wizard-origin-select">
+              <option value=""></option>
+              {{#each backgroundOptions as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.background entry.name)}}selected{{/if}}>{{entry.label}}</option>{{/each}}
+            </select>
+          </label>
+          <label>Occupation
+            <select name="system.occupation" class="cric-wizard-origin-select">
+              <option value=""></option>
+              {{#each occupationOptions as |entry|}}<option value="{{entry.name}}" {{#if (eq ../system.occupation entry.name)}}selected{{/if}}>{{entry.label}}</option>{{/each}}
+            </select>
+          </label>
+        </div>
+
+        <div class="cric-grid cric-grid-2">
+          {{#if selectedSpeciesPreview}}
+          <div class="cric-panel">
+            <h3>Species Preview</h3>
+            <p><strong>{{selectedSpeciesPreview.title}}</strong></p>
+            {{#if selectedSpeciesPreview.commonSociety}}<p><strong>Common society:</strong> {{selectedSpeciesPreview.commonSociety}}</p>{{/if}}
+            {{#if selectedSpeciesPreview.stats}}<p><strong>Stats:</strong> {{selectedSpeciesPreview.stats}}</p>{{/if}}
+            {{#if selectedSpeciesPreview.kit}}<p><strong>Kit:</strong> {{selectedSpeciesPreview.kit}}</p>{{/if}}
+            {{#if selectedSpeciesPreview.limitations}}<p><strong>Limitations:</strong> {{selectedSpeciesPreview.limitations}}</p>{{/if}}
+          </div>
+          {{/if}}
+          {{#if selectedSocietyPreview}}
+          <div class="cric-panel">
+            <h3>Society Preview</h3>
+            <p><strong>{{selectedSocietyPreview.title}}</strong></p>
+            {{#if selectedSocietyPreview.stats}}<p><strong>Stats:</strong> {{selectedSocietyPreview.stats}}</p>{{/if}}
+            {{#if selectedSocietyPreview.kit}}<p><strong>Kit:</strong> {{selectedSocietyPreview.kit}}</p>{{/if}}
+          </div>
+          {{/if}}
+          {{#if selectedBackgroundPreview}}
+          <div class="cric-panel">
+            <h3>Background Preview</h3>
+            <p><strong>{{selectedBackgroundPreview.title}}</strong></p>
+            {{#if selectedBackgroundPreview.stats}}<p><strong>Stats:</strong> {{selectedBackgroundPreview.stats}}</p>{{/if}}
+            {{#if selectedBackgroundPreview.kit}}<p><strong>Kit:</strong> {{selectedBackgroundPreview.kit}}</p>{{/if}}
+          </div>
+          {{/if}}
+          {{#if selectedOccupationPreview}}
+          <div class="cric-panel">
+            <h3>Occupation Preview</h3>
+            <p><strong>{{selectedOccupationPreview.title}}</strong></p>
+            {{#if selectedOccupationPreview.variant}}<p><strong>Variant:</strong> {{selectedOccupationPreview.variant}}</p>{{/if}}
+            {{#if selectedOccupationPreview.family}}<p><strong>Family:</strong> {{selectedOccupationPreview.family}}</p>{{/if}}
+            {{#if selectedOccupationPreview.keyAttributes}}<p><strong>Key Attributes:</strong> {{selectedOccupationPreview.keyAttributes}}</p>{{/if}}
+            {{#if selectedOccupationPreview.stats}}<p><strong>Stats:</strong> {{selectedOccupationPreview.stats}}</p>{{/if}}
+            {{#if selectedOccupationPreview.kit}}<p><strong>Kit:</strong> {{selectedOccupationPreview.kit}}</p>{{/if}}
+            {{#each occupationalFeatures}}<p title="{{description}}"><strong>{{name}}:</strong> {{summary}}</p>{{/each}}
+          </div>
+          {{/if}}
+        </div>
+      </section>
+
+      <section class="cric-wizard__panel {{#if (eq currentStep 'stats')}}is-active{{/if}}" data-step-panel="stats">
+        <h2>Attributes and Free Stat Points</h2>
+        <p class="cric-muted">Power is a normal creation trait and may be bought here when free stat points are available. Dynamic Power and Corruption are tracked separately from package, trait, and kit-item content.</p>
+        <div class="cric-wizard__stats-summary">
+          <strong>{{packageGrantTotal}}</strong> fixed package trait grant point(s) applied automatically.
+          <strong>{{system.creation.freeStatPoints}}</strong> free point(s) remaining.
+          <small>{{earnedFreeStatPoints}} free earned / {{spentStatPointCount}} free spent.</small>
+          {{#if contextualFreeStatNote}}<p class="hint">{{contextualFreeStatNote}}</p>{{/if}}
+        </div>
+        <div class="cric-attribute-strip">
+          {{#each attributeEntries as |entry|}}
+            <div class="cric-attribute-card">
+              <div class="cric-attribute-name">{{entry.label}}</div>
+              <div class="cric-attribute-value">{{entry.value}}</div>
+              {{#if entry.hasGrantPool}}
+                <small class="cric-attribute-grant">Fixed package grant applied here: +{{entry.grantTotal}}</small>
+              {{/if}}
+              {{#if entry.freeSpent}}<small class="cric-attribute-grant">Free points spent here: {{entry.freeSpent}}</small>{{/if}}
+              <button type="button" class="cric-wizard-spend-stat" data-attribute="{{entry.key}}" {{#unless entry.canSpendFreePoint}}disabled aria-disabled="true"{{/unless}}>+1 Free Point</button>
+              <small>
+                {{#if (eq entry.lock -1)}}
+                  {{#if (eq entry.cap -1)}}No cap{{else}}Cap {{entry.cap}}{{/if}}
+                {{else}}Locked at {{entry.lock}}{{/if}}
+              </small>
+            </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="cric-wizard__panel {{#if (eq currentStep 'kits')}}is-active{{/if}}" data-step-panel="kits">
+        <h2>Pending Kit Choices</h2>
+        {{#if deferredStatChoiceCount}}
+          <div class="cric-info-box"><strong>Stats step:</strong> {{deferredStatChoiceCount}} stat-grant choice entry/entries are tracked through the free stat point controls instead of the kit resolver.</div>
+        {{/if}}
+        {{#if hasPendingChoices}}
+          <div class="cric-warning-box">
+            <strong>Required:</strong> Proceed through every pending non-stat kit choice. Choices are staged, then applied together before the wizard moves to Stats.
+            <button type="button" class="cric-wizard-resolve-all-choices">Start Kit Resolution</button>
+          </div>
+          {{#each pendingKitChoices as |choice|}}
+            <div class="cric-item-row">
+              <span><strong>{{choice.category}}</strong>: {{choice.text}} {{#if choice.source}}<em>({{choice.source}})</em>{{/if}} {{#unless (eq choice.quantity 1)}}x{{choice.quantity}}{{/unless}}</span>
+              <button type="button" class="cric-wizard-resolve-choice" data-choice-index="{{choice.choiceIndex}}">Start Here</button>
+            </div>
+          {{/each}}
+        {{else}}
+          <p>No unresolved non-stat kit choices remain. Spend any free stat points on the Stats step before finalizing.</p>
+        {{/if}}
+      </section>
+
+
+      <section class="cric-wizard__panel {{#if (eq currentStep 'story')}}is-active{{/if}}" data-step-panel="story">
+        <h2>Backstory, Image, and WasteMaster Story Kit</h2>
+        <p>The core creation process asks every player to write a short backstory, choose an image, and partner with the WasteMaster to apply any story-specific kit.</p>
+        <div class="cric-grid cric-grid-2">
+          <div class="cric-panel">
+            <h3>Character Image</h3>
+            <img data-cric-wizard-portrait class="cric-wizard__portrait cric-wizard__portrait-large" src="{{portraitSrc}}" alt="{{actor.name}}" />
+            {{#if hasCustomImage}}<p class="cric-wizard__ready">Custom image selected.</p>{{else}}<p class="cric-warning-box">Choose a portrait before finalizing.</p>{{/if}}
+          </div>
+          <div class="cric-panel">
+            <h3>WasteMaster Story Kit</h3>
+            <label>Story Kit Name <input type="text" name="flags.crichtonis.wastemasterStoryKit.name" value="{{storyKit.name}}" placeholder="Optional WM story kit" {{#unless canManageStoryKit}}readonly{{/unless}} /></label>
+            <label>Story Kit Items <input type="text" name="flags.crichtonis.wastemasterStoryKit.items" value="{{join storyKit.items ', '}}" placeholder="Comma-separated optional grants" {{#unless canManageStoryKit}}readonly{{/unless}} /></label>
+            <label>Story Kit Notes <textarea name="flags.crichtonis.wastemasterStoryKit.notes" placeholder="WM-only or table-facing notes for story kit grants." {{#unless canManageStoryKit}}readonly{{/unless}}>{{storyKit.notes}}</textarea></label>
+            {{#unless canManageStoryKit}}<p class="cric-muted">Only the GM/Assistant GM can edit the WasteMaster story kit; players may review it here.</p>{{/unless}}
+            {{#if storyKitAssigned}}<p class="cric-info-box">Story kit data is recorded and will remain on the actor for WM review.</p>{{else}}<p class="cric-muted">No story kit is assigned; this step can remain blank if the WM has not provided one.</p>{{/if}}
+          </div>
+        </div>
+        <section class="cric-panel">
+          <h3>Backstory / Biography</h3>
+          <textarea class="cric-notes-textarea" name="system.biography" placeholder="Who was this character before the adventure? What community, debts, hopes, fears, and relationships matter?">{{biographyText}}</textarea>
+          {{#if hasBiography}}<p class="cric-wizard__ready">Backstory recorded.</p>{{else}}<p class="cric-warning-box">Write at least a short backstory before finalizing.</p>{{/if}}
+        </section>
+      </section>
+
+      <section class="cric-wizard__panel {{#if (eq currentStep 'review')}}is-active{{/if}}" data-step-panel="review">
+        <h2>Review and Finalize</h2>
+        {{#if buildWarnings.length}}
+          <div class="cric-warning-box">
+            <h3>Build Review</h3>
+            <ul>{{#each buildWarnings as |warning|}}<li>{{warning}}</li>{{/each}}</ul>
+          </div>
+        {{else}}
+          <p class="cric-wizard__ready">This character is ready to finalize for normal play.</p>
+        {{/if}}
+        <div class="cric-wizard__finalize-panel cric-panel">
+          {{#if hasFinalizationBlockers}}
+            <p><strong>Finalize is locked.</strong> Complete the remaining required items listed in the sidebar before finalizing.</p>
+            <button type="button" class="cric-wizard-finalize" disabled title="Complete blockers before finalizing">Finalize Character</button>
+            <button type="button" class="cric-wizard-review-blockers">Review Blockers</button>
+          {{else}}
+            <p><strong>Final step:</strong> Finalize the character and open the actor sheet.</p>
+            <button type="button" class="cric-wizard-finalize">Finalize Character</button>
+          {{/if}}
+        </div>
+        <div class="cric-grid cric-grid-2">
+          <div class="cric-panel">
+            <h3>Selected Crichtonis Packages</h3>
+            <ul>
+              <li>Species: {{system.species}}</li>
+              <li>Society: {{system.society}}</li>
+              <li>Background: {{system.background}}</li>
+              <li>Occupation: {{system.occupation}}</li>
+            </ul>
+          </div>
+          <div class="cric-panel">
+            <h3>Current Core Stats</h3>
+            <ul>
+              {{#each attributeEntries as |entry|}}<li>{{entry.label}}: {{entry.value}}{{#if entry.hasDelta}} <small>({{entry.deltaLabel}} from creation base)</small>{{/if}}</li>{{/each}}
+              <li>Dynamic Power: {{system.resources.dynamicPower}}</li>
+              <li>Derived Corruption: {{system.resources.corruption}}</li>
+              <li>Speed: {{system.movement.speed}}</li>
+              <li>Starting Skills: {{skillPointTotal}} / 10</li>
+            </ul>
+            <h4>Current Kit Resources</h4>
+            <ul>{{#each resourceEntries as |resource|}}<li>{{resource}}</li>{{/each}}</ul>
+          </div>
+          <div class="cric-panel cric-wizard-skill-editor">
+            <div class="cric-row-between"><h3>Starting Skills</h3><div><strong>{{skillPointTotal}} / 10</strong> <button type="button" class="cric-wizard-add-skill">Add Skill</button><button type="button" class="cric-wizard-seed-suggestions">Add Suggested Skills</button></div></div>
+            <p>Spend exactly 10 starting skill points. Ranks must be 0–3, and custom skills are allowed with the WasteMaster.</p>
+            {{#each system.skills as |skill index|}}
+              <div class="cric-ledger-line cric-wizard-skill-line">
+                <input type="text" name="system.skills.{{index}}.name" value="{{skill.name}}" placeholder="Skill" />
+                <select name="system.skills.{{index}}.attribute">
+                  <option value="mind" {{#if (eq skill.attribute "mind")}}selected{{/if}}>Mind</option>
+                  <option value="precision" {{#if (eq skill.attribute "precision")}}selected{{/if}}>Precision</option>
+                  <option value="tact" {{#if (eq skill.attribute "tact")}}selected{{/if}}>Tact</option>
+                  <option value="power" {{#if (eq skill.attribute "power")}}selected{{/if}}>Power</option>
+                  <option value="resistance" {{#if (eq skill.attribute "resistance")}}selected{{/if}}>Resistance</option>
+                </select>
+                <input type="number" name="system.skills.{{index}}.rank" value="{{skill.rank}}" min="0" max="3" />
+                <button type="button" class="cric-wizard-delete-skill" data-skill-index="{{index}}">Remove</button>
+              </div>
+            {{else}}
+              <p class="cric-muted">No starting skills entered yet.</p>
+            {{/each}}
+            {{#if skillSuggestions.length}}
+              <h4>Suggestions</h4><ul>{{#each skillSuggestions as |suggestion|}}<li>{{suggestion.name}} ({{suggestion.attribute}}): {{suggestion.reason}}</li>{{/each}}</ul>
+            {{/if}}
+          </div>
+          <div class="cric-panel">
+            <h3>Languages</h3>
+            {{#if languageEntries.length}}
+              <ul>{{#each languageEntries as |language|}}<li>{{language}}</li>{{/each}}</ul>
+            {{else}}
+              <p class="cric-muted">No languages recorded yet.</p>
+            {{/if}}
+          </div>
+          <div class="cric-panel">
+            <h3>Fixed Kit Grants Applied</h3>
+            {{#if kitGrantEntries.length}}
+              <ul>{{#each kitGrantEntries as |grant|}}<li>{{grant}}</li>{{/each}}</ul>
+            {{else}}
+              <p class="cric-muted">No fixed kit grants have been recorded yet.</p>
+            {{/if}}
+          </div>
+          <div class="cric-panel">
+            <h3>Resolved Kit Choices</h3>
+            {{#if resolvedChoiceEntries.length}}
+              <ul>{{#each resolvedChoiceEntries as |choice|}}<li>{{choice}}</li>{{/each}}</ul>
+            {{else}}
+              <p class="cric-muted">No kit choices have been resolved yet.</p>
+            {{/if}}
+          </div>
+          <div class="cric-panel">
+            <h3>Kit and Resolved Items</h3>
+            {{#if kitItemEntries.length}}
+              <ul>{{#each kitItemEntries as |item|}}<li>{{item.name}} <small>({{item.type}}{{#unless (eq item.quantity 1)}} x{{item.quantity}}{{/unless}})</small></li>{{/each}}</ul>
+            {{else}}
+              <p class="cric-muted">No kit or resolved-choice items have been added yet.</p>
+            {{/if}}
+          </div>
+        </div>
+        <div class="cric-wizard__finalize-panel cric-panel cric-wizard__finalize-panel--bottom">
+          {{#if hasFinalizationBlockers}}
+            <p><strong>Finalize is locked.</strong> Complete the remaining required items listed in the sidebar before finalizing.</p>
+            <button type="button" class="cric-wizard-finalize" disabled title="Complete blockers before finalizing">Finalize Character</button>
+            <button type="button" class="cric-wizard-review-blockers">Review Blockers</button>
+          {{else}}
+            <p><strong>Ready:</strong> Finalize the character and open the actor sheet.</p>
+            <button type="button" class="cric-wizard-finalize">Finalize Character</button>
+          {{/if}}
+        </div>
+      </section>
+    </section>
+  </section>
+
+  <footer class="cric-wizard__footer">
+    <div class="cric-wizard__footer-nav">
+      <button type="button" class="cric-wizard-prev" {{#if (eq currentStep "identity")}}disabled{{/if}}><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Previous</button>
+      {{#unless isReviewStep}}<button type="button" class="cric-wizard-next">Next <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>{{/unless}}
+      {{#if isReviewStep}}{{#if hasFinalizationBlockers}}<button type="button" class="cric-wizard-finalize cric-wizard-finalize-footer" disabled title="Complete blockers before finalizing">Finalize Character</button>{{else}}<button type="button" class="cric-wizard-finalize cric-wizard-finalize-footer">Finalize Character</button>{{/if}}{{/if}}
+    </div>
+  </footer>
+</form>

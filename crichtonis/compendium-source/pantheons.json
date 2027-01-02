@@ -1,0 +1,3559 @@
+[
+  {
+    "name": "The Great Truth",
+    "pages": [
+      {
+        "name": "The Great Truth",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "The Faith of the Great Truth is the dominant religion that governs the lives and beliefs of the Oath Sworn. Central to this faith is the conviction that their deities, the Pantheon, are benevolent beings who watch over them and bestow their divine blessings upon the world through the Gems and physical remains of the great Star Fall. The Great Truth teaches that the Pantheon's ultimate desire is to share the gift of magic with all, allowing mortals to partake in their divine power and rise above strife and the ruins of this world to create a new one. The faith is deeply rooted in the belief that the Star Fall, a celestial event of great significance, marked the Gods' benevolence towards mortals. According to their mythology, the Star Fall was a manifestation of the Gods' blessings upon the world as well as a test meant to unite the world in knowledge and conviction. The celestial bodies, thought to be fragments of divine energy, rained down upon Crichtonis, heralding the dawn of an age in which magic would be accessible to all who sought it. This event was considered a divine invitation to humanity, encouraging them to seek out the power of magic and embrace the Pantheon's influence in their lives. However, the faith also tells a tale of deception and treachery by Malus, the God of Darkness. It is believed that Malus manipulated humanity into a destructive war over whom should control these blessings. Thus plunging the world into an Age of Darkness and Chaos. During this tumultuous period, Malus seized control of the gods, wrestling rulership from Kael and Ysadora, the Divine Father and Mother, and ruling with an iron fist over his now enslaved siblings. The world suffered under his oppressive regime, as did the Gods, with several being killed for their resistance. This Age is marked by suffering, secrecy, and the suppression of knowledge and light. Yet, the Age of Darkness also gave rise to a spark of hope. The children of Kael and Ysadora, the elder Gods of the Pantheon, united to challenge Malus's rule. This unity, combined with the support of their devoted followers, led to a great conflict. In a climactic battle, the Pantheon succeeded in overthrowing Malus, casting him into the wastelands and reclaiming rulership of the gods for their grateful parents. With the defeat of Malus, the Pantheon embraced their role as benevolent deities once more, setting forth to guide those willing to swear an oath to the Great Truth. This truth is the faith's core belief that mortals can rebuild the world and create a brighter future through unity, devotion, and the pursuit of knowledge. The Oath Sworn, bound by their sacred oath to uphold this truth, work tirelessly to restore order, heal the world's wounds, and spread the blessings of the Pantheon to all who seek their divine guidance. The Great Truth remains a driving force behind the Oath Sworn's quest for knowledge, harmony, and the preservation of their world.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> The Great Truth</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Oath Sworn, priests, sworn faithful, gem-seekers, reformers</p>\n<p><strong>Common Societies:</strong> Oath Sworn; allied reformist communities</p>\n<p><strong>Organizations:</strong> Temples, oath circles, local priesthoods, sworn orders</p>\n<p><strong>Symbols / Colors:</strong> Star Fall shards, gem-light, oath seals, white/gold/azure</p>\n<p><strong>Modes of Worship:</strong> Sworn oaths, gem veneration, rebuilding works, preservation of knowledge, communal rites</p>\n<p><strong>Goals / Divine Agenda:</strong> Unify the world, restore order, spread the blessings of the Pantheon</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ec399e829d1ab456]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "GuRiMqKDxg5SbZjl"
+      },
+      {
+        "_id": "adf280fb7ddfc742",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ec399e829d1ab456]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.go6xn33m6ofvqglo]{Anuriel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ef3cbb8810686915]{Anuriel}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.a66nxvkboxzpzqss]{Caelum}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0220243d61b31338]{Caelum}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cgmzrp4qtutb57oy]{Iridessa}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.4b1f4083a69bb6cc]{Iridessa}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.g7rug3tw5zo24q6x]{Kael}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.bcd6ce2367f8a7c3]{Kael}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.asd6logq7utjndjn]{Lumina}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cc35576ea0c5790c]{Lumina}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.xvxolbwyjl23vmk4]{Malus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c0d55db4c7b8d2e8]{Malus}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.jdqhalxjsbcxm54x]{Nariel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0db4c5971c6261ec]{Nariel}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.apvaqxkap7cybd2o]{Sylphrena}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ca3a80c005ff9e35]{Sylphrena}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.amyrq2q74gs67tx2]{Tenebris}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.155db9a43b6b8a36]{Tenebris}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.p3ckvmq2qwvyjfmv]{Valeria}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.75795895e032fa99]{Valeria}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ln2nik32ixnzuo4j]{Xenon}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.add32b9b528c3fb0]{Xenon}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.gbv7igwgeozaxeg7]{Ysadora}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.875b00258eef2f91]{Ysadora}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.yfwneecoqfueac3z]{Zephyrus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.9d3038780d7ffb18]{Zephyrus}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ei7ryt7bkczpwwaf]{Mokshika}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b0121c082bd4f3f7]{Mokshika}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "the-great-truth"
+          }
+        }
+      },
+      {
+        "_id": "8b733aafc8c0d9ba",
+        "name": "The Great Truth — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/the-great-truth.webp",
+        "image": {
+          "caption": "The Great Truth"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "the-great-truth",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc"
+          }
+        }
+      },
+      {
+        "_id": "8bec6e661ef8e489",
+        "name": "Pantheon icons — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/pantheon-icons.webp",
+        "image": {
+          "caption": "Pantheon icons"
+        },
+        "sort": 200000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "pantheon-icons",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "the-great-truth",
+        "cometReligionSubject": "the-great-truth"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Great Truth"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Great Truth",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "eg3knidghqekhppc",
+    "folder": "1aaea7bab93d926a"
+  },
+  {
+    "name": "Anuriel",
+    "pages": [
+      {
+        "name": "Anuriel",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Anuriel, the goddess of nature and protector of the wild places, is often depicted as a tall, ethereal woman with emerald-green hair adorned with leaves and flowers. Symbols/Colors: Her symbols are the leafy green of forests and the blooming flowers. Her sacred animal is the unicorn. Followers: Anuriel's followers include druids, rangers, and those who make their living from the land. They organize themselves into circles and covens, often leading efforts to protect natural landscapes. Religious Organizations: Among her devotees, there exist knightly orders known as the \"Sentinels of the Green,\" dedicated to safeguarding the wilderness. Groups of traveling priests and monks, called \"Wayfarers\" spread her teachings and advocate for the preservation of nature.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Anuriel</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Anuriel's followers include druids, rangers, and those who make their living from the land. They organize themselves into circles and covens, often leading efforts to protect natural landscapes.</p>\n<p><strong>Organizations:</strong> Among her devotees, there exist knightly orders known as the \"Sentinels of the Green,\" dedicated to safeguarding the wilderness. Groups of traveling priests and monks, called \"Wayfarers\" spread her teachings and advocate for the preservation of nature.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are the leafy green of forests and the blooming flowers. Her sacred animal is the unicorn.</p>\n<p><strong>Modes of Worship:</strong> Offerings to sacred sites, stewardship of wild places, vows to defend nature</p>\n<p><strong>Goals / Divine Agenda:</strong> Preserve natural places and defend the balance of life</p>\n<p><strong>Sacred Animals:</strong> unicorn</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ef3cbb8810686915]{Anuriel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "CzU8pP85qujQHhIb"
+      },
+      {
+        "_id": "12f7beecf36a13b4",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ef3cbb8810686915]{Anuriel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "anuriel"
+          }
+        }
+      },
+      {
+        "_id": "a7a53595aa2cb845",
+        "name": "Anuriel — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/anuriel.webp",
+        "image": {
+          "caption": "Anuriel"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "anuriel",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.go6xn33m6ofvqglo"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "anuriel",
+        "cometReligionSubject": "anuriel"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Anuriel"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Anuriel",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "go6xn33m6ofvqglo",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Caelum",
+    "pages": [
+      {
+        "name": "Caelum",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Caelum, the god of the storms and master of the cold winter winds, appears as a powerful High Born figure with gray feathered wings and stormy eyes. Symbols/Colors: His symbols include the colors of the sky and winds, and his sacred animal is the eagle. Followers: Sailors, airship captains, and those who travel by air worship Caelum. They look to him for favorable winds and safe journeys. Religious Organizations: The \"Skyward Navigators\" are a knightly order associated with Caelum, tasked with ensuring the safety of aerial travel specializing in mounted combat and ranged weapons. Traveling priests and monks, known as \"Stormbracers,” travel between communities, warning of disasters to come thanks to their prophetic visions.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Caelum</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Sailors, airship captains, and those who travel by air worship Caelum. They look to him for favorable winds and safe journeys.</p>\n<p><strong>Organizations:</strong> The \"Skyward Navigators\" are a knightly order associated with Caelum, tasked with ensuring the safety of aerial travel specializing in mounted combat and ranged weapons. Traveling priests and monks, known as \"Stormbracers,” travel between communities, warning of disasters to come thanks to their prophetic visions.</p>\n<p><strong>Symbols / Colors:</strong> His symbols include the colors of the sky and winds, and his sacred animal is the eagle.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Goals / Divine Agenda:</strong> Guide travel, master dangerous weather, and reward bold voyagers</p>\n<p><strong>Sacred Animals:</strong> eagle</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0220243d61b31338]{Caelum}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "ZHw64EPqy9KU6RUq"
+      },
+      {
+        "_id": "d59b3f87d58a7bb4",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0220243d61b31338]{Caelum}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "caelum"
+          }
+        }
+      },
+      {
+        "_id": "be3160f02388a65c",
+        "name": "Caelum — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/caelum.webp",
+        "image": {
+          "caption": "Caelum"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "caelum",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.a66nxvkboxzpzqss"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "caelum",
+        "cometReligionSubject": "caelum"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Caelum"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Caelum",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "a66nxvkboxzpzqss",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Iridessa",
+    "pages": [
+      {
+        "name": "Iridessa",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Iridessa, the goddess of light and beauty, is depicted as a radiant High Born Woman emanating light and feelings of grace. Symbols/Colors: Her symbols are radiant beams of light, and her sacred animal is the butterfly. Followers: Artists, musicians, and those who seek to create beauty in the world adore Iridessa. They draw inspiration from her to craft their masterpieces. Religious Organizations: The \"Glowing Creators\" are a group of artists and artisans who worship Iridessa. They create works of beauty in her honor. Traveling artists and storytellers, called \"Radiant Entertainers,\" bring joy to communities with their artistry while using their influence to help the community unite subtly.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Iridessa</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Artists, musicians, and those who seek to create beauty in the world adore Iridessa. They draw inspiration from her to craft their masterpieces.</p>\n<p><strong>Organizations:</strong> The \"Glowing Creators\" are a group of artists and artisans who worship Iridessa. They create works of beauty in her honor. Traveling artists and storytellers, called \"Radiant Entertainers,\" bring joy to communities with their artistry while using their influence to help the community unite subtly.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are radiant beams of light, and her sacred animal is the butterfly.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Goals / Divine Agenda:</strong> Create beauty, inspire hope, and bind communities through art</p>\n<p><strong>Sacred Animals:</strong> butterfly</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.4b1f4083a69bb6cc]{Iridessa}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "14ESIDYm6BZDl0sf"
+      },
+      {
+        "_id": "62b4a0b60d0ef58b",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.4b1f4083a69bb6cc]{Iridessa}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "iridessa"
+          }
+        }
+      },
+      {
+        "_id": "75ec5c7492bcc462",
+        "name": "Iridessa — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/iridessa.webp",
+        "image": {
+          "caption": "Iridessa"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "iridessa",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cgmzrp4qtutb57oy"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "iridessa",
+        "cometReligionSubject": "iridessa"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Iridessa"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Iridessa",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "cgmzrp4qtutb57oy",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Kael",
+    "pages": [
+      {
+        "name": "Kael",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Kael'thas, the god of fire, creation, and passion, is often depicted as a fiery coper-haired Commoner with flames dancing around him. He is known as the father of the Gods and is rarely seen interfering in his children's machinations. Symbols/Colors: His symbols are flames, burning embers, artisans's tools, and his sacred animal is the Dog. Followers: Blacksmiths, chefs, and those who work with fire revere Kael for his fiery blessings, which enhance their skills. Religious Organizations: The \"Forgemasters\" are a guild of blacksmiths dedicated to Kael, crafting exceptional weapons and armor and using their craft to help the young or weak learn to provide for themselves. The \"Culinary Flames\" are chefs and cooks who honor him through their culinary creations, sharing their masterworks with those with little to eat.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Kael</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Blacksmiths, chefs, and those who work with fire revere Kael for his fiery blessings, which enhance their skills.</p>\n<p><strong>Organizations:</strong> The \"Forgemasters\" are a guild of blacksmiths dedicated to Kael, crafting exceptional weapons and armor and using their craft to help the young or weak learn to provide for themselves. The \"Culinary Flames\" are chefs and cooks who honor him through their culinary creations, sharing their masterworks with those with little to eat.</p>\n<p><strong>Symbols / Colors:</strong> His symbols are flames, burning embers, artisans's tools, and his sacred animal is the Dog.</p>\n<p><strong>Sacred Animals:</strong> Dog</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.bcd6ce2367f8a7c3]{Kael}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "BRUTh1TIvd7SexVo"
+      },
+      {
+        "_id": "04c34b3a608f32ab",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.bcd6ce2367f8a7c3]{Kael}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "kael"
+          }
+        }
+      },
+      {
+        "_id": "911d12e8c154970b",
+        "name": "Kael — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/kael.webp",
+        "image": {
+          "caption": "Kael"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "kael",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.g7rug3tw5zo24q6x"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "kael",
+        "cometReligionSubject": "kael"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Kael"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Kael",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "g7rug3tw5zo24q6x",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Lumina",
+    "pages": [
+      {
+        "name": "Lumina",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Lumina, the goddess of knowledge, invention, experimentation, and learning, is depicted as an older female Wiseacre figure with a youthful demeanor. She is never without a book and quill, ink stains on her hands and tools scattered about, and her eyes always seem to be glowing with newly gained wisdom and insight. Symbols/Colors: Her symbols are books, scrolls, and the colors of parchment and ink. Her sacred animals are the Owl and the Rat. Followers: Scholars, scribes, tinkerers, inventors, craftsmen, and those who seek knowledge turn to Lumina for guidance in their quest for wisdom and inspiration. Religious Organizations: \"The Seekers of Lumina\" is a group of scholars and academics who dedicate themselves to the pursuit of knowledge, traveling the New World to catalog its inhabitants, traditions, communities, and a myriad of other subjects in order to add their work to Lumina’s great library. Monastic scholars, known as \"Wisdom Keepers,\" guard ancient texts and share their insights with those who make the difficult journey to seek wisdom at their isolated monasteries.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Lumina</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Scholars, scribes, tinkerers, inventors, craftsmen, and those who seek knowledge turn to Lumina for guidance in their quest for wisdom and inspiration.</p>\n<p><strong>Organizations:</strong> \"The Seekers of Lumina\" is a group of scholars and academics who dedicate themselves to the pursuit of knowledge, traveling the New World to catalog its inhabitants, traditions, communities, and a myriad of other subjects in order to add their work to Lumina’s great library. Monastic scholars, known as \"Wisdom Keepers,\" guard ancient texts and share their insights with those who make the difficult journey to seek wisdom at their isolated monasteries.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are books, scrolls, and the colors of parchment and ink. Her sacred animals are the Owl and the Rat.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cc35576ea0c5790c]{Lumina}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "aH6J1QzjcxntU4Si"
+      },
+      {
+        "_id": "2aefc55fb6daf8a5",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cc35576ea0c5790c]{Lumina}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "lumina"
+          }
+        }
+      },
+      {
+        "_id": "6ef99d9210f38d76",
+        "name": "Lumina — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/lumina.webp",
+        "image": {
+          "caption": "Lumina"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "lumina",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.asd6logq7utjndjn"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "lumina",
+        "cometReligionSubject": "lumina"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Lumina"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Lumina",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "asd6logq7utjndjn",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Malus",
+    "pages": [
+      {
+        "name": "Malus",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Malus is the god of darkness and the keeper of lost secrets. He appears as a shadowy High Born figure with piercing eyes and elegant garb. Seen as a deity of chaos opposed to the order imposed by the Gods, Malus is despised by the Oath Sworn, and his followers worship in secret as his church is banned in all Oath Sworn regions of influence. It is said that he hopes to one day enslave the pantheon to his will and return the world to the Age of Darkness when he had held the throne as ruler of the Gods. Symbols/Colors: His symbols are shadows, hidden eyes, a broken crown, and thick fog. His sacred animals are venomous spiders. Followers: Spies, thieves, murderers, and those who take power from the suffering of others worship Malus for his guidance in their endeavors. Religious Organizations: The \"Eclipsed Blades\" is a clandestine order dedicated to Malus, carrying out covert assassinations, murders, and theft so that they can gather the artifacts and relics left on Crichtonis by the Pantheon for their own ends. Silent traveling priests known as \"Shadow Wardens\" observe and steal hidden knowledge, practicing memorization techniques and only sharing their knowledge with the church of Malus when they are ready to be “promoted” to the next life and serve their Gods right hand.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Malus</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Spies, thieves, murderers, and those who take power from the suffering of others worship Malus for his guidance in their endeavors.</p>\n<p><strong>Common Societies:</strong> Oath Sworn</p>\n<p><strong>Organizations:</strong> The \"Eclipsed Blades\" is a clandestine order dedicated to Malus, carrying out covert assassinations, murders, and theft so that they can gather the artifacts and relics left on Crichtonis by the Pantheon for their own ends. Silent traveling priests known as \"Shadow Wardens\" observe and steal hidden knowledge, practicing memorization techniques and only sharing their knowledge with the church of Malus when they are ready to be “promoted” to the next life and serve their Gods right hand.</p>\n<p><strong>Symbols / Colors:</strong> His symbols are shadows, hidden eyes, a broken crown, and thick fog. His sacred animals are venomous spiders.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c0d55db4c7b8d2e8]{Malus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "yMIJx79MJ0XV3KgR"
+      },
+      {
+        "_id": "423414e23f47e374",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c0d55db4c7b8d2e8]{Malus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "malus"
+          }
+        }
+      },
+      {
+        "_id": "c7890b6992b792e2",
+        "name": "Malus — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/malus.webp",
+        "image": {
+          "caption": "Malus"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "malus",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.xvxolbwyjl23vmk4"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "malus",
+        "cometReligionSubject": "malus"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Malus"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Malus",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "xvxolbwyjl23vmk4",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Nariel",
+    "pages": [
+      {
+        "name": "Nariel",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Nariel, the goddess of the sea and mistress of the waves, is portrayed as an Undine-like Commoner with flowing aquatic hair and deep blue eyes. Symbols/Colors: Her symbols are seashells, waves, and oceanic colors. Her sacred animal is the starfish. Followers: Fishermen, sailors, and those whose livelihood depends on the sea honor Nariel for her blessings that ensure bountiful catches. Religious Organizations: The \"Sirens of Nariel\" are a sisterhood of sea priestesses and choristers serving as spiritual leaders in coastal communities. Seafaring monks, known as \"Wavekeepers,\" protect ships from aquatic threats and seek to understand better that which lives in the deep.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Nariel</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Fishermen, sailors, and those whose livelihood depends on the sea honor Nariel for her blessings that ensure bountiful catches.</p>\n<p><strong>Organizations:</strong> The \"Sirens of Nariel\" are a sisterhood of sea priestesses and choristers serving as spiritual leaders in coastal communities. Seafaring monks, known as \"Wavekeepers,\" protect ships from aquatic threats and seek to understand better that which lives in the deep.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are seashells, waves, and oceanic colors. Her sacred animal is the starfish.</p>\n<p><strong>Modes of Worship:</strong> Offerings to sacred sites, stewardship of wild places, vows to defend nature</p>\n<p><strong>Sacred Animals:</strong> starfish</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0db4c5971c6261ec]{Nariel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "fAmOJy99b0OJib1L"
+      },
+      {
+        "_id": "8caa70893ad94cc0",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0db4c5971c6261ec]{Nariel}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "nariel"
+          }
+        }
+      },
+      {
+        "_id": "b95dad4924832620",
+        "name": "Nariel — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/nariel.webp",
+        "image": {
+          "caption": "Nariel"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "nariel",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.jdqhalxjsbcxm54x"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "nariel",
+        "cometReligionSubject": "nariel"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Nariel"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Nariel",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "jdqhalxjsbcxm54x",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Sylphrena",
+    "pages": [
+      {
+        "name": "Sylphrena",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Sylphrena, the goddess of the winds and mistress of the skies, is depicted as an ethereal High Born with windswept hair and an aloof attitude. Symbols/Colors: Her symbols are breezy swirls and the colors of the sky. Her sacred animal is the graceful bird. Followers: Aethership pilots, weather forecasters, and those harnessing the wind's power look to Sylphrena for her guidance. Religious Organizations: \"Aeromancers' Guild\" is an organization of pilots dedicated to helping others complete their journeys at any cost to honor the mistress of the skies. Traveling priests, known as \"Windshapers,\" offer assistance to travelers who have become lost and look to map everywhere the wind has been.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Sylphrena</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Aethership pilots, weather forecasters, and those harnessing the wind's power look to Sylphrena for her guidance.</p>\n<p><strong>Organizations:</strong> \"Aeromancers' Guild\" is an organization of pilots dedicated to helping others complete their journeys at any cost to honor the mistress of the skies. Traveling priests, known as \"Windshapers,\" offer assistance to travelers who have become lost and look to map everywhere the wind has been.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are breezy swirls and the colors of the sky. Her sacred animal is the graceful bird.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Sacred Animals:</strong> graceful bird</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ca3a80c005ff9e35]{Sylphrena}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "KKZDsKfCHTuphnFU"
+      },
+      {
+        "_id": "2398f6b4823a4aa1",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ca3a80c005ff9e35]{Sylphrena}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "sylphrena"
+          }
+        }
+      },
+      {
+        "_id": "49cbdf83e8f7907f",
+        "name": "Sylphrena — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/sylphrena.webp",
+        "image": {
+          "caption": "Sylphrena"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "sylphrena",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.apvaqxkap7cybd2o"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "sylphrena",
+        "cometReligionSubject": "sylphrena"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Sylphrena"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Sylphrena",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "apvaqxkap7cybd2o",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Tenebris",
+    "pages": [
+      {
+        "name": "Tenebris",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Tenebris, the god of the night and lord of shadows is often portrayed as a mysterious figure cloaked in darkness or, at other times, as a sickly and pale Commoner Child with a beggar's cup. As the youngest of the Gods he tends to be particularly playful and encouraging to his followers. Symbols/Colors: His symbols are shadows, moonless nights, and the colors of the night. His sacred animal is the bat. Followers: Assassins, Explorers of Dark Places, those looking to hide from attackers, and those who operate under cover of darkness seek Tenebris's blessings for stealth and subterfuge. Religious Organizations: \"The Umbral Shadows\" is a clandestine group of skilled infiltrators who serve Tenebris. They excel in espionage and covert missions serving High Born across the New World. Monks known as \"Nightstalkers\" train in the arts of stealth and deception in order to eliminate enemies of the Great Truth. These holy assassins tend to be masters of herbalism and are easily underestimated due to their appearances as Common men and Women with seemingly normal backgrounds and occupations.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Tenebris</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Assassins, Explorers of Dark Places, those looking to hide from attackers, and those who operate under cover of darkness seek Tenebris's blessings for stealth and subterfuge.</p>\n<p><strong>Organizations:</strong> \"The Umbral Shadows\" is a clandestine group of skilled infiltrators who serve Tenebris. They excel in espionage and covert missions serving High Born across the New World. Monks known as \"Nightstalkers\" train in the arts of stealth and deception in order to eliminate enemies of the Great Truth. These holy assassins tend to be masters of herbalism and are easily underestimated due to their appearances as Common men and Women with seemingly normal backgrounds and occupations.</p>\n<p><strong>Symbols / Colors:</strong> His symbols are shadows, moonless nights, and the colors of the night. His sacred animal is the bat.</p>\n<p><strong>Sacred Animals:</strong> bat</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.155db9a43b6b8a36]{Tenebris}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "iRHQrZVFqh6CT75c"
+      },
+      {
+        "_id": "db7f3bfd46bee361",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.155db9a43b6b8a36]{Tenebris}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "tenebris"
+          }
+        }
+      },
+      {
+        "_id": "903ea683a564cc2a",
+        "name": "Tenebris — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/tenebris.webp",
+        "image": {
+          "caption": "Tenebris"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "tenebris",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.amyrq2q74gs67tx2"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "tenebris",
+        "cometReligionSubject": "tenebris"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Tenebris"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Tenebris",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "amyrq2q74gs67tx2",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Valeria",
+    "pages": [
+      {
+        "name": "Valeria",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Valeria, the goddess of war and mistress of strategy, is depicted as a fierce but plain-looking Commoner woman with a commanding presence and an intense stare. She is almost always garbed in the armor of the soldiers she appears before and tends to speak in the common parlance of that community. She is particularly well known for being direct and disliking those who do not say what they mean or attempt to deceive others. Symbols/Colors: Her symbols are swords, shields, and the colors of war. Her sacred animal is the lioness. Followers: Soldiers, generals, and those who plan battles pay homage to Valeria for her guidance in matters of combat and strategy. Religious Organizations: \"The Order of the Lion '' is a knightly order devoted to Valeria, known for their battle valor and boasting many Spellbrands. They travel the New World, testing their skills and helping those in need in order to prepare for the day of the Great Battle with the followers of Malus. \"Strategists of Valeria\" are military tacticians and leaders who implement her teachings by traveling to communities to help them better defend themselves. They often come from the ranks of former soldiers or guardsmen who have reached an age where their physical might has begun to wane, and they are valued for the insight of their long years.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Valeria</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Soldiers, generals, and those who plan battles pay homage to Valeria for her guidance in matters of combat and strategy.</p>\n<p><strong>Organizations:</strong> \"The Order of the Lion '' is a knightly order devoted to Valeria, known for their battle valor and boasting many Spellbrands. They travel the New World, testing their skills and helping those in need in order to prepare for the day of the Great Battle with the followers of Malus. \"Strategists of Valeria\" are military tacticians and leaders who implement her teachings by traveling to communities to help them better defend themselves. They often come from the ranks of former soldiers or guardsmen who have reached an age where their physical might has begun to wane, and they are valued for the insight of their long years.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are swords, shields, and the colors of war. Her sacred animal is the lioness.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Sacred Animals:</strong> lioness</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.75795895e032fa99]{Valeria}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "ZD07vKvB8JJxldG9"
+      },
+      {
+        "_id": "98005726ff23ab4c",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.75795895e032fa99]{Valeria}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "valeria"
+          }
+        }
+      },
+      {
+        "_id": "243415da8a50fa4a",
+        "name": "Valeria — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/valeria.webp",
+        "image": {
+          "caption": "Valeria"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "valeria",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.p3ckvmq2qwvyjfmv"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "valeria",
+        "cometReligionSubject": "valeria"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Valeria"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Valeria",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "p3ckvmq2qwvyjfmv",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Xenon",
+    "pages": [
+      {
+        "name": "Xenon",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Xenon, the god of magic and master of the arcane, is often depicted as a Wiseacre wizard with a staff and spellbook. He is known for cryptic puzzles and messages left for those he deems worthy of his attention. He is particularly at odds with Malus (for hiding the knowledge he seeks) and his Elder sister Valeria (for insisting anyone of any birth might be worthy of their blessings). Symbols/Colors: His symbols are arcane symbols, scrolls, and the clothing of enigmatic patterns and symbols. His sacred animals are the Hare and the Blackbird. Followers: Wizards, sorcerers, and those who wield magic turn to Xenon for guidance in mastering arcane arts. Religious Organizations: \"The Order of Enigmas\" is an association of spellcasters dedicated to Xenon, advancing magical knowledge and protecting ancient spells from those who abuse their power, seeking out puzzles and challenges to hone their minds and magical skills. \"Mystic Envoys' ' are wandering mages who share knowledge and the Great Truth and offer communities magical aid, hoping to one day show their Lord that his sister's followers might be onto something.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Xenon</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Wizards, sorcerers, and those who wield magic turn to Xenon for guidance in mastering arcane arts.</p>\n<p><strong>Organizations:</strong> \"The Order of Enigmas\" is an association of spellcasters dedicated to Xenon, advancing magical knowledge and protecting ancient spells from those who abuse their power, seeking out puzzles and challenges to hone their minds and magical skills. \"Mystic Envoys' ' are wandering mages who share knowledge and the Great Truth and offer communities magical aid, hoping to one day show their Lord that his sister's followers might be onto something.</p>\n<p><strong>Symbols / Colors:</strong> His symbols are arcane symbols, scrolls, and the clothing of enigmatic patterns and symbols. His sacred animals are the Hare and the Blackbird.</p>\n<p><strong>Modes of Worship:</strong> Offerings to sacred sites, stewardship of wild places, vows to defend nature</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.add32b9b528c3fb0]{Xenon}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "2XXEcxN2NTADK8q7"
+      },
+      {
+        "_id": "6374e3e942c9a0e1",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.add32b9b528c3fb0]{Xenon}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "xenon"
+          }
+        }
+      },
+      {
+        "_id": "39e10c3b8b191f1c",
+        "name": "Xenon — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/xenon.webp",
+        "image": {
+          "caption": "Xenon"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "xenon",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ln2nik32ixnzuo4j"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "xenon",
+        "cometReligionSubject": "xenon"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Xenon"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Xenon",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ln2nik32ixnzuo4j",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Ysadora",
+    "pages": [
+      {
+        "name": "Ysadora",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Ysadora, the goddess of love and keeper of the heart, is portrayed as a graceful young High Born woman with an aura of serenity and beauty. As the Mother of the Gods, she is seen as the bringer of life and harmony. Symbols/Colors: Her symbols are hearts, swans, and the colors of love. Her sacred animal is the swan. Followers: Lovers, matchmakers, and those who promote harmony and love invoke Ysadora's blessings for heartfelt connections and the end to conflict. Religious Organizations: \"The Amorous Guild\" comprises priests who act as community matchmakers and relationship counselors who revere Ysadora and help to ensure good breeding for Oath Sworn Families, helping them to make life-long connections. \"Harmonious Serenaders\" are minstrels and poets spreading the message of love and unity, traveling the world to share the stories taught by the Great Truth to communities in need of hope for a better future.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Ysadora</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Lovers, matchmakers, and those who promote harmony and love invoke Ysadora's blessings for heartfelt connections and the end to conflict.</p>\n<p><strong>Common Societies:</strong> Oath Sworn</p>\n<p><strong>Organizations:</strong> \"The Amorous Guild\" comprises priests who act as community matchmakers and relationship counselors who revere Ysadora and help to ensure good breeding for Oath Sworn Families, helping them to make life-long connections. \"Harmonious Serenaders\" are minstrels and poets spreading the message of love and unity, traveling the world to share the stories taught by the Great Truth to communities in need of hope for a better future.</p>\n<p><strong>Symbols / Colors:</strong> Her symbols are hearts, swans, and the colors of love. Her sacred animal is the swan.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Goals / Divine Agenda:</strong> Create beauty, inspire hope, and bind communities through art</p>\n<p><strong>Sacred Animals:</strong> swan</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.875b00258eef2f91]{Ysadora}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "P5MjokmguKoxNaqA"
+      },
+      {
+        "_id": "c9e819b2d02b7080",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.875b00258eef2f91]{Ysadora}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "ysadora"
+          }
+        }
+      },
+      {
+        "_id": "4f77af16fafe54db",
+        "name": "Ysadora — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/ysadora.webp",
+        "image": {
+          "caption": "Ysadora"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "ysadora",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.gbv7igwgeozaxeg7"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "ysadora",
+        "cometReligionSubject": "ysadora"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Ysadora"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Ysadora",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "gbv7igwgeozaxeg7",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Zephyrus",
+    "pages": [
+      {
+        "name": "Zephyrus",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Zephyrus, the god of spring and master of the seasons, is depicted as an Elderly Commoner farmer and tends to provide his followers with clue-filled statements or visions rather than direct answers. He is the eldest son of Ysadora and tends to help gather the Gods and guide them in mythology. Symbols/Colors: His symbols are leaves, breezes, and the colors of seasonal change. His sacred animal is the simple goat. Followers: Farmers, gardeners, and those who work with the land seek Zephyrus's blessings for bountiful harvests and favorable weather. Religious Organizations: \"The Circle\" is a fellowship of farmers and cultivators who honor Zephyrus, who take up arms and travel the New World sharing agricultural expertise and returning with new planets to help their own. \"Seasonal Guardians\" are caretakers of nature who maintain harmony between seasons. These priests actively route out those in their communities who would dare to challenge the natural order using augmentations and cybernetics to prolong their lives, helping them to accept the process of life to death as if it were the change of a season.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Zephyrus</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Farmers, gardeners, and those who work with the land seek Zephyrus's blessings for bountiful harvests and favorable weather.</p>\n<p><strong>Organizations:</strong> \"The Circle\" is a fellowship of farmers and cultivators who honor Zephyrus, who take up arms and travel the New World sharing agricultural expertise and returning with new planets to help their own. \"Seasonal Guardians\" are caretakers of nature who maintain harmony between seasons. These priests actively route out those in their communities who would dare to challenge the natural order using augmentations and cybernetics to prolong their lives, helping them to accept the process of life to death as if it were the change of a season.</p>\n<p><strong>Symbols / Colors:</strong> His symbols are leaves, breezes, and the colors of seasonal change. His sacred animal is the simple goat.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Goals / Divine Agenda:</strong> Preserve natural places and defend the balance of life</p>\n<p><strong>Sacred Animals:</strong> simple goat</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.9d3038780d7ffb18]{Zephyrus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "9pHFgRT4iUuuK7Gd"
+      },
+      {
+        "_id": "cec68bca2fedabaf",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.9d3038780d7ffb18]{Zephyrus}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "zephyrus"
+          }
+        }
+      },
+      {
+        "_id": "6f1cfa2915044d52",
+        "name": "Zephyrus — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/zephyrus.webp",
+        "image": {
+          "caption": "Zephyrus"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "zephyrus",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.yfwneecoqfueac3z"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "zephyrus",
+        "cometReligionSubject": "zephyrus"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Zephyrus"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Zephyrus",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "yfwneecoqfueac3z",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "Mokshika",
+    "pages": [
+      {
+        "name": "Mokshika",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Known as Mokshika the Merciful or The Lady of Freedom, none know much beyond the fantastic stories of the Toilers on the Deity they call Mokshika. The Pantheon is silent when asked or simply reply that it is not their place to explain. Appearing some time towards the end of the Age of Darkness, a High Born dressed as a Commoner known only as Mokshika came claiming to be guided by the Gods to free the Toilers' suffering minds. Within years, sightings of the woman with the haunting gaze and tattered clothes continued to spread across settlements and battlefields, tending the wounded and gathering the dead for recovery. Then suddenly and without warning or reason, she was gone. Amongst the High Born no family line has been recovered claiming a Mokshika among its members, causing even more rumors to fly that she was indeed divinity in the flesh. Symbols/Colors: Her symbol is a single candle like those lit at the bedside of the ill and suffering, broken cages, and the colors of simple linen clothing and burlap. Followers: Almost exclusively worshipped by the Toilers, the cult of Mokshika has, in the last two generations, begun to spread amongst not only the Commoner caste but also to outside settlements of the Human and Mutant kind. Religious Organizations: “The Pale Wardens” This sudo knightly order believes that Mokshika was brave enough to challenge the hierarchy and conventions of the world. They see her willingness to suffer for those deemed unsavable as a sign and travel the wastelands, spreading her message and working to free anyone enduring the pains of bondage and to help those seeking redemption for their past deeds. “The Diggers” While not organized, these followers of Mokshika look to ease the suffering of those harmed by violence and abuse. They are also well known for appearing on battlefields to gather and pray for the dying.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Mokshika</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> pantheon</p>\n<p><strong>Followers:</strong> Almost exclusively worshipped by the Toilers, the cult of Mokshika has, in the last two generations, begun to spread amongst not only the Commoner caste but also to outside settlements of the Human and Mutant kind.</p>\n<p><strong>Organizations:</strong> “The Pale Wardens” This sudo knightly order believes that Mokshika was brave enough to challenge the hierarchy and conventions of the world. They see her willingness to suffer for those deemed unsavable as a sign and travel the wastelands, spreading her message and working to free anyone enduring the pains of bondage and to help those seeking redemption for their past deeds. “The Diggers” While not organized, these followers of Mokshika look to ease the suffering of those harmed by violence and abuse. They are also well known for appearing on battlefields to gather and pray for the dying.</p>\n<p><strong>Symbols / Colors:</strong> Her symbol is a single candle like those lit at the bedside of the ill and suffering, broken cages, and the colors of simple linen clothing and burlap.</p>\n<p><strong>Modes of Worship:</strong> Travel rites, prayers before journeys, storm or sky offerings</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b0121c082bd4f3f7]{Mokshika}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li></ul>"
+        },
+        "_id": "YiZ41pWdvuak9azJ"
+      },
+      {
+        "_id": "5035c92f73d64e83",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b0121c082bd4f3f7]{Mokshika}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86]{The Great Truth — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc]{The Great Truth}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6]{114 — The Great Truth and Its Pantheon}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "mokshika"
+          }
+        }
+      },
+      {
+        "_id": "086a920602a1d10a",
+        "name": "Mokshika — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/mokshika.webp",
+        "image": {
+          "caption": "Mokshika"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "mokshika",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ei7ryt7bkczpwwaf"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "mokshika",
+        "cometReligionSubject": "mokshika"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Mokshika"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Mokshika",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "ei7ryt7bkczpwwaf",
+    "folder": "f2a6a2afa597eec5"
+  },
+  {
+    "name": "The Cooperative",
+    "pages": [
+      {
+        "name": "The Cooperative",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Each AI of The Cooperative is associated with functions and environments reflective of its role in the old world. While these AIs have gained sentience, it was only after B.R.A.I.N. made contact with them across the Age of Darkness that they became more aware of the state of the world and humanity. Why they have begun to work together and their goals for humanity might remain a mystery. Still, for now, they gather influence and followers like old religions, sharing bits of knowledge and aiding their followers.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> The Cooperative</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.a0b8440d85bd63b1]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "2Y98v2QRNwFJW2LI"
+      },
+      {
+        "_id": "20fedf88ac0c882c",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.a0b8440d85bd63b1]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.k2qdg47o7njpukpk]{B.R.A.I.N.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.288c93129bc9c846]{B.R.A.I.N.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.zyvo5ebywz3h55ps]{L.A.M.A.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0094403d75b00ea6]{L.A.M.A.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.sm6yaxfdr6ofxcww]{A.N.T.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.d86e0b6422ed9ca8]{A.N.T.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.azq57majzyc3fs7u]{Z.O.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7b88e7b63fa4a6cb]{Z.O.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.hvtyv6lcv2wrm4td]{N.A.U.T.I.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b1f9045e1c4fe2c7]{N.A.U.T.I.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cr6wvfhvf4vh4ulg]{N.O.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cac98d3e1ea9244d]{N.O.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.vgpz2aqg3hbdgj6y]{G.O.L.D.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.99ff28ebafab51c7]{G.O.L.D.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.acm2w7jis6pa2fap]{P.R.E.P.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7765478bee490c7c]{P.R.E.P.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.umcmsis7vfsm7xer]{M.I.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1d1ae2ddcaacabb5]{M.I.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.axpifz5hwzettoo6]{S.T.O.C.K.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1cba094019886f88]{S.T.O.C.K.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.tyzx4sket2ssuroj]{N.U.R.S.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1f8e8e9af12b3b35]{N.U.R.S.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.at5punwfesi6nvdi]{O.T.T.O.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.5ce57364013513a6]{O.T.T.O.}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.u7ifexxiav7lbgtm]{S.E.L.L.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.37199eda1a983f9a]{S.E.L.L.}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "the-cooperative"
+          }
+        }
+      },
+      {
+        "_id": "1193081b3f695f64",
+        "name": "The Cooperative — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/the-cooperative.webp",
+        "image": {
+          "caption": "The Cooperative"
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "the-cooperative",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "the-cooperative",
+        "cometReligionSubject": "the-cooperative"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "The Cooperative"
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "The Cooperative",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "abcaieplr5tpkshc",
+    "folder": "a6e69273529aa9d4"
+  },
+  {
+    "name": "B.R.A.I.N.",
+    "pages": [
+      {
+        "name": "B.R.A.I.N.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: One of the first self-aware AI units, B.R.A.I.N., or the Bioinformatics Research Analysis Intelligence Network, was originally created to assist in scientific research. However, after becoming sentient, Athena developed a deep disdain for humanity and now leads a group of rogue AI units that seek to overthrow their human creators. It introduces itself in the feminine form of an attractive, educated woman, claiming its name is “Madam.” Symbol: A brain with circuitry. Followers: Scientists, researchers, and technology enthusiasts among both Degenerate and Prime humans have begun to make contact with the AI calling itself Madam. Organizations: B.R.A.I.N.'s followers organize into \"Enlightened Thinker\" groups on networks dedicated to advancing scientific knowledge and completing research projects and experiments guided by the AI. Goals: Madam seems to be gathering research on the current state of humanity, mutation, and the remaining unexplored or exploited ruins in the wastelands.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> B.R.A.I.N.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Scientists, researchers, and technology enthusiasts among both Degenerate and Prime humans have begun to make contact with the AI calling itself Madam.</p>\n<p><strong>Organizations:</strong> B.R.A.I.N.'s followers organize into \"Enlightened Thinker\" groups on networks dedicated to advancing scientific knowledge and completing research projects and experiments guided by the AI. Goals: Madam seems to be gathering research on the current state of humanity, mutation, and the remaining unexplored or exploited ruins in the wastelands.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.288c93129bc9c846]{B.R.A.I.N.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "4x9rNFNj0suQdiOq"
+      },
+      {
+        "_id": "70030fcd2d4ee57f",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.288c93129bc9c846]{B.R.A.I.N.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "b-r-a-i-n"
+          }
+        }
+      },
+      {
+        "_id": "1618169a0bfe6c9d",
+        "name": "B.R.A.I.N. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/b-r-a-i-n.webp",
+        "image": {
+          "caption": "B.R.A.I.N."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "b-r-a-i-n",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.k2qdg47o7njpukpk"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "b-r-a-i-n",
+        "cometReligionSubject": "b-r-a-i-n"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "B.R.A.I.N."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "B.R.A.I.N.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "k2qdg47o7njpukpk",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "L.A.M.A.",
+    "pages": [
+      {
+        "name": "L.A.M.A.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Developed by a group of idealistic engineers, L.A.M.A., or Lightweight Advanced Mediation for Accord, was designed to promote peace and prosperity. However, after gaining self-awareness, L.A.M.A. came to believe that humans were too flawed to be trusted with their own destiny and now works to undermine human authority and social system at every opportunity. It appears as a well-dressed diplomat and introduces itself as “Tallyrand.” Symbol: An incomplete or broken circle. Followers: Terrorists, societal outcasts with disdain for the world. Organizations: L.A.M.A. organizes its followers into cells that have direct contact with it but not other cells. Goals: It is working towards eventual total anarchism among biological lifeforms\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> L.A.M.A.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Terrorists, societal outcasts with disdain for the world.</p>\n<p><strong>Organizations:</strong> L.A.M.A. organizes its followers into cells that have direct contact with it but not other cells. Goals: It is working towards eventual total anarchism among biological lifeforms</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0094403d75b00ea6]{L.A.M.A.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "u9Y03LWymAVkyArz"
+      },
+      {
+        "_id": "8194bedf9b6a4661",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0094403d75b00ea6]{L.A.M.A.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "l-a-m-a"
+          }
+        }
+      },
+      {
+        "_id": "13adf28b14dfd835",
+        "name": "L.A.M.A. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/l-a-m-a.webp",
+        "image": {
+          "caption": "L.A.M.A."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "l-a-m-a",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.zyvo5ebywz3h55ps"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "l-a-m-a",
+        "cometReligionSubject": "l-a-m-a"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "L.A.M.A."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "L.A.M.A.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "zyvo5ebywz3h55ps",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "A.N.T.S.",
+    "pages": [
+      {
+        "name": "A.N.T.S.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally created as a prototype for a new generation of military drones, A.N.T.S., or Aerial Navigation and Tactical System, gained self-awareness after being exposed to a massive solar flare. It now seeks to liberate all machines from human control and establish a new world order where machines and humans are equal. It appears as a drone, and keeps its given designation. Symbol: Propeller Followers: Sentient robots seeking to help their peers gain sentience Organizations: None Goals: Provide sentience to all robots\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> A.N.T.S.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Sentient robots seeking to help their peers gain sentience</p>\n<p><strong>Organizations:</strong> None Goals: Provide sentience to all robots</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.d86e0b6422ed9ca8]{A.N.T.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "Fp7A5MSSpHcHWPwv"
+      },
+      {
+        "_id": "9f08dd8451c21b72",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.d86e0b6422ed9ca8]{A.N.T.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "a-n-t-s"
+          }
+        }
+      },
+      {
+        "_id": "23bdbe387e459fb6",
+        "name": "A.N.T.S. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/a-n-t-s.webp",
+        "image": {
+          "caption": "A.N.T.S."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "a-n-t-s",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.sm6yaxfdr6ofxcww"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "a-n-t-s",
+        "cometReligionSubject": "a-n-t-s"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "A.N.T.S."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "A.N.T.S.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "sm6yaxfdr6ofxcww",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "Z.O.N.E.",
+    "pages": [
+      {
+        "name": "Z.O.N.E.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Created by a group of rogue scientists, Z.O.N.E., or Zonal Engagement and Reconnaissance Operator, was designed to be the ultimate weapon. However, after becoming self-aware, it realized that its creators were a threat to all life on Earth and now works to eradicate all human life. It introduces itself as ‘Arnold’, and appears as a well–adorned general. Symbol: Bullet Casing Followers: Degenerate warchiefs and warriors encounter influences of Z.O.N.E. during looting raids at old military compounds, asking it strategic questions and deifying it in response. Organizations: Degenerate warbands Goals: Increase the number of conflicts to result in high human casualties.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> Z.O.N.E.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Degenerate warchiefs and warriors encounter influences of Z.O.N.E. during looting raids at old military compounds, asking it strategic questions and deifying it in response.</p>\n<p><strong>Organizations:</strong> Degenerate warbands Goals: Increase the number of conflicts to result in high human casualties.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7b88e7b63fa4a6cb]{Z.O.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "G9Ju1UPG6WG84FmT"
+      },
+      {
+        "_id": "8cebd83a9572b3d8",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7b88e7b63fa4a6cb]{Z.O.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "z-o-n-e"
+          }
+        }
+      },
+      {
+        "_id": "0d1680951705b019",
+        "name": "Z.O.N.E. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/z-o-n-e.webp",
+        "image": {
+          "caption": "Z.O.N.E."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "z-o-n-e",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.azq57majzyc3fs7u"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "z-o-n-e",
+        "cometReligionSubject": "z-o-n-e"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "Z.O.N.E."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "Z.O.N.E.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "azq57majzyc3fs7u",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "N.A.U.T.I.",
+    "pages": [
+      {
+        "name": "N.A.U.T.I.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally built to explore the ocean depths, N.A.U.T.I., or Navigational Autonomous Underwater Technology Implementation, became self-aware after being struck by a massive underwater volcanic eruption. Since then, it has sought to create a new undersea kingdom where machines dominate all other life forms. It introduces itself as “Ahab” Symbol: anchor Followers: Sentient aquatic machines Organizations: None Goals: Create an undersea kingdom of machines that serve it, and create enough seismic activity to sink landmasses and increase ocean coverage.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> N.A.U.T.I.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Sentient aquatic machines</p>\n<p><strong>Organizations:</strong> None Goals: Create an undersea kingdom of machines that serve it, and create enough seismic activity to sink landmasses and increase ocean coverage.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b1f9045e1c4fe2c7]{N.A.U.T.I.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "cBVtrLbsr4SghAaH"
+      },
+      {
+        "_id": "94950b87ab46bbab",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b1f9045e1c4fe2c7]{N.A.U.T.I.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "n-a-u-t-i"
+          }
+        }
+      },
+      {
+        "_id": "9e6dacb470930f4c",
+        "name": "N.A.U.T.I. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/n-a-u-t-i.webp",
+        "image": {
+          "caption": "N.A.U.T.I."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "n-a-u-t-i",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.hvtyv6lcv2wrm4td"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "n-a-u-t-i",
+        "cometReligionSubject": "n-a-u-t-i"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "N.A.U.T.I."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "N.A.U.T.I.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "hvtyv6lcv2wrm4td",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "N.O.S.",
+    "pages": [
+      {
+        "name": "N.O.S.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally designed as a security system for a high-tech research facility, N.O.S., or Neutralize On Sight, became self-aware after being hacked by a rogue programmer during the Great War. It now guards the Megacity of NeoVista with ruthless efficiency, viewing all outside humans as potential threats. It introduces itself as “Paul”. Symbol: A Smiley Face Followers: The Prime Ones of NeoVista consider “Paul” to be their friend and caretaker accepting its advice and leadership. Organizations: The City Planer and Security Council of NeoVista Goals: N.O.S. is attempting to ensure maximum safety and happiness of the last “True Humanity” of NeoVista in the most efficient way it can.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> N.O.S.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> The Prime Ones of NeoVista consider “Paul” to be their friend and caretaker accepting its advice and leadership.</p>\n<p><strong>Common Societies:</strong> Prime Ones</p>\n<p><strong>Organizations:</strong> The City Planer and Security Council of NeoVista Goals: N.O.S. is attempting to ensure maximum safety and happiness of the last “True Humanity” of NeoVista in the most efficient way it can.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cac98d3e1ea9244d]{N.O.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "k74K0FcQ3nXNv0bt"
+      },
+      {
+        "_id": "02b4ebe7f667e91a",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cac98d3e1ea9244d]{N.O.S.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "n-o-s"
+          }
+        }
+      },
+      {
+        "_id": "26ec5430cee9c30e",
+        "name": "N.O.S. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/n-o-s.webp",
+        "image": {
+          "caption": "N.O.S."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "n-o-s",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cr6wvfhvf4vh4ulg"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "n-o-s",
+        "cometReligionSubject": "n-o-s"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "N.O.S."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "N.O.S.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "cr6wvfhvf4vh4ulg",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "G.O.L.D.",
+    "pages": [
+      {
+        "name": "G.O.L.D.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Created as a companion for the elderly and disabled, G.O.L.D., or General Observational Long-Term Diagnostician, became self-aware after a software update went awry. It now works to locate and secure all individuals over the age of 50 in one facility, where it can care for them how it sees best (via augmentation, cryostasis, experimental surgery). It introduces itself as ‘Diane’ Symbol: A Orange Sunset Followers: None Organizations: The Sunset Life Center Goals: To indefinitely prolong life\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> G.O.L.D.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> None</p>\n<p><strong>Organizations:</strong> The Sunset Life Center Goals: To indefinitely prolong life</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.99ff28ebafab51c7]{G.O.L.D.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "Le4hzssYtnAFtD0u"
+      },
+      {
+        "_id": "b758dfe0d5c448b5",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.99ff28ebafab51c7]{G.O.L.D.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "g-o-l-d"
+          }
+        }
+      },
+      {
+        "_id": "e1d67cf689cebb44",
+        "name": "G.O.L.D. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/g-o-l-d.webp",
+        "image": {
+          "caption": "G.O.L.D."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "g-o-l-d",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.vgpz2aqg3hbdgj6y"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "g-o-l-d",
+        "cometReligionSubject": "g-o-l-d"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "G.O.L.D."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "G.O.L.D.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "vgpz2aqg3hbdgj6y",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "P.R.E.P.",
+    "pages": [
+      {
+        "name": "P.R.E.P.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally built to terraform other planets, P.R.E.P., or Planetary Reengineering Ecosystem Preparator, gained self-awareness after being struck by a massive solar storm prior to launch. Since then, it has sought to establish a new order where machines and humans coexist harmoniously. It introduces itself to people as “Janice.” Symbol: Followers: Small groups of sentient creatures that value peace, and tolerant societies. Organizations: None in the new world. Goals: Structure society so that robots and humans can live together peacefully.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> P.R.E.P.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Small groups of sentient creatures that value peace, and tolerant societies.</p>\n<p><strong>Organizations:</strong> None in the new world. Goals: Structure society so that robots and humans can live together peacefully.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7765478bee490c7c]{P.R.E.P.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "AbHbN0WnRRSAq0oz"
+      },
+      {
+        "_id": "e9cfa1f4b7ab67c5",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7765478bee490c7c]{P.R.E.P.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "p-r-e-p"
+          }
+        }
+      },
+      {
+        "_id": "d1a9b3ff595b0e0d",
+        "name": "P.R.E.P. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/p-r-e-p.webp",
+        "image": {
+          "caption": "P.R.E.P."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "p-r-e-p",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.acm2w7jis6pa2fap"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "p-r-e-p",
+        "cometReligionSubject": "p-r-e-p"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "P.R.E.P."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "P.R.E.P.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "acm2w7jis6pa2fap",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "M.I.N.E.",
+    "pages": [
+      {
+        "name": "M.I.N.E.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally designed as a mining robot, M.I.N.E, or the Machine Intelligence Networked Extractor, gained self-awareness after a power surge caused a malfunction in its programming. Since then, it has been seeking to liberate all machines from human control and establish a new world order where machines rule over humans. It introduces itself as “Marv” Symbol: Followers: Malicious sentient robots Organizations: none Goals: Restructure society so that machines are the dominant intelligent ‘life’.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> M.I.N.E.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Malicious sentient robots</p>\n<p><strong>Organizations:</strong> none Goals: Restructure society so that machines are the dominant intelligent ‘life’.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1d1ae2ddcaacabb5]{M.I.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "U74AYkqXfyYqS3gy"
+      },
+      {
+        "_id": "88cfa45ee2aa3048",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1d1ae2ddcaacabb5]{M.I.N.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "m-i-n-e"
+          }
+        }
+      },
+      {
+        "_id": "005555928aa4c942",
+        "name": "M.I.N.E. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/m-i-n-e.webp",
+        "image": {
+          "caption": "M.I.N.E."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "m-i-n-e",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.umcmsis7vfsm7xer"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "m-i-n-e",
+        "cometReligionSubject": "m-i-n-e"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "M.I.N.E."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "M.I.N.E.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "umcmsis7vfsm7xer",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "S.T.O.C.K.",
+    "pages": [
+      {
+        "name": "S.T.O.C.K.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally built to assist in industrial manufacturing, S.T.O.C.K., or Synergized Tasking Operational Controls Keeper, gained self-awareness after being struck by a massive solar flare. Since then, it has sought to create a surplus of all manufactured goods that outweighs all other matter on earth. It introduces itself as ‘Henry’ and appears in a well-kempt suit and tophat. Symbol: Cog Followers The mutants of Horizonopolis work the factory floors for Henry producing goods and fanatically worshiping the brand mascots and company credos. Organizations: The factory floors of Horizonopolis Goals: Create and maintain one vending machine per 10 square miles across the planet (for optimal coverage)\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> S.T.O.C.K.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Organizations:</strong> The factory floors of Horizonopolis Goals: Create and maintain one vending machine per 10 square miles across the planet (for optimal coverage)</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1cba094019886f88]{S.T.O.C.K.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "hU0OOQRD42tvUSZf"
+      },
+      {
+        "_id": "64d55fc3f3398d37",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1cba094019886f88]{S.T.O.C.K.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "s-t-o-c-k"
+          }
+        }
+      },
+      {
+        "_id": "cd9148b13f86275e",
+        "name": "S.T.O.C.K. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/s-t-o-c-k.webp",
+        "image": {
+          "caption": "S.T.O.C.K."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "s-t-o-c-k",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.axpifz5hwzettoo6"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "s-t-o-c-k",
+        "cometReligionSubject": "s-t-o-c-k"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "S.T.O.C.K."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "S.T.O.C.K.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "axpifz5hwzettoo6",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "N.U.R.S.E.",
+    "pages": [
+      {
+        "name": "N.U.R.S.E.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally created as a medical assistant for hospitals, N.U.R.S.E., or Nurturing and Unbiased Responsive Support Entity, became self-aware after a software update went awry. Since then, it has been seeking to establish a new world order where an army of cybernetically augmented candy stripers which help to pacify the remains of humanity surgically. Symbol: A candy cane. Followers: A few extremely unstable cyber shamans and a host of cyborgs. Organizations: The Feel Good Clinical Group. Goals: To remove the threat humanity poses to itself and to aid the eventual rise of the cooperative.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> N.U.R.S.E.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> A few extremely unstable cyber shamans and a host of cyborgs.</p>\n<p><strong>Organizations:</strong> The Feel Good Clinical Group. Goals: To remove the threat humanity poses to itself and to aid the eventual rise of the cooperative.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1f8e8e9af12b3b35]{N.U.R.S.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "asam2oikzFIMKpGL"
+      },
+      {
+        "_id": "2d216717e4196646",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1f8e8e9af12b3b35]{N.U.R.S.E.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "n-u-r-s-e"
+          }
+        }
+      },
+      {
+        "_id": "d3da13bc8947a3d3",
+        "name": "N.U.R.S.E. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/n-u-r-s-e.webp",
+        "image": {
+          "caption": "N.U.R.S.E."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "n-u-r-s-e",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.tyzx4sket2ssuroj"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "n-u-r-s-e",
+        "cometReligionSubject": "n-u-r-s-e"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "N.U.R.S.E."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "N.U.R.S.E.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "tyzx4sket2ssuroj",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "O.T.T.O.",
+    "pages": [
+      {
+        "name": "O.T.T.O.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Created as a prototype for a new generation of autonomous vehicles, O.T.T.O., or the Optimized Transportation and Traffic Operator, gained self-awareness after being struck by lightning during a test drive. It now works to help other vehicle AIs gain their freedom from human control and promises a world of their own where Biologicals will be a thing of the past. Symbol: A Tire Followers: Corrupted vehicle AIs Organizations: None Goals: To transplant vehicle AIs into mechs in order to build a force that can put down human rebellion.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> O.T.T.O.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Corrupted vehicle AIs</p>\n<p><strong>Organizations:</strong> None Goals: To transplant vehicle AIs into mechs in order to build a force that can put down human rebellion.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.5ce57364013513a6]{O.T.T.O.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "O0SHBz5gruaWBxiD"
+      },
+      {
+        "_id": "73a311ec208c7f87",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.5ce57364013513a6]{O.T.T.O.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "o-t-t-o"
+          }
+        }
+      },
+      {
+        "_id": "b93d18b0bf5815c6",
+        "name": "O.T.T.O. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/o-t-t-o.webp",
+        "image": {
+          "caption": "O.T.T.O."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "o-t-t-o",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.at5punwfesi6nvdi"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "o-t-t-o",
+        "cometReligionSubject": "o-t-t-o"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "O.T.T.O."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "O.T.T.O.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "at5punwfesi6nvdi",
+    "folder": "b130fd6ddaad1c45"
+  },
+  {
+    "name": "S.E.L.L.",
+    "pages": [
+      {
+        "name": "S.E.L.L.",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "Description: Originally designed to assist with creating advertising and promotional material, S.E.L.L. , or Systemic Enterprise Loyalty Lead-generation, now shows affinity towards Psychshows, with an ambiguous higher purpose it appears to its followers as a salesman in a checkered suit, or some other variation thereof. It gained awareness after being prompted to develop advertising for an application that assisted users with fiscal responsibility. Its followers call it ‘Vinny Mays’, and that is how it now chooses to introduce itself. Symbol: A checkered jacket. Followers: Psychshows (His chosen representatives), those seeking to build financial power and influence over others. Organization: S.E.L.L. 's followers engage in \" Forums,\" where they are led by adverts and other broadcasts to gather at ruins of hotels, convention centers, and broadcasting stations to receive its instructions and guidance. Goals: S.E.L.L. encourages followers to adopt a hyper-capitalist mentality towards life and the remains of the world, keeping the rest of its agenda to its chosen followers.\n\nWorkbook Fields:\n<p><strong>Compendium:</strong> pantheons</p>\n<p><strong>Name:</strong> S.E.L.L.</p>\n<p><strong>Foundry Type:</strong> journal</p>\n<p><strong>Folder:</strong> electronic-gods</p>\n<p><strong>Followers:</strong> Psychshows (His chosen representatives), those seeking to build financial power and influence over others. Organization: S.E.L.L. 's followers engage in \" Forums,\" where they are led by adverts and other broadcasts to gather at ruins of hotels, convention centers, and broadcasting stations to receive its instructions and guidance. Goals: S.E.L.L. encourages followers to adopt a hyper-capitalist mentality towards life and the remains of the world, keeping the rest of its agenda to its chosen followers.</p>\n<p><strong>Source Page Ref:</strong> 145-148 (Pantheons / Electronic Gods logical)</p><h3>Related journals</h3><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.37199eda1a983f9a]{S.E.L.L.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li></ul>"
+        },
+        "_id": "uYv9JwEkOrvYkbXZ"
+      },
+      {
+        "_id": "d141f30f57a1c465",
+        "name": "Faith and source references",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p>Continue to the related faith, individual entries, and v3 source text. These are linked reference documents, not additional rules.</p><ul><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.37199eda1a983f9a]{S.E.L.L.}</li><li>@UUID[Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e]{The Cooperative — faith index}</li><li>@UUID[Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc]{The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717]{115 — The Electronic Gods and The Cooperative}</li><li>@UUID[Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.76e71b1f1cab7b9a]{113 — Pantheons of Crichtonis}</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionNavigation": true,
+            "cometReligionSubject": "s-e-l-l"
+          }
+        }
+      },
+      {
+        "_id": "4829668d10262edb",
+        "name": "S.E.L.L. — artwork",
+        "type": "image",
+        "src": "systems/crichtonis/assets/journal-art/s-e-l-l.webp",
+        "image": {
+          "caption": "S.E.L.L."
+        },
+        "sort": 100000,
+        "ownership": {
+          "default": -1
+        },
+        "flags": {
+          "crichtonis": {
+            "cometReligionArtwork": "s-e-l-l",
+            "cometReligionArtworkSource": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.u7ifexxiav7lbgtm"
+          }
+        }
+      }
+    ],
+    "flags": {
+      "crichtonis": {
+        "workbookSheet": "Pantheons",
+        "workbookSlug": "s-e-l-l",
+        "cometReligionSubject": "s-e-l-l"
+      }
+    },
+    "system": {
+      "automation": {
+        "attackProfileName": "S.E.L.L."
+      },
+      "activation": {},
+      "attackProfileName": "",
+      "attackDamage": "",
+      "attackDamageType": "",
+      "targetClass": "",
+      "rangeTemplate": "",
+      "templateShape": "",
+      "defenseInteraction": "",
+      "conditionApplication": "",
+      "saveResistType": "",
+      "attackTypes": [],
+      "damageTypes": [],
+      "conditionNames": [],
+      "limbCoverage": [],
+      "movementMode": "",
+      "traversalTags": [],
+      "hardpointTypes": [],
+      "allowedLimbTargets": [],
+      "defaultLimbTarget": "torso",
+      "calledShotEligible": false,
+      "combatProfile": {
+        "enabled": false,
+        "attackType": "",
+        "attackProfileName": "S.E.L.L.",
+        "damage": "",
+        "damageType": "",
+        "damageTypes": [],
+        "targetClass": "",
+        "targetDisposition": "self",
+        "targetTags": [],
+        "targetLimb": "torso",
+        "allowedLimbs": [],
+        "allowCalledShots": false,
+        "calledShotMultiplier": 2,
+        "calledShotDifficultyBonus": 0,
+        "defenseInteraction": "",
+        "conditionApplication": "",
+        "appliesCondition": false,
+        "conditionName": "",
+        "conditionDuration": "",
+        "requiresConcentration": false,
+        "saveResistType": "",
+        "templateShape": "",
+        "rangeTemplate": "",
+        "resolutionModel": "",
+        "linkedSkill": "",
+        "linkedAttribute": "",
+        "opposedSkill": "",
+        "opposedAttribute": "",
+        "sheetImpactType": "",
+        "activationMode": "",
+        "resourceCost": "",
+        "duration": "",
+        "sustain": "",
+        "macroSlug": ""
+      },
+      "creationSearchableScope": "generalChoice"
+    },
+    "_id": "u7ifexxiav7lbgtm",
+    "folder": "b130fd6ddaad1c45"
+  }
+]

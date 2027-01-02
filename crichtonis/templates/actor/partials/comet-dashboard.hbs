@@ -1,0 +1,41 @@
+<section class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="dashboard" {{#unless (eq activeTab "dashboard")}}hidden{{/unless}}>
+ <section class="cric-panel">
+  <div class="cric-row-between"><h2>Combat dashboard — round {{cometDashboard.round}}</h2>{{#if isGM}}<button type="button" class="comet-wm-dashboard">WasteMaster dashboard</button>{{/if}}</div>
+  <div class="comet-dashboard-metrics"><div><strong>{{cometDashboard.movement.remaining}} / {{cometDashboard.movement.allowance}} ft</strong><span>Movement remaining</span></div><div><strong>{{cometDashboard.action}}</strong><span>Main action</span></div><div><strong>{{cometDashboard.dodge}}</strong><span>Dodge</span></div></div>
+  {{#if cometDashboard.movementMessage}}<p class="hint">{{cometDashboard.movementMessage}}</p>{{/if}}
+  <p>Recorded action: {{cometDashboard.actionReason}}</p>
+  <h3>Health by location</h3>
+  <div class="comet-limb-grid">{{#each cometDashboard.limbs}}<div class="comet-limb {{#if wounded}}comet-wounded{{/if}}"><span>{{label}}</span><strong>{{hp}} / {{max}} HP</strong>{{#if wounded}}<small>Wounded</small>{{/if}}</div>{{/each}}</div>
+  <h3>Conditions</h3><p>{{cometDashboard.statuses}}</p>
+  <h3>Available defenses</h3><p>One dodge per encounter round. Resistance mitigation, physically applicable blocking layers and cover remain available when eligible. No reaction requirement.</p><p>Potential blocking objects (WM confirms Block and coverage): {{cometDashboard.defenses}}</p>
+  <button type="button" class="comet-ability-profiles">Ability profiles</button>
+  {{#if (eq actor.type "character")}}<button type="button" class="comet-player-loot">Loot scene</button><button type="button" class="comet-player-market">Trade with vendor</button><button type="button" class="comet-party-player">Party management</button><button type="button" class="comet-linked-journals">Advancement history / player notes</button>{{#if isGM}}<button type="button" class="comet-advancement-dialog">Character advancement</button>{{/if}}{{/if}}
+  <button type="button" class="comet-record-action">Record other main action</button>
+  {{#if isGM}}<button type="button" class="comet-clear-action">Correct main action record</button>{{/if}}
+ </section>
+</section>
+<section class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="equipment-management" {{#unless (eq activeTab "equipment-management")}}hidden{{/unless}}>
+ <section class="cric-panel"><h2>Equipment management</h2>
+  <p>Ready ammunition is separate from spare stock. WasteMaster confirms ambiguous weapon profiles, HP maxima and physical compatibility.</p>
+  <div class="comet-equipment-list">{{#each cometEquipment as |row|}}
+   <article class="comet-equipment-row"><div class="cric-row-between"><a class="item-edit" data-item-id="{{row.id}}"><strong>{{row.name}}</strong></a><span>{{row.type}} · ×{{row.quantity}}</span></div>
+   <div>HP {{row.hp}} / {{row.max}} · Quality {{row.quality}}</div>
+   {{#if row.ammunition}}<div>Ready {{row.ready}} / {{row.capacity}} · Spare {{row.spare}} · {{row.linked}} · Profile: {{row.ammoFamily}}</div><div class="cric-row-actions">{{#if ../isGM}}<button type="button" class="comet-ammo-profile" data-item-id="{{row.id}}">Confirm profile</button>{{/if}}<button type="button" class="comet-ammo-reload" data-item-id="{{row.id}}">Reload</button>{{#if ../isGM}}<button type="button" class="comet-ammo-unload" data-item-id="{{row.id}}">Unload</button>{{/if}}</div>{{/if}}
+   {{#if row.gems}}<div>Installed Gems: {{row.gems}}</div>{{/if}}
+   {{#if row.maintenance}}<small>Last maintenance: {{row.maintenance}}</small>{{/if}}
+   <button type="button" class="comet-maintenance" data-item-id="{{row.id}}">Maintenance / HP log</button>
+   </article>
+  {{else}}<p>No managed equipment.</p>{{/each}}</div>
+ </section>
+</section>
+{{#if cometTransport}}
+<section class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="transport-management" {{#unless (eq activeTab "transport-management")}}hidden{{/unless}}>
+ <section class="cric-panel"><div class="cric-row-between"><h2>Transport management</h2><button type="button" class="comet-transport-edit">Edit transport ledger</button></div>
+ <div class="comet-dashboard-metrics"><div><strong>{{cometTransport.travel}}</strong><span>Travel speed</span></div><div><strong>{{cometTransport.tactical}}</strong><span>Tactical feet / round</span></div><div><strong>{{cometTransport.payload}} lb / {{#if cometTransport.known}}{{cometTransport.payloadCapacity}}{{else}}WM{{/if}}</strong><span>Payload</span></div></div>
+ {{#if cometTransport.payloadIncomplete}}<p class="cric-warning">Occupant weight incomplete; shown payload excludes unconfirmed loads. WasteMaster confirms actual total.</p>{{/if}}
+ {{#if cometTransport.overloaded}}<p class="cric-warning">Over capacity — WasteMaster adjudicates the approved consequences and any override.</p>{{/if}}
+ <p>Cargo {{cometTransport.cargo}} lb; occupants {{cometTransport.occupants}} ({{cometTransport.occupantWeight}} lb); mounted equipment {{cometTransport.mountedEquipmentWeight}} lb; other {{cometTransport.otherPayload}} lb.</p><p>Towing: {{cometTransport.towing}}</p><p>Source: {{cometTransport.source}}</p>
+ <h3>Components</h3>{{#each cometTransport.components}}<div><a class="item-edit" data-item-id="{{id}}">{{name}}</a> — HP {{hp}}/{{max}}</div>{{/each}}
+ </section>
+</section>
+{{/if}}

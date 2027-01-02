@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "031fe6dba5ad9e81",
+    "name": "Peoples",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "9b65963d6960d0b5",
+    "name": "Societies",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "1f5abafab9f31c84",
+    "name": "Factions",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "7e2d36644e2854a4",
+    "name": "Faiths",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "7be1a7fb14cb06aa",
+    "name": "Humanity",
+    "type": "JournalEntry",
+    "folder": "031fe6dba5ad9e81",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "f35712ac60220bb8",
+    "name": "Inheritors",
+    "type": "JournalEntry",
+    "folder": "031fe6dba5ad9e81",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "bc7fdefd9a37dfd6",
+    "name": "The Fallen",
+    "type": "JournalEntry",
+    "folder": "031fe6dba5ad9e81",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "cbbacb65ad2134d2",
+    "name": "Oath Sworn",
+    "type": "JournalEntry",
+    "folder": "031fe6dba5ad9e81",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "20ebdb3b6c216655",
+    "name": "The Great Truth",
+    "type": "JournalEntry",
+    "folder": "7e2d36644e2854a4",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  },
+  {
+    "_id": "7c218258d75a9d5a",
+    "name": "The Cooperative",
+    "type": "JournalEntry",
+    "folder": "7e2d36644e2854a4",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {}
+  }
+]

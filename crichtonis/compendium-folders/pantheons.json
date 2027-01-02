@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "1aaea7bab93d926a",
+    "name": "The Great Truth",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {
+      "crichtonis": {
+        "cometReligionFolder": true
+      }
+    }
+  },
+  {
+    "_id": "f2a6a2afa597eec5",
+    "name": "Deities",
+    "type": "JournalEntry",
+    "folder": "1aaea7bab93d926a",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {
+      "crichtonis": {
+        "cometReligionFolder": true
+      }
+    }
+  },
+  {
+    "_id": "a6e69273529aa9d4",
+    "name": "The Cooperative",
+    "type": "JournalEntry",
+    "folder": null,
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {
+      "crichtonis": {
+        "cometReligionFolder": true
+      }
+    }
+  },
+  {
+    "_id": "b130fd6ddaad1c45",
+    "name": "Electronic Gods",
+    "type": "JournalEntry",
+    "folder": "a6e69273529aa9d4",
+    "sorting": "a",
+    "sort": 0,
+    "color": null,
+    "description": "",
+    "flags": {
+      "crichtonis": {
+        "cometReligionFolder": true
+      }
+    }
+  }
+]

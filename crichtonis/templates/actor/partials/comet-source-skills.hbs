@@ -1,0 +1,12 @@
+<section class="cric-panel">
+  <div class="cric-row-between"><h2>Skills</h2>{{#if isGM}}<button type="button" class="comet-source-skill-edit" data-skill-index="-1"><i class="fas fa-plus"></i> Add Skill</button>{{/if}}</div>
+  <p class="hint">The source-listed skills are suggestions. Confirm the attribute and rank before drawing on their automatic successes.</p>
+  {{#each system.skills as |skill i|}}
+    <div class="cric-row-between cric-item-row">
+      <div><strong>{{skill.name}}</strong> · {{skill.attribute}} · Rank {{skill.rank}} {{#unless skill.confirmed}}<span class="cric-muted">(WM confirmation required)</span>{{/unless}}</div>
+      <div>{{#if skill.confirmed}}<button type="button" class="cric-roll-skill" data-skill-index="{{i}}">Flip</button>{{/if}}
+        {{#if ../isGM}}<button type="button" class="comet-source-skill-edit" data-skill-index="{{i}}">{{#if skill.confirmed}}Edit{{else}}Confirm{{/if}}</button><button type="button" class="comet-source-skill-remove" data-skill-index="{{i}}" title="Remove skill"><i class="fas fa-trash"></i></button>{{/if}}
+      </div>
+    </div>
+  {{else}}<p>No listed skills. Create one as needed.</p>{{/each}}
+</section>

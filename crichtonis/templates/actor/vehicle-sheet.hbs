@@ -1,0 +1,125 @@
+<form class="{{cssClass}} cric-sheet-form cric-vehicle-sheet cric-sheet-right-tabs" autocomplete="off" style="{{backgroundStyle}}">
+  <div class="cric-sheet-shell cric-sheet-shell--finalized">
+    <section class="sheet-body cric-sheet__body flexcol">
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="character-sheet" {{#unless (eq activeTab "character-sheet")}}hidden{{/unless}}>
+        <section class="cric-panel cric-core-hero-panel">
+          <div class="cric-paper-identity cric-paper-identity-large">
+            <div class="cric-portrait-wrap"><img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" /></div>
+            <div class="cric-identity-fields">
+              <h1><input name="name" type="text" value="{{actor.name}}" placeholder="Vehicle name" /></h1>
+              <div class="cric-grid cric-grid-3">
+                <label class="cric-label-box">Vehicle Type <input type="text" name="system.vehicle.vehicleType" value="{{system.vehicle.vehicleType}}" placeholder="thunderhorse, glider, loader, cart..." /></label>
+                <label class="cric-label-box">Owner Actor <input type="text" name="system.asset.ownerActorName" value="{{system.asset.ownerActorName}}" /></label>
+                <label class="cric-label-box">Control Mode <input type="text" name="system.asset.controlMode" value="{{system.asset.controlMode}}" /></label>
+                <label class="cric-label-box">Role <input type="text" name="system.asset.role" value="{{system.asset.role}}" /></label>
+                <label class="cric-label-box">Registry Class <input type="text" value="{{system.asset.subtype}}" readonly title="Controlled asset subtype" /></label>
+                <label class="cric-label-box">Speed <input type="number" name="system.movement.speed" value="{{system.movement.speed}}" /></label>
+              </div>
+              <div class="cric-row-actions"><button type="button" class="cric-open-owner-actor">Open Owner</button><button type="button" class="cric-sync-controlled-assets">Sync Ownership/Cargo</button><button type="button" class="cric-repair-controlled-assets">Repair Registry</button></div>
+            </div>
+          </div>
+        </section>
+        <section class="cric-panel cric-paper-attributes-panel"><div class="cric-attribute-strip cric-attribute-strip-paper">{{#each attributeEntries as |entry|}}<div class="cric-paper-attribute"><div class="cric-label-emphasis">{{entry.label}}</div><div class="cric-attribute-pentagon"><input type="number" name="system.attributes.{{entry.key}}" value="{{entry.value}}" /></div><button type="button" class="cric-roll-attribute" data-attribute="{{entry.key}}">Flip</button></div>{{/each}}</div></section>
+        {{#if linkedOwnerRules.rules.length}}<section class="cric-panel"><h2>Linked Owner Rules</h2>{{#each linkedOwnerRules.rules as |rule|}}<div class="cric-ledger-line"><strong>{{rule.label}}</strong><small>{{rule.note}}</small></div>{{/each}}</section>{{/if}}
+        <section class="cric-panel"><h2>Communication / AI Interface</h2><div class="cric-grid cric-grid-3"><label class="cric-label-box">Known Languages <input type="text" name="system.communication.knownLanguages" value="{{communicationLanguagesDisplay}}" placeholder="Kings, Modern Kings, commands..." /></label><label class="cric-label-box">Command Language <input type="text" name="system.communication.commandLanguage" value="{{system.communication.commandLanguage}}" /></label><label class="cric-label-box">Personality / Voice <input type="text" name="system.communication.personality" value="{{system.communication.personality}}" /></label></div><div class="cric-grid cric-grid-4"><label class="cric-inline-check"><input type="checkbox" name="system.communication.understandsSpeech" {{checked system.communication.understandsSpeech}} /> Understands speech</label><label class="cric-inline-check"><input type="checkbox" name="system.communication.speaks" {{checked system.communication.speaks}} /> Speaks</label><label class="cric-inline-check"><input type="checkbox" name="system.communication.reads" {{checked system.communication.reads}} /> Reads</label><label class="cric-inline-check"><input type="checkbox" name="system.communication.telepathicLink" {{checked system.communication.telepathicLink}} /> Link</label></div></section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="crew-handling" {{#unless (eq activeTab "crew-handling")}}hidden{{/unless}}>
+        <section class="cric-panel">
+          <h2>Crew & Handling</h2>
+          <div class="cric-row-between"><h3>Operators, crew & passengers</h3><button type="button" class="comet-vehicle-crew">Manage positions</button></div>
+          <table class="cric-vendor-table"><thead><tr><th>Occupant</th><th>Role</th><th>Seat / station</th><th>Load (lb)</th><th>Notes</th></tr></thead><tbody>{{#each cometVehicle.crew}}<tr><td>{{name}}</td><td>{{role}}</td><td>{{position}}</td><td>{{#if (eq weight null)}}WM{{else}}{{weight}}{{/if}}</td><td>{{notes}}</td></tr>{{else}}<tr><td colspan="5">No structured positions recorded.</td></tr>{{/each}}</tbody></table>
+          <p>Confirmed load: {{cometVehicle.crewWeight.weight}} lb. {{#unless cometVehicle.crewWeight.known}}Unconfirmed occupant loads remain.{{/unless}}</p>
+
+          <div class="cric-grid cric-grid-3">
+            <label class="cric-label-box">Crew <input type="text" name="system.vehicle.crew" value="{{system.vehicle.crew}}" /></label>
+            <label class="cric-label-box">Passenger / Capacity <input type="text" name="system.vehicle.capacity" value="{{system.vehicle.capacity}}" /></label>
+            <label class="cric-label-box">Terrain <input type="text" name="system.vehicle.terrain" value="{{system.vehicle.terrain}}" /></label>
+          </div>
+          <div class="cric-grid cric-grid-2">
+            <label class="cric-label-box">Handling<textarea name="system.vehicle.handling" rows="5">{{system.vehicle.handling}}</textarea></label>
+            <label class="cric-label-box">Pilot / Driver / Crew Notes<textarea name="system.asset.handlingNotes" rows="5">{{system.asset.handlingNotes}}</textarea></label>
+          </div>
+        </section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="cargo" {{#unless (eq activeTab "cargo")}}hidden{{/unless}}>
+        {{> "systems/crichtonis/templates/actor/partials/asset-cargo-panel.hbs"}}
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="token" {{#unless (eq activeTab "token")}}hidden{{/unless}}>
+        <section class="cric-panel cric-token-control-panel">
+          <div class="cric-row-between"><h2>Scene / Token Control</h2><div class="cric-row-actions"><button type="button" class="cric-open-owner-actor">Open Owner</button><button type="button" class="cric-sync-controlled-assets">Sync Ownership</button><button type="button" class="cric-repair-controlled-assets">Repair Registry</button></div></div>
+          <div class="cric-grid cric-grid-3">
+            <label class="cric-label-box">Token Role <input type="text" name="system.asset.tokenRole" value="{{system.asset.tokenRole}}" /></label>
+            <label class="cric-label-box">Linked Source Item UUID <input type="text" name="system.asset.linkedInventoryItemUuid" value="{{system.asset.linkedInventoryItemUuid}}" /></label>
+            <label class="cric-label-box">Registry Status <input type="text" name="system.asset.registryStatus" value="{{system.asset.registryStatus}}" /></label>
+          </div>
+          <label class="cric-label-box">Last Sync / Token Notes<textarea name="system.asset.lastSyncSummary" rows="3">{{system.asset.lastSyncSummary}}</textarea></label>
+          <p class="cric-muted">Use this panel to keep vehicle scene actors tied to their owner. Prototype token editing remains available from Foundry's actor/token controls.</p>
+        </section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="systems" {{#unless (eq activeTab "systems")}}hidden{{/unless}}>
+        <section class="cric-panel">
+          <h2>Systems / Fuel / Gem Core</h2>
+          <div class="cric-grid cric-grid-3">
+            <label class="cric-label-box">Fuel / Power Source <input type="text" name="system.vehicle.fuel" value="{{system.vehicle.fuel}}" placeholder="mechanical, fuel gem, AI core..." /></label>
+            <label class="cric-label-box">Gem Core / Fuel Gem <input type="text" name="system.asset.commandNotes" value="{{system.asset.commandNotes}}" /></label>
+            <label class="cric-label-box">Exhaust / Output Effect <input type="text" value="{{system.asset.handlingNotes}}" readonly title="Edit on Crew &amp; Handling tab" /></label>
+          </div>
+          <div class="cric-grid cric-grid-2">
+            <label class="cric-label-box">Condition Notes<textarea name="system.vehicle.conditionNotes" rows="4">{{system.vehicle.conditionNotes}}</textarea></label>
+            <label class="cric-label-box">System Notes<textarea name="system.notes" rows="4">{{system.notes}}</textarea></label>
+          </div>
+          {{#each assetGemRows as |row|}}<div class="cric-combat-row cric-inventory-draggable" data-item-id="{{row.id}}"><a class="item-edit" data-item-id="{{row.id}}">{{row.name}}</a><span>{{row.type}}</span><span>{{row.socketedGemSummary}}</span><button type="button" class="cric-refresh-gems" data-item-id="{{row.id}}">Refresh</button></div>{{else}}<p>No fuel gems, sockets, or system gem items.</p>{{/each}}
+          <h3>Fixture-backed Gem Context Effects</h3>{{#each gemContextEffects as |fx|}}<div class="cric-ledger-line"><strong>{{fx.itemName}}</strong><span>{{fx.context}} / {{fx.gemSize}}</span><small>{{fx.action}} — {{fx.effect}} (corruption {{fx.corruption}})</small></div>{{else}}<p>No matching fixture-backed gem effects found for this vehicle context yet.</p>{{/each}}
+        </section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="modules" {{#unless (eq activeTab "modules")}}hidden{{/unless}}>
+        <section class="cric-panel">
+          <h2>Modules & Hardpoints</h2>
+          <label class="cric-label-box">Module / Hardpoint Notes<textarea name="system.vehicle.moduleNotes" rows="5">{{system.vehicle.moduleNotes}}</textarea></label>
+          {{#each moduleRows as |row|}}<div class="cric-combat-row cric-inventory-draggable" data-item-id="{{row.id}}"><a class="item-edit" data-item-id="{{row.id}}">{{row.name}}</a><span>{{row.type}}</span><span>{{row.item.system.hardpointTypes}}</span>{{#if (eq row.type "mountModule")}}<button type="button" class="cric-install-mount-module" data-item-id="{{row.id}}">Install Module</button>{{/if}}{{#if row.item.system.gemSlots}}<button type="button" class="cric-refresh-gems" data-item-id="{{row.id}}">Refresh Gems</button>{{/if}}</div>{{else}}<p>No modules, hardpoints, or installed upgrades yet.</p>{{/each}}
+          <button type="button" class="cric-item-create" data-type="mountModule">Add Module</button>
+        </section>
+      </div>
+
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="vehicle-combat" {{#unless (eq activeTab "vehicle-combat")}}hidden{{/unless}}>
+        <section class="cric-panel">
+          <h2>Vehicle Actions / Combat</h2>
+          <p class="cric-muted">Use these action cards for movement, chase scenes, ramming, mounted weapons, gem exhaust effects, cargo/crew hazards, and breakdowns. Apply terrain, cargo load, crew/passenger state, hardpoints, and core-rule mounted occupation benefits before resolving flips.</p>
+          {{#each vehicleActionCards as |action|}}
+            <div class="cric-combat-row">
+              <strong>{{action.label}}</strong>
+              <span>{{action.attribute}} vs {{action.difficulty}}</span>
+              <small>{{action.note}}</small>
+              <button type="button" class="cric-vehicle-action-card" data-action-id="{{action.id}}">Post Card</button>
+            </div>
+          {{else}}<p>No vehicle action definitions loaded.</p>{{/each}}
+        </section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="damage" {{#unless (eq activeTab "damage")}}hidden{{/unless}}>
+        {{> "systems/crichtonis/templates/actor/partials/durability-conditions.hbs"}}
+        <section class="cric-panel">
+          <div class="cric-row-between"><h2>Component and damage records</h2>{{#if isGM}}<button type="button" class="comet-vehicle-damage">Record component damage / repair</button>{{/if}}</div>
+          <p>Existing durability lanes and owned equipment are displayed without creating duplicate health tracks. Additional documented components are separate. The WasteMaster resolves all consequences.</p>
+          <table class="cric-vendor-table"><thead><tr><th>Component</th><th>HP / max</th><th>Condition</th><th>Source</th></tr></thead><tbody>{{#each cometVehicle.components}}<tr><td>{{name}}</td><td>{{hp}} / {{max}}</td><td>{{status}}</td><td>{{source}}</td></tr>{{/each}}</tbody></table>
+          {{#if cometVehicle.profile}}<p>Component profile: {{cometVehicle.profile}}</p>{{/if}}
+          {{#if cometVehicle.sourceProfile.length}}<h3>Linked equipment source — {{cometVehicle.sourceName}}</h3>{{#each cometVehicle.sourceProfile}}<p>{{label}}: {{value}}</p>{{/each}}<p>Source figures are references, not automatic HP changes.</p>{{/if}}
+          <h3>Recent confirmed damage history</h3>{{#each cometVehicle.damage}}<div class="cric-ledger-line"><strong>{{component}} — {{type}}</strong><span>{{before}} → {{after}} HP ({{state}})</span><small>{{note}}</small></div>{{else}}<p>No component damage recorded.</p>{{/each}}
+        </section>
+
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="notes" {{#unless (eq activeTab "notes")}}hidden{{/unless}}>
+        <section class="cric-panel"><h2>Notes</h2><textarea class="cric-notes-textarea" name="system.notes">{{system.notes}}</textarea><h3>WM Notes</h3>{{#if isGM}}<button type="button" class="comet-private-notes">Open private WM notes / migrate legacy notes</button><button type="button" class="comet-structured-record">Create linked campaign record</button>{{/if}}</section>
+      </div>
+      {{> "systems/crichtonis/templates/actor/partials/comet-dashboard.hbs"}}
+    </section>
+    <nav class="sheet-tabs tabs cric-sheet-tabs" data-group="primary">{{#each sheetTabs as |tab|}}<a class="item" data-tab="{{tab.id}}"><span>{{tab.label}}</span></a>{{/each}}</nav>
+  </div>
+</form>

@@ -1,0 +1,574 @@
+[
+  {
+    "_id": "ba437eee1cb609ac",
+    "name": "The Dustwilds — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.019076e6ad1da3bf",
+        "cometLocationClass": "region"
+      }
+    },
+    "pages": [
+      {
+        "_id": "0cda8a0c4a7e6762",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.019076e6ad1da3bf]{The Dustwilds}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.j4lu7oyent3kaypp]{The Dustwilds}",
+          "overview": "The Dustwilds is a vast and untamed region reminiscent of the Wild West and populated by pioneers. It is home to rugged settlements and individuals who value independence and self-reliance. The Dustwilds are a place of unforgiving heat and little water where Water exceeds the value of TC.",
+          "language": "Trade Talk",
+          "region": "Arid wasteland region",
+          "law": "Independent, self-reliant communities; individual laws vary.",
+          "security": "Extreme heat and scarcity of water; local security not specified.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Water can exceed TC in practical value here.",
+          "currencies": "water, TC, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Dustwilds Water Broker — Compendium.crichtonis.crichtonis-example-vendors.d7f720763a2a5ac3",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6be5868290852693",
+    "name": "Kingdom of Johan — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.d6fe70bc927b4b9f",
+        "cometLocationClass": "political territory"
+      }
+    },
+    "pages": [
+      {
+        "_id": "fd975e8cfa8f3b31",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d6fe70bc927b4b9f]{Kingdom of Johan}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.d4kag2urvl4q4eyd]{Kingdom of Johan}",
+          "overview": "The Kingdom of Johan is a feudal realm that combines elements of a slightly modernized medieval society with remnants of advanced technology. Ruled by the enigmatic Foo, it boasts a vibrant culture with chivalry, honor, Knights, and a social code of conduct. However, beneath its noble exterior lies a complex web of political intrigue and shifting allegiances.",
+          "language": "Trade Talk",
+          "region": "Kingdom of Johan",
+          "law": "Feudal social code of chivalry, honor and knights under the Foo ruler.",
+          "security": "Shifting allegiances and political intrigue; individual settlement security WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2bd135239bd3e0a5",
+    "name": "Ferldar — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.0cb39a1dfc3c500d",
+        "cometLocationClass": "region"
+      }
+    },
+    "pages": [
+      {
+        "_id": "c6468cb4b933ee07",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0cb39a1dfc3c500d]{Ferldar}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.y45mw5l5dfemgk6n]{Ferldar}",
+          "overview": "Ferldar, a lawless and anarchic region, is a pot-marked wasteland characterized by arid expanses where tribes of violent Tamer gangs roam freely. United under the leadership of their cunning Tamer King, Rudolph, these unruly groups have loosely united to become a genuine threat to the region. The highways of Ferldar are treacherous, marked by vehicular combat, and dotted with makeshift settlements and black markets, while fortified outposts serve as centers of authority and commerce. In this chaotic land, survival depends on speed, cunning, and the embrace of the wild wasteland lifestyle.",
+          "language": "Trade Talk",
+          "region": "Arid Ferldar wasteland",
+          "law": "Lawless region; loosely united Tamer gangs under Rudolph.",
+          "security": "Treacherous highways and vehicular conflict; fortified outposts are local centers of authority.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8ac3b7f54af01d71",
+    "name": "Toralden — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.ccdcb1b1a2ac6276",
+        "cometLocationClass": "mobile settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "690ae0c7d8ab6fdd",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.ccdcb1b1a2ac6276]{Toralden}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.vcneprv5vg6wqc4r]{Toralden}",
+          "overview": "Home to primary tribes of nomadic wild ones. Toralden is a unique mobile settlement built on the shells of massive migrating tortoises. Home to a hodgepodge of wild ones and the occasional stray stallman looking to trade with them, finding this settlement without aid is in itself a considerable challenge.",
+          "language": "Trade Talk",
+          "region": "Migrating tortoises; mobile settlement",
+          "law": "Nomadic Wild Ones; specific laws WM-defined.",
+          "security": "Difficult to find unaided; specific defenses not established.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "19006aaf0c0d6b6b",
+    "name": "New Hope Landing — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.0d393906e0957cfc",
+        "cometLocationClass": "settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "2b1c655e373727d3",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.0d393906e0957cfc]{New Hope Landing}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.amiogk2ct7nyqrft]{New Hope Landing}",
+          "overview": "New Hope Landing is a settlement that represents the remnants of a Lost society. Refugees from various backgrounds and Oath Sworn work together to explore and reclaim the ruins of a fallen floating island known to them as the Bastion. It is a place where the pursuit of lost knowledge and magical artifacts intertwines with the hope of rebuilding the mythic community they have so long desired.",
+          "language": "Trade Talk",
+          "region": "Ruins of the Fallen Bastion",
+          "law": "Refugees and Oath Sworn cooperate; local laws not established.",
+          "security": "Exploration and reclamation of ruins; specific defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fe8196daaf1a5747",
+    "name": "Deepski — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.112c31c27d1201e3",
+        "cometLocationClass": "mining settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "926666b23dd480bf",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.112c31c27d1201e3]{Deepski}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.h3xj67m5l2oa6q7m]{Deepski}",
+          "overview": "Deepski is a mining camp amid towering mountains, home to humans and mutants. These inhabitants share a common ancestor who passed various forms of medical dwarfism to the entire native population. Deepski thrives on extracting valuable resources from the earth, but the isolation and challenging terrain make it a place of resilience and hardship.",
+          "language": "Trade Talk",
+          "region": "Towering mountains",
+          "law": "Mining community; local laws not established.",
+          "security": "Isolation and challenging terrain; defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "795ea6beaac855ba",
+    "name": "The Greenbelt — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.fd72e68f716cd2c2",
+        "cometLocationClass": "region of settlements"
+      }
+    },
+    "pages": [
+      {
+        "_id": "53a25822e004915d",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.fd72e68f716cd2c2]{The Greenbelt}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.aym5bi5chhqu7ueh]{The Greenbelt}",
+          "overview": "The Greenbelt consists of agricultural and naturalist settlements nestled in fertile glacial valleys. These communities prioritize sustainable living and coexistence with nature. The Greenbelt is a place of lush landscapes where people work together to harness the land's bounty and protect it from wasteland threats.",
+          "language": "Trade Talk",
+          "region": "Fertile glacial valleys",
+          "law": "Communities prioritize sustainable living and coexistence with nature.",
+          "security": "Communities protect their land against wasteland threats; specific defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Greenbelt Bio-Market Grower — Compendium.crichtonis.crichtonis-example-vendors.354842a761b85340",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "f88f7228d1f84d50",
+    "name": "MacPhersons Refuge — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.e050ebeb0bef5502",
+        "cometLocationClass": "settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "6b1d41e83937a728",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.e050ebeb0bef5502]{MacPhersons Refuge}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.afdddqsc6ghdqrvw]{MacPhersons Refuge}",
+          "overview": "Located on a southeastern peninsula of the New World, it is primarily inhabited by hyper-capitalist human survivors focused on farming, scavenging, and trade. They rely on the submerged ruin of \"The Sink\" for valuable materials, making the settlement a magnet for travelers and resource-seekers.",
+          "language": "Trade Talk",
+          "region": "Southeastern peninsula, near The Sink",
+          "law": "Human survivors emphasize farming, scavenging and trade; local laws WM-defined.",
+          "security": "Hazards of submerged salvage operations; specific settlement defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: MacPhersons Sink Salvage Factor — Compendium.crichtonis.crichtonis-example-vendors.93345186a2075a0e",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "68969dba9a1693f3",
+    "name": "The Scar — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.8268eb49e524604c",
+        "cometLocationClass": "region / trade zone"
+      }
+    },
+    "pages": [
+      {
+        "_id": "80710f047246781d",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.8268eb49e524604c]{The Scar}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.xwcwacbveegfi46e]{The Scar}",
+          "overview": "The Scar is a massive canyon and fault line that separates the DarkLands, a region of swamps, from the rest of the world. This hazardous area is patrolled and controlled by the Trade Clans, who have established a neutral zone called Trade Towne. Here, weapons are confiscated, and a police state maintains order, allowing safe trade and negotiations.",
+          "language": "Trade Talk",
+          "region": "Canyon and fault line bordering DarkLands",
+          "law": "Trade Towne is a neutral zone; weapons are confiscated.",
+          "security": "Trade Clans patrol the region; Trade Towne maintains strict policing.",
+          "trade": "Trade Towne confiscates weapons and enforces neutral trade.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Trade Towne Neutral Appraiser — Compendium.crichtonis.crichtonis-example-vendors.f9691e0f8c5e22af",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8bf555dbe9a12e9f",
+    "name": "Cutburg — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.088eef8353a4bf0f",
+        "cometLocationClass": "settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "da628822d0559f58",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.088eef8353a4bf0f]{Cutburg}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.wflgal6d5xtezswo]{Cutburg}",
+          "overview": "Cutburg is a settlement inhabited by a degenerate slaver community. They have established their domain as a hub of vice and sin, where gladiatorial contests are held for entertainment. Cutburg is where cruelty reigns; its leaders exploit the weak and vulnerable for profit, and anything goes.",
+          "language": "Trade Talk",
+          "region": "Region not established in this reference; WM to confirm",
+          "law": "Degenerate slaver community with gladiatorial contests and exploitation by leaders.",
+          "security": "Oppressive authorities; specific forces and defenses WM-defined.",
+          "trade": "Black-market and slaver trade; WM adjudication required.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Cutburg Black Market Surgeon — Compendium.crichtonis.crichtonis-example-vendors.0b7935d865615d5d",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0bf89008aa3d20d2",
+    "name": "Bounties Peril — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.d3565c833f8ffb05",
+        "cometLocationClass": "port settlement"
+      }
+    },
+    "pages": [
+      {
+        "_id": "8ed41ad1478c0f4d",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.d3565c833f8ffb05]{Bounties Peril}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.ei3wc46scf3dqg4h]{Bounties Peril}",
+          "overview": "Bounties Peril is a bustling trade settlement frequented by privateers, mercenaries, and outright pirates. It is a haven for those seeking adventure and fortune on the high seas. The settlement is a melting pot of diverse and often morally ambiguous characters, making it a place where alliances shift like the tides.",
+          "language": "Trade Talk",
+          "region": "Maritime trade settlement",
+          "law": "Privateers, mercenaries and pirates; shifting alliances; local law WM-defined.",
+          "security": "Maritime and faction hazards; specific defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Bounties Peril Dockside Quartermaster — Compendium.crichtonis.crichtonis-example-vendors.fe07f17a775654f4",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fc5f6dc37a756fde",
+    "name": "The Whispering Roots — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.c945febf9ccaeeb1",
+        "cometLocationClass": "city"
+      }
+    },
+    "pages": [
+      {
+        "_id": "910cee85982edde2",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.c945febf9ccaeeb1]{The Whispering Roots}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.l5b5a3i5puxosigy]{The Whispering Roots}",
+          "overview": "The Whispering Roots is a sprawling city built within and atop massive mutated trees and plants. The oldest and largest group of Squamch, a sentient plant-based species, rules it. The city is a place of natural wonder and communal living, where the Squamch maintain a deep connection with the surrounding flora.",
+          "language": "Squamch",
+          "region": "Settlement in massive mutated trees",
+          "law": "Communal city ruled by the oldest and largest Squamch group.",
+          "security": "Specific laws and defenses WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: ",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ea7eef8c462d0a74",
+    "name": "The Trade Tribes — Settlement management reference",
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSettlementReference": "Compendium.crichtonis.crichtonis-settlements.JournalEntry.99146410b08af822",
+        "cometLocationClass": "coalition"
+      }
+    },
+    "pages": [
+      {
+        "_id": "e40b8a97f7667ba7",
+        "name": "Settlement management",
+        "type": "settlement",
+        "ownership": {
+          "default": -1
+        },
+        "system": {
+          "source": "Source: @UUID[Compendium.crichtonis.crichtonis-settlements.JournalEntry.99146410b08af822]{The Trade Tribes}; @UUID[Compendium.crichtonis.crichtonis-gazetteer.JournalEntry.ag2nrqllyojcu2bs]{The Trade Tribes}",
+          "overview": "Overview: The Trade Tribes are a loose coalition of nomadic clans and settlements that specialize in trade, commerce, and resource acquisition. Their caravans traverse the wastelands, connecting remote communities and acting as intermediaries between factions. Culture: The Trade Tribes have a diverse and eclectic culture, with members drawn from various backgrounds and species. They are known for their adaptability, resourcefulness, and keen sense of negotiation. Goals: The primary goal of the Trade Tribes is to amass wealth, forge alliances, and maintain their position as essential intermediaries in the post-apocalyptic world. They seek to thrive amidst the chaos by facilitating trade and cooperation. Relations: The Trade Tribes are generally well-received by other factions due to their indispensable role in connecting isolated communities. They pride themselves on being neutral and unbiased in their dealings.",
+          "language": "Trade Talk",
+          "region": "Nomadic caravan routes across the wastelands",
+          "law": "Loose coalition; authority and trade arrangements vary by caravan and settlement.",
+          "security": "Local defenses vary; protect trade and negotiate passage; specific measures WM-defined.",
+          "trade": "WM-adjudicated local restrictions.",
+          "scarcity": "Use local scarcity and faction posture.",
+          "currencies": "TC, water, rations, barter",
+          "servicesNotes": "WM-defined services based on settlement role.",
+          "factionNotes": "",
+          "mapPlaceholder": "Map pending — WM to provide or approve.",
+          "wmNotes": "\nExisting vendor reference(s), not linked stock: Trade Towne Neutral Appraiser — Compendium.crichtonis.crichtonis-example-vendors.f9691e0f8c5e22af",
+          "playerNotes": "",
+          "vendors": [],
+          "services": [],
+          "factions": [],
+          "history": [],
+          "viewId": ""
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,604 @@
+<form class="cric-sheet {{cssClass}}" autocomplete="off" style="{{backgroundStyle}}">
+  <header class="cric-header">
+    <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="cric-header-fields">
+      <div class="cric-row-between"><input name="name" type="text" value="{{item.name}}" placeholder="Name" /><div class="cric-header-tools"><button type="button" class="cric-set-background">Background</button><button type="button" class="cric-clear-background">Clear</button></div></div>
+      <details class="cric-item-metadata"><summary>Item classification and creation search</summary><div class="cric-grid cric-grid-4">
+        <label>Type <input type="text" value="{{item.type}}" disabled /></label>
+        <label>Category <input type="text" name="system.category" value="{{system.category}}" {{#if requiresRecognition}}required{{/if}} list="cric-recognition-groups" /></label>
+        <label>Subtype <input type="text" name="system.subtype" value="{{system.subtype}}" list="cric-recognition-groups" /></label>
+        <label>Item Class <input type="text" name="system.itemClass" value="{{system.itemClass}}" {{#if requiresRecognition}}required{{/if}} list="cric-recognition-types" /></label>
+        <label>Selection Group <input type="text" name="system.selectionGroup" value="{{system.selectionGroup}}" {{#if requiresRecognition}}required{{/if}} list="cric-recognition-groups" /></label>
+        <label>Choice Tags <input type="text" name="system.choiceTags" value="{{join system.choiceTags ', '}}" {{#if requiresRecognition}}required{{/if}} placeholder="feat, survival, relic, tier-1" /></label>
+        <label>Source Page Ref <input type="text" name="system.sourcePageRef" value="{{system.sourcePageRef}}" /></label>
+        <label>Quality <input type="text" name="system.quality" value="{{system.quality}}" /></label>
+        <label>Action Classification <input type="text" name="system.actionClassification" value="{{system.actionClassification}}" /></label>
+        <label>Human Review Notes <input type="text" name="system.humanReviewNotes" value="{{system.humanReviewNotes}}" /></label>
+        <label><input type="checkbox" name="system.creationSearchable" {{checked system.creationSearchable}} /> Creation Wizard Searchable</label>
+        <label><input type="checkbox" name="system.applyOnDrop" {{checked system.applyOnDrop}} /> Apply Packages on Drag/Drop</label>
+        <label>Prompt Types <input type="text" name="system.creationPromptTypes" value="{{join system.creationPromptTypes ', '}}" {{#if requiresRecognition}}required{{/if}} list="cric-recognition-types" placeholder="feat, mutation, gear" /></label>
+        <label>Creation Label <input type="text" name="system.creationLabel" value="{{system.creationLabel}}" placeholder="Optional label shown in wizard" /></label>
+      </div></details>
+    </div>
+  </header>
+  <div class="cric-panel"><strong>Source and workflow:</strong> {{cometProfileSource}} · {{cometRoute}}{{#if cometAmmo}}<p>Ready {{cometAmmo.ready}} / {{cometAmmo.capacity}} — {{cometAmmo.linked}}</p><button type="button" class="comet-item-ammo" data-operation="reload">Reload</button>{{#if cometWM}}<button type="button" class="comet-item-ammo" data-operation="unload">Unload</button><button type="button" class="comet-item-ammo" data-operation="configureAmmo">Confirm profile</button>{{/if}}{{/if}}</div>
+  {{#if cometMissingSourceFields.length}}<div class="cric-panel cric-warning-box"><strong>Source review required:</strong> {{join cometMissingSourceFields ", "}}.<p>Confirm whether these fields apply to this Item. An absent value is not an approved numerical rule.</p></div>{{/if}}
+  {{#if cometOwnedEquipment}}<button type="button" class="comet-item-maintenance">Maintenance / HP log</button>{{/if}}
+  <nav class="sheet-tabs tabs cric-item-sheet-tabs" data-group="primary">{{#each visibleItemTabs as |tab|}}<a class="item {{#if (eq ../activeTab tab.id)}}active{{/if}}" data-tab="{{tab.id}}">{{tab.label}}</a>{{/each}}</nav>
+  {{#if isSimpleItem}}<p class="cric-muted cric-simple-item-note">Simple item view: advanced automation panels are intended for WM/system editing.</p>{{/if}}
+  <datalist id="cric-recognition-types">
+    {{#each recognitionTypeOptions as |opt|}}<option value="{{opt}}"></option>{{/each}}
+  </datalist>
+  <datalist id="cric-recognition-groups">
+    {{#each recognitionGroupOptions as |opt|}}<option value="{{opt}}"></option>{{/each}}
+  </datalist>
+
+
+  <section class="tab cric-panel cric-approval-panel" data-group="primary" data-tab="core" {{#unless (eq activeTab "core")}}hidden{{/unless}}>
+    <h2>GM / Assistant Approval</h2>
+    <div class="cric-grid cric-grid-4">
+      <label>Approval Status <input type="text" name="system.approvalStatus" value="{{system.approvalStatus}}" placeholder="approved, pending, rejected" /></label>
+      <label><input type="checkbox" name="system.creationPendingApproval" {{checked system.creationPendingApproval}} /> Pending Creation Approval</label>
+      <label><input type="checkbox" name="system.disabled" {{checked system.disabled}} /> Disabled / Not Usable</label>
+      <label><input type="checkbox" name="system.active" {{checked system.active}} /> Active After Approval</label>
+    </div>
+    {{#if item.actor}}<button type="button" class="cric-item-approve-pending">Approve Pending Item</button><button type="button" class="cric-item-reject-pending">Reject / Disable Pending Item</button>{{/if}}
+  </section>
+
+  <section class="tab cric-panel cric-recognition-panel" data-group="primary" data-tab="advanced" {{#unless (eq activeTab "advanced")}}hidden{{/unless}}>
+    <h2>Creation Wizard / Drag-Drop Recognition</h2>
+    <p class="cric-muted">WM-created compendium entries must keep Category, Item Class, Selection Group, Choice Tags, and Prompt Types populated. The creation wizard uses these fields to locate entries for prompts like survival feat, tech relic, mutation tier, small trinket, companion animal, psy power, augmentation, gem, gear kit, and similar generic kit grants. Drag/drop package application also uses these labels.</p>
+    <ul class="cric-muted">
+      <li><strong>Prompt Types</strong>: one or more document/prompt types such as feat, mutation, gear, trinket, augmentation, psypower, language, mount, gem.</li>
+      <li><strong>Choice Tags</strong>: descriptive filter terms such as survival, tech, relic, small, tier-1, tier-2, ranged, simple, companion, natural.</li>
+      <li><strong>Creation Wizard Searchable</strong>: uncheck only for templates, placeholders, or reference-only records.</li>
+    </ul>
+  </section>
+
+
+  <section class="cric-panel cric-actions">
+    <button type="button" class="cric-activate-item">Activate / Flip</button>
+    {{#if (eq item.type "consumable")}}<button type="button" class="cric-use-consumable">Use Consumable</button>{{/if}}{{#if (eq item.type "gem")}}<button type="button" class="cric-item-sheet-repair-gem">Repair Gem</button>{{/if}}{{#if canRequestGemSlot}}<button type="button" class="cric-item-sheet-add-gem-slot">{{gemSlotActionLabel}}</button>{{/if}}{{#if (eq item.type "spellbrand")}}<button type="button" class="cric-item-sheet-install-spellbrand">Install Spellbrand</button>{{/if}}{{#if (eq item.type "printPlate")}}<button type="button" class="cric-item-sheet-use-print-plate">Trigger Print Plate</button>{{/if}}{{#if (eq item.type "synapsearm")}}<button type="button" class="cric-item-sheet-bond-synapsearm">Bond Synapsearm</button>{{/if}}{{#if (eq item.type "mountModule")}}<button type="button" class="cric-item-sheet-install-synapse-rail">Install as Synapse Rail</button>{{/if}}{{#if (eq item.type "action")}}<button type="button" class="cric-item-sheet-run-crafting-workflow">Run Crafting / Planning Prompt</button><button type="button" class="cric-item-sheet-oracle-workflow">Oracle Manifestation Workflow</button>{{/if}}
+  </section>
+
+  <section class="tab cric-panel" data-group="primary" data-tab="core" {{#unless (eq activeTab "core")}}hidden{{/unless}}>
+    <h2>Core Import Fields</h2>
+    <div class="cric-grid cric-grid-4">
+      <label>Size <input type="text" name="system.size" value="{{system.size}}" /></label>
+      <label>Weight <input type="text" name="system.weight" value="{{system.weight}}" /></label>
+      <label>Quantity <input type="number" name="system.quantity" value="{{system.quantity}}" min="0" /></label>
+      <label>Spent <input type="number" name="system.spent" value="{{system.spent}}" min="0" /></label>
+      <label><input type="checkbox" name="system.consumable" {{checked system.consumable}} /> Consumable</label>
+      <label>Value <input type="text" name="system.value" value="{{system.value}}" /></label>
+      <label>Rarity <input type="text" name="system.rarity" value="{{system.rarity}}" /></label>
+      <label>Max Weight <input type="text" name="system.maxWeight" value="{{system.maxWeight}}" placeholder="Container or mount capacity" /></label>
+      <label>Item Health <input type="number" name="system.itemHealth" value="{{system.itemHealth}}" /></label>
+      <label><input type="checkbox" name="system.craftable" {{checked system.craftable}} /> Craftable</label>
+      <label>Craft Difficulty / Materials <input type="text" name="system.craftDifficulty" value="{{system.craftDifficulty}}" /></label>
+      <label>Container <input type="text" name="system.container" value="{{system.container}}" /></label>
+      <label>Container ID <input type="text" name="system.containerId" value="{{system.containerId}}" /></label>
+      <label>Storage Sort <input type="number" name="system.storageSort" value="{{system.storageSort}}" /></label>
+      <label>Engraving Slots <input type="number" name="system.engravingSlots" value="{{system.engravingSlots}}" min="0" /></label>
+      <label>Economy Basis <input type="text" name="system.economy.craftingDifficultyBasis" value="{{system.economy.craftingDifficultyBasis}}" readonly /></label>
+    </div>
+    <label>Bonuses <input type="text" name="system.bonuses" value="{{system.bonuses}}" /></label>
+    <label>Drawbacks <input type="text" name="system.drawbacks" value="{{system.drawbacks}}" /></label>
+    <label>Notes <input type="text" name="system.notes" value="{{system.notes}}" /></label>
+  </section>
+
+
+    <section class="tab cric-panel cric-item-economy-panel" data-group="primary" data-tab="economy" {{#unless (eq activeTab "economy")}}hidden{{/unless}}>
+      <h2>Shop / Economy Metadata</h2>
+      <p class="cric-muted">Used by native Crichtonis vendors and settlement journals. Value remains compatible with TC, water, rations, plumes, nibs, and barter economies.</p>
+      <div class="cric-grid cric-grid-4">
+        <label>Base Value TC <input type="number" step="0.01" name="system.economy.valueTC" value="{{system.economy.valueTC}}" /></label>
+        <label>Service Category <input type="text" name="system.economy.serviceCategory" value="{{system.economy.serviceCategory}}" placeholder="goods, repair, crafting, medicine" /></label>
+        <label>Scarcity Tags <input type="text" name="system.economy.scarcityTags" value="{{join system.economy.scarcityTags ', '}}" placeholder="water-scarce, relic, black-market" /></label>
+        <label>Currencies Accepted <input type="text" name="system.economy.currenciesAccepted" value="{{join system.economy.currenciesAccepted ', '}}" placeholder="TC, water, rations, barter" /></label>
+        <label>Buy Modifier <input type="number" step="0.05" name="system.economy.buyModifier" value="{{system.economy.buyModifier}}" /></label>
+        <label>Sell Modifier <input type="number" step="0.05" name="system.economy.sellModifier" value="{{system.economy.sellModifier}}" /></label>
+        <label>Stock Role <input type="text" name="system.economy.stockRole" value="{{system.economy.stockRole}}" placeholder="common, limited, unique, service" /></label>
+        <label>Trade Restrictions <input type="text" name="system.economy.tradeRestrictions" value="{{system.economy.tradeRestrictions}}" /></label>
+      </div>
+    </section>
+
+  {{#if (eq item.type "weapon")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <h2>Weapon</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Weapon Class <input type="text" name="system.weaponClass" value="{{system.weaponClass}}" /></label>
+        <label>Damage <input type="number" name="system.damage" value="{{system.damage}}" /></label>
+        <label>Damage Type <input type="text" name="system.damageType" value="{{system.damageType}}" /></label>
+        <label>Range <input type="text" name="system.range" value="{{system.range}}" /></label>
+        <label>Reload <input type="text" name="system.reload" value="{{system.reload}}" /></label>
+        <label>Gem Slots <input type="number" name="system.gemSlots" value="{{system.gemSlots}}" /></label>
+        <label>Gem Slot Types <input type="text" name="system.gemSlotTypes" value="{{join system.gemSlotTypes ', '}}" placeholder="weapon-focus, armor-core, suit-core" /></label>
+        <label><input type="checkbox" name="system.trained" {{checked system.trained}} /> Trained</label>
+        <label><input type="checkbox" name="system.equipped" {{checked system.equipped}} /> Equipped</label>
+        <label><input type="checkbox" name="system.consumesAmmo" {{checked system.consumesAmmo}} /> Consumes Ammo</label>
+        <label><input type="checkbox" name="system.recoverableAmmo" {{checked system.recoverableAmmo}} /> Recoverable Ammo</label>
+        <label>Ammo Kind <input type="text" name="system.ammoKind" value="{{system.ammoKind}}" placeholder="arrows, bolts, rounds" /></label>
+        <label>Shots Per Use <input type="number" name="system.shotsPerUse" value="{{system.shotsPerUse}}" min="1" /></label>
+        <label>Linked Ammo
+          <select name="system.linkedAmmoItemId">
+            <option value="">-- none --</option>
+            {{#each ammoOptions as |opt|}}<option value="{{opt.id}}" {{#if (eq ../system.linkedAmmoItemId opt.id)}}selected{{/if}}>{{opt.name}}{{#if opt.kind}} ({{opt.kind}}){{/if}}</option>{{/each}}
+          </select>
+        </label>
+        <label>Ammo Item Name <input type="text" name="system.ammoItemName" value="{{system.ammoItemName}}" placeholder="Fallback label" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "armor")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <h2>Armor</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Armor Bonus <input type="number" name="system.armorBonus" value="{{system.armorBonus}}" /></label>
+        <label>Slot <input type="text" name="system.slot" value="{{system.slot}}" /></label>
+        <label>Body Part / Coverage <input type="text" name="system.bodyPart" value="{{system.bodyPart}}" /></label>
+        <label>Coverage Notes <input type="text" name="system.coverage" value="{{system.coverage}}" /></label>
+        <label>Damage Reduction <input type="number" name="system.damageReduction" value="{{system.damageReduction}}" min="0" /></label>
+        <label>Resists Damage Types <input type="text" name="system.resistDamageTypes" value="{{join system.resistDamageTypes ', '}}" /></label>
+        <label>Vulnerable Damage Types <input type="text" name="system.vulnerableDamageTypes" value="{{join system.vulnerableDamageTypes ', '}}" /></label>
+        <label>Gem Slots <input type="number" name="system.gemSlots" value="{{system.gemSlots}}" /></label>
+        <label>Gem Slot Types <input type="text" name="system.gemSlotTypes" value="{{join system.gemSlotTypes ', '}}" /></label>
+        <label><input type="checkbox" name="system.equipped" {{checked system.equipped}} /> Equipped</label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "ammo")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <h2>Ammo</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Ammo Kind <input type="text" name="system.ammoKind" value="{{system.ammoKind}}" /></label>
+        <label>Damage Type Override <input type="text" name="system.damageType" value="{{system.damageType}}" /></label>
+        <label>Quantity <input type="number" name="system.quantity" value="{{system.quantity}}" min="0" /></label>
+        <label>Spent Recoverable <input type="number" name="system.spent" value="{{system.spent}}" min="0" /></label>
+        <label><input type="checkbox" name="system.recoverable" {{checked system.recoverable}} /> Recoverable</label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (or (eq item.type "vehicle") (eq item.type "mount"))}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <h2>Vehicle / Mount Systems</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Speed <input type="text" name="system.speed" value="{{system.speed}}" /></label>
+        <label>Terrain <input type="text" name="system.terrain" value="{{system.terrain}}" /></label>
+        <label>Capacity <input type="text" name="system.capacity" value="{{system.capacity}}" /></label>
+        <label>Handling <input type="text" name="system.handling" value="{{system.handling}}" /></label>
+        <label>Crew <input type="text" name="system.crew" value="{{system.crew}}" /></label>
+        <label>Fuel / Power <input type="text" name="system.fuel" value="{{system.fuel}}" /></label>
+        <label>Gem Slots <input type="number" name="system.gemSlots" value="{{system.gemSlots}}" /></label>
+        <label>Gem Slot Types <input type="text" name="system.gemSlotTypes" value="{{join system.gemSlotTypes ', '}}" placeholder="vehicle-fuel, engine" /></label>
+        <label>Module Slots <input type="number" name="system.moduleSlots" value="{{system.moduleSlots}}" /></label>
+        <label>Installed Modules <input type="text" name="system.installedModules" value="{{join system.installedModules ', '}}" /></label>
+        <label>Hardpoints <input type="text" name="system.vehicleSystems.hardpoints.count" value="{{system.vehicleSystems.hardpoints.count}}" /></label>
+        <label>Hardpoint Types <input type="text" name="system.vehicleSystems.hardpoints.types" value="{{system.vehicleSystems.hardpoints.types}}" /></label>
+        <label>Allowed Modules <input type="text" name="system.vehicleSystems.hardpoints.allowedModuleFamilies" value="{{system.vehicleSystems.hardpoints.allowedModuleFamilies}}" /></label>
+        <label>Component HP <input type="text" name="system.vehicleSystems.components.summary" value="{{system.vehicleSystems.components.summary}}" /></label>
+        <label>Requires Fuel Gem <input type="text" name="system.vehicleSystems.requirements.fuelGem" value="{{system.vehicleSystems.requirements.fuelGem}}" /></label>
+        <label>Requires Crew/Training/Bond <input type="text" name="system.vehicleSystems.requirements.summary" value="{{system.vehicleSystems.requirements.summary}}" /></label>
+        <label>Risk / Noise <input type="text" name="system.vehicleSystems.riskNoise" value="{{system.vehicleSystems.riskNoise}}" /></label>
+        <label>Maintenance <input type="text" name="system.vehicleSystems.maintenance" value="{{system.vehicleSystems.maintenance}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (or (eq item.type "psypower") (eq item.type "mutation"))}}
+    <section class="cric-panel"><label>Tier <input type="number" name="system.tier" value="{{system.tier}}" min="1" max="3" /></label></section>
+  {{/if}}
+
+  {{#if (or (eq item.type "psypower") (eq item.type "mutation") (eq item.type "augmentation") (eq item.type "toilerAffinity"))}}
+    <section class="tab cric-panel" data-group="primary" data-tab="advanced" {{#unless (eq activeTab "advanced")}}hidden{{/unless}}>
+      <h2>Progression Package</h2>
+      <div class="cric-grid cric-grid-4">
+        <label><input type="checkbox" name="system.progression.packageEnabled" {{checked system.progression.packageEnabled}} /> Package Enabled</label>
+        <label>Family Key <input type="text" name="system.progression.familyKey" value="{{system.progression.familyKey}}" /></label>
+        <label>Current Tier <input type="number" name="system.progression.currentTier" value="{{system.progression.currentTier}}" min="0" max="12" /></label>
+        <label>Max Tier <input type="number" name="system.progression.maxTier" value="{{system.progression.maxTier}}" min="0" max="12" /></label>
+        <label>Advancement Mode <input type="text" name="system.progression.advancementMode" value="{{system.progression.advancementMode}}" /></label>
+        <label>Source Pack <input type="text" name="system.progression.sourcePack" value="{{system.progression.sourcePack}}" /></label>
+        <label>Linked Item IDs <input type="text" name="system.progression.linkedItemIds" value="{{join system.progression.linkedItemIds ', '}}" /></label>
+        <label>Linked Action IDs <input type="text" name="system.progression.linkedActionIds" value="{{join system.progression.linkedActionIds ', '}}" /></label>
+        <label>Granted Abilities <input type="text" name="system.progression.grantedAbilities" value="{{join system.progression.grantedAbilities ', '}}" /></label>
+      </div>
+      <label>WM Advancement Notes <input type="text" name="system.progression.advancementNotes" value="{{system.progression.advancementNotes}}" /></label>
+      <h3>Linked Ability / Action</h3>
+      <div class="cric-grid cric-grid-4">
+        <label>Name <input type="text" name="system.linkedAbility.name" value="{{system.linkedAbility.name}}" /></label>
+        <label>Type <input type="text" name="system.linkedAbility.type" value="{{system.linkedAbility.type}}" /></label>
+        <label>Linked Effect ID <input type="text" name="system.linkedAbility.id" value="{{system.linkedAbility.id}}" /></label>
+        <label>Sheet Impact <input type="text" name="system.sheetImpact.type" value="{{system.sheetImpact.type}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "toilerAffinity")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Toiler Affinity / Shard</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Base Name <input type="text" name="system.affinity.baseName" value="{{system.affinity.baseName}}" /></label>
+        <label>Element <input type="text" name="system.affinity.element" value="{{system.affinity.element}}" /></label>
+        <label>Current Tier <input type="number" name="system.affinity.currentTier" value="{{system.affinity.currentTier}}" min="1" max="3" /></label>
+        <label>Max Tier <input type="number" name="system.affinity.maxTier" value="{{system.affinity.maxTier}}" min="1" max="3" /></label>
+        <label>Uses Per Day <input type="number" name="system.affinity.usesPerDay" value="{{system.affinity.usesPerDay}}" /></label>
+        <label>Linked Gem Item ID <input type="text" name="system.affinity.linkedGemItemId" value="{{system.affinity.linkedGemItemId}}" /></label>
+        <label>Gem Type <input type="text" name="system.affinity.gemType" value="{{system.affinity.gemType}}" /></label>
+        <label>Gem Size <input type="text" name="system.affinity.gemSize" value="{{system.affinity.gemSize}}" /></label>
+        <label>Shard Power <input type="number" name="system.affinity.powerLevel" value="{{system.affinity.powerLevel}}" /></label>
+        <label>Shard Corruption <input type="number" name="system.affinity.corruption" value="{{system.affinity.corruption}}" /></label>
+        <label>Granted Abilities <input type="text" name="system.affinity.grantedAbilities" value="{{join system.affinity.grantedAbilities ', '}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "augmentation")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Augmentation Install</h2>
+      <div class="cric-grid cric-grid-4">
+        <label><input type="checkbox" name="system.installed" {{checked system.installed}} /> Installed</label>
+        <label>Body Slot <input type="text" name="system.bodySlot" value="{{system.bodySlot}}" /></label>
+        <label>Power Source <input type="text" name="system.powerSource" value="{{system.powerSource}}" /></label>
+        <label>Strain <input type="number" name="system.strain" value="{{system.strain}}" /></label>
+        <label>Install Body Part <input type="text" name="system.install.bodyPart" value="{{system.install.bodyPart}}" /></label>
+        <label>Prerequisite <input type="text" name="system.install.prerequisite" value="{{system.install.prerequisite}}" /></label>
+        <label>Removal Difficulty <input type="text" name="system.install.removalDifficulty" value="{{system.install.removalDifficulty}}" /></label>
+        <label>Conflicts With Gear Slot <input type="text" name="system.install.conflictsWithGearSlot" value="{{system.install.conflictsWithGearSlot}}" /></label>
+        <label>Gem Output Matrix <input type="text" name="system.install.gemOutputMatrix" value="{{system.install.gemOutputMatrix}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "gem")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="sockets" {{#unless (eq activeTab "sockets")}}hidden{{/unless}}>
+      <h2>Gem</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Gem Type <input type="text" name="system.gemType" value="{{system.gemType}}" /></label>
+        <label>Gem Size <input type="text" name="system.gemSize" value="{{system.gemSize}}" /></label>
+        <label>Slot Size <input type="number" name="system.slotSize" value="{{system.slotSize}}" /></label>
+        <label>Compatible Slots <input type="text" name="system.compatibleSlots" value="{{join system.compatibleSlots ', '}}" /></label>
+        <label>Granted Abilities <input type="text" name="system.grantedAbilities" value="{{join system.grantedAbilities ', '}}" /></label>
+        <label>Power Level <input type="number" name="system.powerLevel" value="{{system.powerLevel}}" /></label>
+        <label>Corruption <input type="number" step="0.5" name="system.corruption" value="{{system.corruption}}" /></label>
+        {{#if (eq system.gemSize "tiny")}}<label><input type="checkbox" name="system.encapsulated" {{checked system.encapsulated}} /> Safely encapsulated (0 corruption; cannot mount until opened)</label>{{/if}}
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (or (eq item.type "society") (eq item.type "background") (eq item.type "species") (eq item.type "occupation"))}}
+    <section class="tab cric-panel" data-group="primary" data-tab="grants" {{#unless (eq activeTab "grants")}}hidden{{/unless}}>
+      <h2>Origin</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Kit Text <input type="text" name="system.kitText" value="{{system.kitText}}" /></label>
+        <label>Stats Text <input type="text" name="system.statsText" value="{{system.statsText}}" /></label>
+        <label>Common Society <input type="text" name="system.commonSociety" value="{{system.commonSociety}}" /></label>
+        <label>Limitations <input type="text" name="system.limitations" value="{{system.limitations}}" /></label>
+        <label>Family <input type="text" name="system.family" value="{{system.family}}" /></label>
+        <label>Variant <input type="text" name="system.variant" value="{{system.variant}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+    <h2>Combat, Targeting, Conditions</h2>
+    <div class="cric-grid cric-grid-4">
+      <label><input type="checkbox" name="system.combatProfile.enabled" {{checked system.combatProfile.enabled}} /> Combat Profile Enabled</label>
+      <label>Attack Type <input type="text" name="system.combatProfile.attackType" value="{{system.combatProfile.attackType}}" /></label>
+      <label>Attack Profile Name <input type="text" name="system.combatProfile.attackProfileName" value="{{system.combatProfile.attackProfileName}}" /></label>
+      <label>Damage <input type="text" name="system.combatProfile.damage" value="{{system.combatProfile.damage}}" /></label>
+      <label>Damage Type <input type="text" name="system.combatProfile.damageType" value="{{system.combatProfile.damageType}}" /></label>
+      <label>Damage Types <input type="text" name="system.combatProfile.damageTypes" value="{{join system.combatProfile.damageTypes ', '}}" /></label>
+      <label>Target Class <input type="text" name="system.combatProfile.targetClass" value="{{system.combatProfile.targetClass}}" /></label>
+      <label>Target Disposition <input type="text" name="system.combatProfile.targetDisposition" value="{{system.combatProfile.targetDisposition}}" /></label>
+      <label>Target Tags <input type="text" name="system.combatProfile.targetTags" value="{{join system.combatProfile.targetTags ', '}}" /></label>
+      <label>Default Limb <input type="text" name="system.combatProfile.targetLimb" value="{{system.combatProfile.targetLimb}}" /></label>
+      <label>Allowed Limbs <input type="text" name="system.combatProfile.allowedLimbs" value="{{join system.combatProfile.allowedLimbs ', '}}" /></label>
+      <label><input type="checkbox" name="system.combatProfile.allowCalledShots" {{checked system.combatProfile.allowCalledShots}} /> Called Shots</label>
+      <label>Called Shot Multiplier <input type="number" name="system.combatProfile.calledShotMultiplier" value="{{system.combatProfile.calledShotMultiplier}}" min="1" /></label>
+      <label>Defense Interaction <input type="text" name="system.combatProfile.defenseInteraction" value="{{system.combatProfile.defenseInteraction}}" /></label>
+      <label>Condition Application <input type="text" name="system.combatProfile.conditionApplication" value="{{system.combatProfile.conditionApplication}}" /></label>
+      <label><input type="checkbox" name="system.combatProfile.appliesCondition" {{checked system.combatProfile.appliesCondition}} /> Applies Condition</label>
+      <label>Condition Name <input type="text" name="system.combatProfile.conditionName" value="{{system.combatProfile.conditionName}}" /></label>
+      <label>Condition Duration <input type="text" name="system.combatProfile.conditionDuration" value="{{system.combatProfile.conditionDuration}}" /></label>
+      <label><input type="checkbox" name="system.combatProfile.requiresConcentration" {{checked system.combatProfile.requiresConcentration}} /> Concentration</label>
+      <label>Save / Resist <input type="text" name="system.combatProfile.saveResistType" value="{{system.combatProfile.saveResistType}}" /></label>
+      <label>Template Shape <input type="text" name="system.combatProfile.templateShape" value="{{system.combatProfile.templateShape}}" /></label>
+      <label>Range Template <input type="text" name="system.combatProfile.rangeTemplate" value="{{system.combatProfile.rangeTemplate}}" /></label>
+      <label>Max Targets <input type="number" name="system.combatProfile.maxTargets" value="{{system.combatProfile.maxTargets}}" min="0" /></label>
+      <label>Template Distance <input type="number" name="system.combatProfile.templateDistance" value="{{system.combatProfile.templateDistance}}" min="0" /></label>
+      <label>Template Width <input type="number" name="system.combatProfile.templateWidth" value="{{system.combatProfile.templateWidth}}" min="0" /></label>
+      <label>Template Angle <input type="number" name="system.combatProfile.templateAngle" value="{{system.combatProfile.templateAngle}}" min="0" /></label>
+      <label>Template Color <input type="text" name="system.combatProfile.templateColor" value="{{system.combatProfile.templateColor}}" /></label>
+      <label><input type="checkbox" name="system.combatProfile.templatePlaceable" {{checked system.combatProfile.templatePlaceable}} /> Place Template</label>
+      <label><input type="checkbox" name="system.combatProfile.areaAffectsEnemies" {{checked system.combatProfile.areaAffectsEnemies}} /> Affects Enemies</label>
+      <label><input type="checkbox" name="system.combatProfile.areaAffectsAllies" {{checked system.combatProfile.areaAffectsAllies}} /> Affects Allies</label>
+      <label>Resolution Model <input type="text" name="system.combatProfile.resolutionModel" value="{{system.combatProfile.resolutionModel}}" /></label>
+      <label>Linked Skill <input type="text" name="system.combatProfile.linkedSkill" value="{{system.combatProfile.linkedSkill}}" /></label>
+      <label>Linked Attribute <input type="text" name="system.combatProfile.linkedAttribute" value="{{system.combatProfile.linkedAttribute}}" /></label>
+      <label>Opposed Skill <input type="text" name="system.combatProfile.opposedSkill" value="{{system.combatProfile.opposedSkill}}" /></label>
+      <label>Opposed Attribute <input type="text" name="system.combatProfile.opposedAttribute" value="{{system.combatProfile.opposedAttribute}}" /></label>
+      <label>Activation Mode <input type="text" name="system.combatProfile.activationMode" value="{{system.combatProfile.activationMode}}" /></label>
+      <label>Resource Cost <input type="text" name="system.combatProfile.resourceCost" value="{{system.combatProfile.resourceCost}}" /></label>
+      <label>Duration <input type="text" name="system.combatProfile.duration" value="{{system.combatProfile.duration}}" /></label>
+      <label>Sustain <input type="text" name="system.combatProfile.sustain" value="{{system.combatProfile.sustain}}" /></label>
+      <label>Macro Slug <input type="text" name="system.combatProfile.macroSlug" value="{{system.combatProfile.macroSlug}}" /></label>
+    </div>
+  </section>
+
+  <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+    <h2>Activation and Automation</h2>
+    <div class="cric-grid cric-grid-4">
+      <label>Action Type <input type="text" name="system.activation.actionType" value="{{system.activation.actionType}}" /></label>
+      <label>Cost <input type="text" name="system.activation.cost" value="{{system.activation.cost}}" /></label>
+      <label>Range <input type="text" name="system.activation.range" value="{{system.activation.range}}" /></label>
+      <label>Target <input type="text" name="system.activation.target" value="{{system.activation.target}}" /></label>
+      <label>Duration <input type="text" name="system.activation.duration" value="{{system.activation.duration}}" /></label>
+      <label>Trigger <input type="text" name="system.activation.trigger" value="{{system.activation.trigger}}" /></label>
+      <label>Requirements <input type="text" name="system.activation.requirements" value="{{system.activation.requirements}}" /></label>
+      <label><input type="checkbox" name="system.automation.enabled" {{checked system.automation.enabled}} /> Automation Enabled</label>
+      <label>Roll Attribute <input type="text" name="system.automation.rollAttribute" value="{{system.automation.rollAttribute}}" placeholder="mind, precision, resistance" /></label>
+      <label>Difficulty <input type="number" name="system.automation.difficulty" value="{{system.automation.difficulty}}" min="0" /></label>
+      <label>Bonus <input type="number" name="system.automation.bonus" value="{{system.automation.bonus}}" /></label>
+      <label>Output <input type="text" name="system.automation.output" value="{{system.automation.output}}" /></label>
+      <label>Effect <input type="text" name="system.automation.effect" value="{{system.automation.effect}}" /></label>
+      <label>Condition <input type="text" name="system.automation.condition" value="{{system.automation.condition}}" /></label>
+      <label>Damage <input type="number" name="system.automation.damage" value="{{system.automation.damage}}" min="0" /></label>
+      <label>Damage Type <input type="text" name="system.automation.damageType" value="{{system.automation.damageType}}" /></label>
+      <label>Attack Type <input type="text" name="system.automation.attackType" value="{{system.automation.attackType}}" /></label>
+      <label>Target Class <input type="text" name="system.automation.targetClass" value="{{system.automation.targetClass}}" /></label>
+      <label>Range Template <input type="text" name="system.automation.rangeTemplate" value="{{system.automation.rangeTemplate}}" /></label>
+      <label>Template Shape <input type="text" name="system.automation.templateShape" value="{{system.automation.templateShape}}" /></label>
+      <label>Max Targets <input type="number" name="system.automation.maxTargets" value="{{system.automation.maxTargets}}" min="0" /></label>
+      <label>Template Distance <input type="number" name="system.automation.templateDistance" value="{{system.automation.templateDistance}}" min="0" /></label>
+      <label>Template Width <input type="number" name="system.automation.templateWidth" value="{{system.automation.templateWidth}}" min="0" /></label>
+      <label>Template Angle <input type="number" name="system.automation.templateAngle" value="{{system.automation.templateAngle}}" min="0" /></label>
+      <label><input type="checkbox" name="system.automation.templatePlaceable" {{checked system.automation.templatePlaceable}} /> Place Template</label>
+      <label>Save / Resist <input type="text" name="system.automation.saveResistType" value="{{system.automation.saveResistType}}" /></label>
+      <label>Defense Interaction <input type="text" name="system.automation.defenseInteraction" value="{{system.automation.defenseInteraction}}" /></label>
+      <label>Condition Name <input type="text" name="system.automation.conditionName" value="{{system.automation.conditionName}}" /></label>
+      <label>Condition Application <input type="text" name="system.automation.conditionApplication" value="{{system.automation.conditionApplication}}" /></label>
+      <label>Stacking Rule <input type="text" name="system.automation.stackingRule" value="{{system.automation.stackingRule}}" /></label>
+      <label>Macro Slug <input type="text" name="system.automation.macroSlug" value="{{system.automation.macroSlug}}" /></label>
+    </div>
+  </section>
+
+  {{#if (eq item.type "consumable")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Consumable</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Uses <input type="number" name="system.consumableData.uses" value="{{system.consumableData.uses}}" min="0" /></label>
+        <label>Max Uses <input type="number" name="system.consumableData.maxUses" value="{{system.consumableData.maxUses}}" min="0" /></label>
+        <label>Use Action <input type="text" name="system.consumableData.useAction" value="{{system.consumableData.useAction}}" /></label>
+        <label>Duration <input type="text" name="system.consumableData.duration" value="{{system.consumableData.duration}}" /></label>
+        <label>Spoilage <input type="text" name="system.consumableData.spoilage" value="{{system.consumableData.spoilage}}" /></label>
+        <label>Curative Scope <input type="text" name="system.consumableData.curativeScope" value="{{system.consumableData.curativeScope}}" /></label>
+        <label>Condition Cures <input type="text" name="system.consumableData.conditionCures" value="{{join system.consumableData.conditionCures ', '}}" /></label>
+        <label>Condition Applies <input type="text" name="system.consumableData.conditionApplies" value="{{join system.consumableData.conditionApplies ', '}}" /></label>
+        <label>Stacking Rule <input type="text" name="system.consumableData.stackingRule" value="{{system.consumableData.stackingRule}}" /></label>
+        <label>Linked Effect/Macro <input type="text" name="system.consumableData.linkedEffectOrMacro" value="{{system.consumableData.linkedEffectOrMacro}}" /></label>
+        <label>Ingredient Tags <input type="text" name="system.consumableData.ingredientTags" value="{{join system.consumableData.ingredientTags ', '}}" /></label>
+        <label><input type="checkbox" name="system.consumableData.stackable" {{checked system.consumableData.stackable}} /> Stackable</label>
+      </div>
+      <label>Effect <input type="text" name="system.consumableData.effect" value="{{system.consumableData.effect}}" /></label>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "mountModule")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Mount / Vehicle Module</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Mount Slot <input type="text" name="system.module.mountSlot" value="{{system.module.mountSlot}}" /></label>
+        <label>Compatible Mounts <input type="text" name="system.module.compatibleMounts" value="{{join system.module.compatibleMounts ', '}}" /></label>
+        <label>Capacity Bonus <input type="text" name="system.module.capacityBonus" value="{{system.module.capacityBonus}}" /></label>
+        <label>Speed Bonus <input type="text" name="system.module.speedBonus" value="{{system.module.speedBonus}}" /></label>
+        <label>Required Power <input type="text" name="system.module.requiredPower" value="{{system.module.requiredPower}}" /></label>
+        <label>Hardpoint Family <input type="text" name="system.module.hardpointFamily" value="{{system.module.hardpointFamily}}" /></label>
+        <label>Component HP <input type="text" name="system.module.componentHp" value="{{system.module.componentHp}}" /></label>
+        <label>Component HP Bonus <input type="text" name="system.module.componentHpBonus" value="{{system.module.componentHpBonus}}" /></label>
+        <label>Hardpoint Cost <input type="text" name="system.module.hardpointCost" value="{{system.module.hardpointCost}}" /></label>
+        <label>Action Grants <input type="text" name="system.module.actionGrants" value="{{join system.module.actionGrants ', '}}" /></label>
+        <label>Required Training <input type="text" name="system.module.requiredTraining" value="{{system.module.requiredTraining}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "spellbrand")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Spellbrand Engraving</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Slot Type <input type="text" name="system.spellbrand.slotType" value="{{system.spellbrand.slotType}}" placeholder="body, grip, plate" /></label>
+        <label>Installed Host ID <input type="text" name="system.spellbrand.installedHostId" value="{{system.spellbrand.installedHostId}}" /></label>
+        <label>Installed Host Name <input type="text" name="system.spellbrand.installedHostName" value="{{system.spellbrand.installedHostName}}" /></label>
+        <label>Trigger Mode <input type="text" name="system.spellbrand.triggerMode" value="{{system.spellbrand.triggerMode}}" /></label>
+        <label><input type="checkbox" name="system.spellbrand.singleUse" {{checked system.spellbrand.singleUse}} /> Single Use</label>
+        <label><input type="checkbox" name="system.spellbrand.consumed" {{checked system.spellbrand.consumed}} /> Consumed</label>
+        <label><input type="checkbox" name="system.spellbrand.printPlateRequired" {{checked system.spellbrand.printPlateRequired}} /> Requires Print Plate</label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "printPlate")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="activation" {{#unless (eq activeTab "activation")}}hidden{{/unless}}>
+      <h2>Printmaking / Trigger Plate</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Linked Spellbrand <input type="text" name="system.printPlate.linkedSpellbrandName" value="{{system.printPlate.linkedSpellbrandName}}" /></label>
+        <label>Uses <input type="number" name="system.printPlate.uses" value="{{system.printPlate.uses}}" min="0" /></label>
+        <label>Max Uses <input type="number" name="system.printPlate.maxUses" value="{{system.printPlate.maxUses}}" min="1" /></label>
+        <label><input type="checkbox" name="system.printPlate.triggerPlate" {{checked system.printPlate.triggerPlate}} /> Trigger Plate</label>
+        <label><input type="checkbox" name="system.printPlate.singleUse" {{checked system.printPlate.singleUse}} /> Single Use</label>
+        <label><input type="checkbox" name="system.printPlate.consumed" {{checked system.printPlate.consumed}} /> Consumed</label>
+      </div>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "synapsearm")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <div class="cric-row-between">
+        <h2>Synapsearm</h2>
+        <div class="cric-row-actions">
+          {{#if item.actor}}
+            <button type="button" class="cric-item-sheet-bond-synapsearm">Bond to Owner</button>
+            {{#if system.synapsearm.bondedActorName}}
+              <button type="button" class="cric-item-sheet-open-bonded-actor">Open Bonded Actor</button>
+              <button type="button" class="cric-item-sheet-unbond-synapsearm">Unbond</button>
+            {{/if}}
+          {{/if}}
+        </div>
+      </div>
+      <div class="cric-grid cric-grid-4">
+        <label>MK Version <input type="text" name="system.synapsearm.mkVersion" value="{{system.synapsearm.mkVersion}}" /></label>
+        <label>Bonded Actor <input type="text" value="{{#if system.synapsearm.bondedActorName}}{{system.synapsearm.bondedActorName}}{{else}}Unbonded{{/if}}" readonly /></label>
+        <label>Bonded UUID <input type="text" value="{{system.synapsearm.bondedActorUuid}}" readonly title="Managed by Bond / Unbond" /></label>
+        <label>Intelligence <input type="text" name="system.synapsearm.intelligence" value="{{system.synapsearm.intelligence}}" /></label>
+        <label>Personality <input type="text" name="system.synapsearm.personality" value="{{system.synapsearm.personality}}" /></label>
+        <label>Rail Slots <input type="number" name="system.synapsearm.railSlots" value="{{system.synapsearm.railSlots}}" min="0" /></label>
+        <label>Module Slots <input type="number" name="system.synapsearm.moduleSlots" value="{{system.synapsearm.moduleSlots}}" min="0" /></label>
+        <label><input type="checkbox" name="system.synapsearm.bodyReplacement" {{checked system.synapsearm.bodyReplacement}} /> Body Replacement</label>
+        <label>Replacement Limb <input type="text" name="system.synapsearm.replacementLimb" value="{{system.synapsearm.replacementLimb}}" /></label>
+        <label>Power Source <input type="text" name="system.synapsearm.powerSource" value="{{system.synapsearm.powerSource}}" /></label>
+        <label>Weapon Class <input type="text" name="system.weaponClass" value="{{system.weaponClass}}" /></label>
+        <label>Damage <input type="number" name="system.damage" value="{{system.damage}}" /></label>
+        <label>Damage Type <input type="text" name="system.damageType" value="{{system.damageType}}" /></label>
+        <label>Range <input type="text" name="system.range" value="{{system.range}}" /></label>
+        <label>Gem Slots <input type="number" name="system.gemSlots" value="{{system.gemSlots}}" /></label>
+        <label><input type="checkbox" name="system.synapsearm.rareGemIntegration" {{checked system.synapsearm.rareGemIntegration}} /> Gem integration (MK2: one rail mount; MK1: explicit rare variant)</label>
+      </div>
+      <h3>Installed Rail Components</h3>
+      {{#if system.synapsearm.installedRailComponents.length}}
+        {{#each system.synapsearm.installedRailComponents as |comp|}}
+          <div class="cric-item-row">
+            <span><strong>{{comp.name}}</strong> <small>({{comp.type}})</small></span>
+            {{#if ../item.actor}}<button type="button" class="cric-item-sheet-uninstall-rail" data-component-id="{{comp.id}}">Uninstall</button>{{/if}}
+          </div>
+        {{/each}}
+      {{else}}
+        <p class="hint">No rail components installed.</p>
+      {{/if}}
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "kit")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="grants" {{#unless (eq activeTab "grants")}}hidden{{/unless}}>
+      <h2>Kit / Creation Bundle</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Grant Type <input type="text" name="system.grantType" value="{{system.grantType}}" /></label>
+        <label>Grant Count <input type="text" name="system.grantCount" value="{{system.grantCount}}" /></label>
+        <label>Creation Use <input type="text" name="system.creationUse" value="{{system.creationUse}}" /></label>
+        <label>Resolved Target Tab <input type="text" name="system.resolvedTargetTab" value="{{system.resolvedTargetTab}}" /></label>
+        <label><input type="checkbox" name="system.wizardReady" {{checked system.wizardReady}} /> Wizard Ready</label>
+      </div>
+      <p class="cric-muted">Kit grants are applied as a bundle. Choice grants remain pending selectors on the actor until the player resolves them.</p>
+      <pre class="cric-json-preview">{{json system.grants}}</pre>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "skill")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="core" {{#unless (eq activeTab "core")}}hidden{{/unless}}>
+      <h2>Skill Reference</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Linked Attribute <input type="text" name="system.attribute" value="{{system.attribute}}" /></label>
+        <label>Rank <input type="number" name="system.rank" value="{{system.rank}}" min="0" max="3" /></label>
+        <label>Max Rank <input type="number" name="system.maxRank" value="{{system.maxRank}}" min="0" max="3" /></label>
+        <label>Skill Group <input type="text" name="system.skillGroup" value="{{system.skillGroup}}" /></label>
+        <label><input type="checkbox" name="system.coreSkill" {{checked system.coreSkill}} /> Core Skill</label>
+        <label><input type="checkbox" name="system.usableByActors" {{checked system.usableByActors}} /> Usable by Characters</label>
+        <label><input type="checkbox" name="system.usableByNpcs" {{checked system.usableByNpcs}} /> Usable by NPCs</label>
+      </div>
+      <label>Use / Notes <input type="text" name="system.skillUse" value="{{system.skillUse}}" /></label>
+    </section>
+  {{/if}}
+
+  {{#if (eq item.type "condition")}}
+    <section class="tab cric-panel" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+      <h2>Condition</h2>
+      <div class="cric-grid cric-grid-4">
+        <label>Status ID <input type="text" name="system.statusId" value="{{system.statusId}}" /></label>
+        <label>Severity <input type="number" name="system.severity" value="{{system.severity}}" /></label>
+        <label>Duration <input type="text" name="system.duration" value="{{system.duration}}" /></label>
+        <label>Curable <input type="text" name="system.curable" value="{{system.curable}}" /></label>
+        <label>Damage Types <input type="text" name="system.damageTypes" value="{{join system.damageTypes ', '}}" /></label>
+      </div>
+    </section>
+  {{/if}}
+
+  <section class="tab cric-panel {{#if hasGemSlots}}cric-item-gem-socket-drop{{/if}}" {{#if hasGemSlots}}data-gem-host-id="{{item.id}}"{{/if}} data-group="primary" data-tab="sockets" {{#unless (eq activeTab "sockets")}}hidden{{/unless}}>
+    <h2>Gems / Sockets</h2>
+    {{#if hasGemSlots}}<p class="cric-muted">Drop a gem here or choose an owned gem to socket it into this item.</p>{{/if}}
+    {{#if isOwned}}{{#if hasGemSlots}}
+      <div class="cric-row-actions">
+        <select class="cric-item-sheet-gem-select"><option value="">Gem...</option>{{#each gemOptions as |gem|}}<option value="{{gem.id}}">{{gem.name}}</option>{{/each}}</select>
+        <button type="button" class="cric-item-sheet-socket-gem">Socket Selected Gem</button>
+        <button type="button" class="cric-item-sheet-refresh-gems">Refresh Gem Effects</button>
+      </div>
+      {{#each socketedGems as |gem|}}<button type="button" class="cric-item-sheet-unsocket-gem" data-gem-id="{{gem.id}}">Remove {{gem.name}}</button>{{/each}}
+    {{/if}}{{/if}}
+    <div class="cric-grid cric-grid-3">
+      <label>Embedded Gems <input type="text" name="system.embeddedGems" value="{{join system.embeddedGems ', '}}" placeholder="item ids or gem names" /></label>
+      <label>Powered / Enhanced By <input type="text" name="system.gemPowerSource" value="{{system.gemPowerSource}}" readonly /></label>
+      <label>Socket Summary <input type="text" name="system.socketedGemSummary" value="{{system.socketedGemSummary}}" readonly /></label>
+      <label>Gem Slot Types <input type="text" name="system.gemSlotTypes" value="{{join system.gemSlotTypes ', '}}" /></label>
+      <label>Compatible Slots <input type="text" name="system.compatibleSlots" value="{{join system.compatibleSlots ', '}}" /></label>
+      <label>Socketed Effects <input type="text" name="system.socketedGemEffects" value="{{join system.socketedGemEffects ', '}}" readonly /></label>
+    </div>
+    {{#if system.socketedGemEffects}}<ul class="cric-gem-effects">{{#each system.socketedGemEffects as |effect|}}<li>{{effect}}</li>{{/each}}</ul>{{/if}}
+  </section>
+
+
+  {{#if showControlledAssetPanel}}
+  <section class="tab cric-panel cric-controlled-asset-metadata" data-group="primary" data-tab="controlled-asset" {{#unless (eq activeTab "controlled-asset")}}hidden{{/unless}}>
+    <h2>Controlled Actor Template</h2>
+    <p class="cric-muted">Used for mounts, vehicles, drones, robots, golems, companion creatures, carts, and other player-controlled assets.</p>
+    <div class="cric-grid cric-grid-4">
+      <label><input type="checkbox" name="system.controlledAsset.enabled" {{checked system.controlledAsset.enabled}} /> Controlled Asset</label>
+      <label>Kind <input name="system.controlledAsset.kind" value="{{system.controlledAsset.kind}}" /></label>
+      <label>Actor Type <input name="system.controlledAsset.actorType" value="{{system.controlledAsset.actorType}}" /></label>
+      <label>Subtype <input name="system.controlledAsset.actorTemplate.subtype" value="{{system.controlledAsset.actorTemplate.subtype}}" /></label>
+      <label>Speed <input type="number" name="system.controlledAsset.actorTemplate.speedValue" value="{{system.controlledAsset.actorTemplate.speedValue}}" /></label>
+      <label>Speed Unit <input name="system.controlledAsset.actorTemplate.speedUnit" value="{{system.controlledAsset.actorTemplate.speedUnit}}" /></label>
+      <label>Cargo Capacity <input type="number" name="system.controlledAsset.actorTemplate.cargoCapacityValue" value="{{system.controlledAsset.actorTemplate.cargoCapacityValue}}" /></label>
+      <label>Token Size <input type="number" name="system.controlledAsset.actorTemplate.tokenSize" value="{{system.controlledAsset.actorTemplate.tokenSize}}" /></label>
+      <label>Component Profile <input name="system.controlledAsset.actorTemplate.componentProfile" value="{{system.controlledAsset.actorTemplate.componentProfile}}" /></label>
+      <label>Example Actor Source <input name="system.controlledAsset.actorTemplate.exampleActorSource" value="{{system.controlledAsset.actorTemplate.exampleActorSource}}" /></label>
+      <label>Example Actor Name <input name="system.controlledAsset.actorTemplate.exampleActorName" value="{{system.controlledAsset.actorTemplate.exampleActorName}}" /></label>
+      <label>Cargo Sync Mode <input name="system.controlledAsset.cargoSyncMode" value="{{system.controlledAsset.cargoSyncMode}}" /></label>
+    </div>
+    <button type="button" class="cric-validate-controlled-asset">Validate Controlled Asset Template</button>
+  </section>
+  {{/if}}
+
+  {{#if showGemHostPanel}}
+  <section class="tab cric-panel cric-gem-host-panel" data-group="primary" data-tab="sockets" {{#unless (eq activeTab "sockets")}}hidden{{/unless}}>
+    <h2>Gem Host / Socket Profile</h2>
+    <div class="cric-grid cric-grid-4">
+      <label>Host Contexts <input name="system.gemHost.contexts" value="{{join system.gemHost.contexts ', '}}" /></label>
+      <label>Socket Capacity <input type="number" name="system.gemHost.socketCapacity" value="{{system.gemHost.socketCapacity}}" /></label>
+      <label>Accepted Gem Sizes <input name="system.gemHost.acceptedGemSizes" value="{{join system.gemHost.acceptedGemSizes ', '}}" /></label>
+      <label>Socket Notes <input name="system.gemHost.socketNotes" value="{{system.gemHost.socketNotes}}" /></label>
+    </div>
+  </section>
+  {{/if}}
+
+  {{#if showLanguagePanel}}
+  <section class="tab cric-panel cric-language-reference-panel" data-group="primary" data-tab="language" {{#unless (eq activeTab "language")}}hidden{{/unless}}>
+    <h2>Language Reference</h2>
+    <div class="cric-grid cric-grid-4">
+      <label>Source Status <input name="system.sourceStatus" value="{{system.sourceStatus}}" /></label>
+      <label>Script <input name="system.script" value="{{system.script}}" /></label>
+      <label><input type="checkbox" name="system.spoken" {{checked system.spoken}} /> Spoken</label>
+      <label><input type="checkbox" name="system.written" {{checked system.written}} /> Written</label>
+      <label>Font <input name="system.font" value="{{system.font}}" /></label>
+      <label>Cipher <input name="system.cipher" value="{{system.cipher}}" /></label>
+    </div>
+  </section>
+  {{/if}}
+
+  <section class="tab cric-panel" data-group="primary" data-tab="core" {{#unless (eq activeTab "core")}}hidden{{/unless}}>
+    <h2>Description</h2>
+    {{editor system.description target="system.description" button=true owner=owner editable=editable}}
+  </section>
+  {{#if customFields}}<section class="tab cric-panel" data-group="primary" data-tab="advanced" {{#unless (eq activeTab "advanced")}}hidden{{/unless}}><h2>Custom Fields Module Data</h2><pre class="cric-json-preview">{{json customFields}}</pre></section>{{/if}}
+</form>
+

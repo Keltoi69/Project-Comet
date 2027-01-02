@@ -1,0 +1,864 @@
+{
+  "version": 2,
+  "subjects": [
+    {
+      "key": "the-great-truth",
+      "name": "The Great Truth",
+      "family": "great-truth",
+      "aliases": [
+        "pantheon",
+        "the pantheon",
+        "the great truth and its pantheon"
+      ],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc",
+          "name": "The Great Truth",
+          "id": "eg3knidghqekhppc",
+          "pageId": "8b733aafc8c0d9ba"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ec399e829d1ab456",
+          "name": "The Great Truth",
+          "id": "ec399e829d1ab456",
+          "pageId": "34f273c257cafb57"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86",
+          "name": "The Great Truth — faith index",
+          "id": "16c58af9d259fe86",
+          "pageId": "679fde9fbcda0302"
+        }
+      ],
+      "referenceTargets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+          "name": "114 — The Great Truth and Its Pantheon",
+          "id": "77edf3a8a12ff9b6",
+          "pageId": "920a958181b513b5"
+        }
+      ],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "anuriel",
+      "name": "Anuriel",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.go6xn33m6ofvqglo",
+          "name": "Anuriel",
+          "id": "go6xn33m6ofvqglo",
+          "pageId": "a7a53595aa2cb845"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ef3cbb8810686915",
+          "name": "Anuriel",
+          "id": "ef3cbb8810686915",
+          "pageId": "9aefa859d65173c2"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "caelum",
+      "name": "Caelum",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.a66nxvkboxzpzqss",
+          "name": "Caelum",
+          "id": "a66nxvkboxzpzqss",
+          "pageId": "be3160f02388a65c"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0220243d61b31338",
+          "name": "Caelum",
+          "id": "0220243d61b31338",
+          "pageId": "f23362d04f9816e7"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "iridessa",
+      "name": "Iridessa",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cgmzrp4qtutb57oy",
+          "name": "Iridessa",
+          "id": "cgmzrp4qtutb57oy",
+          "pageId": "75ec5c7492bcc462"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.4b1f4083a69bb6cc",
+          "name": "Iridessa",
+          "id": "4b1f4083a69bb6cc",
+          "pageId": "962d824fbc6f5f72"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "kael",
+      "name": "Kael",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.g7rug3tw5zo24q6x",
+          "name": "Kael",
+          "id": "g7rug3tw5zo24q6x",
+          "pageId": "911d12e8c154970b"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.bcd6ce2367f8a7c3",
+          "name": "Kael",
+          "id": "bcd6ce2367f8a7c3",
+          "pageId": "5ad05aaac2ffcd2d"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "lumina",
+      "name": "Lumina",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.asd6logq7utjndjn",
+          "name": "Lumina",
+          "id": "asd6logq7utjndjn",
+          "pageId": "6ef99d9210f38d76"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cc35576ea0c5790c",
+          "name": "Lumina",
+          "id": "cc35576ea0c5790c",
+          "pageId": "98325e8ed21ebca8"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "malus",
+      "name": "Malus",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.xvxolbwyjl23vmk4",
+          "name": "Malus",
+          "id": "xvxolbwyjl23vmk4",
+          "pageId": "c7890b6992b792e2"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.c0d55db4c7b8d2e8",
+          "name": "Malus",
+          "id": "c0d55db4c7b8d2e8",
+          "pageId": "78efff7d4f19ac44"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "nariel",
+      "name": "Nariel",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.jdqhalxjsbcxm54x",
+          "name": "Nariel",
+          "id": "jdqhalxjsbcxm54x",
+          "pageId": "b95dad4924832620"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0db4c5971c6261ec",
+          "name": "Nariel",
+          "id": "0db4c5971c6261ec",
+          "pageId": "4b72aaa90de88382"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "sylphrena",
+      "name": "Sylphrena",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.apvaqxkap7cybd2o",
+          "name": "Sylphrena",
+          "id": "apvaqxkap7cybd2o",
+          "pageId": "49cbdf83e8f7907f"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ca3a80c005ff9e35",
+          "name": "Sylphrena",
+          "id": "ca3a80c005ff9e35",
+          "pageId": "9189df8ac072eb25"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "tenebris",
+      "name": "Tenebris",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.amyrq2q74gs67tx2",
+          "name": "Tenebris",
+          "id": "amyrq2q74gs67tx2",
+          "pageId": "903ea683a564cc2a"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.155db9a43b6b8a36",
+          "name": "Tenebris",
+          "id": "155db9a43b6b8a36",
+          "pageId": "f4c46adfb9df3f58"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "valeria",
+      "name": "Valeria",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.p3ckvmq2qwvyjfmv",
+          "name": "Valeria",
+          "id": "p3ckvmq2qwvyjfmv",
+          "pageId": "243415da8a50fa4a"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.75795895e032fa99",
+          "name": "Valeria",
+          "id": "75795895e032fa99",
+          "pageId": "03ac613dcf15924b"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "xenon",
+      "name": "Xenon",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ln2nik32ixnzuo4j",
+          "name": "Xenon",
+          "id": "ln2nik32ixnzuo4j",
+          "pageId": "39e10c3b8b191f1c"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.add32b9b528c3fb0",
+          "name": "Xenon",
+          "id": "add32b9b528c3fb0",
+          "pageId": "ddcdb047d7725c91"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "ysadora",
+      "name": "Ysadora",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.gbv7igwgeozaxeg7",
+          "name": "Ysadora",
+          "id": "gbv7igwgeozaxeg7",
+          "pageId": "4f77af16fafe54db"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.875b00258eef2f91",
+          "name": "Ysadora",
+          "id": "875b00258eef2f91",
+          "pageId": "ea88035fabe9309f"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "zephyrus",
+      "name": "Zephyrus",
+      "family": "great-truth",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.yfwneecoqfueac3z",
+          "name": "Zephyrus",
+          "id": "yfwneecoqfueac3z",
+          "pageId": "6f1cfa2915044d52"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.9d3038780d7ffb18",
+          "name": "Zephyrus",
+          "id": "9d3038780d7ffb18",
+          "pageId": "976c49c35ba29cf9"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "mokshika",
+      "name": "Mokshika",
+      "family": "great-truth",
+      "aliases": [
+        "mokshilka"
+      ],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.ei7ryt7bkczpwwaf",
+          "name": "Mokshika",
+          "id": "ei7ryt7bkczpwwaf",
+          "pageId": "086a920602a1d10a"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b0121c082bd4f3f7",
+          "name": "Mokshika",
+          "id": "b0121c082bd4f3f7",
+          "pageId": "b1ff7c6a3884c10b"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+        "name": "114 — The Great Truth and Its Pantheon",
+        "id": "77edf3a8a12ff9b6"
+      }
+    },
+    {
+      "key": "the-cooperative",
+      "name": "The Cooperative",
+      "family": "cooperative",
+      "aliases": [
+        "cooperative",
+        "electronic gods",
+        "the electronic gods",
+        "the electronic gods and the cooperative"
+      ],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.abcaieplr5tpkshc",
+          "name": "The Cooperative",
+          "id": "abcaieplr5tpkshc",
+          "pageId": "1193081b3f695f64"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.a0b8440d85bd63b1",
+          "name": "The Cooperative",
+          "id": "a0b8440d85bd63b1",
+          "pageId": "a7ecb984f6336228"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ab3e836986573e8e",
+          "name": "The Cooperative — faith index",
+          "id": "ab3e836986573e8e",
+          "pageId": "82888026560a0c64"
+        }
+      ],
+      "referenceTargets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+          "name": "115 — The Electronic Gods and The Cooperative",
+          "id": "64cb3f3fda239717",
+          "pageId": "4de46fb2005e33b0"
+        }
+      ],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "b-r-a-i-n",
+      "name": "B.R.A.I.N.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.k2qdg47o7njpukpk",
+          "name": "B.R.A.I.N.",
+          "id": "k2qdg47o7njpukpk",
+          "pageId": "1618169a0bfe6c9d"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.288c93129bc9c846",
+          "name": "B.R.A.I.N.",
+          "id": "288c93129bc9c846",
+          "pageId": "651ee9816c4e0d3b"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "l-a-m-a",
+      "name": "L.A.M.A.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.zyvo5ebywz3h55ps",
+          "name": "L.A.M.A.",
+          "id": "zyvo5ebywz3h55ps",
+          "pageId": "13adf28b14dfd835"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.0094403d75b00ea6",
+          "name": "L.A.M.A.",
+          "id": "0094403d75b00ea6",
+          "pageId": "475bb6913a3770ec"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "a-n-t-s",
+      "name": "A.N.T.S.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.sm6yaxfdr6ofxcww",
+          "name": "A.N.T.S.",
+          "id": "sm6yaxfdr6ofxcww",
+          "pageId": "23bdbe387e459fb6"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.d86e0b6422ed9ca8",
+          "name": "A.N.T.S.",
+          "id": "d86e0b6422ed9ca8",
+          "pageId": "1dcf2cac09b010fc"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "z-o-n-e",
+      "name": "Z.O.N.E.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.azq57majzyc3fs7u",
+          "name": "Z.O.N.E.",
+          "id": "azq57majzyc3fs7u",
+          "pageId": "0d1680951705b019"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7b88e7b63fa4a6cb",
+          "name": "Z.O.N.E.",
+          "id": "7b88e7b63fa4a6cb",
+          "pageId": "2da38fac2a8502f1"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "n-a-u-t-i",
+      "name": "N.A.U.T.I.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.hvtyv6lcv2wrm4td",
+          "name": "N.A.U.T.I.",
+          "id": "hvtyv6lcv2wrm4td",
+          "pageId": "9e6dacb470930f4c"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.b1f9045e1c4fe2c7",
+          "name": "N.A.U.T.I.",
+          "id": "b1f9045e1c4fe2c7",
+          "pageId": "0869bdda2e17236d"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "n-o-s",
+      "name": "N.O.S.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.cr6wvfhvf4vh4ulg",
+          "name": "N.O.S.",
+          "id": "cr6wvfhvf4vh4ulg",
+          "pageId": "26ec5430cee9c30e"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.cac98d3e1ea9244d",
+          "name": "N.O.S.",
+          "id": "cac98d3e1ea9244d",
+          "pageId": "f2db464fc3a34300"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "g-o-l-d",
+      "name": "G.O.L.D.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.vgpz2aqg3hbdgj6y",
+          "name": "G.O.L.D.",
+          "id": "vgpz2aqg3hbdgj6y",
+          "pageId": "e1d67cf689cebb44"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.99ff28ebafab51c7",
+          "name": "G.O.L.D.",
+          "id": "99ff28ebafab51c7",
+          "pageId": "d78d17edfed5403e"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "p-r-e-p",
+      "name": "P.R.E.P.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.acm2w7jis6pa2fap",
+          "name": "P.R.E.P.",
+          "id": "acm2w7jis6pa2fap",
+          "pageId": "d1a9b3ff595b0e0d"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.7765478bee490c7c",
+          "name": "P.R.E.P.",
+          "id": "7765478bee490c7c",
+          "pageId": "bea768496032ea69"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "m-i-n-e",
+      "name": "M.I.N.E.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.umcmsis7vfsm7xer",
+          "name": "M.I.N.E.",
+          "id": "umcmsis7vfsm7xer",
+          "pageId": "005555928aa4c942"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1d1ae2ddcaacabb5",
+          "name": "M.I.N.E.",
+          "id": "1d1ae2ddcaacabb5",
+          "pageId": "60219c4bf6fe2a64"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "s-t-o-c-k",
+      "name": "S.T.O.C.K.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.axpifz5hwzettoo6",
+          "name": "S.T.O.C.K.",
+          "id": "axpifz5hwzettoo6",
+          "pageId": "cd9148b13f86275e"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1cba094019886f88",
+          "name": "S.T.O.C.K.",
+          "id": "1cba094019886f88",
+          "pageId": "fc72cd22b8e2d399"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "n-u-r-s-e",
+      "name": "N.U.R.S.E.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.tyzx4sket2ssuroj",
+          "name": "N.U.R.S.E.",
+          "id": "tyzx4sket2ssuroj",
+          "pageId": "d3da13bc8947a3d3"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.1f8e8e9af12b3b35",
+          "name": "N.U.R.S.E.",
+          "id": "1f8e8e9af12b3b35",
+          "pageId": "3eeb1e7397b85d2f"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "o-t-t-o",
+      "name": "O.T.T.O.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.at5punwfesi6nvdi",
+          "name": "O.T.T.O.",
+          "id": "at5punwfesi6nvdi",
+          "pageId": "b93d18b0bf5815c6"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.5ce57364013513a6",
+          "name": "O.T.T.O.",
+          "id": "5ce57364013513a6",
+          "pageId": "48890f7ee11c08ba"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    },
+    {
+      "key": "s-e-l-l",
+      "name": "S.E.L.L.",
+      "family": "cooperative",
+      "aliases": [],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.u7ifexxiav7lbgtm",
+          "name": "S.E.L.L.",
+          "id": "u7ifexxiav7lbgtm",
+          "pageId": "4829668d10262edb"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.37199eda1a983f9a",
+          "name": "S.E.L.L.",
+          "id": "37199eda1a983f9a",
+          "pageId": "f53f75102191f7d0"
+        }
+      ],
+      "referenceTargets": [],
+      "chapter": {
+        "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.64cb3f3fda239717",
+        "name": "115 — The Electronic Gods and The Cooperative",
+        "id": "64cb3f3fda239717"
+      }
+    }
+  ],
+  "supplemental": [
+    {
+      "key": "pantheon-icons",
+      "name": "Pantheon icons",
+      "ownerSubject": "the-great-truth",
+      "aliases": [
+        "pantheon symbols"
+      ],
+      "targets": [
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-pantheons.JournalEntry.eg3knidghqekhppc",
+          "name": "The Great Truth",
+          "id": "eg3knidghqekhppc",
+          "pageId": "8bec6e661ef8e489"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.ec399e829d1ab456",
+          "name": "The Great Truth",
+          "id": "ec399e829d1ab456",
+          "pageId": "cb3b9dc2ccc1c52e"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-world-lore.JournalEntry.16c58af9d259fe86",
+          "name": "The Great Truth — faith index",
+          "id": "16c58af9d259fe86",
+          "pageId": "700837d7a043498e"
+        },
+        {
+          "uuid": "Compendium.crichtonis.crichtonis-core-v3-reference.JournalEntry.77edf3a8a12ff9b6",
+          "name": "114 — The Great Truth and Its Pantheon",
+          "id": "77edf3a8a12ff9b6",
+          "pageId": "cf5b7685e00e3639"
+        }
+      ]
+    }
+  ],
+  "packaged": {
+    "the-great-truth": "systems/crichtonis/assets/journal-art/the-great-truth.webp",
+    "anuriel": "systems/crichtonis/assets/journal-art/anuriel.webp",
+    "caelum": "systems/crichtonis/assets/journal-art/caelum.webp",
+    "iridessa": "systems/crichtonis/assets/journal-art/iridessa.webp",
+    "kael": "systems/crichtonis/assets/journal-art/kael.webp",
+    "lumina": "systems/crichtonis/assets/journal-art/lumina.webp",
+    "malus": "systems/crichtonis/assets/journal-art/malus.webp",
+    "nariel": "systems/crichtonis/assets/journal-art/nariel.webp",
+    "sylphrena": "systems/crichtonis/assets/journal-art/sylphrena.webp",
+    "tenebris": "systems/crichtonis/assets/journal-art/tenebris.webp",
+    "valeria": "systems/crichtonis/assets/journal-art/valeria.webp",
+    "xenon": "systems/crichtonis/assets/journal-art/xenon.webp",
+    "ysadora": "systems/crichtonis/assets/journal-art/ysadora.webp",
+    "zephyrus": "systems/crichtonis/assets/journal-art/zephyrus.webp",
+    "mokshika": "systems/crichtonis/assets/journal-art/mokshika.webp",
+    "the-cooperative": "systems/crichtonis/assets/journal-art/the-cooperative.webp",
+    "b-r-a-i-n": "systems/crichtonis/assets/journal-art/b-r-a-i-n.webp",
+    "l-a-m-a": "systems/crichtonis/assets/journal-art/l-a-m-a.webp",
+    "a-n-t-s": "systems/crichtonis/assets/journal-art/a-n-t-s.webp",
+    "z-o-n-e": "systems/crichtonis/assets/journal-art/z-o-n-e.webp",
+    "n-a-u-t-i": "systems/crichtonis/assets/journal-art/n-a-u-t-i.webp",
+    "n-o-s": "systems/crichtonis/assets/journal-art/n-o-s.webp",
+    "g-o-l-d": "systems/crichtonis/assets/journal-art/g-o-l-d.webp",
+    "p-r-e-p": "systems/crichtonis/assets/journal-art/p-r-e-p.webp",
+    "m-i-n-e": "systems/crichtonis/assets/journal-art/m-i-n-e.webp",
+    "s-t-o-c-k": "systems/crichtonis/assets/journal-art/s-t-o-c-k.webp",
+    "n-u-r-s-e": "systems/crichtonis/assets/journal-art/n-u-r-s-e.webp",
+    "o-t-t-o": "systems/crichtonis/assets/journal-art/o-t-t-o.webp",
+    "s-e-l-l": "systems/crichtonis/assets/journal-art/s-e-l-l.webp",
+    "pantheon-icons": "systems/crichtonis/assets/journal-art/pantheon-icons.webp"
+  }
+}

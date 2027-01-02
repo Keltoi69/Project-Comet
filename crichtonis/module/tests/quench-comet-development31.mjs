@@ -1,0 +1,10 @@
+import {batch,ok,eq} from './quench-fixtures.mjs';
+import {adventureSourceRefs,localActorSources} from '../services/comet-adventure-content.mjs';
+import {npcProfileIssue,requiresProfileReview} from '../services/comet-npc-profile.mjs';
+const a='Compendium.fixture.actors.Actor.aaaaaaaaaaaaaaaa',b='Compendium.fixture.items.Item.bbbbbbbbbbbbbbbb',h='Compendium.fixture.handouts.JournalEntry.cccccccccccccccc',j='Compendium.fixture.locations.JournalEntry.dddddddddddddddd';
+batch('development31','0.12.31 adventure dossiers and core narrative references',[
+ ['Legacy scene sources still work without local lists',()=>{eq(adventureSourceRefs({cometActorSources:[a],cometItemSources:[b]}).join(','),[a,b].join(','));},'pure'],
+ ['Explicit empty local lists do not fall back to global loot or cast',()=>{const f={cometActorSources:[a],cometItemSources:[b],cometLocalActorSources:[],cometLocalItemSources:[],cometLocationDossier:j,cometLocalHandoutSources:[h],cometLocationJournals:[j]};eq(localActorSources(f).length,0);eq(adventureSourceRefs(f).join(','),[j,h].join(','));},'pure'],
+ ['Unverified speed or anatomy on a previously imported Actor now requires review',()=>{for(const k of ['cometUnverifiedSpeed','cometUnverifiedAnatomy']){const actor={type:'npc',flags:{crichtonis:{[k]:true}}};ok(requiresProfileReview(actor));ok(npcProfileIssue(actor));}ok(!requiresProfileReview({flags:{crichtonis:{cometUnverifiedSpeed:false}}}));},'pure'],
+ ['Four installed ability family journals include narrative context and direct core sources',async()=>{const pack=game.packs.get('crichtonis.crichtonis-core-play-reference'),docs=await pack.getDocuments();for(const n of ['Psy powers','Mutations and mutation chains','Augmentations','Toiler affinities']){const d=docs.find(x=>x.name===n),t=Array.from(d.pages)[0].text.content;ok(t.includes('In the New World'));const refs=[...t.matchAll(/@UUID\[(Compendium\.crichtonis\.crichtonis-core-v3-reference\.JournalEntry\.[^\]]+)\]/g)];eq(refs.length,2,n);for(const r of refs)ok(await fromUuid(r[1]));}},'read']
+]);

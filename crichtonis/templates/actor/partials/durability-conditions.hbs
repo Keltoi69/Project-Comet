@@ -1,0 +1,33 @@
+<section class="cric-panel cric-durability-panel">
+  <div class="cric-row-between">
+    <h2>{{durabilityProfile.title}}</h2>
+    <small>{{durabilityProfile.componentLabel}}</small>
+  </div>
+  <div class="cric-grid cric-grid-3 cric-durability-grid">
+    {{#each durabilityRows as |row|}}
+      <label class="cric-label-box cric-durability-box">
+        <span>{{row.label}}</span>
+        <div class="cric-row-actions">
+          <input type="number" name="system.limbs.{{row.key}}.hp" value="{{row.hp}}" min="0" {{#unless isGM}}readonly{{/unless}} />
+          <span>/</span>
+          <input type="number" name="system.limbs.{{row.key}}.max" value="{{row.max}}" min="0" {{#unless isGM}}readonly{{/unless}} />
+        </div>
+        <label class="cric-inline-check"><input type="checkbox" name="system.limbs.{{row.key}}.wounded" {{checked row.wounded}} /> Wounded / impaired</label>
+      </label>
+    {{/each}}
+  </div>
+  <div class="cric-grid cric-grid-2">
+    <div>
+      <div class="cric-row-between"><h3>Conditions</h3><div><select name="cric-status-select">{{#each statusOptions as |status|}}<option value="{{status.id}}">{{status.name}}</option>{{/each}}</select><button type="button" class="cric-assign-status">Apply</button></div></div>
+      {{#if activeStatuses.length}}
+        <div class="cric-status-list">{{#each activeStatuses as |status|}}<button type="button" class="cric-status-chip cric-toggle-status" data-status-id="{{status.id}}"><img src="{{status.img}}" alt="{{status.name}}" /> <span>{{status.name}}</span></button>{{/each}}</div>
+      {{else}}<p>No active conditions.</p>{{/if}}
+    </div>
+    <div>
+      <div class="cric-row-between"><h3>Condition Clocks</h3><button type="button" class="cric-advance-condition-clocks">Advance Clocks</button></div>
+      {{#if conditionClocks.length}}
+        {{#each conditionClocks as |clock|}}<div class="cric-ledger-line"><strong>{{clock.name}}</strong><span>{{clock.current}} / {{clock.max}}</span><span>{{clock.limb}}</span><small>{{clock.nextEffect}}</small><button type="button" class="cric-resolve-condition-clock" data-clock-id="{{clock.id}}">Resolve</button></div>{{/each}}
+      {{else}}<p>No condition clocks running.</p>{{/if}}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,457 @@
+{
+  "authorSupplied": true,
+  "sourceArchive": "religion images.zip",
+  "conversion": "WebP, full frame, max 1800px, quality 85, orientation normalized; original source archive untouched",
+  "images": [
+    {
+      "subject": "a-n-t-s",
+      "suppliedFilename": "religion images/electronic gods/A.N.T.S..jpeg",
+      "sourceSha256": "cb638488a1708f819e3e222b9520438de707f36f3710a787690833696a281ff2",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/a-n-t-s.webp",
+      "assetSha256": "f1e1084b72c8d6ab562a003b98c33f55c8cc0ca20791f2b51bd1a1d0ba48d207",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "anuriel",
+      "suppliedFilename": "religion images/Deities/Anuriel.jpeg",
+      "sourceSha256": "dc0cf6686550c680a96f0dc7db8010ad3be90c94e9f6ffde54d0040120f34276",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/anuriel.webp",
+      "assetSha256": "1e2e87a17f2cf3cd3d10cefaa4b20f9a318ec6252ca2f6e6d9f72774199a2a59",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "b-r-a-i-n",
+      "suppliedFilename": "religion images/electronic gods/B.R.A.I.N..jpeg",
+      "sourceSha256": "8647034a09b0ae58254cd083eb8125c8f8f94d0d1e3faf156129a2fd0f5bdd6c",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/b-r-a-i-n.webp",
+      "assetSha256": "428bcafcb2d6a76a396283213fb33bbbf5b323b8c022b768ec82e248f3708e9b",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "caelum",
+      "suppliedFilename": "religion images/Deities/Caelum.jpeg",
+      "sourceSha256": "22d8326d970198c5d0f3ce32f3153f2194d25e5fb9f6a13c9b5dfc41c34c8348",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/caelum.webp",
+      "assetSha256": "75c527cc900f1330bdd462764c14ac27bd201f2082245a72924801fd4071dadc",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "g-o-l-d",
+      "suppliedFilename": "religion images/electronic gods/G.O.L.D..jpeg",
+      "sourceSha256": "79785cdb7b82260b7b957e27961993ea420d2973631db5488f8e3721bf55697a",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/g-o-l-d.webp",
+      "assetSha256": "9566f591553e61a18b675edaae97c46ac50013085cc1c2e9664ee70c5cc7252f",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "iridessa",
+      "suppliedFilename": "religion images/Deities/Iridessa.jpeg",
+      "sourceSha256": "00fd2ab6fec670d36c59673ad309d60ca0965530dfebb99c04a6af1020ab2fdb",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/iridessa.webp",
+      "assetSha256": "eb13707625788d8d47bfbc95a392bab5f02777124a42b93355ff71f55afdcbb2",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "l-a-m-a",
+      "suppliedFilename": "religion images/electronic gods/L.A.M.A..jpeg",
+      "sourceSha256": "af194093075117a7d78e6cc3ba57ee8b23685cd64cec646c46de3528ffc2874c",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/l-a-m-a.webp",
+      "assetSha256": "e32583a0dda209886d9310f2107ba77aa4e4fed15cb70690e2aa8c190f2e459c",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "lumina",
+      "suppliedFilename": "religion images/Deities/Lumina.jpeg",
+      "sourceSha256": "9395720e04f265620082b138098f54c75db6c1cc9481b033d5a76e69254bc845",
+      "sourceDimensions": [
+        1658,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/lumina.webp",
+      "assetSha256": "8b370ef45da1320bdc578f92c45e5da1e83de5fa92d7c911069221816ad7226c",
+      "assetDimensions": [
+        1196,
+        1800
+      ]
+    },
+    {
+      "subject": "m-i-n-e",
+      "suppliedFilename": "religion images/electronic gods/M.I.N.E..jpeg",
+      "sourceSha256": "5b057e6959d1a8520afc385e4b07d1af61beb9c72c8dec62d327f1ac4ca721d0",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/m-i-n-e.webp",
+      "assetSha256": "f792a108539077350f2b6783bb98ff7371439e943bb89c06bc59eb9e1541555a",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "malus",
+      "suppliedFilename": "religion images/Deities/Malus.jpeg",
+      "sourceSha256": "b887ce80277514d58fbceae39fca88b00cac5440fe4f2a083f5e079cfe224cff",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/malus.webp",
+      "assetSha256": "381142e99970e4051c6b837ec3b95fd2e39302245db85e08fe97dd2ce8b45c22",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "mokshika",
+      "suppliedFilename": "religion images/Deities/Mokshilka.jpeg",
+      "sourceSha256": "96d1b73f0f5857b3989f4ea156ed03f5049c83d06ca2f89641ed5b3ef2fd5b46",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/mokshika.webp",
+      "assetSha256": "cec67ecc7357b3af01989cdb3e3c75935d446aa9b0393918f6631953229f9f6f",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "n-a-u-t-i",
+      "suppliedFilename": "religion images/electronic gods/N.A.U.T.I..jpeg",
+      "sourceSha256": "c4b0953d91fb1190d9d18236fcc3820a65d65366c0a2b532b908b2170788cb49",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/n-a-u-t-i.webp",
+      "assetSha256": "b37097c32113efa52500de146c0c385c99df84ca7d50e31fd1e59bc69032b4cb",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "n-o-s",
+      "suppliedFilename": "religion images/electronic gods/N.O.S..jpeg",
+      "sourceSha256": "d35670245517e7e1e72088ab1b2ef0e2c41e1cd21e5a5d70f7a5859f8a2c271e",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/n-o-s.webp",
+      "assetSha256": "7fd4edae67cc67b78179203cce50be5f7fc4140afba7e161beb82f1fe6a2bb23",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "n-u-r-s-e",
+      "suppliedFilename": "religion images/electronic gods/N.U.R.S.E.jpeg",
+      "sourceSha256": "1edfa173dbb131547d993051711f548e35cbf8048d918d01f386a2d7153e7788",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/n-u-r-s-e.webp",
+      "assetSha256": "8b206b8399a1d11d0ceac6181f20b37fea06158ab9fc752a2b7a2090b47a69a1",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "nariel",
+      "suppliedFilename": "religion images/Deities/Nariel.jpeg",
+      "sourceSha256": "cc00bfcd7c9805e282c1187099b856e3079649c4fc99fdf2537340a96232c11a",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/nariel.webp",
+      "assetSha256": "72ffa236b086fd14589348e6e4c305dd0222198cff25b63b66a7166cb31566b7",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "o-t-t-o",
+      "suppliedFilename": "religion images/electronic gods/O.T.T.O..jpeg",
+      "sourceSha256": "13d4dde56f9edbc7aaeabd91b53aaf61c2a90425e969bc3dc19abbafd9559ed7",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/o-t-t-o.webp",
+      "assetSha256": "d027cd9ce92512b524f2fb3fd44007db25539cc3a61ded86d582347a524238f7",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "p-r-e-p",
+      "suppliedFilename": "religion images/electronic gods/P.R.E.P..jpeg",
+      "sourceSha256": "d800dbb7b2be2a6016f8c18f4cfc5f21283c8a5f106777a33552389bbad622a2",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/p-r-e-p.webp",
+      "assetSha256": "c5a33b93627fb4538b346b4d19a3f8039aaef7ae0e65cb2b33fa90a523a2d7c5",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "pantheon-icons",
+      "suppliedFilename": "religion images/Deities/Pantheon Icons.jpeg",
+      "sourceSha256": "0d8e7438306745c0ac1c7ca558e43ea2b1ac2c644896855b2711fd2cf3037bb5",
+      "sourceDimensions": [
+        2688,
+        1512
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/pantheon-icons.webp",
+      "assetSha256": "371d65dde92d9caeacb4550618de3ccc5281d8c63f21c5b43e3887a2107b3a74",
+      "assetDimensions": [
+        1800,
+        1012
+      ]
+    },
+    {
+      "subject": "the-great-truth",
+      "suppliedFilename": "religion images/Deities/Pantheon.jpeg",
+      "sourceSha256": "be076525082412b9503037185e7fe2f8b175fac74ca17be4e0f385ce400573ce",
+      "sourceDimensions": [
+        2688,
+        1512
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/the-great-truth.webp",
+      "assetSha256": "4e59bb778cf08d7881bc2819036dd05728255e459d0d516853ac3287781eddcc",
+      "assetDimensions": [
+        1800,
+        1012
+      ]
+    },
+    {
+      "subject": "s-e-l-l",
+      "suppliedFilename": "religion images/electronic gods/S.E.L.L..jpeg",
+      "sourceSha256": "3695af9949727e54de6574e77131a9648f5d035902a787fc80573991a15fe002",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/s-e-l-l.webp",
+      "assetSha256": "2705d73d2c329cd18d55f9982c1d7da251c690adf090b042250d2bd1a90ef71b",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "s-t-o-c-k",
+      "suppliedFilename": "religion images/electronic gods/S.T.O.C.K..jpeg",
+      "sourceSha256": "4e9a1303c6d58df7a58202f36a9e187c07dd43af85af8aca1cd58d73d5b09428",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/s-t-o-c-k.webp",
+      "assetSha256": "f15da1595fdfad82d84de050b3aeb294c79c2db2f9861b05149a822364127b14",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "sylphrena",
+      "suppliedFilename": "religion images/Deities/Sylphrena.jpeg",
+      "sourceSha256": "d1ca9f22d37403ea01c9b7e4ec163d992be5808e01396aabfdbd004ad00eec16",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/sylphrena.webp",
+      "assetSha256": "04bc2947ea3198afc5a9be4002cd4d76013129aeccb483d8e6ab40ceae2c0f2a",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "tenebris",
+      "suppliedFilename": "religion images/Deities/Tenebris.jpeg",
+      "sourceSha256": "b75112c6960c3b48636dd61249720a9ab6cbb76ca7d43fd9eb438c0c9cc56c5c",
+      "sourceDimensions": [
+        1658,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/tenebris.webp",
+      "assetSha256": "8f3119430406446c6cbf0ce7d22ce0f89b2a67453a3cccf0b6a72b7918c8c74a",
+      "assetDimensions": [
+        1196,
+        1800
+      ]
+    },
+    {
+      "subject": "valeria",
+      "suppliedFilename": "religion images/Deities/Valeria.jpeg",
+      "sourceSha256": "37dc517a149852ef9b42d24ad2e5e44666054ebad041b7fbb6ce1bd200b723eb",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/valeria.webp",
+      "assetSha256": "4d755111012d8f27f02648ad1215b4b2e80ef4959073d86231ab6168c0aa60ee",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "xenon",
+      "suppliedFilename": "religion images/Deities/Xenon.jpeg",
+      "sourceSha256": "d2d077fc6d4ec99564c462e9da7d30aab2a6aec6490fe94cc4db96113adfb672",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/xenon.webp",
+      "assetSha256": "c52f6a917e35d047e21666ca2e26e926982819cb8fd673093076b2d046ddeecc",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "ysadora",
+      "suppliedFilename": "religion images/Deities/Ysadora.jpeg",
+      "sourceSha256": "da5914e207b0044d554e89eac9ced28819ddf5fce28c98290d0838fc130e3aac",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/ysadora.webp",
+      "assetSha256": "916a2ba2e9d98d9f19399b01d0301caaff5be9b2f7469b723a8d9f6795fd6a5e",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "z-o-n-e",
+      "suppliedFilename": "religion images/electronic gods/Z.O.N.E..jpeg",
+      "sourceSha256": "6fba98fa1428ed6de1fe35e6ac76e6d4f7318a0d9d1c83e07f7c6f942d50301c",
+      "sourceDimensions": [
+        1728,
+        2304
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/z-o-n-e.webp",
+      "assetSha256": "4900580c90a265b500a7c942c42dff53249e56c2c08095dc5248b274642828cb",
+      "assetDimensions": [
+        1350,
+        1800
+      ]
+    },
+    {
+      "subject": "zephyrus",
+      "suppliedFilename": "religion images/Deities/Zephyrus.jpeg",
+      "sourceSha256": "326c16a176175fe6bcb17bb0cc24cd8ff8a6d55d06738955ae6110e2db0d7faa",
+      "sourceDimensions": [
+        1664,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/zephyrus.webp",
+      "assetSha256": "3ded8d76396e8b71541bf1d13994c8c34a501961468b4de1976d62ee167a792c",
+      "assetDimensions": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "subject": "kael",
+      "suppliedFilename": "religion images/Deities/kael.jpeg",
+      "sourceSha256": "7dd0561d4f064a6bc2b1aa17e46d874d82b119ffed47a4f5d07408721c4819da",
+      "sourceDimensions": [
+        1658,
+        2496
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/kael.webp",
+      "assetSha256": "c8ca03346fb57fa722bbed8aeb0b9a54c2d340039063b2262b7c4ca5556c0d3f",
+      "assetDimensions": [
+        1196,
+        1800
+      ]
+    },
+    {
+      "subject": "the-cooperative",
+      "suppliedFilename": "religion images/electronic gods/the cooperative.jpeg",
+      "sourceSha256": "b35fcba01f05548f330f67f194f5b9dce0e3225b19d8d4e755e6665f7b87577c",
+      "sourceDimensions": [
+        2688,
+        1512
+      ],
+      "asset": "systems/crichtonis/assets/journal-art/the-cooperative.webp",
+      "assetSha256": "c326808f9696005731279a55b07192597ea5c85c0e5eccaab4aacb8120541472",
+      "assetDimensions": [
+        1800,
+        1012
+      ]
+    }
+  ]
+}

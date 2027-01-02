@@ -1,0 +1,7 @@
+<section class="crichtonis-wm-tool-list scrollable flexcol" aria-label="WasteMaster Tools">
+  <h2>WasteMaster Tools</h2>
+  <p class="hint">Container placement and Item drops are in the scene Tiles and Map Notes controls.</p>
+  {{#each tools}}
+  <button type="button" data-action="launchTool" data-tool="{{name}}"><i class="{{icon}}" aria-hidden="true"></i><span>{{title}}{{#if hint}}<small class="comet-wm-tool-hint">{{hint}}</small>{{/if}}</span></button>
+  {{/each}}
+</section>

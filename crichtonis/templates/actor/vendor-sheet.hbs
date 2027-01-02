@@ -1,0 +1,51 @@
+<form class="{{cssClass}} cric-sheet-form cric-vendor-sheet cric-sheet-right-tabs" autocomplete="off" style="{{backgroundStyle}}">
+  <div class="cric-sheet-shell cric-sheet-shell--finalized">
+    <section class="sheet-body cric-sheet__body flexcol">
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="character-sheet" {{#unless (eq activeTab "character-sheet")}}hidden{{/unless}}>
+        <section class="cric-panel cric-core-hero-panel">
+          <div class="cric-paper-identity cric-paper-identity-large">
+            <div class="cric-portrait-wrap"><img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" /></div>
+            <div class="cric-identity-fields">
+              <h1><input name="name" type="text" value="{{actor.name}}" placeholder="Vendor name" /></h1>
+              <div class="cric-grid cric-grid-3">
+                <label class="cric-label-box">Vendor Type <select name="system.vendor.vendorType">{{#each vendorTypes as |type|}}<option value="{{type.id}}" {{#if (eq ../system.vendor.vendorType type.id)}}selected{{/if}}>{{type.label}}</option>{{/each}}</select></label>
+                <label class="cric-label-box">Faction <input type="text" name="system.faction" value="{{system.faction}}" /></label>
+                <label class="cric-label-box">Settlement UUID <input type="text" name="system.vendor.settlementJournalUuid" value="{{system.vendor.settlementJournalUuid}}" /></label>
+                <label class="cric-label-box">Buy Modifier <input type="number" step="0.05" name="system.vendor.buyModifier" value="{{system.vendor.buyModifier}}" /></label>
+                <label class="cric-label-box">Sell Modifier <input type="number" step="0.05" name="system.vendor.sellModifier" value="{{system.vendor.sellModifier}}" /></label>
+                <label class="cric-label-box">Stock Refresh <input type="text" name="system.vendor.stockRefresh" value="{{system.vendor.stockRefresh}}" /></label>
+              </div>
+              <div class="cric-row-actions"><button type="button" class="comet-vendor-publish">Publish selected stock</button><button type="button" class="cric-link-vendor-settlement">Sync Settlement Link</button><button type="button" class="cric-reset-combat-state">Clear Security State</button></div>
+            </div>
+          </div>
+        </section>
+        <section class="cric-panel"><h2>Reputation / Trade Posture</h2><button type="button" class="comet-gear-catalog">Gear Box catalog (optional)</button><textarea name="system.vendor.factionReputationNotes" rows="5">{{system.vendor.factionReputationNotes}}</textarea></section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="inventory" {{#unless (eq activeTab "inventory")}}hidden{{/unless}}>
+        <section class="cric-panel cric-inventory-clear-drop">
+          <div class="cric-row-between"><h2>Stock Inventory</h2><div><button type="button" class="cric-item-create" data-type="gear">Gear</button><button type="button" class="cric-item-create" data-type="consumable">Consumable</button><button type="button" class="cric-item-create" data-type="material">Material</button><button type="button" class="cric-item-create" data-type="tool">Tool</button><button type="button" class="cric-item-create" data-type="weapon">Weapon</button></div></div>
+          {{#each vendorInventoryRows as |row|}}<div class="cric-inventory-row cric-inventory-draggable" data-item-id="{{row.id}}"><input type="text" class="cric-item-name-field" data-item-id="{{row.id}}" value="{{row.name}}" /><span>{{row.type}}</span><span>{{row.valueTC}} TC</span><span>{{join row.scarcityTags ', '}}</span><button type="button" class="item-edit" data-item-id="{{row.id}}">Open</button><button type="button" class="cric-item-delete" data-item-id="{{row.id}}">Delete</button></div>{{else}}<p>No vendor stock yet.</p>{{/each}}
+        </section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="vendor" {{#unless (eq activeTab "vendor")}}hidden{{/unless}}>
+        {{> "systems/crichtonis/templates/actor/partials/vendor-stock-services.hbs"}}
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="gear-body" {{#unless (eq activeTab "gear-body")}}hidden{{/unless}}>
+        {{> "systems/crichtonis/templates/actor/partials/durability-conditions.hbs"}}
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="combat" {{#unless (eq activeTab "combat")}}hidden{{/unless}}>
+        <section class="cric-panel"><h2>Security / Actions</h2>{{#each combatItems as |item|}}<div class="cric-combat-row"><a class="item-edit" data-item-id="{{item.id}}">{{item.name}}</a><span>{{item.type}}</span><button type="button" class="cric-activate-owned-item" data-item-id="{{item.id}}">Use/Flip</button></div>{{else}}<p>No vendor security actions.</p>{{/each}}</section>
+      </div>
+
+      <div class="tab cric-tab-scroll cric-sheet__page flexcol" data-group="primary" data-tab="notes" {{#unless (eq activeTab "notes")}}hidden{{/unless}}>
+        <section class="cric-panel"><h2>Notes</h2><textarea class="cric-notes-textarea" name="system.notes">{{system.notes}}</textarea><h3>WM Notes</h3>{{#if isGM}}<button type="button" class="comet-private-notes">Open private WM notes / migrate legacy notes</button><button type="button" class="comet-structured-record">Create linked campaign record</button>{{/if}}</section>
+      </div>
+      {{> "systems/crichtonis/templates/actor/partials/comet-dashboard.hbs"}}
+    </section>
+    <nav class="sheet-tabs tabs cric-sheet-tabs" data-group="primary">{{#each sheetTabs as |tab|}}<a class="item" data-tab="{{tab.id}}"><span>{{tab.label}}</span></a>{{/each}}</nav>
+  </div>
+</form>

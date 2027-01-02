@@ -1,0 +1,40 @@
+<form class="cric-sheet cric-settlement-sheet" autocomplete="off">
+  <nav class="sheet-tabs tabs cric-sheet-tabs" data-group="primary">
+    <a class="item active" data-tab="overview">Overview</a>
+    <a class="item" data-tab="trade">Trade</a>
+    <a class="item" data-tab="vendors">Vendors</a>
+    <a class="item" data-tab="factions">Factions / Law</a>
+    <a class="item" data-tab="notes">Notes</a>
+  </nav>
+  <section class="sheet-body cric-tab-scroll">
+    <section class="tab cric-panel active" data-group="primary" data-tab="overview">
+      <h2>Settlement Profile</h2>
+      <label>Settlement Language <input name="flags.crichtonis.settlement.settlementLanguage" value="{{settlement.settlementLanguage}}" /></label>
+      <label>Player-facing Overview<textarea name="flags.crichtonis.settlement.playerNotes">{{settlement.playerNotes}}</textarea></label>
+      <label>Linked Locations / Maps<textarea name="flags.crichtonis.settlement.linkedLocations">{{settlement.linkedLocations}}</textarea></label>
+    </section>
+    <section class="tab cric-panel" data-group="primary" data-tab="trade" hidden>
+      <h2>Trade, Scarcity, and Services</h2>
+      <label>Currencies Accepted <input name="flags.crichtonis.settlement.currenciesAccepted" value="{{join settlement.currenciesAccepted ', '}}" /></label>
+      <label>Trade Restrictions<textarea name="flags.crichtonis.settlement.tradeRestrictions">{{settlement.tradeRestrictions}}</textarea></label>
+      <label>Available Services<textarea name="flags.crichtonis.settlement.availableServices">{{settlement.availableServices}}</textarea></label>
+      <label>Barter / Scarcity Notes<textarea name="flags.crichtonis.settlement.barterNotes">{{settlement.barterNotes}}</textarea></label>
+    </section>
+    <section class="tab cric-panel" data-group="primary" data-tab="vendors" hidden>
+      <h2>Vendors</h2>
+      {{#each settlement.vendorList as |v|}}<div class="cric-inventory-row"><span>{{v.actorName}}</span><span>{{v.vendorType}}</span><span>{{join v.currenciesAccepted ', '}}</span><button type="button" data-open-vendor="{{v.actorUuid}}">Open</button></div>{{else}}<p>No vendors linked.</p>{{/each}}
+      <button type="button" class="cric-add-selected-vendor">Add Selected/Open NPC Vendor</button><button type="button" class="cric-reconcile-vendors">Reconcile / Repair Links</button>
+    </section>
+    <section class="tab cric-panel" data-group="primary" data-tab="factions" hidden>
+      <h2>Faction Control, Laws, and Security</h2>
+      <label>Faction Control<textarea name="flags.crichtonis.settlement.factionControl">{{settlement.factionControl}}</textarea></label>
+      <label>Security Notes<textarea name="flags.crichtonis.settlement.securityNotes">{{settlement.securityNotes}}</textarea></label>
+      <label>Law / Police / Market Rules<textarea name="flags.crichtonis.settlement.lawNotes">{{settlement.lawNotes}}</textarea></label>
+    </section>
+    <section class="tab cric-panel" data-group="primary" data-tab="notes" hidden>
+      <h2>WasteMaster Notes</h2>
+      <label>WM-only Notes<textarea name="flags.crichtonis.settlement.wmNotes">{{settlement.wmNotes}}</textarea></label>
+    </section>
+  </section>
+  <footer class="cric-sheet-footer"><button type="button" class="cric-save-settlement-sheet">Save Settlement</button></footer>
+</form>

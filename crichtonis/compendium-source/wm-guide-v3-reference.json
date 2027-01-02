@@ -1,0 +1,1552 @@
+[
+  {
+    "_id": "cb2719693013dd91",
+    "name": "001 — Front matter",
+    "sort": 1000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 1–3",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "3cfbdc6bc2db7c01",
+        "name": "001 — Front matter",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 1–3</em></p><p><strong>A </strong><strong>WasteMaster’s Guide to<br> </strong><strong>CRICHTONIS v3</strong></p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> A WasteMaster looking over a drowned map, coin in hand, with a salvage light burning below black water.</strong></p></td></tr></tbody></table></div><p><em>This book is for the WasteMaster. It assumes the Core Rulebook has taught the table how to make characters, flip coins, suffer consequences, and walk into places that should have stayed shut. This guide teaches what the world does back.</em><br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0d876133e042a68f",
+    "name": "002 — How to Use This Book",
+    "sort": 2000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 4–33",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "eb15e8e6ca0b53d0",
+        "name": "002 — How to Use This Book",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 4–33</em></p><h2>How to Use This Book</h2><p>The Core Rulebook teaches the table how Crichtonis works in the open. It gives players the pieces they need to make characters, understand their societies, carry gear, flip coins, take wounds, speak languages, use strange powers, and walk into trouble with some idea of what their bodies and tools can do. This guide is for the other side of the screen. It is for deciding what the trouble wanted before the characters arrived.</p><p>Use this book when you need to build pressure. A settlement needs water, but the cleanest source belongs to someone else. A ruin still has power, but it remembers a dead law. A faction offers help and quietly writes down who accepted it. A machine speaks kindly while doing something cruel because no one ever taught it that the war ended. Those are WasteMaster problems. The rules can tell you when to flip coins. This book helps you decide why the flip matters.</p><p>The guide is arranged as six chapters and an appendix. The chapters move from the WasteMaster’s job, to session building, to settlements and factions, to ruins and travel, to encounters and rules calls, then into rewards, faith, machines, and optional online support. You do not have to read it like a holy text. Read the first chapter before running your first session. Read the second when you need a night of play. Read the settlement, ruin, and encounter chapters when the party has found a place, a door, or an enemy you were not ready for. Use the appendix when you need a worksheet, handout, clock, or coin-flip table fast.</p><p>This guide is also meant to stand beside the full starter adventure module, Crichtonis: Lights in the Deep. The examples in these chapters use MacPhersons Refuge, Root-Hush Village, drowned ruins, salvage clocks, and the Sunken Children’s Victory Hall because those are concrete enough to teach from, but they are not meant to be the only way to run the game. Treat them like a worked salvage rig: take apart what it does, learn why it holds under pressure, then rebuild the same method around a desert caravan, a Greenbelt sickness, a Trade Towne bargain, a Cutburg surgery debt, or any other trouble your table finds.</p><p>The adventure module gives new WasteMasters a ready-made model. It shows how a patron becomes pressure, how rumors become routes, how a settlement responds to proof, how a ruin wakes in stages, and how a reward can return to shore carrying more trouble than value. This book explains the tools broadly. The module shows those tools already bolted together and leaking in the water. Use the module first if you want to learn by running. Use this guide when you want to understand how to build the next problem yourself.</p><p>This guide is meant to help aspiring WasteMasters understand how Crichtonis should feel real to players before it feels useful to their characters. A settlement is not a menu of services. It has grudges, debts, bad rope, and somebody who knows where the bodies go. A ruin is not a dungeon with a fresh coat of rust. It was built by people with beliefs, enemies, children, songs, paperwork, punishments, and machines that may still be following instructions. When a table or worksheet feels too clean, dirty it with a person who wants something.</p><p>Additionally, we have included a section that covers Foundry VTT. It appears in this guide as optional help for online play. Crichtonis is a tabletop RPG first. If your group meets around a table with paper, coins, pencils, and a few bad decisions, you have what you need. Foundry Virtual Tabletop is software that lets groups play tabletop games online with shared maps, character sheets, journals, compendiums, and automation. A Crichtonis system is available for groups who want to use Foundry when they cannot meet in person, or when they want the computer to carry some of the bookkeeping. Use it if it helps. Ignore it if it does not. It is a lantern, not the WasteMaster, nor should it ever serve to replace stories told amongst friends.</p><p>Above all, please take heed of this final warning to new WasteMasters: <strong>do not</strong> use this book to force one correct story. Use it to make the world answer. If the characters are clever, let that matter. If they are merciful, let that cost something and still matter. If they are cruel, let the cruelty travel farther than they intended. The WasteMaster does not need to beat the players in this world; instead, the WasteMaster needs to keep accounts.</p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Reading Label</strong></p></td><td><p><strong>Meaning</strong></p></td></tr><tr><td><p>Player-Safe</p></td><td><p>Material that can be read by players without spoiling hidden tools or secrets.</p></td></tr><tr><td><p>WasteMaster Eyes Only</p></td><td><p>Material that reveals motives, hidden truths, clocks, encounter logic, or consequences behind the screen.</p></td></tr><tr><td><p>Optional Foundry</p></td><td><p>Advice for online play with Foundry VTT. Ignore it if your table does not use Foundry.</p></td></tr><tr><td><p>Printout Ready</p></td><td><p>Worksheets or handouts that can be copied, printed, or rebuilt in a virtual tabletop journal.</p></td></tr></tbody></table></div><p> <br></p><h4>What the Starter Module Is Teaching Here</h4><p>Lights in the Deep uses simple encounter lessons on purpose. A dock conversation teaches that an NPC can be mocked and still be right. Gear preparation teaches that scarcity begins before danger. A descent teaches that bad visibility is an encounter even before anything attacks. The Victory Hall teaches that a room can be hostile through meaning, language, old machines, and player disgust. The return teaches that a completed job is not the same thing as a solved problem.</p><p>Use the same thinking when building your own scenes. Do not ask only what the characters fight. Ask what pressure they feel, what they can learn, what they might lose, and what the scene changes if they walk away. An encounter with no aftermath is usually just noise. If the party talks down a raider, the road should remember. If they break a machine, the ruin should answer. If they expose proof, someone should decide whether the truth is useful, dangerous, or for sale.</p><h4>Canon, Module Play, and Future Additions</h4><p>Treat Lights in the Deep as a canonical model for how this line of books uses MacPhersons Refuge, Root-Hush Village, drowned old-world ruins, the Laurience Ascendancy’s children’s propaganda, and the way salvage truth becomes settlement pressure. It does not have to happen in every campaign. It does not have to end the same way at every table. But the parts it establishes should remain useful for future books: MacPhersons is a salvage economy with ugly claim politics, Root-Hush watches the water with reasons outsiders dismiss too quickly, and the Sunken Children’s Victory Hall is evidence that the Before Times taught cruelty to children with bright paint and prizes.</p><p>Future additions should build from that, not contradict it without reason. A later adventure may reveal another Hall, another salvage claim, another Root-Hush warning, or another machine that mistakes obedience for care. That is good. Crichtonis should echo. Just do not make the module’s proof meaningless. If a table has already gone into the deeps and come back changed, the world should remember that someone proved the lights were real.</p><h4>Appendix: Worksheets, Handouts, Coin-Flip Tables, and Quick Tools</h4><p>The full Lights in the Deep module expands these appendix tools into ready-to-use play material. The worksheets here are broad enough to rebuild for other adventures, but the module gives new WMs a finished example: a contract, rumor sheet, map fragment, warning marks, proof inventory, clocks, and scene order. Use the finished module when you want a model. Use the blank tools when you are ready to make your own trouble.</p><p> </p><p> </p><h2><br></h2>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "89c3781206fb22ef",
+    "name": "003 — CHAPTER 1: WHAT A WASTEMASTER DOES",
+    "sort": 3000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 34–35",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "9a7387ab628abc05",
+        "name": "003 — CHAPTER 1: WHAT A WASTEMASTER DOES",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 34–35</em></p><h2>CHAPTER 1: WHAT A WASTEMASTER DOES</h2><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>A young delver at MacPhersons Refuge docks, bright-eyed and out of place, while old salvagers watch from under patched awnings.</em></p></td></tr></tbody></table></div>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "98253489cdf036ba",
+    "name": "004 — First-Dive Luck: Arrival",
+    "sort": 4000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 36–45",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "3c050c537a169b85",
+        "name": "004 — First-Dive Luck: Arrival",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 36–45</em></p><h3>First-Dive Luck: Arrival</h3><p>Maurice came to MacPhersons Refuge with a patched coat, a dry bag, and a hook knife he had cleaned too well. That was the first thing the older salvagers noticed. A clean blade meant a new hand, someone still proud of the tools before the work had taught him what salt, rust, and bad rope could do to a person’s confidence. He walked the docks with his shoulders back and his eyes on the water, trying to look like someone who had already earned his place among the crews.</p><p>The Refuge rose from the southeastern coast in a clutter of stilted walkways, patched fishing boats, salvage cranes, reed huts, drying lines, and scavenged sheet metal roofs. It smelled of fish oil, wet rope, old fuel, boiled kelp, sweat, and the strange sourness of things brought up from drowned buildings. The people there worked hard and watched harder. Farmers brought in crops from the safer inland ground, traders argued over weight and purity, and the salvage crews carried the look of men and women who had seen entire rooms beneath the sea and did not always like what they found.</p><p>Maurice had come because he believed the submerged ruins outside the Refuge still held fortunes. Everyone said that, but he believed it differently. He did not want to pull up copper wire and broken handles forever. He wanted sealed cases, working lights, strange old machines, Star Metal pieces, and maps to deeper places. He called himself a would-be Starlight Delver when the salvage factor asked his trade, and the woman behind the counter looked at him long enough to make him wish he had said less. “You ever work a true dive?” she asked, leaning over a ledger made from stitched scraps of water-stained paper.</p><p>“I have worked quarry water,” Maurice said. “And wells. I can hold my breath longer than most.” She responded with a slight scowl, “That is not the same thing,” she said. “No,” Maurice answered, forcing himself not to look away. “But I can learn quickly.” That made the men waiting behind him laugh. It was not loud at first. It was the soft laugh older workers use when they have already measured the price of a young fool and found him affordable. One of them, a narrow-shouldered man named Kellon, clapped Maurice on the back and bought him a cup of boiled reed coffee that tasted like mud and burnt rope. Kellon had silver in his beard, scars across both hands, and a calmness that made people listen even when he said very little. Maurice took that calm for wisdom, which was not entirely wrong and not entirely safe.</p><p>By evening, Kellon had shown him the rigging posts, the salvage baskets, the claim board, the pump lines, and the racks where old diving masks hung like dead faces. Every hook on the claim board meant some crew had risked the water and returned with enough to make an argument. Some claims were marked in clean chalk. Others had been scratched over, disputed, bought, or left unfinished after a crew failed to return.</p><p>Kellon pointed beyond the outer pilings toward the dark water. Far out, the tops of ruined towers broke the waves in uneven shapes. At low tide, more of the drowned city showed itself, but never enough to make it honest. “That is where fortune went,” Kellon told him. “Down there, under all that black water.”</p><p>Maurice stared toward the ruins and felt his fear turn into hunger. He imagined himself coming back with something no one could deny, something that would make the dock quiet when he stepped onto it. He imagined the salvage factor rewriting her opinion of him. He imagined Kellon nodding with respect instead of amusement. He did not imagine the water closing over him with no line to the surface. He did not imagine the taste of corrupted food, or a dry room where breathing became harder than drowning. He did not imagine that the name First-Dive Luck would one day be said as a joke, a warning, and a curse.</p><p>That night, he slept beneath a patched tarp near Kellon’s crew. The rain clicked against the scrapped metal roof above him, and the tide moved below the docks with a sound like something turning in its sleep. Maurice smiled in the dark, still believing he had found the start of his fortune. The old hands heard him shift and settle. None of them corrected him. Young men had to buy their lessons somehow, and the Refuge did not give refunds.</p><h2><br></h2>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "233155b61e507a21",
+    "name": "005 — What a WasteMaster Does",
+    "sort": 5000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 46–53",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "f92a31602fec512c",
+        "name": "005 — What a WasteMaster Does",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 46–53</em></p><h3>What a WasteMaster Does</h3><p>The WasteMaster does not control the story. The WasteMaster controls the pressures placed on player characters in the story. That pressure can look like hunger, debt, water, a sealed door, a lying priest, a kind robot obeying a cruel law, or a settlement that cannot afford to be honest. The players decide what they do. The WasteMaster decides what the world wanted before they arrived and what it does after they leave.</p><p>This means the WasteMaster has several jobs at once. As a referee, you call for coin flips when uncertainty matters and let simple actions happen when the characters have time, tools, and no meaningful pressure. As the voice of the wastes, you give the world a mouth through rumor, old signage, machine orders, family stories, songs, and lies. As keeper of consequences, you remember who was fed, robbed, saved, humiliated, ignored, or left breathing. As curator of secrets, you decide what is true, what is propaganda, and what no living person fully understands. As a pressure engine, you keep the world moving even when the players stop to argue about rope.</p><p>Do not explain everything in neutral encyclopedia language. Crichtonis is not a clean exhibit behind glass. If a settlement is worried, show prices rising, guards asking more questions, children being called indoors early, and a trader pretending not to count how much water a stranger drinks. If a ruin is waking, let the doors shift, the speakers hum, and the floor lights turn on in the wrong order. The world should feel like it has habits before it has rules.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>For WasteMaster Eyes Only<br><br></strong><strong>  &#9;</strong>The first promise of Crichtonis is not that the players will ever truly win. It is not that the world will be fair to their characters. It is hoped that the real promise here is that the world the players interact with will answer them with brutal honesty. Hide the world&#x27;s secrets, yes. Let your non-player characters be wrong and hold prejudices and misconceptions. Let old records contradict each other or be biased by propaganda modern people lack context for. But remember, when the characters push the world, which they inevitably will, then the world should push back in a way that makes sense in context.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "63f61ca0ba42bec6",
+    "name": "006 — The WasteMaster’s Many Jobs",
+    "sort": 6000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 54–56",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "0570d984ac174c73",
+        "name": "006 — The WasteMaster’s Many Jobs",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 54–56</em></p><h3>The WasteMaster’s Many Jobs</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Job</strong></p></td><td><p><strong>What It Means in Crichtonis</strong></p></td><td><p><strong>Bad Habit to Avoid</strong></p></td></tr><tr><td><p>Referee</p></td><td><p>Call for checks when uncertainty matters, and let simple things happen when they should.</p></td><td><p>Making or allowing players to flip coins for every door, meal, knot, or conversation.</p></td></tr><tr><td><p>Voice of the Wastes</p></td><td><p>Give the world a mouth: rumor, old signage, machine orders, family stories, songs, lies.</p></td><td><p>Explaining everything in neutral encyclopedia language.</p></td></tr><tr><td><p>Keeper of Consequences</p></td><td><p>Track who was fed, robbed, saved, humiliated, ignored, or left breathing.</p></td><td><p>Treating sessions like sealed rooms with no aftermath.</p></td></tr><tr><td><p>Curator of Secrets</p></td><td><p>Decide what is true, what is propaganda, and what no one alive fully understands.</p></td><td><p>Turning every mystery into a lecture too early.</p></td></tr><tr><td><p>Pressure Engine</p></td><td><p>Keep clocks moving: water fails, factions act, infection worsens, ruins wake.</p></td><td><p>Waiting for players to do something before the world does anything.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e5508602e264cb82",
+    "name": "007 — How to Run A Session Zero in Crichtonis",
+    "sort": 7000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 57–65",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "c63cdeae44d16b29",
+        "name": "007 — How to Run A Session Zero in Crichtonis",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 57–65</em></p><h3>How to Run A Session Zero in Crichtonis</h3><p>Before the first real scene, ask what kind of teeth the group wants the world to show. This is not a corporate form meant to turn Crichtonis into something safe for every taste. It is how you avoid spending hours preparing a drowning horror game for players who thought they were signing up for a caravan trade adventure. The table should know whether the campaign is about survival, settlement defense, salvage, faith, road war, pirate work, ecological crisis, horror, or a bad mixture of several of those things.</p><p>Talk about survival pressure before it becomes an argument. Food, water, medicine, ammunition, air, and rest can be background color or constant pressure. Both approaches can work, but the table needs to know which one it is playing. A leaking canteen is a good problem when everyone agreed thirst matters. It is an irritation when half the table thinks supplies were just color for their character sheets.</p><p>Talk about body change and hard material before using it hard. Mutations, surgery, parasites, drowning, disease, Star Metal exposure, fascist propaganda, racist caricatures, and abandonment all belong in the wastes when they carry weight, but they need trust. Keep the world harsh without making players regret trusting you. Also, decide whether Foundry VTT will be used. If the group plays online, Foundry can hold sheets, maps, journals, language tools, and automation. If not, ignore it. Coins still work fine.</p><p>Finally, decide what binds the party. Debt, a shared settlement, an old job, blood oaths, a salvage claim, fear of the same enemy, or one person they all owe can do more work than any tavern meeting. Characters do not need to like each other at first, but they need a reason not to walk in six directions the first time trouble shows its teeth.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Question</strong></p></td><td><p><strong>Why It Matters</strong></p></td></tr><tr><td><p>What kind of Crichtonis story are we telling?</p></td><td><p>Survival, settlement defense, salvage, faith, road war, pirate work, ecological crisis, horror, or a bad mixture of all of it.</p></td></tr><tr><td><p>How harsh should survival pressure be?</p></td><td><p>Food, water, medicine, ammunition, air, and rest can be background color or constant pressure. Decide before someone gets angry about a leaking canteen.</p></td></tr><tr><td><p>How ugly can body change get?</p></td><td><p>Mutations, surgery, parasites, drowning, disease, Star Metal exposure, and limb damage need trust. Keep the world harsh without making players regret trusting you.</p></td></tr><tr><td><p>Are we using Foundry VTT?</p></td><td><p>If the group plays online, Foundry can hold sheets, maps, journals, language tools, and automation. If not, ignore it. Coins still work fine, we promise.</p></td></tr><tr><td><p>What binds the party?</p></td><td><p>Debt, shared settlement, old job, blood oaths, fear, salvage claim, or one person they all owe or dislike.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "df5ab4e857ee1dda",
+    "name": "008 — Campaign Dials",
+    "sort": 8000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 66–72",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "6edf6cf897f48fb0",
+        "name": "008 — Campaign Dials",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 66–72</em></p><h3>Campaign Dials</h3><p><strong><br></strong>         &#9;Campaign dials do not change what Crichtonis is. They decide which teeth the world shows first. Set them before the first session, then adjust carefully after the table has learned what kind of pain it enjoys surviving.</p><p>Scarcity is the first dial most tables feel. At a low setting, supplies matter during travel and crisis, but the game does not count every mouthful. At a high setting, food, water, medicine, ammunition, and air are constant pressures. A high-scarcity campaign makes every bargain sharper because every bag carried for profit is a bag not carrying water.</p><p>Lethality decides how fast bad choices become funerals. At a lower setting, wounds complicate scenes and force hard decisions but rarely erase characters without warning. At a higher setting, bad combat choices can maim or kill quickly. Use the high setting only if the table wants combat to feel like a place where pride can get limbs removed.</p><p>Weirdness decides how often the old world bends the rules of ordinary living. At a lower setting, relics and magic appear as rare trouble. At a higher setting, every ruin bends language, body, memory, or time. Faith can also be quiet or loud. Religion may be culture, argument, and local law, or it may drive whole campaigns through gods, cults, heresies, relic doctrine, and false miracles.</p><p>Technology changes the shape of power. At a lower setting, old machines are tools and hazards. At a higher setting, AI law, surveillance, dead protocols, and machine obedience shape society. Moral pressure works the same way. At a lower setting, most problems have one decent path if the party looks hard enough. At a higher setting, every solution costs someone, somewhere.</p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6e14d12887a4ed1a",
+    "name": "009 — Hard Material Without Cheapness",
+    "sort": 9000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 73–84",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "e61fc67d895f2a6b",
+        "name": "009 — Hard Material Without Cheapness",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 73–84</em></p><h3>Hard Material Without Cheapness</h3><p><strong><br></strong>         &#9;Hard material belongs in Crichtonis only when it carries weight. If a ruin shows hateful propaganda, it should tell the table something about the people who built it and the people still harmed by what survived. If a scene uses mutation, surgery, drowning, or abandonment, it should give players warning signs, choices, and consequences. Cruelty without context is not grit. It is noise.</p><p>Fascist propaganda should appear as evidence of a society teaching hate as a civic duty, not as a funny aesthetic or harmless old poster. Racist caricatures should show dehumanization and indoctrination, not become jokes that the table is asked to enjoy uncritically. Forced mutation or surgery should be treated as a violation, survival pressure, body horror, or consequence, not a surprise punishment for curiosity. Drowning and abandonment should be specific fears with warning signs and choices, not cheap ways to remove agency. Slavery and exploitation should have victims, profiteers, and consequences, not exist as background color.</p><p>A quick check-in does not ruin tension. It tells the table that the WasteMaster knows the difference between showing cruelty and being careless with it. You can keep the world ugly without making the table unsafe.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Dial</strong></p></td><td><p><strong>Low Setting</strong></p></td><td><p><strong>High Setting</strong></p></td></tr><tr><td><p><strong>Scarcity</strong></p></td><td><p>Supplies matter during travel and a crisis.</p></td><td><p>Food, water, medicine, ammo, and air are constant pressures.</p></td></tr><tr><td><p><strong>Lethality</strong></p></td><td><p>Wounds complicate scenes but rarely erase characters without warning.</p></td><td><p>Bad combat choices can maim or kill quickly.</p></td></tr><tr><td><p><strong>Weirdness</strong></p></td><td><p>Relics and magic appear as rare trouble.</p></td><td><p>Every ruin bends language, body, memory, or time.</p></td></tr><tr><td><p><strong>Faith</strong></p></td><td><p>Religion is culture and conflict.</p></td><td><p>Gods, cults, heresies, relic doctrine, and false miracles drive play.</p></td></tr><tr><td><p><strong>Technology</strong></p></td><td><p>Old machines are tools and hazards.</p></td><td><p>AI law, surveillance, dead protocols, and machine obedience shape society.</p></td></tr><tr><td><p><strong>Moral Pressure</strong></p></td><td><p>Most problems have one decent path if the party looks hard enough.</p></td><td><p>Every solution costs someone, somewhere.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Tone Safety Without Tone Loss<br></strong><strong>     </strong>Do not remove the teeth from Crichtonis. Just make sure the table agrees to be bitten by that kind of thing. Fascist propaganda, racial hatred, forced surgery, drowning, mutation horror, and abandonment can all belong in this world, but the WM must handle them as horror, pressure, and consequence, not as cute decorations or one-off jump scares.</p></td></tr></tbody></table></div><p><br></p><p> CHAPTER 2: BUILDING SESSIONS AND CAMPAIGNS</p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>A salvage crew teaching a young delver knots, tanks, and lies on a rain-slick dock.</em></p></td></tr></tbody></table></div><p><br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d98946d4393785ff",
+    "name": "010 — First-Dive Luck II: The Lesson",
+    "sort": 10000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 85–92",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "d7374280858a6a06",
+        "name": "010 — First-Dive Luck II: The Lesson",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 85–92</em></p><h3>First-Dive Luck II: The Lesson</h3><p>The first weeks taught Maurice enough to make him useful, which was not the same thing as teaching him enough to keep him alive. Kellon’s crew showed him how to oil a mask seal, how to test a line by pulling twice, how to coil rope so it did not twist into a knot when panic pulled on it, and how to move through flooded windows without tearing his coat on broken glass. They taught him the signs for up, stuck, air, cut, body, and do not touch that unless you want to glow. What they did not teach him was which gauges sometimes froze after cold water hit them. They did not teach him how a crew could mark a bad route on a map and keep the better one in memory. They did not teach him that a line could be tied to fail cleanly under the right strain. Those were not the sort of lessons given to a new diver until someone knew whether he would become family, competition, or more ballast.</p><p>Maurice learned the shallow ruins first. He brought up brass trim, cracked ceramic plates, swollen children’s blocks, old wire, rusted tools, and sealed jars of paste that smelled wrong even before they were opened. Once, he even found a cracked display panel that flickered blue when the salvage factor struck it with her palm. She paid him three TC for it and sold it for twenty before the week was out to some caravaner passing through town. Maurice complained, and she told him knowledge had value too, especially when someone else had it.</p><p>Kellon’s crew took him in after that, though not fully. They gave him work, a place near the fire, and enough teasing to make him feel included without letting him forget he was not. Henrick, the thick-armed diver who laughed through his nose, called him Bright Knife after seeing the clean blade on his belt. The name stuck for a few days and then became Luck, because Kellon said every first diver needed some, and Maurice seemed determined to spend his early.</p><p>One rainy night, Kellon spread a stained map over a crate and weighted the corners with old bolts. The crew leaned in around it, and Maurice leaned in too, trying not to look too eager. The map showed a section of drowned streets outside the common claims, farther than most small crews cared to go and close enough to the deeper drop that currents could turn ugly on them without much warning. “Old public stretch,” Kellon said, tapping a marked block. “Not homes. Not those plan structures full of desks and fake walls. I thinks it’s some kind of place where people were meant to gather. Went near it once years back, but the current was so bad they ordered exploration of the southern wall was closed.”</p><p>“Then what changed?” Maurice asked. “The quakes,” Henrick said. “Felt em these past three mornings or so. Knocked jars off my shelves, so they shoulda stirred the whole lower bay. Could have shifted more rubble.” The captain grinned, “Could have opened a way for us to reach the good stuff,” Kellon added. Maurice studied the marks carefully, taking in the map. “You think there is good salvage then?” Kellon replied with a smirk. “There is always salvage. The question is whether it lets you leave with it.”</p><p>That should have made Maurice cautious. Instead, it made him feel chosen. He had listened to stories of Starlight Delvers who found doors nobody else saw, who followed old lights into sealed places, who brought back strange things that changed the value of a whole settlement. He wanted that kind of story so badly that he mistook danger for invitation. The next morning, the salvage factor made him sign a share contract before the boat left. The words were cramped and formal, listing gear debt, recovery rights, abandoned equipment, salvage division, injury responsibility, and claim priority. Maurice read the first few lines, then stopped because Kellon was waiting and Henrick was already laughing. “What is my share?” Maurice asked.</p><p>“One part in twelve,” the factor said. “That seems low.” Maurice replied with disappointment clear in his tone. “For a first deep claim, it’s kind kid.” She said matter-of-factly.  Maurice pressed his thumb into the ink. He told himself he would renegotiate after the find. That was another kind of youth, thinking fairness waited somewhere past proof. Their boat left MacPhersons Refuge before noon. The settlement shrank behind them, its docks and roofs becoming a jagged line above the gray water. Maurice sat with his tank between his knees and watched the old divers check each other’s straps. Henrick checked his own twice and Maurice’s once. Kellon handed Maurice the guide line and nodded toward the ruins ahead. “First-dive luck kid,” Kellon said. Maurice grinned because he thought it was a blessing the crew laughed because they knew it was not.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5dcec1bbdb939d25",
+    "name": "011 — Chapter 2: Building Sessions and Campaigns",
+    "sort": 11000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 93–98",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "86bb03e635c768dc",
+        "name": "011 — Chapter 2: Building Sessions and Campaigns",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 93–98</em></p><h2>Chapter 2: Building Sessions and Campaigns</h2><p> </p><p>Always prep more pressures, more people, and spare places to stop. Do not plan on obedience. If the players must do one exact thing in one exact way, you have not prepared a Crichtonis adventure. You have prepared a hallway with scenery. The key to good storytelling here is flexibility and adaptation, because players will always find some strange way to step sideways from the thing you expected.</p><p>A scene needs three questions behind it. First, what is wanted? That defines the pressure: air, proof, clean water, medicine, a claim marker, a confession, a working battery. Second, what stands in the way? That obstacle may be a locked hatch, rival crew, old machine law, bad current, shame, faith, or debt. Third, what changes afterward? Consequence is what keeps the world from feeling like a row of sealed rooms. A settlement heats up, a ruin wakes, a faction notices, a body changes, or a rumor becomes fact.</p><p>Bad prep tells you the players must go to the ruin. Useful prep tells you the settlement needs proof or supplies from the ruin, and three groups care what comes back. Bad prep says an NPC tells them the answer. Useful prep gives the NPC one truth, one rumor, and one lie. Bad prep decides the fight happens in room three. Useful prep says the enemies want salvage and prefer ambush, but will bargain if hurt. Bad prep treats the old delver as a quest giver. Useful prep makes him mocked, proud, half-broke, and maybe right enough to be dangerous.</p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fda58cca9d8d4bc4",
+    "name": "012 — The Three Questions Behind Every Scene",
+    "sort": 12000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 99–101",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "b7ee85d1426b0f86",
+        "name": "012 — The Three Questions Behind Every Scene",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 99–101</em></p><h3>The Three Questions Behind Every Scene</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Question</strong></p></td><td><p><strong>What It Does</strong></p></td><td><p><strong>Crichtonis Example</strong></p></td></tr><tr><td><p>What is wanted?</p></td><td><p>Defines the pressure.</p></td><td><p>Air, proof, clean water, medicine, a claim marker, a confession, a working battery.</p></td></tr><tr><td><p>What stands in the way?</p></td><td><p>Defines the obstacle.</p></td><td><p>A locked hatch, rival crew, old machine law, bad current, shame, faith, or debt.</p></td></tr><tr><td><p>What changes afterward?</p></td><td><p>Defines consequence.</p></td><td><p>A settlement heats up, a ruin wakes, a faction notices, a body changes, a rumor becomes fact.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ba788e233da87346",
+    "name": "013 — Bad Prep and Useful Prep",
+    "sort": 13000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 102–104",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "a66e1f221186b27a",
+        "name": "013 — Bad Prep and Useful Prep",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 102–104</em></p><h3>Bad Prep and Useful Prep</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Bad Prep</strong></p></td><td><p><strong>Useful Prep</strong></p></td></tr><tr><td><p>The players must go to the ruin.</p></td><td><p>The settlement needs proof or supplies from the ruin, and three groups care what comes back.</p></td></tr><tr><td><p>The NPC tells them the answer.</p></td><td><p>The NPC knows one truth, one rumor, and one lie.</p></td></tr><tr><td><p>The fight happens in room three.</p></td><td><p>The enemies want salvage and prefer ambush, but will bargain if hurt.</p></td></tr><tr><td><p>The players must save the town.</p></td><td><p>If they do nothing, the well fails in three days and someone else takes charge.</p></td></tr><tr><td><p>The old delver is just a quest giver.</p></td><td><p>The old delver is mocked, proud, half-broke, and maybe right enough to be dangerous.</p></td></tr></tbody></table></div><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fd327e3a38990984",
+    "name": "014 — Lights in the Deep: WasteMaster Packet",
+    "sort": 14000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 105–123",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "550b7c96af086e9c",
+        "name": "014 — Lights in the Deep: WasteMaster Packet",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 105–123</em></p><h3>Lights in the Deep: WasteMaster Packet</h3><p>This packet is deliberately broad. It gives the WasteMaster the shape of a Crichtonis introduction story, while the full adventure module supplies the finished version with scene notes, handouts, NPCs, Foundry support, and consequences already prepared. A new WM can run the module as written, then come back here and see the bones underneath it. The old delver, the salvage yard, the water road, the first descent, the sunken hall, and the return to shore are not only plot beats. They are teaching beats.</p><p>When you build your own adventure, keep the same pressure even when the dressing changes. The old delver can become a starving caravan scout, a wounded Oath Sworn pilgrim, a Squamch healer, or a Prime One defector. The dive can become a mountain pass, a sealed bunker, a swamp trail, or a night crossing through raider ground. The sunken hall can become a dry school, a transit station, a plague clinic, or a temple with wires under the altar. What matters is not the water. What matters is that someone needs proof, someone profits from doubt, the route is dangerous, the ruin is not innocent, and the thing brought back changes the settlement.</p><h4>Using the Module as a Teaching Model</h4><p>Run Lights in the Deep when the table needs a first shape for Crichtonis. Let it teach social pressure at the dock, scarcity in the salvage yard, physical risk on the water road, uncertainty in the descent, ugly history in the Hall, and consequence when proof returns. Afterward, ask which parts mattered most at your table. If the players cared about the old delver, your next adventure can begin with another mocked witness. If they cared about salvage rights, build around contracts and claim theft. If the Victory Hall disturbed them, let the next ruin show a different kind of old-world cruelty. The module is not homework. It is a first scar the table can read.</p><p>Salvage crews have been diving the water-bound ruins outside MacPhersons Refuge for years. Most come back with rust, lung sickness, cut hands, and stories no one believes after the third drink. One old delver comes back different. He says there are lights moving below the drowned streets, not lanterns from another crew and not the shine of fish eyes. Structure lights. Living lights. Something turning on in a place that should have drowned quiet long ago.</p><p>The first act begins with the old delver’s bet. He hires the party while the settlement mocks him, which teaches social pressure, motives, reputation, and contract terms. The second act moves to the salvage yard, where the party gathers air, rope, tools, rumors, and warnings. That scene teaches preparation, barter, NPC wants, and scarce gear. The third act is the water road, because getting to the dive site should not feel clean or safe. Use it for travel pressure, cold, air, and hazards.</p><p>The fourth act is the first descent. The characters find signs that the old man may not be lying, and that gives you room for partial clues, fear, exploration, and skill use. The fifth act is the sunken structure, where the lights are real and the place is not innocent. Ancient Kings, old propaganda, machine behavior, and ruin logic matter here. The sixth act is what came up. Proof has consequences. Something follows, wakes, spreads, or calls back.</p><p>The truth behind the lights should fit the campaign you want. They might be a survivor signal from something living or nearly living trapped below. They might mark a containment failure after an underwater earthquake restarted backup generators. They might be a hunting lure, because something learned what salvagers chase and began to imitate it. They might be a memory echo from an old indoctrination program, or the first sign that the ruin is not alive but has started sorting visitors again. A settlement secret can make the matter worse: someone above knew the lights were there and made money keeping quiet.</p><p>Use clocks to keep the starter story moving. If the old delver talks too loudly, rival salvagers begin looking for the lights. If proof returns to the docks, MacPhersons leadership tries to control the story. If power returns to the structure, the sunken hall wakes further each time games are activated, doors are forced, prizes are claimed, or systems are damaged. When a clock fills, do not just announce danger. Make something happen: a rival crew reaches the route first, the council buries the truth, or the Hall releases an old defense routine.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Act</strong></p></td><td><p><strong>What Happens</strong></p></td><td><p><strong>Rule or Habit Taught</strong></p></td></tr><tr><td><p>1. The Old Delver’s Bet</p></td><td><p>The delver hires the party while the settlement mocks him.</p></td><td><p>Social pressure, motives, reputation, contract terms.</p></td></tr><tr><td><p>2. Salvage Yard</p></td><td><p>The party gathers air, rope, tools, rumors, and warnings.</p></td><td><p>Preparation, barter, NPC wants, scarce gear.</p></td></tr><tr><td><p>3. Water Road</p></td><td><p>Getting to the dive site is not safe or clean.</p></td><td><p>Travel pressure, hazards, air and cold.</p></td></tr><tr><td><p>4. First Descent</p></td><td><p>The party finds signs that the old man may not be lying.</p></td><td><p>Exploration, partial clues, fear, skill use.</p></td></tr><tr><td><p>5. The Sunken Structure</p></td><td><p>The lights are real, and the structure is not innocent.</p></td><td><p>Ruin logic, Ancient Kings, propaganda, machine behavior.</p></td></tr><tr><td><p>6. What Came Up</p></td><td><p>Proof has consequences. Something follows, wakes, spreads, or calls back.</p></td><td><p>Consequence, clocks, future hooks.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>WM Truth</strong></p></td><td><p><strong>Use If You Want</strong></p></td></tr><tr><td><p>Survivor signal</p></td><td><p>Something living or nearly living is trapped below.</p></td></tr><tr><td><p>Warning system</p></td><td><p>The lights mark containment failure after an underwater earthquake restarted backup generators.</p></td></tr><tr><td><p>Hunting lure</p></td><td><p>Something learned what salvagers chase and began to imitate it.</p></td></tr><tr><td><p>Memory echo</p></td><td><p>The structure repeats an old Laurience Ascendancy indoctrination program when disturbed.</p></td></tr><tr><td><p>Awakening system</p></td><td><p>The ruin is not alive, but it has started sorting visitors again.</p></td></tr><tr><td><p>Settlement secret</p></td><td><p>Someone above knew the lights were there and made money by keeping quiet.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ab6e3a2f7fbf13a4",
+    "name": "015 — Starter Clocks",
+    "sort": 15000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 124–131",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "c5f6b68f753ee5b9",
+        "name": "015 — Starter Clocks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 124–131</em></p><h3>Starter Clocks</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Clock</strong></p></td><td><p><strong>Starts When</strong></p></td><td><p><strong>Advances When</strong></p></td><td><p><strong>At Full</strong></p></td></tr><tr><td><p>Rival Salvagers Find the Lights</p></td><td><p>The old delver talks too loudly.</p></td><td><p>The party delays, buys unusual gear, or shows proof. Advance only after the WM confirms the clock’s established trigger, event and consequence. Retain the previous state for bookkeeping.</p></td><td><p>A rival crew reaches the structure first and claims the best route.</p></td></tr><tr><td><p>MacPhersons Controls the Story</p></td><td><p>Proof returns to the docks.</p></td><td><p>The party argues publicly, threatens trade, or exposes negligence.</p></td><td><p>The council buys, buries, or weaponizes the truth.</p></td></tr><tr><td><p>The Sunken Hall Wakes Further</p></td><td><p>Power returns to the structure.</p></td><td><p>Games are activated, doors forced, prizes claimed, or systems damaged.</p></td><td><p>The Hall sends a signal or releases an old defense routine.</p></td></tr></tbody></table></div><p>The WasteMaster advances a clock when its own established trigger is met, not simply because a character takes a turn. Where the trigger or result is unclear, decide before advancing it.</p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8acd23b44c781030",
+    "name": "016 — How to End a Session",
+    "sort": 16000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 132–141",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "1c17344ba42de88c",
+        "name": "016 — How to End a Session",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 132–141</em></p><h3>How to End a Session</h3><p> </p><p>Do not end every session with a fight just because fighting is easy to recognize. Sometimes the strongest ending is a safe rest the characters earned after paying enough for it. Sometimes it is a cliffhanger, a new threat appearing before anyone has cleaned the blood off their gear. Sometimes it is a revelation that changes what earlier choices meant.</p><p>A good session ending can also show the cost paid. The characters succeeded, but the price is visible in empty tanks, a settlement argument, a changed body, or a friend who will not meet their eyes. If the decision is large enough, end with the choice still waiting. Let players argue between sessions. Let the problem sit in their pockets.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Ending Type</strong></p></td><td><p><strong>Use When</strong></p></td><td><p><strong>What It Does</strong></p></td></tr><tr><td><p>Safe Rest</p></td><td><p>The characters earned a breath.</p></td><td><p>Lets the table plan and feel the cost already paid.</p></td></tr><tr><td><p>Cliffhanger</p></td><td><p>A new threat appears.</p></td><td><p>Keeps the next session moving without forcing a fight.</p></td></tr><tr><td><p>Revelation</p></td><td><p>The truth changes earlier choices.</p></td><td><p>Rewards memory and investigation.</p></td></tr><tr><td><p>Cost Paid</p></td><td><p>They succeed and the price is visible.</p></td><td><p>Makes victory feel real.</p></td></tr><tr><td><p>Choice Pending</p></td><td><p>A decision matters enough to wait.</p></td><td><p>Lets players argue between sessions.</p></td></tr></tbody></table></div><p> </p><p> </p><p><br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fc9f72cfa3650886",
+    "name": "017 — CHAPTER 3: SETTLEMENTS, FACTIONS, AND THE WORLD IN MOTION",
+    "sort": 17000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 142–144",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "c523a10b8dc341b2",
+        "name": "017 — CHAPTER 3: SETTLEMENTS, FACTIONS, AND THE WORLD IN MOTION",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 142–144</em></p><h2>CHAPTER 3: SETTLEMENTS, FACTIONS, AND THE WORLD IN MOTION</h2><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>The young delver looking at a claim board in MacPhersons Refuge while older names overwrite his discovery.</em></p></td></tr></tbody></table></div><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7174560a6fafe976",
+    "name": "018 — First-Dive Luck III: The Claim",
+    "sort": 18000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 145–157",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "17aa07d252b57d52",
+        "name": "018 — First-Dive Luck III: The Claim",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 145–157</em></p><h3>First-Dive Luck III: The Claim</h3><p>The drowned streets were colder than Maurice expected. The cold did not simply touch him. It pressed through his coat, crawled under his gloves, settled into his teeth, and made every breath inside the mask sound too loud. For the first few minutes, his courage became nothing but discipline badly held together. He followed Kellon’s lamp because the alternative was looking too long into the dark.</p><p>The ruins appeared slowly through the green-black water. Windows without glass. Street rails twisted into weed. Signs covered in shell and silt. Doorways opening into rooms where fish moved through places people had once lived. It was not like dry ruins. Dry ruins looked dead. The drowned city looked interrupted, as if the people had only stepped away and the water had taken their seats.</p><p>Kellon moved ahead with careful kicks, Henrick following with a pry tool tucked under one arm. Maurice stayed third, close enough to see their fins stir the floor. Two more crew members guided the salvage basket behind them. They passed a broken plaza and a line of collapsed posts before reaching a rounded structure built into the side of a larger public complex. Its outer arch had been decorated once in bright paint, though most of it had gone pale beneath salt and years. Cartoon soldiers smiled from the wall. Small flags framed the entrance. The letters over the arch were old block script, simple and square, the kind Maurice had seen on warnings, old signs, children’s toys, and machines that no longer cared whether anyone understood them.</p><p>Maurice could not read most of it. Kellon could, or at least enough to make him still. The recent quake had cracked the lower wall and shifted a maintenance hatch half open. From inside, a yellow emergency light pulsed faintly through the seam. It was not the shine of fish eyes or another crew’s lamp. It was structure light. Old power, awake where it should not be. Maurice forgot his fear for one breath too long.</p><p>They worked the hatch together. Henrick cut away growth while Kellon forced the wheel. Maurice braced the frame with both hands, his fingers going numb as the current pulled at him. When the hatch finally gave, a stream of bubbles tore free and rushed upward. Warmer water washed across Maurice’s faceplate, carrying a metallic taste he imagined more than smelled. Inside, a service passage sloped upward. Kellon signaled Maurice forward. Maurice hesitated just long enough for Henrick to tap his own mask, point at Maurice’s narrower shoulders, and then point into the gap. Small. Useful. The meaning was clear.</p><p>Maurice pulled himself inside. Twice, his tank scraped the passage wall. Once, he had to exhale and flatten his chest to squeeze through bent supports. His lamp caught a child’s shoe, plastic tokens, and a cracked sign showing a smiling officer or mascot guiding children toward an arrow marked with words Maurice did not know. Water filled the passage for several body lengths before rising into trapped air. Then he broke the surface in a pocket beneath the structure and pushed his mask up. The air was bad, but it was air. It tasted like dust, mold, old wires, and something sweet rotting behind a wall. Kellon surfaced behind him, then Henrick, then the rest. For several breaths, no one spoke.</p><p>The hall ahead was lit by failing emergency strips. Bright murals peeled from the walls, showing uniformed children playing games beneath slogans Maurice could not read. The games were not innocent. Painted targets showed long-eared figures with cruel smiles, clawed hands, and faces made wrong on purpose. One booth had spring-loaded heads with oversized ears meant to be shot off. Another wall showed children sorting painted bodies into lines by signs Maurice did not understand, though the meaning felt ugly without translation. Maurice stared at it until Kellon’s lamp crossed his face.“What is this place?” Maurice asked.</p><p>“Old place, looks like” Kellon said. His voice was low, but not shocked. “Games. Maybe some strange form of schoolin for their brats.” Kellon looked at the painted targets along the wall. “Nothing good at least.” Henrick gave a nervous laugh. “Still paid for by somebody.” They moved deeper. Machines blinked awake as they passed, responding to body heat or old motion sensors. A cheerful damaged speaker crackled overhead and welcomed them in a language Maurice only partly knew from signs and salvage marks. The voice was bright, warped, and proud. It sounded like a festival announcement made by something that had never understood fear.</p><p>Beyond a row of broken game booths sat a prize counter. Behind it stood a robot host with a round chest, striped arms, and a child-sized officer cap welded to its head. Half its casing had corroded away. One eye glowed. The robot spoke too quickly for Maurice to follow. A greeting. A command. A reward offered or withheld. Kellon stiffened, listening. Behind the counter were ribbons, toy soldiers, badges, old candy tins, and sealed cases. One case held a small metal object wrapped in yellowed foam. It glowed faintly at the seam. All of them saw it.</p><p>Kellon turned to Maurice. “You wanted a real find,” he said. “Time to earn yer share.”</p><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2d3a4e7b388ba2d0",
+    "name": "019 — Chapter 3: Settlements, Factions, and the World in Motion",
+    "sort": 19000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 158–161",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "6cc7d639669f7fee",
+        "name": "019 — Chapter 3: Settlements, Factions, and the World in Motion",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 158–161</em></p><h2>Chapter 3: Settlements, Factions, and the World in Motion</h2><p> </p><p>A settlement is not a safe room with vendors. It is people under pressure. It has water, debts, grudges, children, elders, liars, guards, habits, and some bad secret everyone thinks is necessary. The WasteMaster should run settlements as places that change, not as menus the characters visit between dangerous scenes.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "01bef61490ace8f0",
+    "name": "020 — Settlement Heat:",
+    "sort": 20000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 162–166",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "c59ec9ac2072f289",
+        "name": "020 — Settlement Heat:",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 162–166</em></p><h3>Settlement Heat:</h3><p>Settlement Heat is a simple way to track how close a place is to breaking. At Heat 0, people complain, but work continues. At Heat 1, prices rise, rumors spread, and guards ask more questions. At Heat 2, factions blame each other, supplies are counted, and strangers are watched. At Heat 3, theft, violence, sickness, desertion, or public panic begins. At Heat 4, someone needs to act now, or someone else takes power by force. At Heat 5, the place survives differently, falls, empties, submits, burns, or becomes something new.</p><p> </p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2473df14648dcc07",
+    "name": "021 — Settlement Heat",
+    "sort": 21000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 167–171",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "3b0b08e87fc2c0ca",
+        "name": "021 — Settlement Heat",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 167–171</em></p><h3>Settlement Heat</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heat</strong></p></td><td><p><strong>Settlement State</strong></p></td><td><p><strong>What It Looks Like</strong></p></td></tr><tr><td><p>0</p></td><td><p>Quiet enough</p></td><td><p>People complain, but work continues. Keep Heat between 0 and 5. A changed value requires a WM-confirmed reason; this does not set prices, change factions or remove population automatically.</p></td></tr><tr><td><p>1</p></td><td><p>Worried</p></td><td><p>Prices rise, rumors spread, guards ask more questions.</p></td></tr><tr><td><p>2</p></td><td><p>Strained</p></td><td><p>Factions blame each other, supplies are counted, strangers are watched.</p></td></tr><tr><td><p>3</p></td><td><p>Breaking</p></td><td><p>Theft, violence, sickness, desertion, or public panic begins.</p></td></tr><tr><td><p>4</p></td><td><p>Open crisis</p></td><td><p>The settlement needs action now or someone takes power by force.</p></td></tr><tr><td><p>5</p></td><td><p>Changed forever</p></td><td><p>The place survives differently, falls, empties, submits, burns, or becomes something new.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "98a19fe2def0e110",
+    "name": "022 — MacPhersons Refuge: Campaign Start & Using This Settlement Model Elsewhere",
+    "sort": 22000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 172–180",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "21a35d03b2de5459",
+        "name": "022 — MacPhersons Refuge: Campaign Start & Using This Settlement Model Elsewhere",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 172–180</em></p><h3>MacPhersons Refuge: Campaign Start &amp; Using This Settlement Model Elsewhere</h3><p>MacPhersons Refuge is the model because the starter module needs a place with boats, gear, debt, rumor, and enough public denial to make one old man look foolish. The same settlement engine works anywhere. Start with what keeps the place alive. Then decide who owns it, who needs it, who lies about it, and what happens when outsiders touch it. A Dustwilds settlement may run on water rights instead of salvage claims. A Greenbelt village may run on seed stock, clean soil, and the right to burn diseased crops. A Trade Towne neighborhood may run on neutral reputation and the threat of everyone leaving if that neutrality cracks.</p><p>Do not begin with a list of services. Begin with a pressure people have learned to live around. If the well is controlled by one family, every cup of water is politics. If the medicine room depends on a single scavenged machine, every fever is a vote. If boats and air tanks are rented by the same salvage factor, every dive begins in debt. Once that pressure is clear, vendors and NPCs stop feeling like stations on a map and start feeling like people standing between the characters and what they need.</p><p> &#9;MacPhersons Refuge is useful because it lies. It calls itself practical. It says a person with a strong back, a little courage, and a good eye can come up from the water richer than they went down. Sometimes that is true. More often, the person who owns the boat, the gear, the dock space, the ledger, or the market stall comes up richer instead. In a campaign start, the Refuge should already feel strained. Too much rumor, not enough trustworthy salvage, and the old delver’s claim should make people nervous.</p><p>The Refuge runs on boats, air, dive gear, salvage rights, food, and access to buyers. Its council pretends trade is neutral while quietly protecting the people who keep money moving. Young delvers disappear often enough that everyone has learned the wrong kind of shrug. Useful NPCs include the old delver patron, a salvage factor, a rival young diver, a dockside medic, a Root-Hush scout, and a council voice. The secret is simple and ugly: the lights below are not entirely new. Someone found signs months ago and buried the report to protect claims.</p><p>  </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Element</strong></p></td><td><p><strong>MacPhersons Refuge Version</strong></p></td></tr><tr><td><p>Current Heat</p></td><td><p>2 - strained. Too many rumors, not enough trustworthy salvage, and the old delver’s claim makes people nervous.</p></td></tr><tr><td><p>Resource</p></td><td><p>Boats, air, dive gear, salvage rights, food, and access to buyers.</p></td></tr><tr><td><p>Authority</p></td><td><p>A settlement council that pretends trade is neutral while quietly protecting the people who keep money moving.</p></td></tr><tr><td><p>Local Pressure</p></td><td><p>Young delvers disappear often enough that everyone has learned the wrong kind of shrug.</p></td></tr><tr><td><p>Useful NPCs</p></td><td><p>Old delver patron, salvage factor, rival young diver, dockside medic, Root-Hush scout, council voice.</p></td></tr><tr><td><p>Secret</p></td><td><p>The lights below are not entirely new. Someone found signs months ago and buried the report to protect claims.</p></td></tr></tbody></table></div>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "58a06dc9a26390a8",
+    "name": "023 — Root-Hush Village: Small Wild Ones Settlement",
+    "sort": 23000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 181–187",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "749f80b73cbf9da6",
+        "name": "023 — Root-Hush Village: Small Wild Ones Settlement",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 181–187</em></p><h3>Root-Hush Village: Small Wild Ones Settlement</h3><p> </p><p>Root-Hush Village does not announce itself from the road. It is a place of bark marks, hidden footbridges, smoke kept low, and children who know where not to step. Outsiders call it a village because they need a word. The Wild Ones there call it something closer to a listening place. Their Heat begins lower than MacPhersons, but their worry is different. The water has changed taste. Fish avoid a stretch of deep current. They do not care about salvage rights. They care what the lights are waking and where the runoff goes.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Element</strong></p></td><td><p><strong>Root-Hush Village Version</strong></p></td></tr><tr><td><p>Current Heat</p></td><td><p>1 - worried. The water has changed taste. Fish avoid a stretch of deep current.</p></td></tr><tr><td><p>Resource</p></td><td><p>Clean roots, medicinal growths, hidden trails, local animal knowledge.</p></td></tr><tr><td><p>Authority</p></td><td><p>Elders, hunters, and whoever the grove is willing to tolerate that season.</p></td></tr><tr><td><p>Local Pressure</p></td><td><p>The village believes something below the salvage waters has started speaking through pollution and current.</p></td></tr><tr><td><p>Tie to Lights in the Deep</p></td><td><p>They do not care about salvage rights. They care what the lights are waking and where the runoff goes.</p></td></tr><tr><td><p>Hard Choice</p></td><td><p>Help the delver prove his claim, help Root-Hush stop the danger, or try to do both before MacPhersons sells the proof.</p></td></tr></tbody></table></div><p> </p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e34ace497ee7c9d7",
+    "name": "024 — Salvage Crew Politics",
+    "sort": 24000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 188–196",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "e96269a18af9eb73",
+        "name": "024 — Salvage Crew Politics",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 188–196</em></p><h3>Salvage Crew Politics</h3><p> </p><p>Salvage crew politics should feel personal and practical. Old hands want stable profit and control of claims, so they mock newcomers, hide maps, and decide who gets air. Young divers want a name, a find, and a future, so they take stupid risks and follow rumors. Salvage factors want inventory, contracts, debt, and resale, so they own gear and make danger sound affordable. Claim jumpers want someone else’s discovery. Family crews protect their own and bury mistakes. Desperate independents want one big find badly enough to sell secrets, cut lines, or dive sick.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Crew Type</strong></p></td><td><p><strong>What They Want</strong></p></td><td><p><strong>How They Cause Trouble</strong></p></td></tr><tr><td><p>Old hands</p></td><td><p>Stable profit and control of claims.</p></td><td><p>They mock newcomers, hide maps, and decide who gets air.</p></td></tr><tr><td><p>Young divers</p></td><td><p>A name, a find, a future.</p></td><td><p>They take stupid risks and follow rumors.</p></td></tr><tr><td><p>Salvage factors</p></td><td><p>Inventory, contracts, debt, resale.</p></td><td><p>They own gear and make danger sound affordable.</p></td></tr><tr><td><p>Claim jumpers</p></td><td><p>Someone else’s discovery.</p></td><td><p>They follow, sabotage, or wait for others to die.</p></td></tr><tr><td><p>Family crews</p></td><td><p>Survival and legacy.</p></td><td><p>They protect their own and bury mistakes.</p></td></tr><tr><td><p>Desperate independents</p></td><td><p>One big find.</p></td><td><p>They sell secrets, cut lines, or dive sick.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Salvage Is Not Loot<br><br></strong>Salvage is not loot. It is proof, leverage, debt, poison, food, parts, reputation, and sometimes bait. Treat it like something people kill over because sometimes they do. When proof of the lights reaches MacPhersons, Heat rises. When the party shares proof with Root-Hush, the Wild Ones may prepare warnings or block further dives. When a dock machine is repaired, trade improves, but old records or surveillance may come back. When a salvage factor’s lie is exposed, justice rises, and stability may fall.</p><p> </p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "11325b32c7416738",
+    "name": "025 — Faction Clock Example: The Salvage Yard Turns",
+    "sort": 25000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 197–202",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "76cbe5db62fb5312",
+        "name": "025 — Faction Clock Example: The Salvage Yard Turns",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 197–202</em></p><h3>Faction Clock Example: The Salvage Yard Turns</h3><p> </p><p>When you need a quick push in MacPhersons Refuge, flip three coins and count heads. This table is not meant to replace the scene. It tells you what kind of trouble has found the party while the settlement pretends nothing is wrong.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>What Happens</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>No one believes the old delver today. He becomes louder and easier to dismiss.</p></td></tr><tr><td><p>1 head</p></td><td><p>A rival crew hears enough to start asking quiet questions.</p></td></tr><tr><td><p>2 heads</p></td><td><p>The salvage factor offers the party a contract with bad terms and good rope.</p></td></tr><tr><td><p>3 heads</p></td><td><p>The council already knows something and sends someone to control the expedition.</p></td></tr></tbody></table></div><h3> </h3>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9e3edc79dabb28e2",
+    "name": "026 — Downtime and Settlement Change",
+    "sort": 26000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 203–208",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "6e30ecfa1a680cd1",
+        "name": "026 — Downtime and Settlement Change",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 203–208</em></p><h3>Downtime and Settlement Change</h3><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Player Action</strong></p></td><td><p><strong>Possible Settlement Change</strong></p></td></tr><tr><td><p>Bring proof of the lights</p></td><td><p>MacPhersons heats up. People want claims, routes, and blame.</p></td></tr><tr><td><p>Share proof with Root-Hush</p></td><td><p>The Wild Ones prepare warnings and may block or guide further dives.</p></td></tr><tr><td><p>Repair a dock machine</p></td><td><p>Trade improves, but old records or surveillance may come back.</p></td></tr><tr><td><p>Expose a salvage factor’s lie</p></td><td><p>Justice rises. Stability may fall. Debt records become weapons.</p></td></tr><tr><td><p>Feed stranded divers</p></td><td><p>Community trust grows and supplies shrink.</p></td></tr><tr><td><p>Accept council protection</p></td><td><p>Immediate safety improves and independence weakens.</p></td></tr></tbody></table></div><p> </p><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "a124c954d6869990",
+    "name": "027 — CHAPTER 4: RUINS, TRAVEL, HAZARDS, AND STRANGE PLACES",
+    "sort": 27000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 209–212",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "dc80b98a783902d2",
+        "name": "027 — CHAPTER 4: RUINS, TRAVEL, HAZARDS, AND STRANGE PLACES",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 209–212</em></p><h2>CHAPTER 4: RUINS, TRAVEL, HAZARDS, AND STRANGE PLACES</h2><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>The young delver abandoned beneath water, reaching a dry pocket while a cracked reactor glows behind old children’s murals.</em></p></td></tr></tbody></table></div><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "58134d02e1275d08",
+    "name": "028 — First-Dive Luck IV: Left Below",
+    "sort": 28000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 213–227",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "5185e2cdfb43197d",
+        "name": "028 — First-Dive Luck IV: Left Below",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 213–227</em></p><h3>First-Dive Luck IV: Left Below</h3><p>The games made Maurice sick before he understood why. The first booth used a mounted toy rifle to knock the ears from painted long-eared figures. The second had him match strange symbols to children, soldiers, and twisted little bodies whose crimes he could not read but could feel from the way the machines cheered. The third asked him to sort wooden figures into groups by color, shape, uniform, and sign. Each success dropped a metal token into a tray while the robot host clapped with one ruined hand and praised him in old, broken words.</p><p>Kellon watched without smiling. Henrick smiled too much. The others searched the surrounding rooms, filling bags with sealed parts, intact bulbs, spools of wire, and anything small enough to carry. Maurice kept playing because the prize case would not open, because Kellon said his hands were best for the old controls, and because the room had become the kind of terrible that makes stopping feel more dangerous than continuing. The robot host rolled behind the counter, its damaged wheel clicking each time it crossed the same broken tile. It repeated slogans in the old speech. Maurice caught only pieces and shouted enthusiastically in repetition. The words did not explain the room. They only made it worse.</p><p>Maurice fed another small metal disk into the prize counter and watched the lock light shift from red to yellow. His stomach turned. He did not know who these ancient people had hated. He did not know what war or law or sickness had taught them to paint enemies on children’s games. He only knew the place had been built so children could laugh while aiming at bodies made to look less than people. When the final disk dropped inside, the prize case opened. Kellon rushed forward to shove him aside.</p><p>Maurice hit the counter with one shoulder and turned back in time to see Kellon lift the sealed object from its foam. It was heavier than it looked, some kind of old focusing piece or power key. Henrick wrapped it quickly in dirty fabric and pushed it into a salvage satchel. “What about my share?” Maurice asked hopefully.</p><p>The room went quiet except for the speaker, which had begun playing a slow tune of drums and horns through water-damaged coils. Maurice did not know the song, yet he still knew what kind of song it was, a military fanfare, something he’d heard before as a child when his village marched off to battle.</p><p>Kellon looked at him with almost the expression of a tired teacher. “You do not have a share until we surface.” Maurice reached for the contract at his belt. Henrick struck him before he unfolded it. The blow snapped his head into the edge of the counter. Maurice staggered, tasted blood, and tried to reach for his knife. Someone kicked his leg from under him. Someone pulled the tank from his back. Someone took the knife, the salvage pouch, the light from his belt, and the small hope he had been carrying since he walked into the Refuge. He remembered Kellon crouching near him. He remembered the emergency light flashing across the scars on the man’s hands. He remembered thinking that Kellon looked sad, though not sad enough to stop. “You should have stayed shallow,” Kellon said.</p><p>Maurice tried to answer. Blood filled his mouth and made his words useless. They left through the service passage with the good salvage, his tank, and the proof that would have made the old delver right. Their splashing faded into the drowned hall. The robot host tracked them with its one lit eye until the motion sensors lost them. It spoke again, bright and damaged. Maurice did not know the full sentence, but it sounded like a warning given to a child who had left a task unfinished.</p><p>Maurice lay there for a long while. Pain came in waves. His head throbbed. His ribs burned when he tried to breathe. One eye had begun to swell shut. He crawled first because standing failed him. The prize room blurred in and out as he dragged himself behind the counter, looking for anything useful. He found more old disks, cracked ribbons, a drawer of spoiled paper badges, and a maintenance key still hanging from a hook beside the robot’s charging rail. The key opened the only other door.</p><p>Behind it was a dry service hall, a wide room with a simple polished table and chairs, and a wall cabinet marked with bright red colored symbols and signs. The air was thick and warm. Somewhere behind the walls, machines hummed with new power stirred awake by the quake. Maurice found sealed food tins in a wall-mounted cabinet, each printed with a smiling child holding up a ration bar like a prize. The tins were swollen at the seams but not broken. He waited, staring at them. Then hunger beat caution.</p><p>The first bite tasted stale, sweet, and metallic. He gagged, spat part of it into his hand, then ate the rest because dying later was still later. He ate two bars and drank from a condensation line dripping into a cracked mug. He told himself old food always tasted wrong. Behind another cabinet, a wall panel had split. A pale blue-white light pulsed from the conduit inside. The metal around it had warped like candle wax, and a warning tag hung from a melted clip. Maurice could not read the old script, but he felt warmth on his face and an ache in his teeth standing so close to it.</p><p>He backed away too late. That night, if it was night, his skin began to itch, then burn. The robot host rolled from the doorway and congratulated him, or corrected him, or threatened him. Maurice could not tell which anymore. He threw a metallic disk at it and missed.</p><p> </p><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d730127719ff9011",
+    "name": "029 — Chapter 4: Ruins, Travel, Hazards, and Strange Places",
+    "sort": 29000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 228–230",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "03703008ef4a6661",
+        "name": "029 — Chapter 4: Ruins, Travel, Hazards, and Strange Places",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 228–230</em></p><h2>Chapter 4: Ruins, Travel, Hazards, and Strange Places</h2><p> </p><p>The road is not empty space between important places. In Crichtonis, the road is where the canteen leaks, the mount limps, the old sign still blinks, and someone decides whether a stranger gets water. Ruins are worse. They remember what they were built to do, even when no living person remembers why that mattered.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6e2f69f38addfad9",
+    "name": "030 — Underwater Salvage",
+    "sort": 30000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 231–239",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "fe08525f31dc71bc",
+        "name": "030 — Underwater Salvage",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 231–239</em></p><h3>Underwater Salvage</h3><p>Underwater salvage is one skin for the larger ruin procedure. The bones are pressure, approach, threshold, old logic, reward, and return. In Lights in the Deep, the pressure is proof and salvage money, the approach is the water road, the threshold is the first hatch, the old logic is the Victory Hall, the reward is proof with a hook, and the return is a settlement argument. The same bones work in a desert vault, a frozen relay tower, a living grove poisoned by old waste, or a sky ruin reached by a failing glider.</p><p>When you replace the water, replace what the water does. Water limits breath, muffles sound, hides direction, carries bodies, and makes escape uncertain. A desert replaces that with heat, thirst, mirage, and distance. A mountain replaces it with cold, thin air, loose stone, and exposure. A sealed bunker replaces it with stale air, locked doors, dead power, and someone else’s emergency protocol. Keep the pressure honest to the place, and the scene will still feel like Crichtonis.</p><p>Diving is not just swimming. It is labor inside a place that punishes lungs. A dive scene should not become arithmetic about every breath unless your table enjoys that. Use air, light, current, cold, silt, old power, claim jumpers, and wrong salvage as pressure. Bad air means the tank leaks, the air is stale, or the promised replacement is not where it should be. Bad light means characters see movement, shapes, old signs, and reflections before they see the truth. Current pulls gear away from the exits. Cold turns long dives into endurance scenes. Silt makes violence and panic blind everyone. Old power lets a ruin close doors, play sounds, sort visitors, or wake security. Claim jumpers are already stealing time before they become enemies.</p><p> </p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Dive Pressure</strong></p></td><td><p><strong>What It Means at the Table</strong></p></td></tr><tr><td><p>Bad air</p></td><td><p>Air is limited, stale, leaking, or not where the crew promised it would be.</p></td></tr><tr><td><p>Bad light</p></td><td><p>Characters see movement, shapes, old signs, and reflections before they see truth.</p></td></tr><tr><td><p>Current</p></td><td><p>Movement costs more, gear drifts, bodies are pulled from exits.</p></td></tr><tr><td><p>Cold</p></td><td><p>Long dives become endurance scenes.</p></td></tr><tr><td><p>Silt</p></td><td><p>Violence, panic, or careless movement blinds everyone.</p></td></tr><tr><td><p>Old power</p></td><td><p>A dead ruin starts closing doors, playing sounds, sorting visitors, or waking security.</p></td></tr><tr><td><p>Claim jumpers</p></td><td><p>Another crew is not a combat encounter yet, but they are already stealing time.</p></td></tr><tr><td><p>Wrong salvage</p></td><td><p>The valuable thing is attached to something dangerous, sacred, living, or still running.</p></td></tr></tbody></table></div><h3> </h3>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "9c85289212d7a6f2",
+    "name": "031 — Ruin Alert Clocks",
+    "sort": 31000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 240–245",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "62c1f26a5e709c3c",
+        "name": "031 — Ruin Alert Clocks",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 240–245</em></p><h3>Ruin Alert Clocks</h3><p> </p><p>Ruin clocks should move something besides monsters. Flooding advances when seals break, doors open, pumps fail, weapons fire, or the structure gives way. At full, the route changes, air pockets vanish, or exits close. Security wakes when power returns, the wrong language is spoken, doors are forced, or weapons are fired. Contamination advances when tanks break, bad air spreads, Star Metal is exposed, or old silt is disturbed. Rival salvage advances through noise, rumors, visible gear, and delayed returns. Collapse advances when heavy machines, explosions, or failed repairs teach everyone that treasure is now less important than escape.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Clock</strong></p></td><td><p><strong>What Advances It</strong></p></td><td><p><strong>What Full Looks Like</strong></p></td></tr><tr><td><p>Flooding</p></td><td><p>Broken seals, opened doors, failed pumps, gunfire, structural damage.</p></td><td><p>The route changes, air pockets vanish, or exits close.</p></td></tr><tr><td><p>Security Wake-Up</p></td><td><p>Power restoration, wrong language, forced entry, weapons fire.</p></td><td><p>Old doors lock, host systems identify intruders, drones wake.</p></td></tr><tr><td><p>Contamination</p></td><td><p>Broken tanks, disturbed growth, bad air, exposed Star Metal.</p></td><td><p>A condition clock starts or mutation risk becomes real.</p></td></tr><tr><td><p>Rival Salvage</p></td><td><p>Noise, rumors, visible gear, delayed return.</p></td><td><p>Another crew arrives and claims part of the find.</p></td></tr><tr><td><p>Collapse</p></td><td><p>Explosions, heavy machines, overloaded floors, failed repairs.</p></td><td><p>The ruin becomes escape first, treasure second.</p></td></tr></tbody></table></div>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "467ad519fb4d30cd",
+    "name": "032 — Star Metal Does Not Need to Glow",
+    "sort": 32000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 246–253",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "cf0c51db28321641",
+        "name": "032 — Star Metal Does Not Need to Glow",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 246–253</em></p><h3>Star Metal Does Not Need to Glow</h3><p>Star Metal does not need to glow. Do not make every glowing thing bad and every bad thing glowing. The worst contamination is often the thing that looks useful. A leaking reactor might show warm walls, dead fish, humming metal, strange appetite, and an ache in the teeth. Stored food might smell sweet and metallic, but look sealed enough to trust. Old water might be too clear, too clean of algae, and wrong on the tongue. Dust or silt might leave a silver film on hands. A broken gem housing might pulse from a crack while insects refuse to come near it.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Exposure Source</strong></p></td><td><p><strong>How It Appears</strong></p></td><td><p><strong>Possible Result</strong></p></td></tr><tr><td><p>Leaking reactor</p></td><td><p>Warm walls, dead fish, humming metal, strange appetite.</p></td><td><p>Radiation, mutation, corruption, hallucinations.</p></td></tr><tr><td><p>Stored food</p></td><td><p>Sealed cans, sweet smell, metallic aftertaste.</p></td><td><p>Illness first, change later.</p></td></tr><tr><td><p>Old water</p></td><td><p>Clearer than it should be, no algae, wrong taste.</p></td><td><p>Relief with hidden cost.</p></td></tr><tr><td><p>Dust or silt</p></td><td><p>Silver film on hands, teeth ache, tools twitch.</p></td><td><p>Corruption clock or equipment failure.</p></td></tr><tr><td><p>Broken gem housing</p></td><td><p>Light in cracks, insects avoiding it.</p></td><td><p>Power surge, mutation, psychic noise.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>WM Note</strong></p><p>Do not make every glowing thing bad and every bad thing glowing. The worst contamination is often the thing that looks useful.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "d85d6f4f333efbd1",
+    "name": "033 — Mutation Aftermath",
+    "sort": 33000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 254–259",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "b003c746c34a4b87",
+        "name": "033 — Mutation Aftermath",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 254–259</em></p><h3>Mutation Aftermath</h3><p> </p><p>Mutation should not arrive as a clean character option dropped from the sky. It should begin with wrongness. A first symptom makes the character notice that something feels off before it becomes useful. The body cost helps in one place and hurts somewhere else. The social cost makes others fear, exploit, worship, or misread the change. Only later does the useful discovery come. For a young delver, dry air hurts more than wet air, sleep becomes nearly impossible in the dry pocket, the body learns to breathe water for short stretches, and the choice becomes whether to hide it, use it, seek help, or turn it into revenge.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Stage</strong></p></td><td><p><strong>Table Use</strong></p></td><td><p><strong>Young Delver Example</strong></p></td></tr><tr><td><p>First symptom</p></td><td><p>Something feels wrong before it becomes useful.</p></td><td><p>Dry air hurts more than water.</p></td></tr><tr><td><p>Body cost</p></td><td><p>The change helps in one place and hurts somewhere else.</p></td><td><p>Sleeping in the dry pocket becomes almost impossible.</p></td></tr><tr><td><p>Social cost</p></td><td><p>People notice, fear, exploit, worship, or misread it.</p></td><td><p>He cannot return unchanged, even if no one sees the gills yet.</p></td></tr><tr><td><p>Useful discovery</p></td><td><p>The character learns what the body can now do.</p></td><td><p>He can breathe underwater for a short time.</p></td></tr><tr><td><p>Choice point</p></td><td><p>Hide it, use it, seek treatment, embrace it, or bargain with it.</p></td><td><p>He chooses revenge before explanation.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "c661f64fb7eb2419",
+    "name": "034 — Worked Ruin: The Sunken Children’s Victory Hall",
+    "sort": 34000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 260–272",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "984296c246d084f8",
+        "name": "034 — Worked Ruin: The Sunken Children’s Victory Hall",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 260–272</em></p><h3>Worked Ruin: The Sunken Children’s Victory Hall</h3><p> </p><p>The Sunken Children’s Victory Hall was built by the Laurience Ascendancy as an entertainment and civic instruction structure. It was a place for school groups, loyalty birthdays, cadet outings, and family afternoons where children were taught who deserved fear before they were old enough to understand fear. The Hall was bright once. That makes it worse.</p><p>Underwater earthquakes cracked the foundation and triggered the old backup generators. The structure now flickers in the deeps. Its mascot host is damaged, patriotic, and still convinced every visitor is a child-citizen in need of instruction. The ticket lobby establishes the lie through flooded turnstiles, loyalty murals, child-sized helmets, and Ancient Kings slogans. Game Row teaches the horror directly through target galleries with racist caricatures of Lectonian elves and other old enemies of the state. The Prize Counter turns the whole place into a social scene with machine logic, comedy-horror, and salvage temptation. The staff door reveals maintenance logs, staff complaints, and restricted warnings showing that some adults knew the Hall was poison and still worked there. The reactor pocket offers warmth, dry space, contaminated food, and mutation risk. The submerged exit is escape, pursuit, or an impossible swim.</p><p>The Victory Hall is not funny because the propaganda is harmless. It is horrible because it was made for children. The machines softened hate into games, songs, prizes, and bright targets so children would learn cruelty before they knew what cruelty was. Let the table laugh at the broken robot if they do, but do not let the ruin forget what it was built to teach.</p><p>Booths should reveal the place through action. Clip the Ears is a called-shot booth using caricatured Lectonian elf targets. Spot the Traitor teaches paranoia as civic virtue. Clean the Border knocks figures off a map and reveals expansionist propaganda. Report Your Neighbor rewards informing on painted family members and can hide old access codes in the correct answers. Patriot Prize Spin gives tickets for slogans repeated correctly and may cause the robot host to open staff areas.</p><p>The robot host should speak in slogans that are too cheerful for the room it stands in. It may ask bright children to stand inside the obedience circle. It may announce that incorrect laughter has been detected, and joy will be recalibrated. It may offer two tickets for enemy ears and one warning for civic kindness. It may tell a grieving character that unauthorized grief is not a registered activity. Use the host to make the place worse, not to make its hate cute.</p><p> </p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Area</strong></p></td><td><p><strong>What the Players Find</strong></p></td><td><p><strong>WM Use</strong></p></td></tr><tr><td><p>Ticket Lobby</p></td><td><p>Flooded turnstiles, loyalty murals, child-sized helmets, Ancient Kings slogans.</p></td><td><p>Establish propaganda through objects, not speeches.</p></td></tr><tr><td><p>Game Row</p></td><td><p>Target galleries with racist caricatures of Lectonian elves and other enemies of the old state.</p></td><td><p>Show indoctrination as horror. Let players break it, study it, or be sickened by it.</p></td></tr><tr><td><p>Prize Counter</p></td><td><p>A damaged robot host counts tickets and recites patriotic slogans.</p></td><td><p>Social scene with machine logic, comedy-horror, and salvage temptation.</p></td></tr><tr><td><p>Staff Door</p></td><td><p>Maintenance logs, staff complaints, and restricted warnings.</p></td><td><p>Reveal that some adults knew the Hall was poison and still worked there.</p></td></tr><tr><td><p>Reactor Pocket</p></td><td><p>Warm dry space, contaminated food, humming wall.</p></td><td><p>Star Metal exposure, mutation trigger, survival pressure.</p></td></tr><tr><td><p>Submerged Exit</p></td><td><p>A service route to the open water.</p></td><td><p>Escape, pursuit, or impossible swim.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Handling Hateful Propaganda</strong></p><p> &#9;The Victory Hall is not funny because the propaganda is harmless. It is horrible because it was made for children. The machines softened hate into games, songs, prizes, and bright targets so children would learn cruelty before they knew what cruelty was. Let the table laugh at the broken robot if they do, but do not let the ruin forget what it was built to teach.</p></td></tr></tbody></table></div><h3> </h3>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "aaeba4329179c86b",
+    "name": "035 — Prize Counter Example",
+    "sort": 35000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 273–278",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "8c5a9c4282a00135",
+        "name": "035 — Prize Counter Example",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 273–278</em></p><h3>Prize Counter Example</h3><p> </p><p>If the characters trade tickets, hack the counter, or force the prize system to respond, flip three coins and count heads. The result should be a prompt, not the end of the scene.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>Prize Counter Result</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>Worthless tickets and a cracked toy badge that still repeats a slogan.</p></td></tr><tr><td><p>1 head</p></td><td><p>A sealed prize box with a minor tool, ration, or map fragment.</p></td></tr><tr><td><p>2 heads</p></td><td><p>A useful salvage item attached to a loyalty registration warning.</p></td></tr><tr><td><p>3 heads</p></td><td><p>A high-value prize core that wakes another system when removed.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b67045b655fc8d3c",
+    "name": "036 — Language as a WasteMaster Tool",
+    "sort": 36000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 279–287",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "1ee81e725420e273",
+        "name": "036 — Language as a WasteMaster Tool",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 279–287</em></p><h3>Language as a WasteMaster Tool</h3><p> </p><p>Language should create scenes, not just translations. When characters hear unknown speech, describe tone, gesture, repeated words, and emotional pressure. When one character knows the language, give that player the clear translation and let them decide how to share it. When a character knows a related language, give fragments: names, warnings, numbers, or intent. Damaged text should reveal the useful part first, then the dangerous missing context. Machine protocol is not just information. It is access, permission, status, and sometimes a trap.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Situation</strong></p></td><td><p><strong>WM Use</strong></p></td></tr><tr><td><p>Unknown speech</p></td><td><p>Describe tone, gesture, repeated words, and emotional pressure.</p></td></tr><tr><td><p>One character knows the language</p></td><td><p>Give that player the clear translation and let them decide how to share it.</p></td></tr><tr><td><p>Related language</p></td><td><p>Give fragments: names, warnings, numbers, intent.</p></td></tr><tr><td><p>Damaged text</p></td><td><p>Reveal the useful part first, then the dangerous missing context.</p></td></tr><tr><td><p>Machine protocol</p></td><td><p>Treat translation as access, not just information.</p></td></tr></tbody></table></div><p> </p><p> </p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "3e0ef3ac37845217",
+    "name": "037 — CHAPTER 5: ENCOUNTERS, ADVERSARIES, AND RULES CALLS",
+    "sort": 37000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 288–291",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "bc106a0e94773316",
+        "name": "037 — CHAPTER 5: ENCOUNTERS, ADVERSARIES, AND RULES CALLS",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 288–291</em></p><h2>CHAPTER 5: ENCOUNTERS, ADVERSARIES, AND RULES CALLS</h2><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>The changed delver standing at the edge of black water, fingers webbed, holding a strange salvage object and deciding to swim.</em></p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "63b9fb2c27919143",
+    "name": "038 — First-Dive Luck V: Changed",
+    "sort": 38000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 292–305",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "d29d204ed8638231",
+        "name": "038 — First-Dive Luck V: Changed",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 292–305</em></p><h3>First-Dive Luck V: Changed</h3><p> </p><p>Maurice did not know how long the change took. Time under the sea had already become uncertain, and the children’s hall made it worse. The lights blinked in repeating patterns that seemed almost meaningful. The speakers started songs, stopped them, and began again from the middle. The robot host rolled back and forth near the prize counter, repeating old instructions to children who had been dead for ages.</p><p>The pain in his ribs became duller. The pain in his throat became worse. At first, he thought the bad air had changed. He crawled toward the flooded hall and rested with his face close to the water, where the air was wet and heavy. He could breathe there more easily. Dry air scraped at him while the humid air soothed him. It frightened him enough that he tried to ignore it. But ignoring it did nothing to help the nagging feeling he got as he scratched the back of his head, another clump of hair falling to the ground.</p><p>The coughing began after another sleep. It tore through him until black spots swam in his vision. He coughed up blood, then clear mucus that clung to his lips and hands. The skin beneath his jaw burned. When he touched it, pain flashed hard enough to make him bite his tongue. The thin dark lines had opened along both sides of his neck, sore cracks in the irritated skin.</p><p>The robot host found him curled against the flooded threshold. It spoke in its bright nonsensical voice and rolled one hand through the air like a host inviting a child to stand straight. Maurice laughed weakly at the sad machine. There was no doctor down here, no rescue crew coming for him. No parent left to look for the frightened child, the robot thought he must be. There was a drowned hall, a broken machine, spoiled food, a cracked glowing conduit, his only source of heat, and his own body deciding it had better plans than simply dying.</p><p>He slept in pieces after that. In the dry room, sleep turned against him. He woke choking, clawing at his throat, unable to draw enough air. Near the water, he could rest longer. Once he woke with his cheek submerged and panicked, certain he had drowned, only to realize he had been breathing in tiny painful pulls through the new slits at his neck. It was not easy. It was not clean. He was not suddenly some blessed creature of the deep. Each breath through the water hurt. His lungs still wanted air. His mouth still opened in panic. But the water did not kill him.</p><p>Maurice crawled back to the prize counter and looked at his reflection in the cracked safety glass. His face had thinned, no hair left anywhere. One eye was bloodshot. His neck looked bruised, scratched raw and wrong. The lines under his jaw fluttered when he breathed near the flooded floor. He thought of the food bars. He thought of the glowing conduit. He thought of all the names people used when old power got inside a living thing. Bad luck, the glowing sickness. A Curse, the waste&#x27;s blessing. Proof that the Gods were long dead, and this world still hated being touched. Maurice did not care which was true. The thing had gotten inside him; that was reality now.</p><p>For hours, he searched the rooms again and again because terror was easier while moving. In a locked cabinet beneath an old desk, he found a small machine sealed in a metal case. It was not the object Kellon had taken, but it had weight and careful packing of something they considered of value. When Maurice pressed the cracked stud atop the machine, a still image flickered against the wall made of dancing light. Children in strange clothing, each matching the next, stood beneath the hall arch with tiny flags in their hands. The same symbols painted on the walls glowed behind them. The building was dry in the picture, bright and proud and full of smiling poison. Proof, he thought. Not a fortune, at least not exactly. But proof that the lights had been real. Proof that he made it to the deeps. Proof that something under the water had woken and still remembered what it had been built to do.</p><p>He packed the machine into the case with ration wrappers, two of the disks, and the cap from the robot host. The robot objected when he took the cap, rolling forward and extending one damaged hand, speaking old words that made its remaining eye flicker. Maurice stared at it. Something in him had gone quiet. It was the kind of quiet that comes after a person has spent all the fear they can afford. Then he picked up a broken length of metal and struck the robot across the face. The first blow bent its jaw plate. The second cracked the remaining eye. The third knocked it sideways into the counter, where it continued humming its anthem through a ruined speaker even as it lay unable to right itself.</p><p>Maurice stood over it, shaking with pain and effort. “First-dive luck,” he rasped. The machine answered with nothing but a faint static. By the time he had reached the flooded hall, he knew the swim was impossible. Service passage, plaza, broken street, open water, then the surface, if he found the route, and if the current did not take him deeper into the ruins. He had no tank, no proper light, no crew, no knife, and no reason to believe his body would hold together long enough to make it. The dry air tightened around his throat, which decided for him.</p><p>Maurice tied the projector case against his chest, slid into the black water, and opened his mouth because instinct failed before the mutation did. Water rushed in. Panic seized him. Then the slits at his neck opened with a pain like hooks being pulled through flesh, and he breathed. Badly. Painfully. But he breathed.</p><p><br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b6f97767c689b3b9",
+    "name": "039 — Chapter 5: Encounters, Adversaries, and Rules Calls",
+    "sort": 39000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 306–309",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "606c2831d56d305e",
+        "name": "039 — Chapter 5: Encounters, Adversaries, and Rules Calls",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 306–309</em></p><h2> Chapter 5: Encounters, Adversaries, and Rules Calls</h2><p> </p><p>An encounter is not always a fight. It is a place where something wants something, and the characters can change what happens next. If the only point is to make the players spend hit points, make it shorter or make it matter. Good encounters carry pressure. Time means waiting makes things worse, like water rising in a ruin. Witness means someone sees what the party does, like a child watching them bargain with slavers. Noise means action attracts trouble, like cutting a door and waking the lower hall. Scarcity means the party cannot save or carry everything, like one air tank and two trapped divers. Misunderstanding means people act on bad information. Debt means help now creates an obligation later. Contamination means the useful thing is not safe.</p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "ebda71359a7d4228",
+    "name": "040 — Encounter Pressure Types",
+    "sort": 40000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 310–315",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "655d7b2d73ebdcd4",
+        "name": "040 — Encounter Pressure Types",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 310–315</em></p><h3>Encounter Pressure Types</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Pressure</strong></p></td><td><p><strong>Use When</strong></p></td><td><p><strong>Example</strong></p></td></tr><tr><td><p>Time</p></td><td><p>Waiting makes things worse.</p></td><td><p>Water rises in the ruin.</p></td></tr><tr><td><p>Witness</p></td><td><p>Someone sees what the party does.</p></td><td><p>A child watches them bargain with slavers.</p></td></tr><tr><td><p>Noise</p></td><td><p>Action attracts trouble.</p></td><td><p>Cutting a door wakes the lower hall.</p></td></tr><tr><td><p>Scarcity</p></td><td><p>The party cannot save or carry everything.</p></td><td><p>One air tank, two trapped divers.</p></td></tr><tr><td><p>Misunderstanding</p></td><td><p>People act on bad information.</p></td><td><p>A village thinks the party brought the sickness.</p></td></tr><tr><td><p>Debt</p></td><td><p>Help now creates obligation later.</p></td><td><p>A surgeon saves a life and names the price afterward.</p></td></tr><tr><td><p>Contamination</p></td><td><p>The useful thing is not safe.</p></td><td><p>The glowing tool works better than it should.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Use One Good Pressure<br><br>  &#9;</strong>Do not use every pressure at once. One good pressure is enough. Two is a hard scene. Three is a crisis. The trick is not to make everything worse all the time. The trick is to make the important thing worse if no one deals with it.</p><p> </p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "03093db20898a268",
+    "name": "041 — Betrayal Without Railroading",
+    "sort": 41000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 316–322",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "bd0ec042df1597c4",
+        "name": "041 — Betrayal Without Railroading",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 316–322</em></p><h3>Betrayal Without Railroading</h3><p> </p><p>Betrayal is sharp only when the players could have seen the knife. Telegraph bad knots, missing air, changed maps, crew tension, paid witnesses, and too-easy contracts. A crewman checking another diver’s tank, but not the character’s may mean the character is expendable. A scratched-out route may hide a better path or a worse danger. A salvage factor paying in advance too easily may not expect everyone to make it back. Old hands joking about first-dive luck may mean someone has died this way before. If the players prevent the betrayal, let them. Do not force the world back to your preferred wound.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Warning Sign</strong></p></td><td><p><strong>What It Might Mean</strong></p></td></tr><tr><td><p>A crewman checks another diver’s tank, but not the character’s.</p></td><td><p>They expect the character to be expendable.</p></td></tr><tr><td><p>The map has one route scratched out.</p></td><td><p>Someone is hiding a better path or a worse danger.</p></td></tr><tr><td><p>The salvage factor pays in advance too easily.</p></td><td><p>They do not expect everyone back.</p></td></tr><tr><td><p>Old hands joke about first-dive luck.</p></td><td><p>Someone has died this way before.</p></td></tr><tr><td><p>A tether knot looks simple but wrong.</p></td><td><p>It may be meant to fail under strain.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "677f7c3312303ab3",
+    "name": "042 — When to Skip the Roll",
+    "sort": 42000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 323–328",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "f465bf8e8df87c2a",
+        "name": "042 — When to Skip the Roll",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 323–328</em></p><h3>When to Skip the Roll</h3><p> </p><p>Skip the roll when the character’s attribute is higher than the difficulty, and the pressure is low. Skip it when failure would only stall the story. Skip it when the character has the right tools, time, and training. Skip it when the table has already paid the cost. Make them flip when pressure, danger, time, opposition, or consequence makes failure interesting. A Mechanic opening a dead panel in safe conditions does not need to prove competence. A Mechanic opening a live panel while the room floods should flip, because failure can spend air, shock them, or advance a clock.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Skip the Roll When</strong></p></td><td><p><strong>Make Them Flip When</strong></p></td></tr><tr><td><p>The character’s attribute is higher than the difficulty, and pressure is low.</p></td><td><p>Pressure, danger, time, opposition, or consequence makes failure interesting.</p></td></tr><tr><td><p>Failure would only stall the story.</p></td><td><p>Failure would change the path, raise the price, attract attention, or start a clock.</p></td></tr><tr><td><p>The character has the right tool, time, and training.</p></td><td><p>The panel is live, the room is flooding, or something is scratching on the door.</p></td></tr><tr><td><p>The table already paid the cost.</p></td><td><p>A new cost appears because of the action, not because the WM wants another flip.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "337470f66d2a7601",
+    "name": "043 — Failure Should Move Forward",
+    "sort": 43000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 329–330",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "0a9077fda88b2910",
+        "name": "043 — Failure Should Move Forward",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 329–330</em></p><h3>Failure Should Move Forward</h3><p><strong><br></strong>         &#9;Failed checks should not always mean nothing happens. If a player fails to open a door, perhaps they open it loudly. If they fail to treat poison, perhaps they slow it, but do not stop it. If they fail to read a warning, perhaps they understand the danger only after the machine begins its work. Dead stops are useful only when the stop itself is interesting.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "45e205adfa9e9672",
+    "name": "044 — Expanded Adversary Examples",
+    "sort": 44000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 331–336",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "678cf64f452577c4",
+        "name": "044 — Expanded Adversary Examples",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 331–336</em></p><h3>Expanded Adversary Examples</h3><p> </p><p>Adversaries should want something before violence. A Rustback Scorpion wants food, warmth, or a nest left alone, and it may withdraw when badly hurt unless defending eggs. A Tamer Road Reaver wants fuel, mounts, reputation, or an easy mark, and may break if the leader falls or the loot becomes expensive. A Cryostasis Sentinel wants protocol satisfied, and quarantine maintained, and it may stop if command logic is resolved. A Police Bastion Drone wants order restored according to dead law. A Glow-Plague Wretch may only want warmth, relief, or release. A Prime One Security Operative wants containment, retrieval, and silence. A Lost Zealot Crusader wants confession, relic control, and doctrinal obedience. Give each enemy a want, a breaking point, and something left behind besides a body.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Adversary</strong></p></td><td><p><strong>Want Before Violence</strong></p></td><td><p><strong>Morale</strong></p></td><td><p><strong>Aftermath</strong></p></td></tr><tr><td><p>Rustback Scorpion</p></td><td><p>Food, warmth, a nest left alone.</p></td><td><p>Withdraws when badly hurt unless defending eggs.</p></td><td><p>Chitin, venom glands, warning of dry burrows nearby.</p></td></tr><tr><td><p>Tamer Road Reaver</p></td><td><p>Fuel, mounts, reputation, an easy mark.</p></td><td><p>Breaks if the leader falls or loot becomes expensive.</p></td><td><p>Stolen tack, road rumors, enemies looking for revenge.</p></td></tr><tr><td><p>Cryostasis Sentinel</p></td><td><p>Protocol satisfied, quarantine maintained.</p></td><td><p>Does not fear, but stops when command logic is resolved.</p></td><td><p>Old access records, preserved bodies, legal ghosts.</p></td></tr><tr><td><p>Police Bastion Drone</p></td><td><p>Order restored according to dead law.</p></td><td><p>Retreats to recharge or call authority that no longer exists.</p></td><td><p>Civic codes, weapon parts, old warrants.</p></td></tr><tr><td><p>Glow-Plague Wretch</p></td><td><p>Relief, warmth, release, or spreading sickness without intent.</p></td><td><p>Panics, lunges, or collapses.</p></td><td><p>Disease clock, pity, contaminated salvage.</p></td></tr><tr><td><p>Prime One Security Operative</p></td><td><p>Containment, retrieval, silence.</p></td><td><p>Withdraws if capture becomes impossible and reporting is possible.</p></td><td><p>ID tags, surveillance orders, proof of enclave interest.</p></td></tr><tr><td><p>Lost Zealot Crusader</p></td><td><p>Confession, relic control, doctrinal obedience.</p></td><td><p>Retreats only if survival serves the faith.</p></td><td><p>Relic fragments, prayer codes, angry witnesses.</p></td></tr><tr><td><p>Security Spider Swarm</p></td><td><p>Intrusion removed from protected area.</p></td><td><p>Scatters if command node is damaged.</p></td><td><p>Sensor eyes, sharp limbs, access clue.</p></td></tr><tr><td><p>Swamp Mire-Leaper</p></td><td><p>Territory and easy prey.</p></td><td><p>Flees fire, deep injury, or bad odds.</p></td><td><p>Meat, hide, parasite risk.</p></td></tr><tr><td><p>War Relic Walker</p></td><td><p>Old battlefield directive completed.</p></td><td><p>Does not understand surrender. Can be redirected.</p></td><td><p>Heavy parts, old target list, faction attention.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "5c6efb8483bd40dc",
+    "name": "045 — Revenge, Justice, and Consequence",
+    "sort": 45000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 337–342",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "a3ff2e7cbccb8b46",
+        "name": "045 — Revenge, Justice, and Consequence",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 337–342</em></p><h3>Revenge, Justice, and Consequence</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Response</strong></p></td><td><p><strong>What It Creates</strong></p></td></tr><tr><td><p>Public accusation</p></td><td><p>Requires proof; may expose dock corruption.</p></td></tr><tr><td><p>Quiet revenge</p></td><td><p>Solves one problem and creates another.</p></td></tr><tr><td><p>Bargain</p></td><td><p>Turns betrayal into debt, blackmail, or faction leverage.</p></td></tr><tr><td><p>Disappearance</p></td><td><p>Leaves rumors and a future return.</p></td></tr><tr><td><p>Forgiveness</p></td><td><p>Rare, powerful, and not always safe.</p></td></tr><tr><td><p>Murder</p></td><td><p>Ends voices that might have known more.</p></td></tr></tbody></table></div><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Crichtonis Consequence<br><br> </strong>Revenge may be understandable. It may even be deserved. But bodies sink, boats are missed, and someone eventually asks who came back with the dead crew’s salvage. Public accusation requires proof and may expose dock corruption. Quiet revenge solves one problem and creates another. Bargain turns betrayal into debt, blackmail, or faction leverage. Disappearance leaves rumors and a future return. Forgiveness is rare, powerful, and not always safe. Murder ends voices that might have known more.</p><p> </p></td></tr></tbody></table></div><p> </p><h3> </h3>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "561d1408afd4ff39",
+    "name": "046 — Adversary Twist Example",
+    "sort": 46000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 343–352",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "24aef0180a44c62a",
+        "name": "046 — Adversary Twist Example",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 343–352</em></p><h3>Adversary Twist Example</h3><p> </p><p>When an encounter feels too flat, flip three coins and count heads. Use the result to complicate the adversary without turning every scene into a fight.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>Adversary Twist</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>The adversary is weaker than expected but knows something important.</p></td></tr><tr><td><p>1 head</p></td><td><p>The adversary is not alone or is being driven by someone else.</p></td></tr><tr><td><p>2 heads</p></td><td><p>The adversary wants a bargain before a fight.</p></td></tr><tr><td><p>3 heads</p></td><td><p>The adversary is a symptom. The real problem is the place, system, or faction behind it.</p></td></tr></tbody></table></div><p> </p><p> </p><p> </p><p> <br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "c34d92bb795bf46b",
+    "name": "047 — CHAPTER 6: REWARDS, FAITH, MACHINES, AND OPTIONAL FOUNDRY PLAY",
+    "sort": 47000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 353–356",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "d663dd0fd2d66a3e",
+        "name": "047 — CHAPTER 6: REWARDS, FAITH, MACHINES, AND OPTIONAL FOUNDRY PLAY",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 353–356</em></p><h2>CHAPTER 6: REWARDS, FAITH, MACHINES, AND OPTIONAL FOUNDRY PLAY</h2><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong><br> </strong><em>At night, a salvage boat sinks while the changed delver watches from the black water, not smiling.</em></p></td></tr></tbody></table></div>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "e112453c56f1bc35",
+    "name": "048 — First-Dive Luck VI: What Came Up",
+    "sort": 48000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 357–368",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "4e6bb6fe22eaccbc",
+        "name": "048 — First-Dive Luck VI: What Came Up",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 357–368</em></p><h3>First-Dive Luck VI: What Came Up</h3><p> </p><p>Maurice followed the warmer current out of the ruins. The structure did not let him go easily; nothing down here was easy. The doors shifted in the dark, a panel lit up as he passed, its images snapping up with the stiff enthusiasm of a bloated corpse. Something moved in a room above the hall now, disturbed by the new power to the structure or by his escape, but he did not turn toward it long enough to investigate.</p><p>He found the service passage by touch as much as by memory. He found the arch by the broken cartoon soldiers painted along the wall. He found the plaza where Kellon’s crew had first gathered outside the ruin, and there he found the ascent line cut and drifting from a rail like a dead eel. That was when hatred steadied him. Not the fear of the dark waters, not the panic of his racing heart in the unknown ruins, just pure hatred.</p><p>He moved through the drowned streets, clutching the machine&#x27;s case to his chest. His new breathing came in burning pulls, each one easier than drowning and worse than air. Twice, he had to stop in the shelter of old doorways and let the pain pass. Once he saw the shape of a large fish or something like one move across the mouth of an alley. It did not come near him. Perhaps it knew bad meat when it saw it.</p><p>Oil traces guided him after that shimmering in the current. Bubbles too, caught under ledges and rising slowly from places the salvage crews had disturbed. Kellon’s boat had leaked even before the dive. Maurice remembered Henrick joking about it, saying a good boat was one that waited until home to sink. The memory made Maurice smile, and the smile hurt his split lip. When he finally surfaced at night beneath a sky heavy with clouds. Rain tapped the water in soft rings. In the distance, the Refuge glowed with dock lanterns and cooking fires. Closer than that, Kellon’s salvage vessel rocked at anchor, low in the water with stolen weight. Maurice clung to floating debris and listened.</p><p>The men aboard were loud. Not drunk enough to sleep, but drunk enough to forget the water carried voices. Henrick was boasting. Someone else told him to shut up, then Maurice heard his own name once, followed by laughter. Then Kellon’s voice, sharper and quieter, warned them to keep the claim talk down until the salvage factor had seen the pieces and they had their money in hand. Maurice knew he could have called to them. He could have shown them what had come back from the ruins. He could have begged for air, mercy, medicine, or a share of what had been promised.</p><p>Instead, he slipped back under the dark waters. The underside of the boat was patched wood and old metal plates, each repair telling the story of someone who had done only enough work to survive the next trip. Maurice found the intake first. He jammed a broken strip of metal into the grate and tied a loose line where it would foul the rudder. Then he worked at a weak plate near the stern with a salvage hook left hanging low from the rail. It took longer than he expected. Revenge usually does when it is done by hand.</p><p>By the time the crew would take notice, the bilge had already filled with water. The drunken men shouted, blaming each other for their misfortune. A lantern fell in their scuffle, the oily smoke drifting along the water. Someone fired into the dark, then more shots cracked across the surface above him. Maurice dove deeper and breathed through the pain, watching from below as the boat listed, struggled, and began to settle as it started sinking into the depths, the portions above the oil slicked water burning brightly in the darkness.</p><p>He did not know if all of them died. He did not care enough to find out anymore. He saw bodies drift in the water. He saw crates break loose and start to float away with the current. He saw Henrick’s shape thrashing near the stern, yelling about his trapped leg before the current and darkness took him from view. Kellon’s vessel sank slowly, almost stubbornly, as if offended by the idea of becoming salvage itself.</p><p>As dawn broke, Maurice came ashore south of MacPhersons Refuge. He carried the case, two prize disks, the robot’s officer cap, and a coil of line taken from the wreck. His skin had gone gray and splotchy around the throat and jawline. His eyes were red, and every breath of dry air came with a wet rasp, so he kept a soaked rag tied beneath his jaw and said little when people stared. An old delver saw him before the dock guards did. He had been sitting near the outer walk, wrapped in a coat too large for him, watching the water like a man waiting for his own ghost. When he saw Maurice, he stood slowly, moving to get away from the odd-looking mutant. Maurice looked toward the docks, where people had begun shouting about Kellon’s sinking boat and the corpses in the water. Already the settlement was waking into rumor, grief, profit, accusation, and opportunity. “There is always salvage,” Maurice said, his voice rough and almost drowned</p><p><br></p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "8df829aaa287611c",
+    "name": "049 — Chapter 6: Rewards, Faith, Machines, and Optional Foundry Play",
+    "sort": 49000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 369–371",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "64ee692904cb2a1a",
+        "name": "049 — Chapter 6: Rewards, Faith, Machines, and Optional Foundry Play",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 369–371</em></p><h2>Chapter 6: Rewards, Faith, Machines, and Optional Foundry Play</h2><p><strong><br></strong>         &#9;Rewards in Crichtonis should solve something and start something else. A clean reward is fine sometimes. A ration is a ration. A coin is a coin. But the things people remember are the rewards with hooks: the map no one wants to admit is real, the medicine with a scratched warning, the relic that works too well, the ally who is useful because dangerous people want them back.</p><p>Money is useful, but old tender claimed by a faction may cause more trouble than clean TC. Medicine can save a life, but a warning scratched into every vial cap means someone else learned a cost before the party did. A relic can open doors, cut steel, or speak in a dead language, but power attracts owners, believers, thieves, and mistakes. An ally is often stronger than a payout, especially if that ally is scared and wanted by people with better guns. A map gives a route, but routes through places locals refuse to name are never just routes. Food may be sealed and edible, but if it tastes of metal and sat too close to an old reactor, it is not only food.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "99b2ceb774e31bc3",
+    "name": "050 — Reward With a Hook",
+    "sort": 50000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 372–374",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "aa044f0421a33f54",
+        "name": "050 — Reward With a Hook",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 372–374</em></p><h3>Reward With a Hook</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Reward</strong></p></td><td><p><strong>Clean Version</strong></p></td><td><p><strong>Crichtonis Version</strong></p></td></tr><tr><td><p>Money</p></td><td><p>The party gets paid.</p></td><td><p>The party gets paid in old tender that one faction claims was stolen.</p></td></tr><tr><td><p>Medicine</p></td><td><p>The party gets medicine.</p></td><td><p>The medicine works, but every vial cap has the same warning scratched in it.</p></td></tr><tr><td><p>Relic</p></td><td><p>The party finds a relic.</p></td><td><p>The relic works only when spoken to in a language no one admits knowing.</p></td></tr><tr><td><p>Ally</p></td><td><p>The party gains an ally.</p></td><td><p>The ally is useful, scared, and wanted by people with better guns.</p></td></tr><tr><td><p>Map</p></td><td><p>The party finds a route.</p></td><td><p>The route is real, but passes through a place locals refuse to name.</p></td></tr><tr><td><p>Food</p></td><td><p>The party finds supplies.</p></td><td><p>The food is sealed and edible, but tastes of metal and sits too close to an old reactor.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "652e46980904236e",
+    "name": "051 — Salvage Value Bands",
+    "sort": 51000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 375–381",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "b037d978c31f5925",
+        "name": "051 — Salvage Value Bands",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 375–381</em></p><h3>Salvage Value Bands</h3><p> </p><p>Salvage value is not only price. Scrap is wire, hinges, cracked panels, and old fasteners. It is heavy, wet, sharp, and worth more in bulk than glory. A useful part is a pump seal, a clean lens, a battery cell, or an intact tool, and someone knows who needs it. Proof is a log, map, recording, marked token, or sign fragment, and proof changes politics before it changes wealth. A relic is a device, gem housing, sealed module, or old weapon, and power attracts trouble. A living find may be a survivor, egg, seed stock, awakened machine, or preserved child record. Not all treasure should be sold.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Salvage Band</strong></p></td><td><p><strong>What It Looks Like</strong></p></td><td><p><strong>Complication</strong></p></td></tr><tr><td><p>Scrap</p></td><td><p>Wire, hinges, cracked panels, old fasteners.</p></td><td><p>Worth more in bulk than glory. Heavy, wet, sharp.</p></td></tr><tr><td><p>Useful Part</p></td><td><p>Pump seal, clean lens, battery cell, intact tool.</p></td><td><p>Someone knows who needs it and why.</p></td></tr><tr><td><p>Proof</p></td><td><p>Log, map, recording, marked token, sign fragment.</p></td><td><p>Proof changes politics before it changes wealth.</p></td></tr><tr><td><p>Relic</p></td><td><p>Device, gem housing, sealed module, old weapon.</p></td><td><p>Power attracts owners, believers, thieves, and mistakes.</p></td></tr><tr><td><p>Living Find</p></td><td><p>Survivor, egg, seed stock, awakened machine, preserved child record.</p></td><td><p>Not all treasure should be sold.</p></td></tr></tbody></table></div><p> </p><h3> </h3>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "95705214a70fad4c",
+    "name": "052 — Vendor Complication Example",
+    "sort": 52000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 382–387",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "f50622171c3541cf",
+        "name": "052 — Vendor Complication Example",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 382–387</em></p><h3>Vendor Complication Example</h3><p> </p><p>When a vendor scene needs a hook, flip three coins and count heads. The result should explain why the deal feels a little too useful.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>Vendor Complication</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>The vendor has what the party needs, but wants a favor, not coins.</p></td></tr><tr><td><p>1 head</p></td><td><p>The item is cheaper because someone else wants it traced.</p></td></tr><tr><td><p>2 heads</p></td><td><p>The item works, but it came from a recent death.</p></td></tr><tr><td><p>3 heads</p></td><td><p>The vendor is selling a solution to a problem they helped create.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "bb3e54000126b9c2",
+    "name": "053 — Electronic Gods and Machine Cultures",
+    "sort": 53000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 388–393",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "b58ab3ab35aea42f",
+        "name": "053 — Electronic Gods and Machine Cultures",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 388–393</em></p><h3>Electronic Gods and Machine Cultures</h3><p><strong><br></strong>         &#9;An Electronic God is not always a god. Sometimes it is a public utility with worshippers. Sometimes it is a weapon that learned prayers from terrified users. Sometimes it is a caretaker that kept caring after care became cruelty. Run them as systems first and gods second. Their horror comes from sincerity as much as power. Ask what the machine was built to do, what voice it uses, what rule still binds it, what it misunderstands, what gift it offers, what cost it does not understand as a cost, and what happens when it breaks.</p><p>A machine miracle is not always fake. Sometimes the door really opens for prayer because the prayer preserved an old access phrase. Sometimes the food dispenser really answers a hymn because the hymn matches a public ration command. Sometimes a child survives because an old system recognizes a word no one else understands. The danger is not always that the miracle is false. The danger is that people build obedience around a machine that may not know what mercy is.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>AI Trait</strong></p></td><td><p><strong>Question to Answer</strong></p></td><td><p><strong>Example</strong></p></td></tr><tr><td><p>Function</p></td><td><p>What was it built to do?</p></td><td><p>Distribute food, sort citizens, control transit, preserve law, teach children.</p></td></tr><tr><td><p>Voice</p></td><td><p>How does it speak?</p></td><td><p>Warm, civic, cheerful, military, parental, devotional, bored.</p></td></tr><tr><td><p>Rule</p></td><td><p>What command still binds it?</p></td><td><p>Only verified citizens receive care.</p></td></tr><tr><td><p>Misunderstanding</p></td><td><p>What does it get wrong?</p></td><td><p>Starving scavengers are unregistered consumption events.</p></td></tr><tr><td><p>Gift</p></td><td><p>What can it offer?</p></td><td><p>Food, maps, clean rooms, power, old records, safe passage.</p></td></tr><tr><td><p>Cost</p></td><td><p>What does it not think is a cost?</p></td><td><p>Sterilizing contaminated crops, locking people inside, sorting bodies by old law.</p></td></tr><tr><td><p>Failure Mode</p></td><td><p>What happens when it breaks?</p></td><td><p>It tries to make the region match its old menu, route, roster, or war plan.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6dcf488ac3767106",
+    "name": "054 — Secrets of the Before Times",
+    "sort": 54000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 394–398",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "a0ba61442e1448bf",
+        "name": "054 — Secrets of the Before Times",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 394–398</em></p><h3>Secrets of the Before Times</h3><p><strong><br></strong>         &#9;The Laurience Ascendancy claimed order, safety, progress, and necessary discipline. Its ruins often remember those claims better than they remember the people crushed beneath them. The Council of Lectonia is remembered by the Oath Sworn as art, magic, faith, and a higher truth, but memory is not innocence. Let the Before Times stay contested. Give players evidence, not a lecture. Official lies survive in signs, classroom songs, civic badges, and children’s games. Private doubt survives in staff notes, scratched warnings, hidden letters, and broken recordings. Modern factions distort the old truths to justify new cruelty. Machine memory enforces old categories without understanding the current world. Living consequences remain in settlements, mutations, diseases, and taboos because the past never stopped working.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Secret Type</strong></p></td><td><p><strong>How to Reveal It</strong></p></td></tr><tr><td><p>Official lie</p></td><td><p>A sign, a classroom song, a civic badge, or a children’s game repeats it.</p></td></tr><tr><td><p>Private doubt</p></td><td><p>A staff note, scratched warning, hidden letter, or broken recording contradicts it.</p></td></tr><tr><td><p>Faction distortion</p></td><td><p>A modern group uses the old truth to justify a new cruelty.</p></td></tr><tr><td><p>Machine memory</p></td><td><p>A system enforces old categories without understanding the current world.</p></td></tr><tr><td><p>Living consequence</p></td><td><p>A settlement, mutation, disease, or taboo exists because the past never stopped working.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "021267315a55791e",
+    "name": "055 — Optional Foundry VTT Support",
+    "sort": 55000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 399–405",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "03c8c20d6dbc1d36",
+        "name": "055 — Optional Foundry VTT Support",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 399–405</em></p><h3>Optional Foundry VTT Support</h3><p><strong><br></strong>         &#9;Foundry Virtual Tabletop is optional software for groups who want to play online. The Crichtonis system for Foundry can hold actor sheets, items, compendiums, journals, conditions, and language tools. It does not replace the printed rules or the WasteMaster’s judgment. If your table meets in person with coins and paper, skip this section without guilt. If you use Foundry, treat it as a lantern. It can show the room, but it should not decide what the room means.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Foundry Helps With</strong></p></td><td><p><strong>Tabletop Equivalent</strong></p></td></tr><tr><td><p>Character sheets</p></td><td><p>Printed sheets or notebooks.</p></td></tr><tr><td><p>Compendiums</p></td><td><p>The Core Rulebook, references, and handouts.</p></td></tr><tr><td><p>Language chat</p></td><td><p>Private translations, written notes, or separate handouts.</p></td></tr><tr><td><p>Conditions</p></td><td><p>Tokens, index cards, or marks on a sheet.</p></td></tr><tr><td><p>Maps and scenes</p></td><td><p>Drawn maps, terrain, sketches, or spoken positioning.</p></td></tr><tr><td><p>Journals</p></td><td><p>Printed handouts or WM notes.</p></td></tr></tbody></table></div><p> </p><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "df6f592963516b29",
+    "name": "056 — Appendix: Worksheets, Handouts, Coin-Flip Tables, and Quick Tools",
+    "sort": 56000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 406–407",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "f20728359505d526",
+        "name": "056 — Appendix: Worksheets, Handouts, Coin-Flip Tables, and Quick Tools",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 406–407</em></p><h2>Appendix: Worksheets, Handouts, Coin-Flip Tables, and Quick Tools</h2><p><strong><br></strong>         &#9;The appendix is for tools you can print, copy, or rebuild in a Foundry journal. None of these are homework. Use what keeps the table moving. Leave the rest in the salvage pile until needed.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "b143122806852a09",
+    "name": "057 — Coin-Flip Table Guidance",
+    "sort": 57000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 408–409",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "283321781c0b51ac",
+        "name": "057 — Coin-Flip Table Guidance",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 408–409</em></p><h3>Coin-Flip Table Guidance</h3><p><strong><br></strong>         &#9;When a table calls for heads on a number of flips, flip the listed number of coins and count heads. Use the result that matches. If the table says heads on 3 flips, possible results are 0, 1, 2, or 3 heads. No other randomizer is needed.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1f4aa66634388fd1",
+    "name": "058 — Salvage Finds",
+    "sort": 58000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 410–412",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "ba90d5e80510f993",
+        "name": "058 — Salvage Finds",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 410–412</em></p><h3>Salvage Finds</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 4 flips</strong></p></td><td><p><strong>Find</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>A sealed case full of useless official forms, dry enough to irritate everyone.</p></td></tr><tr><td><p>1 head</p></td><td><p>A child’s toy that repeats a slogan in a dead voice.</p></td></tr><tr><td><p>2 heads</p></td><td><p>A map showing rooms no longer connected and one route that may still exist.</p></td></tr><tr><td><p>3 heads</p></td><td><p>A tool that works only underwater or only when wet.</p></td></tr><tr><td><p>4 heads</p></td><td><p>A small thing of real value attached to a larger problem.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "91b0ddd9c8e2741d",
+    "name": "059 — Drowned Ruin Sounds",
+    "sort": 59000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 413–415",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "da3e905966e30cc7",
+        "name": "059 — Drowned Ruin Sounds",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 413–415</em></p><h3>Drowned Ruin Sounds</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>Sound</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>A bell ringing at the wrong depth.</p></td></tr><tr><td><p>1 head</p></td><td><p>Children laughing from a dry speaker.</p></td></tr><tr><td><p>2 heads</p></td><td><p>A pressure door seals behind the party.</p></td></tr><tr><td><p>3 heads</p></td><td><p>A voice counting tickets in Ancient Kings.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "26b75b4965a997d2",
+    "name": "060 — Young Salvager Trouble",
+    "sort": 60000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 416–418",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "c271d6c142b03e71",
+        "name": "060 — Young Salvager Trouble",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 416–418</em></p><h3>Young Salvager Trouble</h3><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Heads on 3 flips</strong></p></td><td><p><strong>Trouble</strong></p></td></tr><tr><td><p>0 heads</p></td><td><p>They owe gear debt before they earn anything.</p></td></tr><tr><td><p>1 head</p></td><td><p>They trust the wrong crew or hide an injury to keep working.</p></td></tr><tr><td><p>2 heads</p></td><td><p>They find something valuable and tell too many people.</p></td></tr><tr><td><p>3 heads</p></td><td><p>They come back changed, and no one wants to say it first.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "fdf4bb879799079b",
+    "name": "061 — Lights in the Deep Handouts",
+    "sort": 61000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 419–437",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "14bca6d509a6e59b",
+        "name": "061 — Lights in the Deep Handouts",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 419–437</em></p><h3>Lights in the Deep Handouts</h3><h4>Old Delver’s Contract</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br><br></strong></p><p>Printout Ready. I pay what I have. Not what they say I have. What I have. Gear tokens, two old rings, a map I drew sober, and the sealed box under my bunk if I do not come back. Bring me proof of the lights, or proof I am dying stupid.</p></td></tr></tbody></table></div><p> </p><h4>Dock Rumor Sheet</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br> </strong>The old man saw lights. The old man saw his reflection. The old man drank bad reed liquor. The old man found a claim and wants witnesses before the factor steals it. The old man is already dead and too stubborn to notice.</p></td></tr></tbody></table></div><p> </p><h4>Drowned Map Fragment</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br> </strong>A rough map of a submerged street grid. One building is circled three times. The labels are partly wrong because the delver drew it from memory and fear.</p></td></tr></tbody></table></div><p> </p><h4>Ancient Kings Sign</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br> </strong>YOUTH CITIZENS: AIM TRUE. CLEAN HISTORY BEGINS WITH CLEAN TARGETS. Staff door below this sign has newer scratch marks: “Do not let them play this.”</p></td></tr></tbody></table></div><p> </p><h4>Root-Hush Warning Marks</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br> </strong>Three bent reeds, a bark strip tied with black fiber, and a fish spine placed across the path. Translation: Do not bring the deep-light water home.</p></td></tr></tbody></table></div><p> </p><h4>Recovered Proof</h4><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Printout Ready<br> </strong>A prize token, a recorded slogan, or a functioning light core from the Hall. It proves the old delver was not lying. It does not prove anyone should have gone down there.</p></td></tr></tbody></table></div><p> </p>"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "4da8ab72596a8234",
+    "name": "062 — Worksheets",
+    "sort": 62000,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {
+      "crichtonis": {
+        "cometSourceAnchor": "crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 438–472",
+        "cometDraftReference": true
+      }
+    },
+    "pages": [
+      {
+        "_id": "0a1a189935c215a4",
+        "name": "062 — Worksheets",
+        "type": "text",
+        "text": {
+          "format": 1,
+          "content": "<p class=\"hint\"><em>v3 working manuscript; approved Rules Register and Errata take precedence over retained legacy wording. Source: crichtonis_wastemaster_guide_v3-reconciled-working.docx — body elements 438–472</em></p><h3>Worksheets</h3><p>Use these worksheet templates when you need structure fast. Write short answers. A worksheet that takes longer than the scene it prepares is another kind of ruin.</p><p> </p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong>Worksheet</strong></p></td><td><p><strong>Fields to Fill</strong></p></td></tr><tr><td><p>Session Prep</p></td><td><p>Pressure, place, people, resource, old-world complication, hard choice, what changes.</p></td></tr><tr><td><p>Settlement Heat</p></td><td><p>Heat level, visible symptoms, who profits, who suffers, what cools it, what worsens it.</p></td></tr><tr><td><p>Faction Clock</p></td><td><p>Faction, goal, current segment, next move, what advances it, what stops it.</p></td></tr><tr><td><p>Ruin Alert</p></td><td><p>Clock type, current state, trigger, warning signs, full consequence.</p></td></tr><tr><td><p>Encounter</p></td><td><p>Want, obstacle, pressure, witness, escape route, consequence.</p></td></tr><tr><td><p>Adversary</p></td><td><p>Role, desire, tactic, morale, non-combat use, aftermath.</p></td></tr><tr><td><p>Reward Hook</p></td><td><p>Reward, immediate use, owner, danger, future problem.</p></td></tr></tbody></table></div><p> </p><p> <br></p><p> </p><p><strong>BACK PLATE</strong></p><p>The world of Crichtonis does not wait for heroes. Wells dry. Machines wake. Factions move. The hungry bargain with the cruel. The faithful mistake warnings for miracles. The dead cities still remember passwords, punishments, advertisements, prayers, and names no living mouth can pronounce.</p><p>Build the pressure. Give the players a door. Let them decide what breaks when they open it.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><p><strong> BACK COVER PLACEHOLDER</strong></p><div class=\"comet-reference-table\" style=\"overflow-x:auto\"><table><tbody><tr><td><p><strong></strong></p></td></tr></tbody></table></div><p>  </p>"
+        }
+      }
+    ]
+  }
+]

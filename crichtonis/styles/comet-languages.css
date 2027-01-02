@@ -1,0 +1,21 @@
+
+/* Project Comet original symbolic typefaces: presentation, not invented canon scripts. */
+@font-face { font-family: "Comet trade"; src: url("../assets/fonts/comet/trade.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet kings"; src: url("../assets/fonts/comet/kings.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet ancient-kings"; src: url("../assets/fonts/comet/ancient-kings.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet modern-kings"; src: url("../assets/fonts/comet/modern-kings.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet mystongue"; src: url("../assets/fonts/comet/mystongue.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet crystallin"; src: url("../assets/fonts/comet/crystallin.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet buzz"; src: url("../assets/fonts/comet/buzz.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet squamch"; src: url("../assets/fonts/comet/squamch.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet binary"; src: url("../assets/fonts/comet/binary.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet beast"; src: url("../assets/fonts/comet/beast.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet broken-trade"; src: url("../assets/fonts/comet/broken-trade.woff") format("woff"); font-display: block; }
+@font-face { font-family: "Comet local"; src: url("../assets/fonts/comet/local.woff") format("woff"); font-display: block; }
+
+.cric-language-cipher-text { font-size: 1.35rem; line-height: 1.65; overflow-wrap: anywhere; }
+.cric-language-label { font: 600 .8rem system-ui; }
+.cric-language-inline-translation { margin-top: .45rem; padding: .35rem .5rem; border-left: 2px solid currentColor; font: 1rem system-ui; white-space: pre-wrap; }
+.cric-language-sheet-summary { padding: .5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.cric-language-sheet-summary span { border: 1px solid currentColor; padding: .25rem .4rem; }
+.comet-calendar-date { height:auto; overflow-wrap:anywhere; min-width:0; max-width:100%; padding: .3rem .5rem; font-weight: 600; color: var(--color-text-primary); border-bottom: 1px solid currentColor; font-size: .85rem; }

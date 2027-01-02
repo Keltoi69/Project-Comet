@@ -1,0 +1,70 @@
+{
+  "CRIC": {
+    "Attribute": {
+      "mind": "Mind",
+      "precision": "Precision",
+      "tact": "Tact",
+      "power": "Power",
+      "resistance": "Resistance"
+    },
+    "Theme": {
+      "Settings": "Crichtonis Theme Settings"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "character": "Character",
+      "npc": "NPC",
+      "companion": "Companion",
+      "vehicle": "Vehicle"
+    },
+    "Item": {
+      "feat": "Feat",
+      "gear": "Gear",
+      "weapon": "Weapon",
+      "armor": "Armor",
+      "gem": "Gem",
+      "mount": "Mount",
+      "vehicle": "Vehicle",
+      "condition": "Condition",
+      "psypower": "Psy Power",
+      "augmentation": "Augmentation",
+      "mutation": "Mutation",
+      "trinket": "Trinket",
+      "background": "Background",
+      "occupation": "Occupation",
+      "species": "Species",
+      "society": "Society",
+      "ammo": "Ammo",
+      "toilerAffinity": "Toiler Affinity",
+      "consumable": "Consumable",
+      "material": "Material",
+      "tool": "Tool",
+      "container": "Container",
+      "mountModule": "Mount Module",
+      "kit": "Kit",
+      "language": "Language",
+      "action": "Action",
+      "armorMod": "Armor Mod",
+      "reference": "Reference",
+      "skill": "Skill",
+      "spellbrand": "Spellbrand",
+      "printPlate": "Print Plate",
+      "synapsearm": "Synapsearm",
+      "service": "Service"
+    },
+    "JournalEntryPage": {
+      "settlement": "Settlement Record",
+      "partyRecord": "Party Record",
+      "containerRecord": "Container Record",
+      "factionDossier": "Faction Dossier",
+      "campaignObjective": "Campaign Objective",
+      "sessionRecord": "Session Record",
+      "handoutDossier": "Handout Dossier",
+      "advancementHistory": "Advancement History",
+      "workbenchRecord": "Workbench Record",
+      "vendorServiceRegister": "Vendor Service Register",
+      "locationRecord": "Location Record"
+    }
+  }
+}

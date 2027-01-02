@@ -1,0 +1,15 @@
+<section class="comet-calendar-mini">
+ {{#if error}}<p>{{error}}</p>{{else}}
+ <header><h2>{{date.label}}</h2><div class="comet-calendar-clock">{{date.time}} <small>/ {{config.hoursPerDay}}h</small></div><div>{{date.ledger}} · {{date.clerk}}</div>{{#if config.showWeekdays}}<div>{{date.weekday}}</div>{{/if}}</header>
+ <div class="comet-calendar-grid" role="group" aria-label="Current merchant month">
+ {{#each week}}<span class="comet-calendar-week" title="{{full}}">{{short}}</span>{{/each}}
+ {{#each cells}}{{#if blank}}<span></span>{{else}}<span class="{{#if today}}comet-calendar-today{{/if}}" {{#if today}}aria-current="date"{{/if}}>{{day}}</span>{{/if}}{{/each}}
+ </div>
+ <p>{{month.note}}</p>{{#if config.season}}<p>{{config.season}}</p>{{/if}}{{#if config.custom}}<p>{{config.custom}}</p>{{/if}}
+ {{#if wm}}<details><summary>Optional modules · {{status.calendar.state}}</summary>
+ {{#each status.calendar.issues}}<p>{{this}}</p>{{/each}}
+ <p>Native calendar · socketlib: {{#if status.socketlib.active}}enabled {{status.socketlib.version}}{{else}}inactive{{/if}} · libWrapper: {{#if status.libWrapper.active}}enabled {{status.libWrapper.version}}{{else}}inactive{{/if}} · DSN: {{#if status.diceSoNice.active}}enabled {{status.diceSoNice.version}}{{else}}inactive{{/if}}</p>
+ <p>World-time match is a snapshot, not a native smoke-test result. Use Comet for upkeep and rest.</p></details>{{/if}}
+ {{/if}}
+ {{#if wm}}<button type="button" data-action="manage"><i class="fa-solid fa-calendar-days"></i> Manage time and rest</button>{{/if}}
+</section>

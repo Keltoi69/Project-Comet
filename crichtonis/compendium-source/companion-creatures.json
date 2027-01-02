@@ -1,0 +1,507 @@
+[
+  {
+    "_id": "807da679ed98cf16",
+    "name": "Delver Hound Companion",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "system": {
+      "companionType": "animal",
+      "asset": {
+        "kind": "companion",
+        "role": "Delver scouting companion",
+        "subtype": "animal",
+        "controlMode": "player-and-wm",
+        "tokenRole": "linked-scene-actor"
+      },
+      "attributes": {
+        "mind": 2,
+        "power": 3,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 50,
+        "effectiveSpeed": 50,
+        "travelSpeed": 50,
+        "dodgeDistance": 25
+      },
+      "encumbrance": {
+        "capacity": 40,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 40,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [
+          "Trade Talk commands"
+        ],
+        "commandLanguage": "Trade Talk",
+        "understandsSpeech": true,
+        "speaks": false,
+        "reads": false,
+        "telepathicLink": false,
+        "personality": "Loyal, wary, trained to scent star-metal traces."
+      },
+      "assetSystems": {
+        "componentProfile": "animal",
+        "components": [
+          "head",
+          "torso",
+          "forelegs",
+          "hindlegs",
+          "paws"
+        ]
+      },
+      "notes": "Example Starlight Delver companion animal.",
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "biography": "Delver Hound Companion — Delver scouting companion. Example Starlight Delver companion animal."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "cometNaturalDecision": "D137e-13",
+        "legacyCompendiumId": "delverhound000001"
+      }
+    },
+    "items": [
+      {
+        "_id": "fbb12196af6d6e41",
+        "name": "Bite",
+        "type": "weapon",
+        "img": "icons/svg/sword.svg",
+        "system": {
+          "description": "Approved provisional natural weapon. WM confirms anatomical eligibility and Reach.",
+          "damage": 1,
+          "damageType": "piercing",
+          "weaponClass": "natural",
+          "range": "Reach",
+          "sourcePageRef": "Source record: Crichtonis Companion Creatures / Bite (manuscript page not established)",
+          "economy": {
+            "saleable": false
+          },
+          "weight": "N/A",
+          "value": "N/A",
+          "noPhysicalWeight": true,
+          "combatProfile": {
+            "linkedAttribute": "power"
+          },
+          "notes": "Weapon reconciliation U137: innate natural attack. Retain approved D137e-13: Bite, small; formula from effective Power and approved size. No new range bonus or condition."
+        },
+        "flags": {
+          "crichtonis": {
+            "cometNatural": {
+              "decision": "D137e-13",
+              "form": "Bite",
+              "size": "small"
+            },
+            "cometProfileId": "crichtonis.crichtonis-companion-creatures.807da679ed98cf16.fbb12196af6d6e41",
+            "cometSourceReview": {
+              "source": "crichtonis.crichtonis-companion-creatures.807da679ed98cf16.fbb12196af6d6e41",
+              "fields": [
+                "value",
+                "weight"
+              ],
+              "note": "A missing field is not an assigned rule value. Confirm applicable data against its source or with the WasteMaster."
+            },
+            "cometReview01215": {
+              "id": "U137",
+              "choice": "A",
+              "source": "Source record: Crichtonis Companion Creatures / Bite (manuscript page not established)",
+              "disposition": "not applicable recommendation",
+              "guidance": "Mark price and additional carried weight not applicable (not zero-price stock). Do not sell or loot the attack itself; use separately named loot materials. Preserve approved D137 creature profile/effects and stable attack ID.",
+              "notes": ""
+            },
+            "cometAttackClassification": {
+              "role": "innate",
+              "classification": "innate natural attack",
+              "range": "Reach (WM confirms anatomy)",
+              "profile": "Retain approved D137e-13: Bite, small; formula from effective Power and approved size. No new range bonus or condition.",
+              "proposedAttribute": "Power",
+              "proposedDamageType": "piercing",
+              "reviewId": "U137",
+              "ready": true
+            },
+            "cometNonTransferableAttack": true
+          }
+        }
+      }
+    ],
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  },
+  {
+    "_id": "symbiantmount001",
+    "name": "Symbiant Bonded Mount Beast",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "system": {
+      "companionType": "bonded-mount",
+      "asset": {
+        "kind": "companion",
+        "role": "Symbiant bonded mount",
+        "subtype": "bonded-mount",
+        "controlMode": "player-and-wm"
+      },
+      "attributes": {
+        "mind": 2,
+        "power": 5,
+        "resistance": 5,
+        "precision": 3,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 60,
+        "effectiveSpeed": 60,
+        "travelSpeed": 60,
+        "dodgeDistance": 30
+      },
+      "encumbrance": {
+        "capacity": 250,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 250,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [
+          "bond cues"
+        ],
+        "commandLanguage": "telepathic bond",
+        "understandsSpeech": false,
+        "speaks": false,
+        "reads": false,
+        "telepathicLink": true,
+        "personality": "Shares emotions and corruption burden with its Symbiant."
+      },
+      "assetSystems": {
+        "componentProfile": "bonded-mount",
+        "components": [
+          "head",
+          "torso",
+          "forelegs",
+          "hindlegs",
+          "bondHarness"
+        ]
+      },
+      "bond": "Limited telepathic bond; track separation penalties and corruption sharing.",
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "biography": "Symbiant Bonded Mount Beast — Symbiant bonded mount."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "cometNaturalDecision": "D137e-14"
+      }
+    },
+    "items": [
+      {
+        "_id": "7c1158d0e156c45d",
+        "name": "Body Slam",
+        "type": "weapon",
+        "img": "icons/svg/sword.svg",
+        "system": {
+          "description": "Approved provisional natural weapon. WM confirms anatomical eligibility and Reach.",
+          "damage": 3,
+          "damageType": "blunt",
+          "weaponClass": "natural",
+          "range": "Reach",
+          "sourcePageRef": "Source record: Crichtonis Companion Creatures / Body Slam (manuscript page not established)",
+          "economy": {
+            "saleable": false
+          },
+          "weight": "N/A",
+          "value": "N/A",
+          "noPhysicalWeight": true,
+          "combatProfile": {
+            "linkedAttribute": "power"
+          },
+          "notes": "Weapon reconciliation U138: innate natural attack. Retain approved D137e-14: Body Slam, large; formula from effective Power and approved size. No new range bonus or condition."
+        },
+        "flags": {
+          "crichtonis": {
+            "cometNatural": {
+              "decision": "D137e-14",
+              "form": "Body Slam",
+              "size": "large"
+            },
+            "cometProfileId": "crichtonis.crichtonis-companion-creatures.symbiantmount001.7c1158d0e156c45d",
+            "cometSourceReview": {
+              "source": "crichtonis.crichtonis-companion-creatures.symbiantmount001.7c1158d0e156c45d",
+              "fields": [
+                "value",
+                "weight"
+              ],
+              "note": "A missing field is not an assigned rule value. Confirm applicable data against its source or with the WasteMaster."
+            },
+            "cometReview01215": {
+              "id": "U138",
+              "choice": "A",
+              "source": "Source record: Crichtonis Companion Creatures / Body Slam (manuscript page not established)",
+              "disposition": "not applicable recommendation",
+              "guidance": "Mark price and additional carried weight not applicable (not zero-price stock). Do not sell or loot the attack itself; use separately named loot materials. Preserve approved D137 creature profile/effects and stable attack ID.",
+              "notes": ""
+            },
+            "cometAttackClassification": {
+              "role": "innate",
+              "classification": "innate natural attack",
+              "range": "Reach (WM confirms anatomy)",
+              "profile": "Retain approved D137e-14: Body Slam, large; formula from effective Power and approved size. No new range bonus or condition.",
+              "proposedAttribute": "Power",
+              "proposedDamageType": "blunt",
+              "reviewId": "U138",
+              "ready": true
+            },
+            "cometNonTransferableAttack": true
+          }
+        }
+      }
+    ],
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  },
+  {
+    "_id": "ac3d5c3b1280f13d",
+    "name": "Scrapper Drone",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "system": {
+      "companionType": "robot-drone",
+      "asset": {
+        "kind": "companion",
+        "role": "scrapping drone",
+        "subtype": "robot-drone",
+        "controlMode": "player-and-wm"
+      },
+      "attributes": {
+        "mind": 2,
+        "power": 2,
+        "resistance": 3,
+        "precision": 4,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 30,
+        "effectiveSpeed": 30,
+        "travelSpeed": 30,
+        "dodgeDistance": 15
+      },
+      "encumbrance": {
+        "capacity": 15,
+        "carriedWeight": 0,
+        "mountVehicleCapacity": 15,
+        "penalty": 0,
+        "overburdened": false
+      },
+      "communication": {
+        "knownLanguages": [
+          "Kings",
+          "Modern Kings"
+        ],
+        "commandLanguage": "Kings",
+        "understandsSpeech": true,
+        "speaks": false,
+        "reads": false,
+        "telepathicLink": false,
+        "personality": "Spider-like drone with improvised repair routines."
+      },
+      "assetSystems": {
+        "componentProfile": "robot-drone",
+        "components": [
+          "sensorHead",
+          "coreChassis",
+          "manipulators",
+          "locomotion",
+          "fineActuators"
+        ]
+      },
+      "creationSearchableScope": "gmReferenceOnly",
+      "creationSearchable": false,
+      "referenceOnly": true,
+      "biography": "Scrapper Drone — scrapping drone."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "legacyCompendiumId": "scrapperdrone01"
+      }
+    },
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  },
+  {
+    "_id": "31dc9d58a1243f55",
+    "name": "Augmented Star Wrangler Companion",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "items": [],
+    "system": {
+      "companionType": "augmented-companion",
+      "asset": {
+        "kind": "companion",
+        "subtype": "augmented-animal",
+        "componentProfile": "animal",
+        "gemContext": "augmentation"
+      },
+      "attributes": {
+        "mind": 2,
+        "power": 4,
+        "resistance": 4,
+        "precision": 4,
+        "tact": 2
+      },
+      "movement": {
+        "speed": 35
+      },
+      "encumbrance": {
+        "capacity": 120
+      },
+      "communication": {
+        "understandsSpeech": true,
+        "knownLanguages": [
+          "Trade Talk"
+        ],
+        "telepathicLink": "Star Wrangler bond"
+      },
+      "assetSystems": {
+        "bondBands": true,
+        "corruptionSharing": true
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "biography": "Augmented Star Wrangler Companion — augmented-animal."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true,
+        "cometNaturalDecision": "D137e-21"
+      }
+    },
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  },
+  {
+    "_id": "c10eb589c1484c07",
+    "name": "Small Utility Golem",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "items": [],
+    "system": {
+      "companionType": "golem",
+      "asset": {
+        "kind": "companion",
+        "subtype": "golem",
+        "componentProfile": "robotGolem",
+        "gemContext": "robotGolem"
+      },
+      "attributes": {
+        "mind": 2,
+        "power": 4,
+        "resistance": 5,
+        "precision": 2,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 20
+      },
+      "encumbrance": {
+        "capacity": 200
+      },
+      "communication": {
+        "understandsSpeech": true,
+        "knownLanguages": [
+          "Mystongue"
+        ]
+      },
+      "assetSystems": {
+        "coreGemUuid": "",
+        "bodyEffect": "WM adjudicated by gem context fixture"
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "biography": "Small Utility Golem — golem."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true
+      }
+    },
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  },
+  {
+    "_id": "e44e9f5184654ee2",
+    "name": "Security Drone",
+    "type": "companion",
+    "img": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg",
+    "items": [],
+    "system": {
+      "companionType": "robot-drone",
+      "asset": {
+        "kind": "companion",
+        "subtype": "robot-drone",
+        "componentProfile": "robotGolem",
+        "gemContext": "robotGolem"
+      },
+      "attributes": {
+        "mind": 3,
+        "power": 2,
+        "resistance": 3,
+        "precision": 5,
+        "tact": 1
+      },
+      "movement": {
+        "speed": 40
+      },
+      "encumbrance": {
+        "capacity": 25
+      },
+      "communication": {
+        "understandsSpeech": true,
+        "knownLanguages": [
+          "Modern Kings"
+        ]
+      },
+      "assetSystems": {
+        "aiPersonality": "security-protocol",
+        "coreGemUuid": ""
+      },
+      "creationSearchable": false,
+      "creationSearchableScope": "gmReferenceOnly",
+      "referenceOnly": true,
+      "biography": "Security Drone — robot-drone."
+    },
+    "flags": {
+      "crichtonis": {
+        "exampleControlledAsset": true
+      }
+    },
+    "prototypeToken": {
+      "texture": {
+        "src": "systems/crichtonis/assets/icons/defaults/creatures/creature.svg"
+      }
+    }
+  }
+]

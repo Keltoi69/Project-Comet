@@ -1,0 +1,18 @@
+<form class="cric-sheet cric-actor-sheet">
+  <header class="cric-panel"><h1>{{actor.name}}</h1><p>Private managed store · actual embedded stock</p></header>
+  <nav class="sheet-tabs"><a data-tab="inventory" class="active">Storage</a></nav>
+  <section class="tab cric-tab-scroll active" data-group="primary" data-tab="inventory">
+    {{#if isGM}}
+      <div class="cric-panel"><p>Current weight: {{storage.weight}} lb · Capacity: {{storage.capacity}} lb (blank if not confirmed)</p>
+        <button type="button" data-comet-storage-tool>Manage access, bulk transfers and history</button>
+        <button type="button" class="comet-structured-record">Create linked Container / Party Record</button>
+        <button type="button" class="comet-private-notes">Private WM Notes</button>
+      </div>
+      <div class="cric-panel cric-inventory-clear-drop"><h2>Actual stored inventory</h2><p>Drop an owned item to transfer it, or explicitly authorize stock from a source template.</p>
+        <table><thead><tr><th>Stock</th><th>Quantity</th><th>Quality</th><th>HP</th><th></th></tr></thead><tbody>
+        {{#each stockRows as |row|}}<tr><td>{{row.name}}</td><td>{{row.qty}}</td><td>{{row.quality}}</td><td>{{row.hp}}</td><td>{{#if (eq row.kind "item")}}<button type="button" class="item-edit" data-item-id="{{row.id}}">Inspect</button>{{/if}}</td></tr>{{/each}}
+        </tbody></table>
+      </div>
+    {{else}}<p>This is a private WM-managed inventory. Use the published party or container interface.</p>{{/if}}
+  </section>
+</form>

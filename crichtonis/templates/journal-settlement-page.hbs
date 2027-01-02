@@ -1,0 +1,14 @@
+<section class="cric-panel comet-settlement-scroll">
+  <h2>{{title}}</h2>
+  {{#if wm}}
+  <div class="cric-row-actions"><button type="button" data-comet-settlement-manage><i class="fas fa-city"></i> Manage settlement</button></div>
+  <p>{{settlement.source}}</p>
+  <h3>Settlement overview</h3><p>{{settlement.overview}}</p>
+  <dl><dt>Region / language</dt><dd>{{settlement.region}} · {{settlement.language}}</dd><dt>Government / leadership</dt><dd>{{settlement.government}}</dd><dt>Law</dt><dd>{{settlement.law}}</dd><dt>Security</dt><dd>{{settlement.security}}</dd><dt>Trade and currencies</dt><dd>{{settlement.trade}} · {{settlement.currencies}}</dd><dt>Scarcity</dt><dd>{{settlement.scarcity}}</dd><dt>Map / location</dt><dd>{{settlement.mapPlaceholder}}</dd></dl>
+  <h3>Vendors</h3>{{#each settlement.vendors}}<p><strong>{{name}}</strong> — {{type}} · {{notes}}</p>{{else}}<p>No vendors linked.</p>{{/each}}
+  <h3>Services</h3>{{#each settlement.services}}<p><strong>{{name}}</strong> — {{role}} · {{terms}}</p>{{else}}<p>No service listings.</p>{{/each}}<p>{{settlement.servicesNotes}}</p>
+  <h3>Factions</h3>{{#each settlement.factions}}<p><strong>{{name}}</strong> — {{role}} · {{terms}}</p>{{else}}<p>No factions recorded.</p>{{/each}}<p>{{settlement.factionNotes}}</p>
+  <h3>Private WasteMaster notes</h3><p>{{settlement.wmNotes}}</p>
+  <h3>Player overview draft</h3><p>{{settlement.playerNotes}}</p>
+  {{else}}<p>Private WasteMaster settlement. Ask the WM for a player overview.</p>{{/if}}
+</section>
