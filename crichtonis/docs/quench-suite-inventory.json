@@ -2106,20 +2106,74 @@
     },
     {
       "id": "crichtonis.comet.canonMaturityNative",
-      "title": "Native maturity transition and preserved body shard",
+      "title": "NPC-only maturity transition and preserved body shard",
       "cases": [
         {
-          "name": "Immature Toiler has fractional resources, no uses and grows into the same lineage",
+          "name": "Immature NPC Toiler has fractional resources, no uses and grows into the same lineage",
+          "kind": "native"
+        }
+      ]
+    },
+    {
+      "id": "crichtonis.comet.canonNpcMaturity",
+      "title": "Immature Toilers are NPC-only",
+      "cases": [
+        {
+          "name": "Only NPC actors may receive immature affinity parents",
+          "kind": "pure"
+        },
+        {
+          "name": "Player character cannot receive an immature affinity by direct embedded creation",
+          "kind": "native"
+        }
+      ]
+    },
+    {
+      "id": "crichtonis.comet.canonGeometry",
+      "title": "Canonical affinity board geometry and eligibility",
+      "cases": [
+        {
+          "name": "Burst uses actual center and radius; excludes different levels and elevation",
+          "kind": "pure"
+        },
+        {
+          "name": "Cone uses full angle and line uses bounded full width; rejects behind caster",
+          "kind": "pure"
+        },
+        {
+          "name": "Chain verifies first reach and each consecutive jump; no duplicate or self",
+          "kind": "pure"
+        },
+        {
+          "name": "Touch and wall remain explicit WM adjudication; invalid measurements cannot create a board plan",
+          "kind": "pure"
+        }
+      ]
+    },
+    {
+      "id": "crichtonis.comet.canonTimedConditions",
+      "title": "Exact source condition eligibility and round expiration",
+      "cases": [
+        {
+          "name": "Only source-defined conditions offered; no generic poison, stun or extra damage",
+          "kind": "pure"
+        },
+        {
+          "name": "Timed conditions expire at the exclusive round boundary; not in unrelated encounters or rewinds",
+          "kind": "pure"
+        },
+        {
+          "name": "Native expiration removes only the source-specific timed instance, preserving an unrelated Blinded source",
           "kind": "native"
         }
       ]
     }
   ],
   "totals": {
-    "batches": 57,
-    "cases": 443,
-    "purePassed": 164,
-    "nativeNotRun": 279
+    "batches": 60,
+    "cases": 452,
+    "purePassed": 171,
+    "nativeNotRun": 281
   },
   "errors": []
 }
