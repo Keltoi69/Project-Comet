@@ -1,7 +1,7 @@
-// Private development build: observational diagnostics, no arming/world-name/
-// empty-world or single-client execution gate. Dependency errors remain distinct.
+// All native and legacy smoke cases require explicit local arming in a fresh disposable world.
+let armed=null;
 export const collections=['actors','items','journal','combats','scenes','tables','macros','playlists','cards','folders'];
-export const QUENCH_CONFIRMATION=''; // legacy console compatibility only
+export const QUENCH_CONFIRMATION='ARM DISPOSABLE QUENCH';
 export class QuenchBlockedError extends Error {
  constructor(message,code='DEPENDENCY'){super(message);this.name='QuenchBlockedError';this.code=code;}
 }
@@ -23,15 +23,27 @@ export function quenchStatus(){
  const g=globalThis.game,world=g?.world?.id??null,user=g?.user?.id??null;
  const otherClients=Array.from(g?.users??[]).filter(u=>u.active&&u.id!==user).map(u=>({id:u.id,name:u.name??u.id}));
  const occupied=collections.filter(k=>g?.[k]?.size).map(k=>({collection:k,count:g[k].size}));
- const blockers=g?.ready?[]:['Foundry is not ready; wait for world initialization.'];
- return {world,user,armed:null,requiresArming:false,otherClients,occupied,documents:g?.user?.isGM?worldDocuments():[],messages:g?.messages?.size??0,blockers,canArm:true,canRun:!blockers.length,armBlockers:[],runBlockers:blockers};
+ const armBlockers=[];
+ if(!g?.ready)armBlockers.push('Foundry is not ready.');
+ if(!g?.user?.isGM||g.users?.activeGM&&g.users.activeGM.id!==user)armBlockers.push('Active WasteMaster only.');
+ if(!/^comet-quench(?:-|$)/i.test(world??''))armBlockers.push('Use a separate disposable world whose ID starts with comet-quench.');
+ if(occupied.length)armBlockers.push('World is not empty; use a fresh disposable test world. No existing documents will be deleted.');
+ if(otherClients.length)armBlockers.push('Disconnect all other active clients; inactive permission-test users are allowed.');
+ if(armed&&(armed.world!==world||armed.user!==user||armBlockers.length))armed=null;
+ const runBlockers=[...armBlockers,...(!armed?['Explicitly arm this disposable world first.']:[])];
+ return {world,user,armed:armed?{...armed}:null,requiresArming:true,otherClients,occupied,documents:g?.user?.isGM?worldDocuments():[],messages:g?.messages?.size??0,blockers:runBlockers,canArm:!armBlockers.length,canRun:!runBlockers.length,armBlockers,runBlockers};
 }
-// Older macros may still call these; they do not authorize or prevent execution.
-export function armQuench(){return {armed:null,requiresArming:false};}
-export function disarmQuench(){return {armed:null,requiresArming:false};}
-export function assertQuenchArmed(){}
-export function assertFreshRun(){}
-export function assertCaseSafe(){}
+export function armQuench(confirmation){
+ const s=quenchStatus();
+ if(confirmation!==QUENCH_CONFIRMATION||!s.canArm)throw new QuenchBlockedError(['Enter the exact arming phrase.',...s.armBlockers].join(' '),'SAFETY');
+ armed={world:s.world,user:s.user,at:Date.now()};return quenchStatus();
+}
+export function disarmQuench(){armed=null;return quenchStatus();}
+export function assertQuenchArmed(){
+ const s=quenchStatus();if(!s.canRun)throw new QuenchBlockedError(s.runBlockers.join(' '),'SAFETY');
+}
+export function assertFreshRun(){assertQuenchArmed();}
+export function assertCaseSafe(){assertQuenchArmed();}
 export function assertCaseClean(before){
  const delta=documentDelta(before);
  if(delta.added.length||delta.removed.length){

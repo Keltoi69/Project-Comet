@@ -8,7 +8,7 @@ const choices=['full','base-only','appearance-only','defeat-only','v3-origins-on
 export function selectPlan(plan,all,registered=[]){
  if(!choices.includes(plan))throw Error('Choose '+choices.join(', ')+'.');
  const optional=new Set(Object.values(supplementPlans).flatMap(r=>r.slice(1))),suffix=x=>x.split('.').at(-1);
- if(plan==='canon-repair-only')return all.filter(x=>['canonRepair','canonSustained','canonNativeGrowth','canonCR5','canonMaturityNative'].includes(suffix(x)));
+ if(plan==='canon-repair-only')return all.filter(x=>['canonRepair','canonSustained','canonNativeGrowth','canonCR5','canonMaturityNative','canonNpcMaturity','canonGeometry','canonTimedConditions'].includes(suffix(x)));
  if(plan==='canon-v35-only')return all.filter(x=>suffix(x)==='canonV35');
  if(plan==='development40-only')return all.filter(x=>suffix(x)==='development40');
  if(plan==='development39-only')return all.filter(x=>suffix(x)==='development39');

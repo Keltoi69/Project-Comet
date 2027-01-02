@@ -1,5 +1,5 @@
 import {waitForProvisioning} from '../services/comet-background-work.mjs';
-import {worldDocuments,assertCaseClean,QuenchBlockedError} from './quench-guard.mjs';
+import {worldDocuments,assertCaseSafe,assertCaseClean,QuenchBlockedError} from './quench-guard.mjs';
 const legacyTeardowns=new Map();
 export function registerLegacyCaseCleanup(batch,cleanup){legacyTeardowns.set(batch,cleanup);}
 export function createLegacySmokeActor(data){
@@ -102,7 +102,8 @@ ${detail.message}`);
 export function smokeIt(batch, it, name, fn) {
   it(name, async function () {
     try {
-      // Existing documents are not a blocker; compare only changes across the case.
+      // Check before any test body, including direct legacy Quench selection.
+      assertCaseSafe();
       const baseline=worldDocuments();
       const run=currentSmokeRun(batch)??startSmokeRun(batch);
       const before=run.backgroundDiagnostics.length;

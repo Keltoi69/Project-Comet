@@ -40,7 +40,7 @@ import './quench-comet-development38.mjs';
 import './quench-comet-development39.mjs';
 import './quench-comet-development40.mjs';
 import './quench-comet-canon-v35.mjs';
-import {armQuench,disarmQuench,quenchStatus,worldDocuments,documentDelta,QUENCH_CONFIRMATION,QuenchBlockedError} from './quench-guard.mjs';
+import {armQuench,disarmQuench,quenchStatus,worldDocuments,documentDelta,QUENCH_CONFIRMATION,QuenchBlockedError,assertFreshRun} from './quench-guard.mjs';
 import {quenchInventory} from './quench-fixtures.mjs';
 import {ensureQuenchResultsUI} from './quench-ui-ready.mjs';
 import {CricDialogV2} from '../utils/dialog-v14.mjs';
@@ -81,6 +81,7 @@ function exportReport(){
   const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 async function run(plan){
+  assertFreshRun();
   if(['preparing','running'].includes(launch?.state))throw new QuenchBlockedError('A launcher run is already in progress.');
   if(!globalThis.quench?.runBatches||!game.modules.get('quench')?.active)throw new QuenchBlockedError('Enable the Quench module first.','DEPENDENCY');
   const selected=batches(plan),registered=new Set(globalThis.crichtonisRegisteredSmokeBatches??[]);
@@ -92,6 +93,7 @@ async function run(plan){
   try{
     // Documented Quench report hook is the completion boundary; no server upload is requested.
     await ensureQuenchResultsUI(globalThis.quench);
+    assertFreshRun();
     launch.state='running';
     const runner=await globalThis.quench.runBatches(selected);
     if(launch.state==='running'&&runner?.once)runner.once('end',completeLaunch);
@@ -104,14 +106,19 @@ async function open(){
   const s=quenchStatus(),e=foundry.utils.escapeHTML;
   const enabled=!!globalThis.quench?.runBatches&&game.modules.get('quench')?.active;
   const blockers=[...s.runBlockers,...(!enabled?['Enable the Quench module and reload the world.']:[]),...(['preparing','running'].includes(launch?.state)?['A launcher run is in progress.']:[])];
-  const content='<p class="notification warning"><strong>WARNING — NO WORLD SAFETY GATE.</strong> This development build does not enforce arming, an empty world, a disposable-world name, or single-client operation. Tests create and change real documents, settings, time, and encounters. Use only a disposable, backed-up test world; never run against a live campaign. Direct Quench selections are not gated either.</p>'+
-    '<p>Keep the Quench results window open while tests run.</p><p>World: '+e(s.world??'unknown')+' | Arming not required | Chat messages: '+s.messages+' (ignored; not deleted)</p>'+
+  const content='<p class="notification warning"><strong>Disposable worlds only.</strong> This build requires active WM, a comet-quench world ID, empty document collections, a single active client and explicit arming. Tests can still alter world settings and time.</p>'+
+    '<p>Keep the Quench results window open while tests run.</p><p>World: '+e(s.world??'unknown')+' | '+(s.armed?'Armed':'Not armed')+' | Chat messages: '+s.messages+' (ignored; not deleted)</p>'+
     (blockers.length?'<ul>'+blockers.map(b=>'<li>'+e(b)+'</li>').join('')+'</ul>':'<p>Choose a test plan.</p>')+
-    (s.documents.length?'<details open><summary>Existing world documents (diagnostic only; NOT a safety gate)</summary><ul>'+s.documents.map(d=>'<li>'+e(d.collection+': '+(d.name??'unnamed')+' — '+(d.uuid??d.id??'unknown')+(d.fixture?' [fixture '+d.fixture+']':'')+(d.linkedActor?' [linked '+d.linkedActor+']':''))+'</li>').join('')+'</ul><p>Only exact known fixture documents are cleaned. Unrelated documents are not automatically deleted.</p></details>':'')+
-    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="appearance-only">Theme and board coin visuals only</option><option value="defeat-only">Defeated token status only</option><option value="v3-origins-only">Core v3 origins and occupation features</option><option value="review-hotfix-only">Live review hotfix regressions</option><option value="map-drafts-only">Map readiness and target checks</option><option value="development40-only">0.12.40 dependency and native UI acceptance</option><option value="development39-only">0.12.39 creation and live-audit fixes</option><option value="development38-only">0.12.38 creature anatomy and exposure</option><option value="development37-only">0.12.37 source actions and hazard exposure</option><option value="development36-only">0.12.36 staging receipts and local cast</option><option value="development35-only">0.12.35 artwork and cast review queue</option><option value="development34-only">0.12.34 religion and profile review</option><option value="development32-only">0.12.32 clocks, map features, reviewed combat</option><option value="development31-only">0.12.31 content and source navigation</option><option value="development30-only">0.12.30 NPC, defenses and multi-level maps</option><option value="development29-only">0.12.29 integrity and journals</option><option value="core-reference-only">Core play reference and lore</option><option value="legacy">Legacy smoke tests</option></select></label>';
+    (s.documents.length?'<details open><summary>Existing world documents (blocks arming)</summary><ul>'+s.documents.map(d=>'<li>'+e(d.collection+': '+(d.name??'unnamed')+' — '+(d.uuid??d.id??'unknown')+(d.fixture?' [fixture '+d.fixture+']':'')+(d.linkedActor?' [linked '+d.linkedActor+']':''))+'</li>').join('')+'</ul><p>Only exact known fixture documents are cleaned. Unrelated documents are not automatically deleted.</p></details>':'')+
+    '<label>Test plan <select name="plan"><option value="base-only">Base only (supplements disabled)</option><option value="full">Full (all supplements enabled)</option><option value="gear-only">Gear Box alone</option><option value="lights-only">Lights in the Deep alone</option><option value="pit-only">Pit of Perdition alone</option><option value="appearance-only">Theme and board coin visuals only</option><option value="defeat-only">Defeated token status only</option><option value="v3-origins-only">Core v3 origins and occupation features</option><option value="review-hotfix-only">Live review hotfix regressions</option><option value="map-drafts-only">Map readiness and target checks</option><option value="canon-repair-only">Core v3.5 canon mechanics and NPC maturity</option><option value="development40-only">0.12.40 dependency and native UI acceptance</option><option value="development39-only">0.12.39 creation and live-audit fixes</option><option value="development38-only">0.12.38 creature anatomy and exposure</option><option value="development37-only">0.12.37 source actions and hazard exposure</option><option value="development36-only">0.12.36 staging receipts and local cast</option><option value="development35-only">0.12.35 artwork and cast review queue</option><option value="development34-only">0.12.34 religion and profile review</option><option value="development32-only">0.12.32 clocks, map features, reviewed combat</option><option value="development31-only">0.12.31 content and source navigation</option><option value="development30-only">0.12.30 NPC, defenses and multi-level maps</option><option value="development29-only">0.12.29 integrity and journals</option><option value="core-reference-only">Core play reference and lore</option><option value="legacy">Legacy smoke tests</option></select></label>';
+  const arming=s.canArm&&!s.armed?'<label>Type '+e(QUENCH_CONFIRMATION)+'<input name="confirmation" autocomplete="off"></label>':'';
   const buttons=[{action:'export',label:'Export JSON report',callback:()=>exportReport()},{action:'close',label:'Close',default:true}];
+  if(s.canArm&&!s.armed)buttons.unshift({action:'arm',label:'Arm disposable world',callback:(_event,button)=>({arm:button.form.elements.confirmation.value})});
+  if(s.armed&&!['preparing','running'].includes(launch?.state))buttons.unshift({action:'disarm',label:'Disarm',callback:()=>({disarm:true})});
   if(!blockers.length)buttons.unshift({action:'run',label:'Run tests',callback:(_event,button)=>({plan:button.form.elements.plan.value})});
-  const selection=await CricDialogV2.wait({window:{title:'Comet Quench — development tests'},content,buttons,modal:true,rejectClose:false});
+  const selection=await CricDialogV2.wait({window:{title:'Comet Quench — development tests'},content:content+arming,buttons,modal:true,rejectClose:false});
+  if(selection?.arm!==undefined){try{armQuench(selection.arm);}catch(err){ui.notifications.warn(err.message);return;}return open();}
+  if(selection?.disarm){disarmQuench();return open();}
   if(selection?.plan){const result=await launchPlan(selection.plan);if(!result.ok)ui.notifications.error(result.error??result.preflight.startBlockers.join(' '));return result;}
 }
 Hooks.once('ready',()=>{

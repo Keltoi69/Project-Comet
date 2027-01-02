@@ -141,17 +141,52 @@ batch('canonNativeGrowth','Native Toiler parent, shard and progression',[
 
 import {LIMITS,validateAffinityMeasures} from '../data/comet-v35-affinity-limits.mjs';
 batch('canonCR5','Maturity, quantified affinity bounds and deferred content',[[ 'All 81 mature profiles have bounded measurements',()=>{eq(Object.keys(LIMITS).length,81);for(const p of Object.values(LIMITS)){const v={scope:'principal'};for(const k of ['reach','extent','angle','mass','volume'])if(p[k]!==null)v[k]=p[k];ok(!validateAffinityMeasures(p,v).issue);const k=['reach','extent','angle','mass','volume'].find(k=>p[k]!==null);if(k)ok(validateAffinityMeasures(p,{...v,[k]:p[k]+1}).issue);}},'pure'],['Immature and excluded upgrades cannot activate',()=>{eq(abilityRoute({type:'toilerAffinity',system:{affinity:{parentRecord:true,currentTier:0,usesPerDay:0}}}).route,'reference');eq(abilityRoute({flags:{crichtonis:{v35UpgradeDraft:'AU-V35-08'}}}).route,'blocked');},'pure']]);
-batch('canonMaturityNative','Native maturity transition and preserved body shard',[
- ['Immature Toiler has fractional resources, no uses and grows into the same lineage',async f=>{
-  const actor=await f.actor('character',{system:{species:'Toilers'}});
+batch('canonMaturityNative','NPC-only maturity transition and preserved body shard',[
+ ['Immature NPC Toiler has fractional resources, no uses and grows into the same lineage',async f=>{
+  const journal=await f.campaign();
+  const actor=await f.actor('npc',{system:{species:'Toilers'}});
   const docs=await game.packs.get('crichtonis.crichtonis-toiler-affinities').getDocuments();
   const data=docs.find(d=>d.name==='Electrokinesis Affinity (Immature)').toObject();delete data._id;
   const [parent]=await actor.createEmbeddedDocuments('Item',[data]);await actor.applyToilerAffinityPackage(parent);
   const shard=actor.getToilerShardForAffinity(parent);ok(shard);eq(shard.system.powerLevel,.5);eq(shard.system.corruption,.5);
   eq(parent.system.affinity.currentTier,0);eq(parent.system.affinity.usesPerDay,0);eq(abilityRoute(parent,actor).route,'reference');
   const plan=await actor.previewCometProgression(parent.id,1);eq(plan.source.name,'Electrokinesis Affinity (Tier 1)');
-  await actor.advanceToilerAffinity(parent.id,{targetTier:1,cometTransaction:true});
+  const {CometAdvancementService}=await import('../services/comet-advancement-service.mjs');
+  await CometAdvancementService.commit(actor,{mode:'tier',itemId:parent.id,source:plan.source.uuid,reason:'NPC reaches maturity',summary:'NPC maturity',confirmed:true},()=>actor.advanceToilerAffinity(parent.id,{targetTier:1,cometTransaction:true}));
+  const record=Object.values(journal.getFlag('crichtonis','cometAdvancementTransactions')??{}).find(r=>r.actor===actor.uuid);eq(record.state,'committed');
   const next=actor.items.get(parent.id);eq(next.system.affinity.currentTier,1);eq(next.system.affinity.usesPerDay,3);
   eq(actor.getToilerShardForAffinity(next).id,shard.id);eq(shard.system.powerLevel,1);eq(actor.items.filter(i=>i.flags?.crichtonis?.toilerShard).length,1);
+  await CometAdvancementService.reverse(actor,record.id,'Correct maturity date');eq(actor.items.get(parent.id).system.affinity.currentTier,0);eq(actor.getToilerShardForAffinity(actor.items.get(parent.id)).id,shard.id);
+ },'native']
+]);
+
+import {immatureAffinityIssue} from '../services/comet-v35-effects.mjs';
+batch('canonNpcMaturity','Immature Toilers are NPC-only',[
+ ['Only NPC actors may receive immature affinity parents',()=>{const i={type:'toilerAffinity',system:{affinity:{parentRecord:true,currentTier:0}}};ok(immatureAffinityIssue({type:'character'},i));ok(immatureAffinityIssue({type:'companion'},i));eq(immatureAffinityIssue({type:'npc'},i),'');eq(immatureAffinityIssue(null,i),'');eq(immatureAffinityIssue({type:'character'},{...i,system:{affinity:{parentRecord:true,currentTier:1}}}),'');},'pure'],
+ ['Player character cannot receive an immature affinity by direct embedded creation',async f=>{const actor=await f.actor('character',{system:{species:'Toilers'}});const docs=await game.packs.get('crichtonis.crichtonis-toiler-affinities').getDocuments();const data=docs.find(d=>d.name==='Electrokinesis Affinity (Immature)').toObject();delete data._id;const created=await actor.createEmbeddedDocuments('Item',[data]);eq(created.length,0);eq(actor.items.filter(i=>i.type==='toilerAffinity').length,0);},'native']
+]);
+
+import {geometryCandidates} from '../services/comet-affinity-geometry.mjs';
+import {affinityConditionOptions,affinityExpiry,affinityExpired,applyAffinityCondition,expireAffinityConditions} from '../services/comet-affinity-conditions.mjs';
+const gp=(id,x,y,level='a',elevation=0)=>({id,x,y,level,elevation});
+batch('canonGeometry','Canonical affinity board geometry and eligibility',[
+ ['Burst uses actual center and radius; excludes different levels and elevation',()=>{const p={shape:'burst',reach:30,extent:10};const a=gp('a',0,0),c=gp('c',20,0);const targets=[gp('inside',29,0),gp('edge',30,0),gp('outside',30.1,0),gp('otherLevel',20,0,'b'),gp('above',20,0,'a',5)];eq(geometryCandidates(p,{reach:20,extent:10},a,c,targets).ids.join(','),'inside,edge');ok(geometryCandidates(p,{reach:19,extent:10},a,c,targets).issue);},'pure'],
+ ['Cone uses full angle and line uses bounded full width; rejects behind caster',()=>{const a=gp('a',0,0),b=gp('b',5,0);const rows=[gp('front',10,0),gp('edge',8,4),gp('side',0,10),gp('behind',-1,0)];eq(geometryCandidates({shape:'cone',reach:15,angle:60},{reach:15,angle:60},a,b,rows).ids.join(','),'front,edge');eq(geometryCandidates({shape:'line',reach:15,extent:5},{reach:15,extent:5},a,b,rows).ids.join(','),'front');},'pure'],
+ ['Chain verifies first reach and each consecutive jump; no duplicate or self',()=>{const a=gp('a',0,0);const p={shape:'chain',reach:30,extent:10},m={reach:30,extent:10};eq(geometryCandidates(p,m,a,null,[gp('b',30,0),gp('c',40,0)]).ids.join(','),'b,c');ok(geometryCandidates(p,m,a,null,[gp('b',30,0),gp('c',41,0)]).issue);ok(geometryCandidates(p,m,a,null,[gp('b',10,0),gp('b',10,0)]).issue);ok(geometryCandidates(p,m,a,null,[a]).issue);},'pure'],
+ ['Touch and wall remain explicit WM adjudication; invalid measurements cannot create a board plan',()=>{const a=gp('a',0,0);ok(geometryCandidates({shape:'touch'},{},a,null,[]).manual);ok(geometryCandidates({shape:'wall'},{},a,null,[]).manual);ok(geometryCandidates({shape:'point',reach:15},{reach:16},a,null,[]).issue);ok(geometryCandidates({shape:'cone',reach:15,angle:60},{reach:15,angle:60},a,a,[]).issue);},'pure']
+]);
+batch('canonTimedConditions','Exact source condition eligibility and round expiration',[
+ ['Only source-defined conditions offered; no generic poison, stun or extra damage',()=>{const item={type:'toilerAffinity',system:{affinity:{parentRecord:true,element:'Tellurium',manifestation:'cryomancy',currentTier:3}}};eq(affinityConditionOptions(item).map(x=>x.status).join(','),'crichtonis.paralyzed,crichtonis.frostbite');eq(affinityConditionOptions({...item,system:{affinity:{...item.system.affinity,currentTier:1}}}).length,0);},'pure'],
+ ['Timed conditions expire at the exclusive round boundary; not in unrelated encounters or rewinds',()=>{const c={started:true,id:'c',round:3};const expiry=affinityExpiry({rounds:2},c);eq(expiry.expiresRound,5);ok(!affinityExpired(expiry,{...c,round:4}));ok(affinityExpired(expiry,{...c,round:5}));ok(!affinityExpired(expiry,{...c,id:'other',round:99}));ok(affinityExpired(expiry,c,true));eq(affinityExpiry({rounds:null},null),null);},'pure'],
+ ['Native expiration removes only the source-specific timed instance, preserving an unrelated Blinded source',async f=>{
+  const actor=await f.actor('npc'),target=await f.actor('npc');
+  const combat=await f.combat([actor,target]);
+  const docs=await game.packs.get('crichtonis.crichtonis-toiler-affinities').getDocuments();const data=docs.find(d=>d.system.affinity?.element==='Neon'&&d.system.affinity?.parentRecord&&d.system.affinity.currentTier===3).toObject();delete data._id;const [source]=await actor.createEmbeddedDocuments('Item',[data]);ok(source);
+  const {CrichtonisConditionEngine}=await import('../services/condition-engine.mjs');
+  const unrelated=await CrichtonisConditionEngine.apply(target,'crichtonis.blinded',{source:'Different injury',noClock:true});
+  const effect=await applyAffinityCondition(actor,target,source,affinityConditionOptions(source)[0],f.id,combat);
+  ok(effect);ok(unrelated);eq(target.effects.filter(e=>e.flags?.crichtonis?.statusId==='crichtonis.blinded').length,2);
+  await expireAffinityConditions(combat,{ended:true});
+  ok(target.effects.get(unrelated.id));ok(!target.effects.get(effect.id));
  },'native']
 ]);

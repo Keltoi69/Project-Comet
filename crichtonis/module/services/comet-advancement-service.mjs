@@ -79,7 +79,8 @@ async function restore(actor,delta,direction){
 export class CometAdvancementService{
  static async commit(actor,meta,operation){
   activeGM();requireReason(meta);
-  if(actor?.type!=='character'||!actor.system?.creation?.finalized)throw Error('Select a finalized player character.');
+  const npcMaturity=actor?.type==='npc'&&meta.mode==='tier'&&actor.items?.get(meta.itemId)?.type==='toilerAffinity'&&actor.items.get(meta.itemId).system?.affinity?.currentTier===0;
+  if(!npcMaturity&&(actor?.type!=='character'||!actor.system?.creation?.finalized))throw Error('Select a finalized player character or an immature NPC affinity.');
   const key=actor.uuid;if(locked.has(key))throw Error('Advancement is already running.');locked.add(key);
   try{
    return await stockSerial(async()=>{
@@ -100,7 +101,7 @@ export class CometAdvancementService{
     if(meta.mode==='feat'&&Object.values(delta.items).some(d=>d.before||d.after?.flags?.crichtonis?.cometAdvancementSource!==meta.itemSource))throw Error('Unexpected independent item change; reconcile manually.');
     if(!Object.keys(delta.fields).length&&!Object.keys(delta.items).length){record.state='no-change';await saveTx(journal,record);return null;}
     record.state='committed';await saveTx(journal,record);
-    try{await CometCampaignService.logAdvancement(actor,'D78/D194/D195 — '+record.summary+' | '+record.source+' | '+record.reason+' | receipt '+record.id);}catch(err){record.historyPending=true;await saveTx(journal,record);}
+    try{if(!npcMaturity)await CometCampaignService.logAdvancement(actor,'D78/D194/D195 — '+record.summary+' | '+record.source+' | '+record.reason+' | receipt '+record.id);}catch(err){record.historyPending=true;await saveTx(journal,record);}
     return result??record;
    }catch(err){
     // Keep a recovery receipt, even if a multi-document hook interrupted the operation.
@@ -120,7 +121,7 @@ export class CometAdvancementService{
    const mismatch=conflicts(snapshot(actor),record.delta);if(mismatch.length)throw Error('Later changes prevent safe automatic reversal: '+mismatch.join(', '));
    record.state='reversing';await saveTx(journal,record);
    try{await restore(actor,record.delta,'before');const remaining=conflicts(snapshot(actor),record.delta,'before');if(remaining.length)throw Error('Restored record differs: '+remaining.join(', '));record.state='reversed';record.reversal={reason,by:game.user.id,at:Date.now()};await saveTx(journal,record);}catch(err){record.state='needs-reconciliation';record.error=String(err.message??err);await saveTx(journal,record);throw err;}
-   try{await CometCampaignService.logAdvancement(actor,'Correction of '+record.id+' — '+record.summary+' | '+reason);}catch(err){record.historyPending=true;await saveTx(journal,record);}
+   try{if(actor.type==='character')await CometCampaignService.logAdvancement(actor,'Correction of '+record.id+' — '+record.summary+' | '+reason);}catch(err){record.historyPending=true;await saveTx(journal,record);}
    return record;
    });
   }finally{locked.delete(actor.uuid);}
@@ -133,6 +134,7 @@ export class CometAdvancementService{
   validateSuccessor(item,plan.source,plan.current,plan.next);
   const prereq=plan.source.system?.prerequisites??plan.source.system?.requirements??plan.source.system?.progression?.advancementNotes??'WM-directed chain advancement';
   const maturity=item.type==='toilerAffinity'&&plan.current===0;
+  if(maturity&&actor.type!=='npc')throw Error('Only NPCs may use maturity advancement; reconcile legacy player records with the WasteMaster.');
   const v=await readForm((maturity?'Confirm maturity — ':'Approve next tier — ')+item.name,'<form><p>'+e(item.name)+' → '+e(plan.source.name)+' (verified same chain and adjacent tier)</p><p>Prerequisites: '+e(typeof prereq==='string'?prereq:JSON.stringify(prereq))+'</p><p>Verify source-defined growth, physical eligibility, prior tier, and any dependencies. This changes the owned source, not creation or independent acquisitions.</p><label><input name="confirmed" type="checkbox"> '+(maturity?'Confirm maturity; growth is automatic and requires no expenditure':'Confirm prerequisites, WM award and applicable expenditure')+'</label><label>Source/award reference<input name="source" value="'+e(plan.source.uuid)+'"></label><label>Reason<textarea name="reason"></textarea></label></form>',['confirmed','source','reason']);
   if(!v)return null;requireReason(v);
   return this.commit(actor,{...v,mode:'tier',itemId,summary:item.name+' → '+plan.source.name},async()=>{

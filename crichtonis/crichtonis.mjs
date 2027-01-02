@@ -1,3 +1,4 @@
+import {expireAffinityConditions} from './module/services/comet-affinity-conditions.mjs';
 import {selectedBlockerIds} from './module/utils/comet-safe-markup.mjs';
 import {registerChatTools} from './module/ui/comet-chat-tools.mjs';
 import {trackProvisioning} from './module/services/comet-background-work.mjs';
@@ -686,8 +687,12 @@ Hooks.on('createActor', async (actor, _options, userId) => {
 
 Hooks.on('updateCombat', (combat, changed, options) => {
   if (options?.direction < 0 || options?.crichtonisInitiativeReorder) return; // Rewind is not a new turn.
+  if (changed && Object.prototype.hasOwnProperty.call(changed,'round'))void expireAffinityConditions(combat).catch(err=>reportCometBackground('affinity expiry',combat,err));
   if (changed && (Object.prototype.hasOwnProperty.call(changed, 'turn') || Object.prototype.hasOwnProperty.call(changed, 'round'))) CrichtonisCombatService.onCombatTurn(combat).catch(err => reportCometBackground('turn automation',combat,err));
 });
+
+Hooks.on('deleteCombat',combat=>{void expireAffinityConditions(combat,{ended:true}).catch(err=>reportCometBackground('affinity encounter cleanup',combat,err));});
+Hooks.once('ready',()=>{for(const combat of game.combats??[])if(combat.started)void expireAffinityConditions(combat).catch(err=>reportCometBackground('affinity expiry recovery',combat,err));});
 
 Hooks.on('updateToken', (tokenDoc, changed, _options, userId) => { if (userId !== game.user?.id) return; const actor = tokenDoc?.actor; if (!actor?.getFlag) return; if (changed?.x !== undefined || changed?.y !== undefined) { const state = actor.getFlag('crichtonis','coverState'); if (state?.source === 'dodge') actor.update({ 'system.combat.cover': 0 }).then(() => actor.unsetFlag?.('crichtonis','coverState')).catch(() => null); } });
 

@@ -6,10 +6,14 @@ globalThis.Hooks={on(){},once(name,cb){const arr=hooks.get(name)??[];arr.push(cb
 const {armQuench,disarmQuench,assertQuenchArmed,QUENCH_CONFIRMATION}=await import('../module/tests/quench-guard.mjs');
 const user={id:'wm',isGM:true,role:4,active:true};
 globalThis.game={ready:true,world:{id:'campaign'},user,users:[user]};
-assert.doesNotThrow(()=>armQuench(''));
+assert.throws(()=>armQuench(QUENCH_CONFIRMATION),/disposable world/);
+game.world.id='comet-quench-offline';
+assert.throws(()=>armQuench(''),/arming phrase/);
+assert.doesNotThrow(()=>armQuench(QUENCH_CONFIRMATION));
 game.actors=new Map([['real',{id:'real',name:'Existing actor'}]]);
-game.users.push({id:'other',active:true});assert.doesNotThrow(()=>assertQuenchArmed());
+game.users.push({id:'other',active:true});assert.throws(()=>assertQuenchArmed(),/not empty|Disconnect/);
 game.users.pop();game.actors.clear();
+assert.throws(()=>assertQuenchArmed(),/arm/);armQuench(QUENCH_CONFIRMATION);
 for(const f of ['combat','transactions','content','wm','calendar','appearance','v3-origins','review-hotfix','core-reference','map-drafts','development29','development30','development31','development32','development34','development35','development36','development37','development38','development39','development40','canon-v35'])await import('../module/tests/quench-comet-'+f+'.mjs');
 const {quenchInventory}=await import('../module/tests/quench-fixtures.mjs');
 const registrations=new Map();
@@ -20,7 +24,7 @@ let pure=0,total=0;const errors=[];
 for(const b of quenchInventory){const tests=registrations.get(b.id);assert(tests);assert.deepEqual(tests.map(t=>t.name),b.cases.map(t=>t.name));total+=tests.length;
  for(const [i,c] of b.cases.entries())if(c.kind==='pure'){try{await tests[i].fn.call({});console.log('PASS pure:',c.name);pure++;}catch(e){errors.push([b.id,c.name,e.message]);}}
 }
-disarmQuench();assert.doesNotThrow(()=>assertQuenchArmed());
+disarmQuench();assert.throws(()=>assertQuenchArmed(),/arm/);
 assert.equal(registrations.size,quenchInventory.length);
 const {selectPlan,validatePlanModules}=await import('../module/tests/quench-plans.mjs');
 const ids=quenchInventory.map(b=>b.id);

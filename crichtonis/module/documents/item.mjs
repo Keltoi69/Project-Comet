@@ -1,3 +1,4 @@
+import {immatureAffinityIssue} from '../services/comet-v35-effects.mjs';
 import {mutationAcquisitionBlocked} from '../data/v3-occupation-contract.mjs';
 import {receiptFor} from '../ui/comet-coin-renderer.mjs';
 import {itemDenied} from '../services/comet-integrity.mjs';
@@ -172,6 +173,8 @@ export class CrichtonisItem extends foundry.documents.Item {
       ui.notifications.warn('GeneLock prevents new mutations after character creation.');return false;
     }
     const sourceSystem = foundry.utils.deepClone(this._source?.system ?? data?.system ?? {});
+    const maturityIssue=immatureAffinityIssue(this.actor,{type:this.type,system:sourceSystem});
+    if(maturityIssue){ui.notifications.warn(maturityIssue);return false;}
     if(this.type==='toilerAffinity'&&this.actor&&sourceSystem.referenceOnly===true){ui.notifications.warn('Archived affinity expression: select the current affinity parent.');return false;}
     if(this.type==='toilerAffinity'&&sourceSystem.affinity?.parentRecord&&this.actor?.type==='character'&&this.actor.system?.species&& !/^toilers?$/i.test(String(this.actor.system.species))){ui.notifications.warn('A body-grown Toiler affinity requires Toiler species.');return false;}
     if(this.type==='toilerAffinity'&&this.actor?.items?.some(i=>i.type==='toilerAffinity')&&!options?.cometAdvancement){ui.notifications.warn('One affinity parent per actor. Reconcile existing affinity first.');return false;}
@@ -190,6 +193,14 @@ export class CrichtonisItem extends foundry.documents.Item {
       if(changed.system instanceof foundry.data.operators.ForcedReplacement||changed.system instanceof foundry.data.operators.ForcedDeletion||
         Object.keys(flat).some(k=>k==='name'||k==='type'||/^system\.(?:tier|progression|mutation|chain|familyKey)(?:\.|$)/.test(k))){
         ui.notifications.warn('GeneLock prevents altering or developing inherited mutations.');return false;
+      }
+    }
+    if(this.type==='toilerAffinity'&&this.actor?.type!=='npc'&&this.actor){
+      const flat=foundry.utils.flattenObject(changed??{});
+      if(Object.keys(flat).some(k=>/^system\.(?:affinity|tier)(?:\.|$)/.test(k))||changed.system instanceof foundry.data.operators.ForcedReplacement){
+        const merged=foundry.utils.mergeObject(this.toObject(),foundry.utils.expandObject(changed),{inplace:false});
+        const issue=immatureAffinityIssue(this.actor,merged);
+        if(issue){ui.notifications.warn(issue);return false;}
       }
     }
     if (options?.crichtonisSkipRecognitionValidation) return result;

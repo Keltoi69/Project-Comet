@@ -1,4 +1,4 @@
-import {affinityIdentity, dayLedger} from '../services/comet-v35-effects.mjs';
+import {affinityIdentity, dayLedger, immatureAffinityIssue} from '../services/comet-v35-effects.mjs';
 import {mk2Rail,railUsage,gemCorruption,correctedPsyMax,correctedMutationFamily,correctedMutationMax,V35_CONTEXTS,v35CheckModifiers} from '../services/comet-v35-contract.mjs';
 import {strictDocumentTypesForChoiceFilter,acceptsSmallGem} from '../services/comet-creation-choice-contract.mjs';
 import {reviewedLocationOptions} from '../services/comet-npc-profile.mjs';
@@ -1294,7 +1294,7 @@ function itemCreationDerivedEffects(item) {
   let corruption = 0;
   if (item.type === 'toilerAffinity') {
     const tier = toilerTierFromItem(item);
-    if (itemContributesCorruptionAndPower(item)) {
+    if (!immatureAffinityIssue(item.actor,item)&&itemContributesCorruptionAndPower(item)) {
       dynamicPower = numericCreationValue(system.affinity?.powerLevel ?? system.powerLevel, tier);
       corruption = numericCreationValue(system.affinity?.corruption ?? system.corruption, tier);
     }
@@ -3670,6 +3670,7 @@ export class CrichtonisActor extends foundry.documents.Actor {
 
   async applyToilerAffinityPackage(affinityItem, { createGem = true } = {}) {
     if (!affinityItem || affinityItem.type !== 'toilerAffinity') return null;
+    const maturityIssue=immatureAffinityIssue(this,affinityItem);if(maturityIssue)throw Error(maturityIssue);
     if(this.getToilerAffinityItems().length!==1)throw Error('Reconcile duplicate affinity items before applying the body shard.');
     const tier = toilerTierFromItem(affinityItem);
     const aff = affinityItem.system?.affinity ?? {};

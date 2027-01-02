@@ -7,6 +7,14 @@ export function affinityIdentity(item){
  if(!ELEMENTS.includes(element)||m!=='standard'&&SPECIAL_MANIFESTATIONS[m]!==element)return '';
  return 'v35.toiler.'+element+'.'+m;
 }
+// Immaturity is NPC-only. An existing bad PC record remains correctable by advancing it.
+export function isImmatureAffinity(item){
+ const a=item?.system?.affinity;
+ return item?.type==='toilerAffinity'&&a?.parentRecord===true&&Number(a.currentTier)===0;
+}
+export function immatureAffinityIssue(actor,item){
+ return isImmatureAffinity(item)&&actor&&actor.type!=='npc'?'Immature Toiler affinities are restricted to NPCs; player characters begin at Small Tier 1.':'';
+}
 export function dayLedger(a,day){
  const prior=String(a?.lastResetDay??''),spent=Number(a?.usesSpent??0);
  if(!/^AS-day:-?\d+$/.test(day)||!Number.isSafeInteger(spent)||spent<0||prior&&!/^AS-day:-?\d+$/.test(prior))throw Error('Invalid affinity day ledger.');

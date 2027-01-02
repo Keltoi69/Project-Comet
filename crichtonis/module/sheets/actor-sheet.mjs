@@ -1335,7 +1335,7 @@ export class CrichtonisActorSheet extends HandlebarsApplicationMixin(foundry.app
       this.render();
     });
     on(".cric-travel-action", async ev => { await this.actor.rollTravelAction(ev.currentTarget.dataset.itemId, ev.currentTarget.dataset.mode || "maneuver"); });
-    on(".cric-advance-toiler-affinity", async ev => { await this.actor.advanceToilerAffinity?.(ev.currentTarget.dataset.itemId || ''); this.render(); });
+    on(".cric-advance-toiler-affinity", async ev => { try{await this.actor.advanceToilerAffinity?.(ev.currentTarget.dataset.itemId || '');}catch(err){ui.notifications.warn(String(err.message??err));} this.render(); });
     on(".cric-refresh-toiler-affinity", async ev => { const item = this.actor.items.get(ev.currentTarget.dataset.itemId || ''); if (item) try{await this.actor.reconcileToilerAffinity?.(item.id);}catch(err){ui.notifications.warn(String(err.message??err));} this.render(); });
     on(".cric-apply-progression-package", async ev => { const item = this.actor.items.get(ev.currentTarget.dataset.itemId || ''); if (item) await this.actor.applyProgressionItemPackage?.(item); this.render(); });
     on(".cric-advance-progression-item", async ev => { await this.actor.advanceProgressionItem?.(ev.currentTarget.dataset.itemId || ''); this.render(); });
