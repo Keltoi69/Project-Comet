@@ -1,1 +1,1 @@
-42c4316973e7990ce2b8773fe2523cf88bc88834b20dd133a49b8b83c20ecddf  crichtonis-0.12.51.zip
+ba1ccaef4c587342df104be912ad26d8bb7bad4cd0b1c8fab154ebe01755c605  crichtonis-0.12.54.zip
